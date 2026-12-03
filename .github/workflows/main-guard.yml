@@ -1,28 +1,64 @@
-name: Protect Main Branch (Watchdog)
+name: Protect Main Branch (Auto-Revert Guard)
 
 on:
   push:
     branches:
       - main
 
+permissions:
+  contents: write
+
 jobs:
-  check-direct-push:
+  guard-main:
     runs-on: ubuntu-latest
     steps:
-      - name: Verify commit arrived via Director or Pull Request merge
+      - name: Check push authority
+        id: check
         env:
           ACTOR: ${{ github.actor }}
           COMMIT_MSG: ${{ github.event.head_commit.message }}
         run: |
-          if [ "$ACTOR" = "amirhossein-sf" ]; then
-            echo "OK: Push performed by Project Director ($ACTOR)."
+          if [ "$ACTOR" = "amirhossein-sf" ] || [ "$ACTOR" = "github-actions[bot]" ]; then
+            echo "OK: Authorized push by $ACTOR."
+            echo "blocked=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
 
           if echo "$COMMIT_MSG" | grep -qE "^Merge pull request #[0-9]+"; then
             echo "OK: Pull Request merge commit detected."
+            echo "blocked=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
 
-          echo "::error::Direct push to 'main' by '$ACTOR' is not allowed. Create a branch from your GitHub Issue and open a Pull Request for Director approval."
+          echo "blocked=true" >> "$GITHUB_OUTPUT"
+
+      - name: Rescue commit and auto-revert direct push to main
+        if: steps.check.outputs.blocked == 'true'
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Push rescue branch and revert main
+        if: steps.check.outputs.blocked == 'true'
+        env:
+          ACTOR: ${{ github.actor }}
+          BEFORE_SHA: ${{ github.event.before }}
+          AFTER_SHA: ${{ github.event.after }}
+        run: |
+          SHORT_SHA="${AFTER_SHA:0:7}"
+          RESCUE_BRANCH="rescue/${ACTOR}-${SHORT_SHA}"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # 1. Save pushed commit(s) onto a rescue branch so zero work is lost
+          git branch "$RESCUE_BRANCH" "$AFTER_SHA"
+          git push origin "$RESCUE_BRANCH"
+
+          # 2. Revert unauthorized direct push on main cleanly
+          git revert --no-edit "${BEFORE_SHA}..${AFTER_SHA}"
+          git push origin main
+
+          echo "::error::Direct push to 'main' by '${ACTOR}' is not allowed. Your changes were safely saved on branch '${RESCUE_BRANCH}' and reverted from 'main'. Open a Pull Request from '${RESCUE_BRANCH}' for Director approval."
           exit 1

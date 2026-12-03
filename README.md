@@ -11,7 +11,7 @@ Requirements analysis practice applying **TFEA (FAST)** to the **MLSoft – Red 
 
 > **Never push directly to `main`.** Click **Create a branch** inside your GitHub Issue, make your edits on that branch, and open a **Pull Request**. **Only the Director clicks Merge.**
 
-*(Direct pushes to `main` by non-directors automatically trigger a failed check in `.github/workflows/main-guard.yml`.)*
+*(Server-side guard: any direct push to `main` by a non-director is automatically saved to a `rescue/` branch and reverted from `main` by `.github/workflows/main-guard.yml`. Optional local guard after cloning: run `git config core.hooksPath .githooks`.)*
 
 ---
 

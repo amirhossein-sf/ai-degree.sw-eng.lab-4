@@ -62,12 +62,23 @@ Saeed O. S. Rusrus
 
 | Integrante | Rol Asignado en la Práctica |
 | :--- | :--- |
-| **Amirhossein Saeidifar** | Director del Proyecto |
-| **Nicolás Pintos González** | Responsable de Calidad |
-| **Miguel Rodríguez Couso** | Redactor Documental |
-| **Saeed O. S. Rusrus** | Gestor Documental |
+| **Amirhossein Saeidifar** | `[Por asignar]` |
+| **Nicolás Pintos González** | `[Por asignar]` |
+| **Miguel Rodríguez Couso** | `[Por asignar]` |
+| **Saeed O. S. Rusrus** | `[Por asignar]` |
 
 : Miembros del grupo {.unnumbered tbl-colwidths="[40,60]"}
+
+::: {.callout-note}
+## Roles que deben ser asignados *(eliminar este aviso antes de v1.0)*
+Los siguientes roles deben asignarse entre los integrantes del Grupo L en la tabla anterior:
+
+- **Analistas**
+- **Director proyecto**
+- **Responsable de calidad**
+- **Redactor documental**
+- **Gestor documental**
+:::
 
 ---
 

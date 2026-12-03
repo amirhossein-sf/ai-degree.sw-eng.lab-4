@@ -19,6 +19,16 @@ We are **MLSoft**, hired by **Red Eléctrica de España (REE)** to build an AI p
 - **H4 — Miniespecificaciones:** natural-language minispecs for every item in H3.
 - **H5 — Listas refinadas:** final refined lists clearly separated from H3, justification for every change (add/edit/merge/remove), plus new/updated minispecs.
 
+## Internal Schedule & Milestones
+
+| Milestone | Target Due | Scope |
+| :--- | :--- | :--- |
+| **M0 — Setup & Kickoff** | `2026-12-03` | Skeleton pushed, `main` guard active, all 22 issues assigned (`#1`) |
+| **M1 — Foundation & Baseline** | `2026-12-04 20:00` | Preliminaries, canonical plan spec, H1, all 4 H2 lists, frozen H3, Appendix A (`#2`, `#3`, `#5`–`#11`, `#19`) |
+| **M2 — Minispecs & ProjectLibre** | `2026-12-05 20:00` | All 4 H4 minispec modules + ProjectLibre `.pod`/`.xml`/Gantt (`#4`, `#12`–`#15`) |
+| **M3 — Refinement & Appendices** | `2026-12-06 20:00` | H5 refined lists, justifications, delta minispecs, Bibliography & Doc List (`#16`–`#18`, `#20`) |
+| **M4 — QA, Build & Submission** | `2026-12-07 18:00` *(hard: `23:59`)* | Full QA sign-off, final PDF, flat ZIP & Campus Virtual upload (`#21`, `#22`) |
+
 ## Key Constraints
 
 - **Deadline:** `2026-12-07 23:59` (hard).

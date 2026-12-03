@@ -6,6 +6,8 @@
 !.github/
 !.github/**/
 !.github/**
+!.githooks/
+!.githooks/**
 
 # Quarto caches and rendered build directories
 /.quarto/
