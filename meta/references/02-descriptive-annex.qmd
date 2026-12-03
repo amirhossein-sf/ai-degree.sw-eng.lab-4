@@ -1,0 +1,92 @@
+---
+title: "Descriptive Annex (REE)"
+subtitle: "EN translation · 02_AnexoPracticaAnalisisRequisitos.pdf"
+---
+
+> **Source:** `02_AnexoPracticaAnalisisRequisitos.pdf` (Campus Virtual) [@cv-anexo-ree-2026].
+
+## Project: Development of an Electrical Demand and Renewable Energy Generation Prediction System for Red Eléctrica de España
+
+### Context
+
+We belong to the company **MLSoft**, which develops AI-based systems for industry. Our objective is to develop prediction and optimization systems that help companies and organizations improve their industrial and corporate processes. On this occasion, the company **Red Eléctrica de España** (REE, a subsidiary of Redeia) has contacted us to improve its electrical demand estimation and renewable energy generation systems.
+
+To satisfy electrical energy demand for consumers in a given territory, there must be an electrical system consisting of at least the following set of elements operating in a coordinated manner (see @fig-electrical-system):
+
+1. Generation centers or plants where electricity is produced from the energy source (nuclear, hydroelectric, combined-cycle plants, wind farms, etc.),
+2. High-voltage (HV / *AT*) electrical energy transmission lines,
+3. Transformer and distribution stations (substations) that step down the line's tension or voltage (HV/MV, MV/LV — *AT/MT*, *MT/BT*),
+4. Medium-voltage (MV / *MT*) and low-voltage (LV / *BT*) distribution lines that carry electricity to consumption points,
+5. An electrical control center from which the energy generation and transmission system is managed and operated.
+
+![Diagram of the electrical system of the Peninsula and Balearic Islands (source: `www.ree.es` [@ree-sistema-electrico]).](images/fig-000.png){#fig-electrical-system width=100%}
+
+> **Diagram labels (EN):** Red Eléctrica operates and supervises in real time the generation and transmission facilities of the Spanish electrical system — (1) Generation plants; (2) Transmission grid 220 kV and 400 kV; (3) Transformer substation; (4) Distribution grid ≤ 132 kV; (3) Distribution substation; (5) Electrical Control Center; Domestic consumption 220 V and 380 V; Industrial consumption from 132 kV to 12.5 kV.
+
+In its role as System Operator, REE's mission is to guarantee in real time the instantaneous balance between generation and demand, grid security, and the maximum integration of renewable energy into the electrical system. To achieve these objectives, REE has an electrical system management and control system (see @fig-ree-management-control).
+
+![Diagram of REE's management and control system (AI-generated image with Gemini).](images/fig-001.png){#fig-ree-management-control width=100%}
+
+> **Diagram labels (EN):**
+>
+> * **Sources and Generation:** Renewable Generation (Wind, Solar, Hydro), Non-Renewable Generation, International Interconnections, Transmission Grid (Substations and High-Voltage Lines) → Data.
+> * **Control Centers (Real-Time Operation):**
+>   * **CECOEL (Electrical Control Center):** Supervision and control of the transmission grid; 24/7 supply guarantee; Resolution of incidents and deviations.
+>   * **CECRE (Renewable Energy Control Center):** Safe integration of renewables; Forecasting and control of green generation; Real-time curtailment setpoints.
+> * **Processing, Market & Management:**
+>   * **Scheduling and Market (OMIE / REE):** Demand forecasting; Market bid matching; Operation market management (ancillary services).
+>   * **Telecontrol and Communications Systems:** Fiber Optic Network and Links; SCADA/EMS.
+> * **Consumption and Distribution:** Distribution Substations; Large Consumers / Distribution Grids (capturing data and sending regulation setpoints second-by-second to balance Generation with Consumption).
+
+The **Electrical Control Center (CECOEL)** is responsible for guaranteeing in real time the balance between generation (the electricity produced) and demand (the electricity consumed), establishing demand forecasts and operating generation and electrical transmission (high-voltage) facilities in real time. Given that large-scale electrical energy storage technology is still very limited, scheduled production at power plants must match consumer demand at every instant. When that balance between generation and demand is broken, a power blackout due to imbalance can occur. Furthermore, extreme voltage and frequency oscillations on the grid can trigger an unscheduled loss of generation supply and, consequently, a general blackout, paralyzing the activity of the entire country ([https://cye-energia.com/apagon-electrico-causas/](https://cye-energia.com/apagon-electrico-causas/)) [@cye-apagon-electrico].
+
+> **Therefore, estimating consumption with high accuracy (generally with mean errors below 1.5%–2%) is essential to efficiently manage electrical production across the different power plants.**
+
+On the other hand, when estimating generated energy, the origin of the energy source must be taken into account. While electricity generation using conventional energy sources (fossil or nuclear origin, synchronous power) allows planning the amount of energy produced in advance and in detail, renewable energy sources (hydroelectric, solar, or wind) have variable electricity production: their output level depends on weather conditions and cannot be predicted with exact precision. Moreover, to ensure grid frequency stability (**50 Hz**), the percentage of solar and wind energy (asynchronous power) making up the electrical "pool" must remain below a safety threshold.
+
+To manage this variability and integrate the maximum possible renewable production into the electrical system without jeopardizing supply, REE relies on the **Renewable Energy Control Center (CECRE)**, operationally integrated within CECOEL. From it, the generation of renewable energy producers installed in Spain (Peninsula and Balearic Islands) is managed and controlled.
+
+The main control and management subprocesses executed in CECOEL and CECRE are shown in @fig-cecoel-cecre-subprocesses.
+
+![Diagram of the main subprocesses of CECOEL and CECRE (AI-generated image with Gemini).](images/fig-002.png){#fig-cecoel-cecre-subprocesses width=100%}
+
+> **Diagram labels (EN):**
+>
+> * **CECOEL (Electrical Control Center):** SCADA / State Estimator; Automatic Generation Control (AGC) for balance and frequency; Transmission Grid (400/220 kV Substations and Lines); Synchronous/Conventional Generation (Combined cycle, Nuclear, Hydro); N-1 Grid Security Analysis (simulates contingencies and detects technical constraints); Voltage and Reactive Control; Switching/Maneuver Management.
+> * **Real-Time Internal Exchange Bus:** Dynamic margins, constraints, and availability.
+> * **CECRE (Renewable Energy Control Center):** Renewables Telemetry (data every 12 seconds from Wind and Solar Generation Control Centers — CCG); Short-Term Forecasting; Maximum Capacity Calculation (analyzes system evacuation limits); Dynamic Supervision (Fault Ride-Through); Setpoint Issuance (Curtailment / Redispatch).
+> * **Generation, Transmission, and Market Environment:** Telemetry data, conventional control, internal information, renewable curtailment setpoints, and operating limits.
+
+### System Requirements & Operational Context
+
+REE asks MLSoft to develop an **electrical demand estimation module** that combines a forecasting subsystem integrating different predictive models with scheduled demand (matched in the markets) and instantaneous real demand measured at substations. This module must implement an **optimizer** that selects the most appropriate configuration among the implemented predictive models to deploy into production at a given moment based on updated data.
+
+In addition, MLSoft must develop for CECRE another **renewable energy generation forecasting module** that alerts CECOEL about the need to start up synchronous generation (power plants based on non-renewable or hydroelectric energy) when the forecast so indicates.
+
+As can be seen in the subsystems shown in @fig-cecoel-cecre-subprocesses, REE has monitoring capabilities (SCADA, telemetry, sensors, etc.) to measure all the variables necessary to develop the demand and renewable generation prediction models, although we do not know which ones are the most relevant for our problem. Furthermore, it also has the appropriate actuators to interact with the different subprocesses to control electrical production and transmission.
+
+Currently, REE stores its data on its own servers, but the company has commissioned us to **migrate its data and deploy the system we develop in the cloud, using Google Cloud services**.
+
+The company's management has guaranteed us full access to its processes, including information, data, blueprints/plans, etc. However, we will have to sign a **non-disclosure agreement (NDA)**, as the information is highly confidential.
+
+After holding some brief conversations with REE's management, they conveyed to us that they are aware that the ML models developed will need to be retrained frequently to make short- and medium-term predictions. They insisted that they are looking for a **"turnkey" (*"llave en mano"*) product**, so that they can carry out all necessary processes from within the application itself without depending on third-party companies.
+
+Furthermore, the electrical demand estimation module must have at least **two main modes of use**:
+
+* **Public:** A web application that allows REE's users (electricity marketers/retailers and end customers), through a user-friendly interface, to visualize in real time the real, scheduled, and model-predicted demand curves, while being able to run analytical queries against the corporate data warehouse.
+* **Private:** The application will have a "private" mode that allows authorized operators to choose among different predictive models for demand forecasting, and to carry out the training and validation of the selected model using updated datasets. The ETL (data preprocessing) process must be automated to generate datasets from updated data. The application will collect data from the scheduled and real demand curves to perform optimization of the chosen model. The operator will be able to directly submit and load the optimized model into the list of models in production (inference).
+
+### Team & Company Profile
+
+For the development of the application, we have **3 computer engineers** and **2 AI graduates**. One of the AI graduates has extensive experience as a data scientist in projects of various kinds, *though never in the dairy sector* *(literal source text: "pero nunca en el ámbito lácteo")*. One of the computer engineers has 10 years of experience developing and managing IT projects and has actively participated as an analyst-designer in recent jobs, though never related to AI. The rest of the team has little or no work experience, but a solid foundational education.
+
+Our company, MLSoft, is newly created and has a staff of only **10 people**, but this can be a great opportunity to make a name for ourselves within the sector. Our IT infrastructure is new and not completely tested, which raises doubts about its capabilities.
+
+### Assumptions
+
+* **i)** The project must be developed in **10 months**. There will be financial penalties for delivery delays.
+* **ii)** The approximate development cost, pending a complete economic analysis, is **100,000 €**.
+* **iii)** We consider that this development can be a springboard for the company, so we have tightened the budget to the maximum in order to win the project.
+* **iv)** We know that a competitor has made a job offer to our company's senior data scientist, though we do not know their response or future intentions.
+* **v)** REE has an important source of revenue related to European Union public subsidies. We have information that subsidies for next year are still being negotiated in Europe with real possibilities that Spain will be severely affected by a major reduction.
+* **vi)** The application of ML in industry is still novel, though news reports indicate that large companies such as **INDRA** are making a very strong commitment to Industry 4.0.

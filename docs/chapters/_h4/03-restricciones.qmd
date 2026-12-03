@@ -1,0 +1,13 @@
+## Miniespecificaciones de Restricciones {#sec-h4-restricciones}
+
+::: {.callout-note}
+## Criterios del Módulo — WBS 1.5.3 *(eliminar antes de v1.0)*
+- **`01_GuiónPractica_TFEA_2026_2027.pdf`:** Miniespecificación verificable en lenguaje natural para **100 % de las restricciones** de `@sec-h3-restricciones` (coste, plazo, seguridad, normativa, despliegue, calidad, integración).
+- **`02_AnexoPracticaAnalisisRequisitos.pdf`:** Contrastar con los condicionantes reales del anexo y entrevista: plazo **`10 meses`** con penalizaciones por retraso, presupuesto ajustado **`~100.000 €`**, firma de **NDA**, producto **"llave en mano"**, migración/despliegue cloud vs. seguridad de infraestructuras críticas de REE, equipo reducido de MLSoft (`3` informáticos + `2` IA en plantilla de `10` personas) e infraestructura TI nueva sin testear. Señalar conflictos o métricas mal clasificadas para resolverlos en **H5**.
+:::
+
+| ID | Restricción | Miniespecificación |
+| :--- | :--- | :--- |
+| `RES-01` | `[Nombre idéntico a H3]` | `[Descripción clara y verificable de la restricción, su alcance y el condicionante que impone al sistema.]` |
+
+: Miniespecificaciones de restricciones (base consensuada) {#tbl-h4-restricciones tbl-colwidths="[12,24,64]"}

@@ -1,0 +1,13 @@
+## Miniespecificaciones de Objetos {#sec-h4-objetos}
+
+::: {.callout-note}
+## Criterios del Módulo — WBS 1.5.1 *(eliminar antes de v1.0)*
+- **`01_GuiónPractica_TFEA_2026_2027.pdf`:** Miniespecificación clara en lenguaje natural para **100 % de los objetos** de `@sec-h3-objetos` (qué es el objeto, si forma parte del entorno, es producido o usado por el sistema).
+- **`02_AnexoPracticaAnalisisRequisitos.pdf`:** Verificar rigor técnico frente al anexo (subestaciones `220/400 kV`, sensores `SCADA/EMS` y CCG, curvas de demanda real/programada/prevista, modelos predictivos, optimizador, alertas **CECRE→CECOEL** para generación **síncrona**, modos Público/Privado, almacén corporativo e infraestructura cloud/servidores). Anotar cualquier error o contradicción para justificarla en **H5**.
+:::
+
+| ID | Objeto | Miniespecificación |
+| :--- | :--- | :--- |
+| `OBJ-01` | `[Nombre idéntico a H3]` | `[Descripción clara en lenguaje natural del objeto, su origen/destino y su papel en el sistema.]` |
+
+: Miniespecificaciones de objetos (base consensuada) {#tbl-h4-objetos tbl-colwidths="[12,24,64]"}

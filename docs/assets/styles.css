@@ -1,0 +1,60 @@
+/* Estilos ejecutivos para tablas en HTML — Grupo L / MLSoft */
+table.table, table {
+  font-size: 0.88rem;
+  border-collapse: collapse;
+}
+table thead th {
+  background-color: #1B365D !important;
+  color: #FFFFFF !important;
+  font-weight: 600;
+  vertical-align: middle;
+}
+table tbody tr:nth-child(even) {
+  background-color: #F4F7FA;
+}
+table td, table th {
+  padding: 0.45rem 0.55rem;
+  vertical-align: top;
+}
+
+/* Portada del libro en HTML (equivalente a la portada Typst) */
+.book-cover-html {
+  text-align: center;
+  padding: 2.5rem 1.75rem;
+  margin-bottom: 2.25rem;
+  border: 1px solid #D6DFE8;
+  border-top: 5px solid #1B365D;
+  border-radius: 6px;
+  background-color: #F9FBFD;
+}
+.book-cover-html .cover-logo {
+  max-width: 210px;
+  height: auto;
+  margin: 0 auto 1.5rem auto;
+  display: block;
+}
+.book-cover-html .cover-title {
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: #102A43;
+  line-height: 1.25;
+  margin-bottom: 0.45rem;
+}
+.book-cover-html .cover-subtitle {
+  font-size: 1.15rem;
+  color: #334E68;
+  margin-bottom: 1.75rem;
+}
+.book-cover-html .cover-institution {
+  font-size: 1rem;
+  color: #102A43;
+  line-height: 1.65;
+  margin-bottom: 1.5rem;
+}
+.book-cover-html .cover-authors {
+  font-size: 0.92rem;
+  color: #1B365D;
+  line-height: 1.6;
+  padding-top: 1rem;
+  border-top: 1px solid #D6DFE8;
+}

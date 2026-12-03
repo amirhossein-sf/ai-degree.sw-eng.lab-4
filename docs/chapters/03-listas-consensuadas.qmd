@@ -1,0 +1,45 @@
+# Listas TFEA Consensuadas en Clase (H3) {#sec-listas-consensuadas}
+
+::: {.callout-important}
+## Criterios de Evaluación y Éxito del Capítulo — H3 (`WBS 1.4`) *(eliminar antes de v1.0)*
+- **`01_GuiónPractica_TFEA_2026_2027.pdf`:**
+  - *Hito H3:* **Listas consensuadas en clase** resultantes de la 1.ª parte de la reunión TFEA (puesta en común mediante *brainstorming* sin eliminar ni discutir prematuramente).
+  - *Requisito clave de entregable:* **"Deberá quedar claro cuáles son las listas consensuadas y cuáles son las refinadas."**
+  - *Trazabilidad:* Asignar un ID estable (`OBJ-01..N`, `OPE-01..N`, `RES-01..N`, `REN-01..N`) y congelar esta línea base sin mezclar miniespecificaciones (que van en **H4**) ni correcciones posteriores (que van justificadas en **H5**).
+- **`02_AnexoPracticaAnalisisRequisitos.pdf`:**
+  - Sirve de línea base frente al problema real **MLSoft–REE** para auditar posteriormente en **H4/H5** qué elementos clave del anexo faltan, sobran o contienen contradicciones (p. ej., nube, telemedida `12 s`, precisión `< 1,5 %–2 %`, generación síncrona/asíncrona, modos Público/Privado, producto *"llave en mano"*).
+:::
+
+`[Introducir brevemente que este capítulo recoge la línea base inmutable de las cuatro listas consensuadas en clase, base directa para las miniespecificaciones (@sec-miniespecificaciones) y el refinamiento posterior (@sec-listas-refinadas).]`
+
+## Lista Consensuada de Objetos {#sec-h3-objetos}
+
+| ID | Elemento Consensuado |
+| :--- | :--- |
+| `OBJ-01` | `[Pendiente cargar lista consensuada en clase]` |
+
+: Lista consensuada de objetos {#tbl-h3-objetos tbl-colwidths="[16,84]"}
+
+## Lista Consensuada de Operaciones {#sec-h3-operaciones}
+
+| ID | Elemento Consensuado |
+| :--- | :--- |
+| `OPE-01` | `[Pendiente cargar lista consensuada en clase]` |
+
+: Lista consensuada de operaciones {#tbl-h3-operaciones tbl-colwidths="[16,84]"}
+
+## Lista Consensuada de Restricciones {#sec-h3-restricciones}
+
+| ID | Elemento Consensuado |
+| :--- | :--- |
+| `RES-01` | `[Pendiente cargar lista consensuada en clase]` |
+
+: Lista consensuada de restricciones {#tbl-h3-restricciones tbl-colwidths="[16,84]"}
+
+## Lista Consensuada de Criterios de Rendimiento {#sec-h3-rendimiento}
+
+| ID | Elemento Consensuado |
+| :--- | :--- |
+| `REN-01` | `[Pendiente cargar lista consensuada en clase]` |
+
+: Lista consensuada de criterios de rendimiento {#tbl-h3-rendimiento tbl-colwidths="[16,84]"}

@@ -1,0 +1,27 @@
+# Descripción del grupo de trabajo {#sec-equipo-trabajo}
+
+::: {.callout-important}
+## Criterios de Evaluación y Éxito — WBS 1.1.2 *(eliminar este aviso antes de v1.0)*
+- **`01_GuiónPractica_TFEA_2026_2027.pdf`:**
+  - *Factor puntuable:* **Estructura de la práctica** y objetivo *"Consolidar la metodología de trabajo en grupo"*.
+  - *Normas:* Grupo habitual de **4 personas** (Grupo L), indicando los roles asumidos en la práctica (*Director del Proyecto, Responsable de Calidad, Redactor Documental, Gestor Documental*) y la participación conjunta como **analistas** en las fases TFEA.
+- **`02_AnexoPracticaAnalisisRequisitos.pdf`:**
+  - No confundir el grupo de trabajo de la práctica (4 estudiantes del Grupo L) con el equipo técnico ficticio de **MLSoft** (`3` ingenieros informáticos + `2` graduados en IA dentro de una plantilla de `10` personas).
+:::
+
+## Composición del Grupo L y Roles de Gobernanza
+
+La práctica ha sido desarrollada por el **Grupo L**, integrado por cuatro estudiantes del Grado en Inteligencia Artificial. Todos los miembros participan como **analistas** en las dinámicas TFEA (listas individuales, consenso, miniespecificaciones y refinamiento) y asumen además un rol principal de gobernanza:
+
+| Integrante | Rol Oficial | Responsabilidades Principales |
+| :--- | :--- | :--- |
+| **Amirhossein Saeidifar** | **Director del Proyecto** | Coordinación general del equipo, seguimiento de plazos, coherencia metodológica y aceptación final de entregables. |
+| **Nicolás Pintos González** | **Responsable de Calidad** | Verificación estricta del cumplimiento de requisitos y restricciones del enunciado, auditoría de consistencia interna y validación de resultados. |
+| **Miguel Rodríguez Couso** | **Redactor Documental** | Estructuración y redacción técnica de la memoria con claridad expositiva, rigor terminológico y homogeneidad estilística. |
+| **Saeed O. S. Rusrus** | **Gestor Documental** | Control de versiones del repositorio, sincronización de artefactos, maquetación conforme a la plantilla y preparación del paquete de entrega. |
+
+: Roles y responsabilidades del equipo {#tbl-equipo-trabajo tbl-colwidths="[22,24,54]"}
+
+## Dinámica de Trabajo y Flujo Documental
+
+`[Describir brevemente cómo coordina el grupo las sesiones presenciales/telemáticas, el flujo de trabajo modular en Quarto/GitHub y el control de calidad mediante revisiones antes de integrar cada entregable.]`

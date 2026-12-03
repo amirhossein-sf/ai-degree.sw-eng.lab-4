@@ -1,0 +1,114 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "index.qmd"
+    - "project/*.qmd"
+    - "references/*.qmd"
+    - "references/es/*.qmd"
+    - "toolbox/*.qmd"
+  resources:
+    - "project/*.svg"
+    - "project/*.puml"
+
+lang: en
+author: "Amirhossein Saeidifar"
+bibliography: references.bib
+
+website:
+  title: "Lab 3 · Project Guide (Grupo L)"
+  search: true
+  navbar:
+    background: "#1B365D"
+    foreground: "#FFFFFF"
+    right:
+      - text: "EN"
+        href: index.qmd
+      - text: "ES"
+        menu:
+          - text: "Guión de la Práctica"
+            href: references/es/01-guion-practica.qmd
+          - text: "Anexo Descriptivo (REE)"
+            href: references/es/02-anexo-descriptivo.qmd
+          - text: "Teoría TFEA"
+            href: references/es/03-teoria-tfea.qmd
+  sidebar:
+    style: "docked"
+    contents:
+      - href: index.qmd
+        text: "Home"
+      - section: "Project"
+        contents:
+          - project/brief.qmd
+          - project/wbs.qmd
+          - project/tasks.qmd
+          - project/rules.qmd
+      - section: "References"
+        contents: "references/*.qmd"
+      - section: "Toolbox"
+        contents:
+          - toolbox/markdown.qmd
+          - toolbox/quarto.qmd
+          - toolbox/git.qmd
+          - toolbox/diagrams.qmd
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    number-sections: false
+    code-copy: true
+    lightbox: true
+  typst:
+    papersize: a4
+    margin:
+      top: 2.3cm
+      bottom: 2.3cm
+      left: 2.4cm
+      right: 2.4cm
+    mainfont: "Carlito"
+    fontsize: 11pt
+    number-sections: false
+    include-in-header:
+      text: |
+        #set page(
+          numbering: none,
+          footer: context {
+            let p = counter(page).get().first()
+            if p > 1 {
+              align(center, text(size: 9pt, fill: rgb("#64748B"))[#p])
+            }
+          },
+        )
+        #set par(justify: true, leading: 0.68em, spacing: 0.95em)
+        #set list(indent: 0.8em, body-indent: 0.6em, spacing: 0.5em)
+        #set enum(indent: 0.8em, body-indent: 0.6em, spacing: 0.5em)
+        #show heading.where(level: 1): it => {
+          set text(size: 16pt, weight: "semibold", fill: rgb("#2F5496"))
+          block(above: 0.6em, below: 0.7em, it.body)
+        }
+        #show heading.where(level: 2): it => {
+          set text(size: 13pt, weight: "semibold", fill: rgb("#2F5496"))
+          block(above: 1.1em, below: 0.5em, it.body)
+        }
+        #show heading.where(level: 3): it => {
+          set text(size: 11.5pt, weight: "semibold", fill: rgb("#2F5496"))
+          block(above: 0.9em, below: 0.4em, it.body)
+        }
+        #show figure.caption: it => {
+          set text(size: 9.5pt, style: "italic", fill: rgb("#333333"))
+          align(left, it)
+        }
+        #show quote: it => block(
+          fill: rgb("#F4F7FB"),
+          stroke: (left: 2pt + rgb("#2F5496")),
+          inset: (x: 10pt, y: 7pt),
+          radius: (right: 3pt),
+          width: 100%,
+        )[
+          #set text(size: 9pt, fill: rgb("#334155"))
+          #set par(leading: 0.55em, spacing: 0.4em)
+          #it.body
+        ]
+        #show link: set text(fill: rgb("#2F5496"))

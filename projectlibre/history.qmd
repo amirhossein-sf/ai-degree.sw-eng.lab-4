@@ -1,0 +1,46 @@
+---
+title: "ProjectLibre Reproducibility Log — Práctica 3 (TFEA)"
+subtitle: "Grupo L · Ingeniería del Software (GrIA, USC · 2026–2027)"
+lang: es
+---
+
+# Registro de Reproducibilidad de ProjectLibre
+
+Este documento registra todos los parámetros, calendarios, recursos, tareas, dependencias, hitos y revisiones del cronograma de la **Práctica 3 (TFEA)** para garantizar que el fichero binario `Grupo_L_Planificacion_Practica_3.pod` sea siempre auditable y reproducible desde cero.
+
+## 1. Artefactos de Planificación
+
+| Fichero | Formato | Propósito |
+| :--- | :--- | :--- |
+| `projectlibre/Grupo_L_Planificacion_Practica_3.pod` | ProjectLibre binario | Entregable oficial de planificación de la práctica. |
+| `projectlibre/Grupo_L_Planificacion_Practica_3.xml` | MS Project XML | Exportación en texto plano para control de versiones y auditoría. |
+| `projectlibre/history.qmd` | Quarto Markdown | Registro canónico de parámetros, pasos de construcción e historial de cambios. |
+
+## 2. Parámetros Globales del Proyecto
+
+- **Nombre del proyecto:** `Práctica 3 — Análisis de Requisitos (TFEA · REE)`
+- **Fecha de inicio:** `[DD/MM/YYYY]`
+- **Fecha límite de entrega:** `07/12/2026 23:59`
+- **Calendario base:** `[Estándar / Personalizado Grupo L — horarios y días laborables]`
+- **Versión de ProjectLibre:** `[p. ej., ProjectLibre 1.9.x]`
+
+## 3. Recursos Asignados (Grupo L)
+
+| ID | Recurso | Rol | Disponibilidad Máx. | Notas |
+| :--- | :--- | :--- | :---: | :--- |
+| `R1` | Amirhossein Saeidifar | Director del Proyecto | `[%]` | — |
+| `R2` | Miguel Rodríguez Couso | Redactor Documental | `[%]` | — |
+| `R3` | Nicolás Pintos González | Responsable de Calidad | `[%]` | — |
+| `R4` | Saeed O. S. Rusrus | Gestor Documental | `[%]` | — |
+
+## 4. Estructura de Tareas, Dependencias e Hitos
+
+| UID | Código | Tarea / Hito | Duración | Predecesoras | Recurso(s) | Inicio | Fin |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `1` | `1.0` | `[Pendiente completar al modelar el cronograma en WBS 1.1.3]` | — | — | — | — | — |
+
+## 5. Historial de Revisiones del Cronograma
+
+| Versión | Fecha | Autor | Cambios realizados | Fichero asociado |
+| :--- | :--- | :--- | :--- | :--- |
+| `0.1` | `2026-12-03` | Amirhossein Saeidifar | Creación del registro inicial de reproducibilidad y estructura `/projectlibre`. | `history.qmd` |

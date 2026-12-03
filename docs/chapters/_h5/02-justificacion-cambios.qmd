@@ -1,0 +1,13 @@
+## Justificación de Modificaciones sobre las Listas Consensuadas {#sec-h5-justificacion}
+
+::: {.callout-note}
+## Criterios del Módulo — WBS 1.6.2 *(eliminar antes de v1.0)*
+- **`01_GuiónPractica_TFEA_2026_2027.pdf`:** Factor puntuable directo (**Justificación de las modificaciones**). Explicar el motivo de **cada** alta, eliminación, modificación, agrupación o reclasificación aplicada sobre `@sec-listas-consensuadas` a raíz de la discusión en grupo de las miniespecificaciones (**H4**).
+- **`02_AnexoPracticaAnalisisRequisitos.pdf`:** Justificar con base en el anexo y la entrevista todas las correcciones técnicas clave: generación **síncrona** (no asíncrona) en alertas, *disponibilidad ininterrumpida*, reconciliación entre **Google Cloud** (anexo) y arquitectura híbrida/seguridad crítica (entrevista), telemedida cada **`12 s`** (no `10/15 s`), frecuencia de reentrenamiento y reclasificación de precisión (`< 1,5 %–2 %`) y `24/7` a **Criterios de Rendimiento**.
+:::
+
+| ID (H3 → H5) | Tipo de Cambio | Elemento Afectado | Justificación Técnica |
+| :--- | :--- | :--- | :--- |
+| `[ID]` | `[Alta / Modificación / Reclasificación / Agrupación / Baja]` | `[Nombre]` | `[Razón concreta derivada de la discusión de H4, el anexo o la entrevista.]` |
+
+: Registro justificado de modificaciones sobre las listas consensuadas {#tbl-h5-justificacion tbl-colwidths="[14,16,24,46]"}

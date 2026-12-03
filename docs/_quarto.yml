@@ -1,0 +1,87 @@
+project:
+  type: book
+  output-dir: ../_book
+  render:
+    - "index.qmd"
+    - "preliminares/*.qmd"
+    - "chapters/*.qmd"
+    - "appendices/*.qmd"
+
+lang: es
+
+book:
+  title: "Análisis de Requisitos — TFEA (Práctica 3)"
+  subtitle: "Sistema de Predicción de Demanda Eléctrica y Generación Renovable (REE)"
+  author: "\u200B"
+  date: "2026-12-07"
+  output-file: "Grupo_L_Memoria_Practica_3_V1.0"
+  chapters:
+    - index.qmd
+    - part: "Información sobre la práctica a realizar"
+      chapters:
+        - preliminares/01-descripcion-practica.qmd
+        - preliminares/02-equipo-trabajo.qmd
+        - preliminares/03-planificacion-practica.qmd
+    - part: "Documentación de la práctica"
+      chapters:
+        - chapters/01-solicitud-proyecto.qmd
+        - chapters/02-listas-individuales.qmd
+        - chapters/03-listas-consensuadas.qmd
+        - chapters/04-miniespecificaciones.qmd
+        - chapters/05-listas-refinadas.qmd
+  appendices:
+    - appendices/01-entrevista-completa.qmd
+    - appendices/02-bibliografia.qmd
+    - appendices/03-relacion-documentos.qmd
+
+bibliography: references.bib
+
+format:
+  html:
+    theme: cosmo
+    css: assets/styles.css
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-copy: true
+    embed-resources: false
+  typst:
+    papersize: a4
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    section-numbering: 1.1.1
+    include-in-header:
+      text: |
+        #show pagebreak.where(to: "odd"): pagebreak(weak: true)
+        #show pagebreak.where(to: "even"): pagebreak(weak: true)
+        #set page(background: context {
+          if counter(page).get().first() == 1 {
+            place(top + center, dy: 2.5cm, image("assets/images/logo-usc.png", width: 5.8cm))
+            place(
+              top + center,
+              dy: 20.0cm,
+              align(center, text(size: 12.5pt, fill: rgb("#102A43"))[
+                #set par(leading: 0.75em)
+                #strong[Grupo L] \
+                Universidad de Santiago de Compostela \
+                Grado en Inteligencia Artificial (2026–2027)
+              ]),
+            )
+            place(
+              bottom + center,
+              dy: -2.4cm,
+              align(center, text(size: 9.8pt, fill: rgb("#1B365D"))[
+                #set par(leading: 0.7em)
+                Amirhossein Saeidifar \
+                Miguel Rodríguez Couso \
+                Nicolás Pintos González \
+                Saeed O. S. Rusrus
+              ]),
+            )
+          }
+        })
+    include-before-body:
+      - templates/typst/page-setup.typ
+    crossref:
+      chapters: true

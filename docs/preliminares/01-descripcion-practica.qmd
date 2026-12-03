@@ -1,0 +1,20 @@
+# Descripción de la práctica {#sec-descripcion-practica}
+
+::: {.callout-important}
+## Criterios de Evaluación y Éxito — WBS 1.1.2 *(eliminar este aviso antes de v1.0)*
+- **`01_GuiónPractica_TFEA_2026_2027.pdf`:**
+  - *Factor puntuable:* **Estructura de la práctica** (contextualización en Ingeniería del Software, objetivos de aprendizaje TFEA, enfoque colaborativo frente a la mentalidad "nosotros y ellos" y consolidación de *brainstorming*).
+  - *Alcance:* Enlazar expresamente los 5 hitos (**H1–H5**) y la planificación en **ProjectLibre**, respetando el plazo (**7 de diciembre de 2026, 23:59**).
+- **`02_AnexoPracticaAnalisisRequisitos.pdf`:**
+  - Situar la continuidad con el escenario **MLSoft–REE** (sistema eléctrico peninsular y balear, **CECOEL** y **CECRE**, precisión de demanda `< 1,5 %–2 %`, frecuencia `50 Hz`, producto *"llave en mano"*, **NDA**, migración/despliegue cloud y supuestos de `10 meses` con penalizaciones y `~100.000 €`).
+:::
+
+## Contextualización Académica y Entorno del Problema
+
+`[Contextualizar la Práctica 3 dentro de Ingeniería del Software (GrIA, 2026–2027), su continuidad respecto al caso MLSoft–Red Eléctrica de España (REE) de la práctica anterior y la aplicación de la metodología TFEA.]`
+
+## Supuestos de Partida, Restricciones y Objetivos
+
+* **Objetivo general:** `[Capturar, consensuar, especificar y refinar los requisitos iniciales del sistema predictivo de REE aplicando TFEA en equipo.]`
+* **Alcance cubierto:** `[Enlazar a @sec-solicitud-proyecto (H1), @sec-listas-individuales (H2), @sec-listas-consensuadas (H3), @sec-miniespecificaciones (H4), @sec-listas-refinadas (H5) y @sec-planificacion-practica.]`
+* **Restricciones y condicionantes:** `[Plazo 7 de diciembre de 2026 23:59, escenario REE (10 meses, ~100.000 €, NDA, 50 Hz, error <1,5 %–2 %), uso de cliente simulado con Agente IA y planificación en ProjectLibre.]`

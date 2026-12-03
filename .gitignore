@@ -1,0 +1,31 @@
+# Hidden files and hidden directories (.quarto, .venv, .vscode, etc.)
+.*
+**/.*/
+!.gitignore
+!.gitkeep
+!.github/
+!.github/**/
+!.github/**
+
+# Quarto caches and rendered build directories
+/.quarto/
+**/.quarto/
+/_book/
+_book/
+docs/_book/
+docs/_site/
+meta/_site/
+_site/
+
+# Generated / binary office and rendered outputs (keeps docs/assets/ and meta/ sources + images tracked)
+*.pdf
+*.html
+*.zip
+*.doc
+*.docx
+*.odt
+*.ods
+**/*.quarto_ipynb*
+*_files/
+site_libs/
+search.json

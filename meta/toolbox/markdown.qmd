@@ -1,0 +1,64 @@
+---
+title: "Markdown Cheatsheet"
+subtitle: "Core syntax for meta/ guides and docs/ chapters"
+lang: en
+---
+
+## Headings
+
+```markdown
+# Document / Chapter Title
+## Section
+### Subsection
+```
+
+Keep one `#` level per document (or chapter in `docs/`) and avoid skipping heading levels.
+
+## Text & Emphasis
+
+```markdown
+Use **bold** for key terms, *italics* for foreign or technical terms,
+`inline code` for filenames, commands, or IDs, and ~~strikethrough~~ sparingly.
+```
+
+## Lists
+
+```markdown
+- Unordered item
+  - Nested item
+
+1. Ordered item
+2. Second item
+
+- [ ] Open checklist item
+- [x] Completed checklist item
+```
+
+## Links & Blockquotes
+
+```markdown
+[Link text](relative/path.md)
+
+> Blockquote used for notes, provenance headers, or key takeaways.
+```
+
+## Tables
+
+```markdown
+| Column A | Column B | Column C |
+| :--- | :---: | ---: |
+| Left-aligned | Centered | Right-aligned |
+```
+
+## Code Blocks
+
+````markdown
+```bash
+quarto render docs --to typst
+```
+````
+
+## Escaping Special Characters
+
+- Escape literal dollar signs in prose when two `$` appear in the same paragraph (`\$100`), or wrap shell variables in backticks (`` `$HOME` ``).
+- Use `---` for horizontal rules and `—` / `–` for clean dashes.

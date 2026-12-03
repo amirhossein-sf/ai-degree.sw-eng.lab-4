@@ -1,0 +1,122 @@
+---
+title: "WBS & Module Map"
+---
+
+Internal breakdown of Lab 3 into isolated work packages so everyone can work in parallel without Git conflicts. Source: [`wbs.puml`](wbs.puml).
+
+::: {.content-visible when-format="html"}
+```{=html}
+<div style="border:1px solid #d0d7de;border-radius:6px;background:#fff;margin:1rem 0;">
+  <div style="display:flex;align-items:center;gap:6px;padding:6px 10px;border-bottom:1px solid #e5e7eb;background:#f8fafc;font-size:0.85rem;flex-wrap:wrap;">
+    <strong style="margin-right:auto;color:#1b365d;">WBS Diagram (drag to pan · Ctrl+wheel or buttons to zoom)</strong>
+    <button type="button" onclick="wbsZoom(-0.25)" style="padding:2px 8px;border:1px solid #cbd5e1;border-radius:4px;background:#fff;cursor:pointer;">−</button>
+    <span id="wbs-zoom-label" style="min-width:48px;text-align:center;font-family:monospace;">Fit</span>
+    <button type="button" onclick="wbsZoom(0.25)" style="padding:2px 8px;border:1px solid #cbd5e1;border-radius:4px;background:#fff;cursor:pointer;">+</button>
+    <button type="button" onclick="wbsSetZoom('fit')" style="padding:2px 8px;border:1px solid #cbd5e1;border-radius:4px;background:#fff;cursor:pointer;">Fit</button>
+    <button type="button" onclick="wbsSetZoom(1)" style="padding:2px 8px;border:1px solid #cbd5e1;border-radius:4px;background:#fff;cursor:pointer;">100%</button>
+    <a href="wbs.svg" target="_blank" style="padding:2px 8px;border:1px solid #cbd5e1;border-radius:4px;background:#fff;text-decoration:none;color:#1b365d;">Open SVG ↗</a>
+  </div>
+  <div id="wbs-viewport" style="overflow:auto;max-height:70vh;padding:12px;cursor:grab;user-select:none;">
+    <img id="wbs-img" src="wbs.svg" alt="Work Breakdown Structure — Lab 3 (TFEA · REE)" draggable="false" style="display:block;width:100%;max-width:none;height:auto;" />
+  </div>
+</div>
+<script>
+(function() {
+  const vp = document.getElementById('wbs-viewport');
+  const img = document.getElementById('wbs-img');
+  const lbl = document.getElementById('wbs-zoom-label');
+  let scale = null;
+
+  function nativeW() { return img.naturalWidth || 2400; }
+
+  function applyScale(next) {
+    if (next === 'fit') {
+      scale = null;
+      img.style.width = '100%';
+      lbl.textContent = 'Fit';
+      return;
+    }
+    scale = Math.min(3, Math.max(0.25, next));
+    img.style.width = Math.round(nativeW() * scale) + 'px';
+    lbl.textContent = Math.round(scale * 100) + '%';
+  }
+
+  window.wbsSetZoom = applyScale;
+  window.wbsZoom = function(delta) {
+    const cur = scale === null ? Math.max(0.25, (vp.clientWidth - 24) / nativeW()) : scale;
+    applyScale(cur + delta);
+  };
+
+  vp.addEventListener('wheel', function(e) {
+    if (!e.ctrlKey && !e.metaKey) return;
+    e.preventDefault();
+    window.wbsZoom(e.deltaY < 0 ? 0.2 : -0.2);
+  }, { passive: false });
+
+  let dragging = false, sx = 0, sy = 0, sl = 0, st = 0;
+  vp.addEventListener('mousedown', function(e) {
+    dragging = true; vp.style.cursor = 'grabbing';
+    sx = e.clientX; sy = e.clientY; sl = vp.scrollLeft; st = vp.scrollTop;
+  });
+  window.addEventListener('mousemove', function(e) {
+    if (!dragging) return;
+    vp.scrollLeft = sl - (e.clientX - sx);
+    vp.scrollTop = st - (e.clientY - sy);
+  });
+  window.addEventListener('mouseup', function() {
+    if (!dragging) return;
+    dragging = false; vp.style.cursor = 'grab';
+  });
+})();
+</script>
+```
+:::
+
+::: {.content-visible when-format="typst"}
+![Work Breakdown Structure — Lab 3 (TFEA · REE)](wbs.svg){#fig-wbs width=100%}
+:::
+
+## Work Packages & File Ownership
+
+Detailed task instructions, required corrections, and per-task DoD checklists live in [Task Definitions](tasks.qmd).
+
+| WBS | Type | Deliverable / Work Package | Output File(s) | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| **1.1** | — | **Management, Preliminaries & Planning** | — | — |
+| `1.1.1` | Internal | Governance, WBS & Base Skeleton | `meta/project/`, `docs/_quarto.yml`, GitHub setup | In progress |
+| `1.1.2` | Práctica | Cover, Doc Control & Preliminaries | `docs/index.qmd`, `docs/preliminares/01–02.qmd` | Pending |
+| `1.1.3` | Práctica | Practice Schedule (ProjectLibre) | `projectlibre/*.pod`, `.xml`, `history.qmd`, `docs/preliminares/03-planificacion-practica.qmd` | Pending |
+| **1.2** | Práctica | **H1 — Solicitud de Proyecto** *(wrapper: `01-solicitud-proyecto.qmd`)* | — | — |
+| `1.2.1` | Práctica | Brief Description & General Objectives | `docs/chapters/_h1/01-descripcion-objetivos.qmd` | Pending |
+| `1.2.2` | Práctica | Curated AI-Client Interview Summary | `docs/chapters/_h1/02-entrevista-resumen.qmd` | Pending |
+| **1.3** | Práctica | **H2 — Individual TFEA Lists** *(wrapper: `02-listas-individuales.qmd`)* | — | — |
+| `1.3.1` | Práctica | Individual List — Amirhossein | `docs/chapters/_h2/01-amirhossein.qmd` | Pending |
+| `1.3.2` | Práctica | Individual List — Miguel | `docs/chapters/_h2/02-miguel.qmd` | Pending |
+| `1.3.3` | Práctica | Individual List — Nicolás | `docs/chapters/_h2/03-nicolas.qmd` | Pending |
+| `1.3.4` | Práctica | Individual List — Saeed | `docs/chapters/_h2/04-saeed.qmd` | Pending |
+| **`1.4`** | Práctica | **H3 — Consensus Lists (Frozen Baseline)** | `docs/chapters/03-listas-consensuadas.qmd` | Pending |
+| **1.5** | Práctica | **H4 — Minispecifications (From H3)** *(wrapper: `04-miniespecificaciones.qmd`)* | — | — |
+| `1.5.1` | Práctica | Objects Minispecifications | `docs/chapters/_h4/01-objetos.qmd` | Pending |
+| `1.5.2` | Práctica | Operations Minispecifications | `docs/chapters/_h4/02-operaciones.qmd` | Pending |
+| `1.5.3` | Práctica | Constraints Minispecifications | `docs/chapters/_h4/03-restricciones.qmd` | Pending |
+| `1.5.4` | Práctica | Performance Criteria Minispecifications | `docs/chapters/_h4/04-rendimiento.qmd` | Pending |
+| **1.6** | Práctica | **H5 — Refined Lists & Justifications** *(wrapper: `05-listas-refinadas.qmd`)* | — | — |
+| `1.6.1` | Práctica | Final Refined Lists (All 4 Categories) | `docs/chapters/_h5/01-listas-refinadas.qmd` | Pending |
+| `1.6.2` | Práctica | Change Log & Justifications over H3 | `docs/chapters/_h5/02-justificacion-cambios.qmd` | Pending |
+| `1.6.3` | Práctica | New & Updated Minispecifications | `docs/chapters/_h5/03-miniespecificaciones-delta.qmd` | Pending |
+| **1.7** | — | **Appendices, QA & Final Submission** | — | — |
+| `1.7.1` | Práctica | Appendix — Full Interview Transcript | `docs/appendices/01-entrevista-completa.qmd` | Pending |
+| `1.7.2` | Práctica | Final Appendices — Bibliography & Doc List | `docs/appendices/02-bibliografia.qmd`, `03-relacion-documentos.qmd`, `docs/references.bib` | Pending |
+| `1.7.3` | Internal | Quality & Traceability Check (QA) | Full cross-check `H1`–`H5` + template compliance | Pending |
+| `1.7.4` | Práctica | Final Build, Packaging & Upload | `pack_deliverables.sh` → `Grupo_L_Practica_3.zip` | Pending |
+
+## Baseline Definition of Done (DoD)
+
+A **Definition of Done (DoD)** is a shared checklist of what "finished" actually means for a task. We use it so everyone knows when their work is truly ready—avoiding half-done drafts, merge conflicts, and last-minute fixes before the deadline.
+
+Every GitHub Pull Request must pass these checks before approval and merge into `main`:
+
+- [ ] Edits **only** the assigned output file(s) for its WBS code.
+- [ ] Follows the rules and ID conventions in [Rules & QA](rules.qmd).
+- [ ] Cross-references (`@sec-`, `@tbl-`, `@fig-`) and citations (`@key`) are valid.
+- [ ] Reviewed and explicitly **approved** in the GitHub Pull Request before merging to `main`.

@@ -1,0 +1,15 @@
+# Solicitud del Proyecto (H1) {#sec-solicitud-proyecto}
+
+::: {.callout-important}
+## Criterios de Evaluación y Éxito del Capítulo — H1 (`WBS 1.2`) *(eliminar antes de v1.0)*
+- **`01_GuiónPractica_TFEA_2026_2027.pdf`:**
+  - *Factor puntuable:* **Completitud del documento "Solicitud de proyecto"**.
+  - *Hito H1:* Debe contener obligatoriamente: **(1) breve descripción del proyecto**, **(2) objetivos generales** (*¿por qué y para qué desarrollamos el proyecto?*) y **(3) entrevista (preguntas + respuestas) con el cliente simulado por un Agente IA** (tomando como guía de estilo `03_EntrevistaEjemplo`).
+  - *Función metodológica:* Resume informalmente y en lenguaje natural el encargo y constituye el documento de partida para las listas individuales TFEA (**H2**).
+- **`02_AnexoPracticaAnalisisRequisitos.pdf`:**
+  - Reflejar fielmente el escenario **MLSoft–REE** en Península y Baleares: **CECOEL** (demanda con error `< 1,5 %–2 %`, optimizador multi-modelo, demanda programada OMIE + real en subestaciones, modos **Público** y **Privado** con ETL automatizado y carga a inferencia), **CECRE** (previsión renovable eólica/solar, telemedida cada `12 s`, alertas tempranas para arrancar generación síncrona y proteger los `50 Hz` y criterio `N-1`), producto **"llave en mano"**, **NDA**, migración/despliegue cloud y supuestos (`10 meses`, `~100.000 €`).
+:::
+
+{{< include _h1/01-descripcion-objetivos.qmd >}}
+
+{{< include _h1/02-entrevista-resumen.qmd >}}

@@ -1,0 +1,223 @@
+---
+title: "FAST / TFEA Theory"
+subtitle: "EN translation · 04_TeoriaTFEA.pdf (David Mera Pérez)"
+---
+
+> **Source:** `04_TeoriaTFEA.pdf` (Campus Virtual) [@cv-teoria-tfea-2026].
+
+## FAST
+
+### Facilitated Application Specification Techniques (FAST)
+
+- Eliminate the "us" vs. "them" mindset.
+- Create a joint team of customers and developers.
+- They work together to identify the problem, propose solutions, negotiate different approaches, and **specify a preliminary set of requirements**.
+
+### Steps
+
+1. **Before the FAST meeting**
+   - Preliminary meetings.
+   - Organization of the FAST meeting.
+   - Generation of individual lists.
+
+2. **FAST meeting**
+   - Acceptance of the proposal.
+   - Creation of combined lists.
+   - Generation of mini-specifications.
+   - Refinement of lists.
+
+3. **After the meeting**
+   - Draft specifications.
+
+---
+
+## 1. Before the FAST meeting
+
+### I. Preliminary meetings (analyst and customer)
+
+- **Development:** basic questions and answers to **establish the problem scope** and the **overall perception of a solution**.
+- **Drafting of an initial document:** Project request (1 or 2 pages)
+  - Problem description.
+  - Objectives.
+  - (Draft) solution proposal (if possible).
+
+### II. Select the place and date of the FAST meeting
+
+### III. Select the FAST group
+
+- Client-side team.
+- Contracted company team.
+- **Moderator.**
+
+### IV. Sending initial documentation
+
+- The project request is distributed among all meeting participants so they can review it.
+
+### V. Creation of individual lists
+
+Not exhaustive, but reflecting **THEIR** point of view of:
+
+- **Objects:** Objects that are part of the system environment, objects the system must produce, and objects the system uses to perform its functions.
+- **Operations:** Processes or functions that manipulate or interact with the objects.
+- **Constraints:** Costs, Size, Weight...
+- **Performance Criteria:** Speed, Accuracy, ...
+
+---
+
+## 2. FAST meeting
+
+### I. Acceptance of the proposal
+
+- Study/discussion of the justification and need for the new product.
+
+### II. Drafting of combined lists
+
+- Members present their lists and combined lists are generated.
+- Redundancies are removed or new elements that arise during the sharing session are added, but elements are not discussed or deleted.
+
+### IV. A consensus list is generated
+
+### V. Teams are created to develop mini-specifications for the elements
+
+- **Mini-specification:** a short description in natural language of the list element.
+
+### VI. Sharing of mini-specifications
+
+- Modification of mini-specifications. Seeking consensus.
+- Discover/group/remove elements from the lists.
+- Detect aspects that cannot be addressed at the meeting.
+
+### VII. Drafting of the list of system validation criteria
+
+---
+
+## 3. After the meeting
+
+- Draft of the specifications.
+
+---
+
+## Case study: Safe Home (*Hogar Seguro*)
+
+### Description
+
+Our research indicates that the home security systems market is growing at a rate of 40% per year. We would like to enter this market by building a **home security system based on a microprocessor that protects and/or recognizes several undesirable situations such as illegal break-ins, fire, flooding, and others. The product, provisionally called HogarSeguro, will use appropriate sensors to detect each situation, must be user-programmable, and will automatically call a monitoring agency when any of these situations is detected.**
+
+### FAST team
+
+- Marketing representatives.
+- Software engineers.
+- Hardware engineers.
+- Industrial engineers (for manufacturing).
+- Manager.
+
+### Meeting
+
+- Need/Justification.
+- Creation of joint lists.
+- Mini-specifications for each list element.
+
+---
+
+## Case study: Safe Home — Lists
+
+### Object list
+
+Objects that are part of the system environment, objects the system must produce, and objects the system uses to perform its functions:
+
+- Magnetic door sensors.
+- Smoke detectors.
+- Motion detectors.
+- Telephone call.
+- Telephone recording.
+- Telephone line.
+- Control panel.
+- Alarm.
+
+### Operation list (services/functions)
+
+- Sensor monitoring.
+- Telephone dialing.
+- Playback of the telephone recording.
+- Alarm activation.
+- Control panel configuration.
+
+> **Note:** Operations act on objects.
+
+### Constraint list
+
+- Manufacturing cost < €200.
+- Connect to a standard telephone line.
+- User-friendly interface.
+
+### Performance criteria list
+
+- An event detected by a sensor must be processed in less than 1 s.
+
+---
+
+## Case study: Safe Home — Consolidated lists
+
+### Objects
+
+- Magnetic door sensors.
+- Smoke detectors.
+- Motion detectors.
+- Telephone call.
+- Telephone recording.
+- Telephone line.
+- Control panel.
+- Alarm.
+
+### Operations
+
+- Sensor monitoring.
+- Telephone dialing.
+- Alarm activation.
+- Control panel configuration.
+
+### Constraints
+
+- Manufacturing cost < €200.
+- Connect to a standard telephone line.
+- User-friendly interface.
+
+### Performance criteria
+
+- An event detected by a sensor must be processed in less than 1 s.
+
+---
+
+## Case study: Safe Home — Mini-specifications
+
+### Control panel
+
+- Wall-mounted.
+- Approx. size 23 × 13 cm.
+- Standard 12-key keyboard + special keys.
+- LCD screen as shown in the attached graphic (see @fig-control-panel).
+- Single-user interaction via keyboard.
+- Help software for operation.
+- Connection to all sensors.
+
+> **Note:** A mini-specification can be a short descriptive paragraph rather than a bullet list.
+
+![Control panel diagram for Safe Home (*Hogar Seguro*).](images/tfea-panel-control.png){#fig-control-panel width=78%}
+
+> **Visible diagram labels:**
+>
+> - **Screen:** `01`, `Alarm`, `Check`, `Fire`.
+> - **Keys:** `off` (`1`), `Away` (`2`), `stay` (`3`), `max` (`4`), `test` (`5`), `bypass` (`6`), `instant` (`7`), `code` (`8`), `chime` (`9`), `ready` (`*`), `0`, `#`.
+> - **Indicators:** `Armed`, `Power`.
+
+### Telephone dialing
+
+- Automatic dialing, in priority order, of the telephone numbers associated with a customer for emergency notification.
+
+### Playback of telephone recording
+
+- Voice recording informing about an emergency that will be played automatically once a telephone communication is established due to a critical event.
+
+### Alarm
+
+- ???

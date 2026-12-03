@@ -1,0 +1,223 @@
+---
+title: "Teoría TFEA"
+subtitle: "Original ES · 04_TeoriaTFEA.pdf (David Mera Pérez)"
+---
+
+> **Fuente:** `04_TeoriaTFEA.pdf` (Campus Virtual) [@cv-teoria-tfea-2026].
+
+## TFEA
+
+### Técnicas para Facilitar la Especificación de la Aplicación (TFEA)
+
+- Eliminar la mentalidad de "nosotros" y "ellos".
+- Creación de un equipo conjunto de clientes y desarrolladores.
+- Trabajan juntos para identificar el problema, proponer soluciones, negociar diferentes enfoques y **especificar un conjunto preliminar de requisitos**.
+
+### Pasos
+
+1. **Previos a la reunión TFEA**
+   - Reuniones preliminares.
+   - Organización reunión TFEA.
+   - Generación de listas individuales.
+
+2. **Reunión TFEA**
+   - Aceptación de la propuesta.
+   - Creación de listas combinadas.
+   - Generación miniespecificaciones.
+   - Refinamiento listas.
+
+3. **Finalizada la reunión**
+   - Borrador especificaciones.
+
+---
+
+## 1. Previos a la reunión TFEA
+
+### I. Reuniones preliminares (analista y cliente)
+
+- **Desarrollo:** preguntas y respuestas básicas para **establecer el ámbito del problema** y la **percepción global de una solución**.
+- **Redacción de un documento inicial:** Solicitud de proyecto (1 o 2 páginas)
+  - Descripción del problema.
+  - Objetivos.
+  - Propuesta (borrador) de solución (si es posible).
+
+### II. Seleccionar lugar y fecha reunión TFEA
+
+### III. Seleccionar el grupo TFEA
+
+- Equipo por parte del cliente.
+- Equipo por parte de la empresa contratada.
+- **Moderador.**
+
+### IV. Envío de documentación inicial
+
+- Se distribuye la solicitud de proyecto entre todos los participantes de la reunión para que puedan revisarla.
+
+### V. Creación de listas individuales
+
+No exhaustivas, pero que reflejen **SU** punto de vista de:
+
+- **Objetos:** Objetos que formen parte del entorno del sistema, objetos que debe producir el sistema y objetos que usa el sistema para desarrollar sus funciones.
+- **Operaciones:** Procesos o funciones que manipulan o interactúan con los objetos.
+- **Restricciones:** Costes, Tamaño, Peso...
+- **Criterios de Rendimiento:** Velocidad, Precisión, ...
+
+---
+
+## 2. Reunión TFEA
+
+### I. Aceptación de la propuesta
+
+- Estudio/discusión de la justificación y necesidad del nuevo producto.
+
+### II. Redacción de listas combinadas
+
+- Los integrantes presentan sus listas y se generan listas combinadas.
+- Se eliminan redundancias o se añaden elementos nuevos que surjan durante la puesta en común, pero no se discuten ni eliminan elementos.
+
+### IV. Se genera una lista de consenso
+
+### V. Se crean equipos para desarrollar las miniespecificaciones de los elementos
+
+- **Miniespecificación:** una pequeña descripción en lenguaje natural del elemento de la lista.
+
+### VI. Puesta en común de las miniespecificaciones
+
+- Modificación de las miniespecificaciones. Búsqueda de consenso.
+- Descubrir/agrupar/eliminar elementos de las listas.
+- Detectar aspectos no abordables para la reunión.
+
+### VII. Redacción de lista de criterios de validación del sistema
+
+---
+
+## 3. Finalizada la reunión
+
+- Borrador de las especificaciones.
+
+---
+
+## Caso práctico: Hogar Seguro
+
+### Descripción
+
+Nuestras investigaciones indican que el mercado de sistemas de seguridad para el hogar está creciendo a un ritmo del 40% anual. Nos gustaría entrar en este mercado construyendo un **sistema de seguridad para el hogar basado en un microprocesador que proteja y/o reconozca varias situaciones indeseables tales como irrupciones ilegales, fuego, inundaciones y otras. El producto, provisionalmente llamado HogarSeguro, utilizará los sensores adecuados para detectar cada situación, ha de ser programable por el usuario y llamará automáticamente a una agencia de vigilancia cuando se detecte alguna de estas situaciones.**
+
+### Equipo TFEA
+
+- Representantes de Marketing.
+- Ingenieros de Software.
+- Ingenieros de Hardware.
+- Ingenieros Industriales (para la fabricación).
+- Manager.
+
+### Reunión
+
+- Necesidad/Justificación.
+- Realización de listas conjuntas.
+- Miniespecificaciones para cada elemento de la lista.
+
+---
+
+## Caso práctico: Hogar Seguro — Listas
+
+### Lista de objetos
+
+Objetos que formen parte del entorno del sistema, objetos que debe producir el sistema y objetos que usa el sistema para desarrollar sus funciones:
+
+- Sensores magnéticos en puerta.
+- Detectores de humo.
+- Detectores de movimiento.
+- Llamada de teléfono.
+- Grabación telefónica.
+- Línea Telefónica.
+- Panel de control.
+- Alarma.
+
+### Lista de operaciones (servicios/funciones)
+
+- Vigilancia de los sensores.
+- Marcado de teléfono.
+- Reproducción de la grabación telefónica.
+- Activado de la alarma.
+- Configuración panel de control.
+
+> **Nota:** Las operaciones actúan sobre los objetos.
+
+### Lista de restricciones
+
+- Coste de fabricación < 200 €.
+- Conectar con una línea telefónica estándar.
+- Interfaz amigable.
+
+### Lista de criterios de rendimiento
+
+- Un acontecimiento detectado por un sensor debe ser procesado en menos de 1 s.
+
+---
+
+## Caso práctico: Hogar Seguro — Listas consolidadas
+
+### Objetos
+
+- Sensores magnéticos en puerta.
+- Detectores de humo.
+- Detectores de movimiento.
+- Llamada de teléfono.
+- Grabación telefónica.
+- Línea Telefónica.
+- Panel de control.
+- Alarma.
+
+### Operaciones
+
+- Vigilancia de los sensores.
+- Marcado de teléfono.
+- Activado de la alarma.
+- Configuración panel de control.
+
+### Restricciones
+
+- Coste de fabricación < 200 €.
+- Conectar con una línea telefónica estándar.
+- Interfaz amigable.
+
+### Criterios de rendimiento
+
+- Un acontecimiento detectado por un sensor debe ser procesado en menos de 1 s.
+
+---
+
+## Caso práctico: Hogar Seguro — Miniespecificaciones
+
+### Panel de control
+
+- Montado en la pared.
+- Tamaño aprox. 23 × 13 cm.
+- Teclado estándar de 12 teclas + teclas especiales.
+- Pantalla LCD según gráfico adjunto (ver @fig-panel-control).
+- Interacción con usuario única por teclado.
+- Software de ayuda para manejo.
+- Conexión con todos los sensores.
+
+> **Nota:** La miniespecificación puede ser un breve párrafo descriptivo y no una lista de puntos.
+
+![Esquema del panel de control de Hogar Seguro.](../images/tfea-panel-control.png){#fig-panel-control width=78%}
+
+> **Texto visible en el esquema:**
+>
+> - **Pantalla:** `01`, `Alarm`, `Check`, `Fire`.
+> - **Teclas:** `off` (`1`), `Away` (`2`), `stay` (`3`), `max` (`4`), `test` (`5`), `bypass` (`6`), `instant` (`7`), `code` (`8`), `chime` (`9`), `ready` (`*`), `0`, `#`.
+> - **Indicadores:** `Armed`, `Power`.
+
+### Marcado de teléfono
+
+- Marcación automática, por orden de prioridad, de los números de teléfono asociados a un cliente para la notificación de emergencias.
+
+### Reproducción grabación telefónica
+
+- Grabación de voz informando sobre una emergencia que será reproducida automáticamente una vez se establezca una comunicación telefónica debido a un evento crítico.
+
+### Alarma
+
+- ???

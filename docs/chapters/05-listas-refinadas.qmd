@@ -1,0 +1,22 @@
+# Listas Refinadas y Justificación de Modificaciones (H5) {#sec-listas-refinadas}
+
+::: {.callout-important}
+## Criterios de Evaluación y Éxito del Capítulo — H5 (`WBS 1.6`) *(eliminar antes de v1.0)*
+- **`01_GuiónPractica_TFEA_2026_2027.pdf`:**
+  - *Factor puntuable principal:* **Detalle y completitud de las listas refinadas generadas**, desglosado en tres criterios obligatorios:
+    1. **Miniespecificaciones** (generar miniespecificaciones para todo elemento nuevo o modificado).
+    2. **Justificación de las modificaciones** (justificar cada alta, modificación, agrupación o eliminación sobre las listas consensuadas de **H3**).
+    3. **Adecuación de las listas al problema planteado**.
+  - *Requisito clave de entregable:* **"Deberá quedar claro cuáles son las listas consensuadas y cuáles son las refinadas."**
+- **`02_AnexoPracticaAnalisisRequisitos.pdf`:**
+  - Las listas refinadas finales deben cubrir **el 100 % del escenario MLSoft–REE** sin contradicciones internas:
+    - **CECOEL:** estimación de demanda `< 1,5 %–2 %`, optimizador multi-modelo, demanda programada **OMIE** + demanda real en subestaciones `220/400 kV`, **Modo Público** (curvas tiempo real, consultas analíticas sobre almacén corporativo, exportación) y **Modo Privado** (ETL automatizado, selección/entrenamiento/validación de modelos, carga a explotación/inferencia).
+    - **CECRE → CECOEL:** previsión renovable eólica/solar a corto plazo, telemedida CCG cada `12 s`, bus interno, alertas tempranas de arranque de **generación síncrona**, estabilidad a **`50 Hz`**, criterio **`N-1`**, *Fault Ride-Through* y *curtailment*.
+    - **Restricciones y supuestos críticos:** producto **"llave en mano"**, **NDA**, plazo **`10 meses`** (con penalizaciones), coste **`~100.000 €`**, reconciliación explícita entre la migración a **Google Cloud** del anexo y la arquitectura híbrida/seguridad de infraestructuras críticas de la entrevista, riesgos del entorno (equipo MLSoft `3` informáticos + `2` IA, infraestructura TI nueva, retención del científico de datos senior, ayudas UE, competencia INDRA).
+:::
+
+{{< include _h5/01-listas-refinadas.qmd >}}
+
+{{< include _h5/02-justificacion-cambios.qmd >}}
+
+{{< include _h5/03-miniespecificaciones-delta.qmd >}}

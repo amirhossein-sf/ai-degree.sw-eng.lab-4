@@ -1,0 +1,32 @@
+---
+title: "Rules & QA"
+---
+
+Simple ground rules so all four of us write cleanly and consistently without stepping on each other's toes.
+
+## Naming & Traceability Rules
+
+- **Item IDs:** Give every TFEA item in H3 a stable ID so H4 and H5 can trace back to it cleanly:
+  - Objects: `OBJ-01`, `OBJ-02`, ...
+  - Operations: `OPE-01`, `OPE-02`, ...
+  - Constraints: `RES-01`, `RES-02`, ...
+  - Performance Criteria: `REN-01`, `REN-02`, ...
+- **New items in H5:** Continue numbering cleanly (e.g., `REN-04`, `OBJ-17`) and log the reason in `02-justificacion-cambios.qmd`.
+- **Keep H3 frozen:** Once H3 (`03-listas-consensuadas.qmd`) is committed, do **not** silently edit it — every improvement goes into H5 with a clear justification.
+
+## Common Traps to Watch Out For (Lab 3)
+
+- **Cloud contradiction:** The course annex mentions *Google Cloud*, while the AI-client interview specifies *on-premise / private cloud* for the core & private mode and *external cloud / DMZ* for the public portal. Flag and reconcile this explicitly in H5.
+- **Synchronous vs. asynchronous:** Renewables (wind/solar) are *asynchronous*; backup plants triggered by CECOEL are *synchronous*. Don't mix them up.
+- **Thin performance criteria:** Make sure Performance Criteria in H5 cover concrete, testable metrics (accuracy `< 1.5%–2%`, telemetry `12 s`, refresh latency, availability `24/7`, retraining cadence, alert lead time).
+- **Appendix order:** Keep *Bibliografía* and *Relación de documentos* as the **last two** appendices (`02` and `03`), with the full interview transcript before them (`01`).
+
+## Quick AI Helper Prompt (Optional for Teammates)
+
+```text
+You are helping Grupo L on Lab 3 (Software Engineering, USC).
+Work ONLY on WBS [CODE] in file [OUTPUT_FILE].
+Read meta/project/brief.qmd, meta/project/rules.qmd, and meta/references/ first.
+Write the deliverable content in clear, formal Spanish (matching the report).
+Do not touch any file outside [OUTPUT_FILE].
+```

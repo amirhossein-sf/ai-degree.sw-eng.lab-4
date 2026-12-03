@@ -1,0 +1,97 @@
+---
+title: "Practice Guide (TFEA)"
+subtitle: "EN translation · 01_GuiónPractica_TFEA_2026_2027.pdf"
+---
+
+> **Source:** `01_GuiónPractica_TFEA_2026_2027.pdf` (Campus Virtual) [@cv-guion-tfea-2026].
+
+## Practice: Requirements Analysis — Facilitated Application Specification Techniques (FAST)
+
+### Description
+
+Before requirements can be analyzed in detail, modeled, or specified, they must be elicited. Requirements elicitation is of utmost importance to a project, yet it is a complex process.
+
+Traditionally, clients and software engineers have an unconscious "us and them" mentality. Instead of working all together as a team to identify and refine requirements properly, people tend to work subject to heavy formalism, with each group marking its own "territory." Consequently, misunderstandings abound, obtaining all relevant information becomes difficult, and a good working relationship is never established.
+
+During this practice, we will work on requirements elicitation by applying a team-oriented approach aimed at minimizing the problems mentioned above.
+
+Using the scenario and project proposed in the previous practice (`02_AnexoPracticasRequisitos.pdf`) as a starting point, we will simulate the different events carried out for requirements elicitation in a FAST session.
+
+### Objectives
+
+The objectives of this practice are:
+
+* Understand the importance of performing proper requirements capture.
+* Use and understand Facilitated Application Specification Techniques (FAST).
+* Consolidate the group-work methodology.
+* Consolidate the "brainstorming" working tool.
+
+### Methodology
+
+* **FAST Theory**
+  * Brief description of the process that the instructor will show in class.
+* **Team Formation**
+  * The practice will be carried out using the previously formed groups of 4 people.
+* **Development**
+  * Analysis of what developing the software proposed in `02_AnexoPracticasRequisitos` entails. Pooling of the objectives pursued by the project: *Why and what for are we developing the project?* (group work).
+  * Generation of the **"Project Request"** (*"Solicitud del Proyecto"*, group work). This document gathers the summary of the interview held between our client and our development team (see `03_EntrevistaEjemplo`). It informally summarizes, in natural language, the assignment commissioned, describing our client's needs and the characteristics the software must have. It constitutes the starting document for the next step.
+
+    You will develop this document based on the content of `02_AnexoPracticasRequisitos`. The project request will contain:
+
+    * Brief project description.
+    * General objectives.
+    * Interview with our client simulated by an AI Agent.
+  * Development of the **individual FAST lists** (individual work by each group member): based on the project request and from their own point of view, each member of the group will generate their individual FAST lists:
+    * **List of Objects:** Objects that are part of the system, those produced by the system, and objects that the system uses to carry out its functions.
+    * **List of Operations:** Processes or functions that manipulate or interact with the objects.
+    * **List of Constraints:** Software constraints regarding language, cost, development time, etc.
+    * **List of Performance Criteria:** Software performance criteria (for example, speed, accuracy).
+  * Execution of the **1st part of the FAST meeting** (activity common to the entire class):
+    * Discussion of the need and justification for the product.
+    * Pooling of the lists using a "Brainstorming" (*"Tormenta de ideas"*) approach.
+    * Generation of a **consensus list** (*lista de consenso*).
+  * Distribution of all elements from the jointly generated lists among the members of each group to create the **minispecifications** (*miniespecificaciones*, group work).
+  * **Refining the lists:** Group discussion of the minispecifications. As a result of the discussion, the lists may be modified by adding, deleting, or modifying elements as deemed necessary. In this process, it is also possible to group and/or eliminate redundant elements (group work).
+
+### Material
+
+* Proposed scenario (`02_AnexoPracticasRequisitos`) [@cv-anexo-ree-2026].
+* Interview example (`03_EntrevistaEjemplo`) [@cv-entrevista-ejemplo-2026].
+* FAST methodology presentation (`04_TeoríaTFEA`) [@cv-teoria-tfea-2026].
+* Template for preparing the practice report (`05_PlantillaPrácticas`) [@cv-plantilla-practicas-2026].
+* Link to the Client Simulated by an AI Agent.
+
+### Milestones
+
+* **H1.** — *"Project Request"*: brief project description + general objectives + interview (questions + answers) with the client simulated by an AI Agent.
+* **H2.** — Individual FAST lists (the report must contain the individual lists of each member of the group).
+* **H3.** — Consensus lists agreed upon in class.
+* **H4.** — Minispecifications for Objects, Operations, Constraints, and Performance generated from the consensus list.
+* **H5.** — Refined lists derived from the creation of the minispecifications.
+
+### Deliverables
+
+* Each group, using the practice template, will generate a document describing the different milestones of the practice.
+* Modifications made to the consensus lists in order to generate the refined lists must be justified.
+  * If new elements appear, you must generate the corresponding minispecifications.
+  * It must be made clear which are the consensus lists and which are the refined lists.
+* It is **not** necessary to create the WBS (*EDT*) of the practice.
+* It **is** necessary to plan/schedule the practice using *ProjectLibre*.
+
+### Submission Rules
+
+* The practice will be carried out using the usual groups of 4 people.
+* Submission is mandatory and will be made through the Virtual Classroom (*aula virtual*).
+* All groups will submit within the same deadline.
+* It is sufficient for one member of the group to submit the practice.
+* **The maximum deadline for submission is December 7, 2026 at 23:59.**
+
+### Relevant Factors for Grading
+
+* Structure of the practice.
+* Completeness of the "Project Request" document.
+* Completeness of the individual lists.
+* Detail and completeness of the generated refined lists:
+  * Minispecifications.
+  * Justification of modifications.
+  * Suitability/alignment of the lists to the posed problem.

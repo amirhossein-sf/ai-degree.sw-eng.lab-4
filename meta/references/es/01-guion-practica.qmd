@@ -1,0 +1,97 @@
+---
+title: "Guión de la Práctica (TFEA)"
+subtitle: "Original ES · 01_GuiónPractica_TFEA_2026_2027.pdf"
+---
+
+> **Fuente:** `01_GuiónPractica_TFEA_2026_2027.pdf` (Campus Virtual) [@cv-guion-tfea-2026].
+
+## Práctica: Análisis de requisitos — Técnicas para Facilitar las Especificaciones de la Aplicación (TFEA)
+
+### Descripción
+
+Antes de que los requisitos puedan ser analizados en detalle, modelados o especificados deben recogerse. La obtención de requisitos es de suma importancia para un proyecto, pero es un proceso complejo.
+
+Tradicionalmente los clientes y los ingenieros del SW tienen una mentalidad inconsciente de "nosotros y ellos". En vez de trabajar todos juntos, como un equipo, para poder identificar y refinar los requisitos correctamente, se suele trabajar sujetos a un gran formalismo y marcando cada grupo su "territorio". En consecuencia, abundan los malentendidos, es complicado obtener toda la información relevante y nunca se establece una buena relación de trabajo.
+
+Durante esta práctica trabajaremos en la obtención de requisitos aplicando un enfoque orientado al equipo con el objetivo de minimizar los problemas anteriormente citados.
+
+Utilizando como punto de partida el escenario y el proyecto planteado en la práctica anterior (`02_AnexoPracticasRequisitos.pdf`), simularemos los diferentes acontecimientos que se llevan a cabo para la obtención de requisitos en una reunión TFEA.
+
+### Objetivos
+
+Esta práctica tiene por objetivos:
+
+* Comprender la importancia de realizar una buena captura de requisitos.
+* Uso y comprensión de las Técnicas para Facilitar las Especificaciones de la Aplicación (TFEA).
+* Consolidar la metodología de trabajo en grupo.
+* Consolidar la herramienta de trabajo "brainstorming".
+
+### Metodología
+
+* **Teoría TFEA**
+  * Breve descripción del proceso que el docente mostrará en clase.
+* **Formación de equipos**
+  * La práctica se desarrollará a través de los grupos de 4 personas creados previamente.
+* **Desarrollo**
+  * Análisis de lo que implica desarrollar el software propuesto en el `02_AnexoPracticasRequisitos`. Puesta en común de los objetivos perseguidos por el proyecto. *¿Por qué y para qué desarrollamos el proyecto?* (trabajo en grupo).
+  * Generación de la **"Solicitud del Proyecto"** (trabajo en grupo). Este documento recoge el resumen de la entrevista mantenida entre nuestro cliente y nuestro equipo de desarrollo (ver `03_EntrevistaEjemplo`). Este documento resume informalmente y en lenguaje natural el encargo realizado con una descripción de las necesidades de nuestro cliente y las características que el software ha de tener. Constituye el documento de partida para el siguiente punto.
+
+    Desarrollaréis este documento en base al contenido del `02_AnexoPracticasRequisitos`. La solicitud del proyecto contendrá:
+
+    * Breve descripción proyecto.
+    * Objetivos generales.
+    * Entrevista con nuestro cliente simulado por un Agente IA.
+  * Desarrollo de las **listas individuales TFEA** (trabajo individual de cada integrante del grupo): en base a la solicitud de proyecto y bajo su punto de vista, cada uno de los integrantes generará las listas individuales TFEA:
+    * **Lista de Objetos:** Objetos que forman parte del sistema, los que son producidos por el sistema y objetos que usa el sistema para desarrollar sus funciones.
+    * **Lista de Operaciones:** Procesos o funciones que manipulan o interactúan con los objetos.
+    * **Lista de Restricciones:** Restricciones del SW en cuanto a lenguaje, coste, tiempo de desarrollo, etc.
+    * **Lista de Criterios de Rendimiento:** Criterios de rendimiento del SW (por ejemplo, velocidad, precisión).
+  * Realización de la **1ª parte de la reunión TFEA** (actividad común a toda la clase):
+    * Discusión de la necesidad y justificación del producto.
+    * Puesta en común de las listas utilizando un enfoque de "Tormenta de ideas".
+    * Generación de una lista de consenso.
+  * Reparto de todos los elementos de las listas generadas en común entre los miembros de cada grupo para realizar las **miniespecificaciones** (trabajo de grupo).
+  * **Refinar las listas:** Discusión en grupo de las miniespecificaciones. Como resultado de la discusión se pueden modificar las listas añadiendo, eliminando o modificando elementos según se considere necesario. En este proceso también es posible agrupar y/o eliminar elementos redundantes (trabajo en grupo).
+
+### Material
+
+* Escenario propuesto (`02_AnexoPracticasRequisitos`) [@cv-anexo-ree-2026].
+* Ejemplo de entrevista (`03_EntrevistaEjemplo`) [@cv-entrevista-ejemplo-2026].
+* Presentación de la metodología TFEA (`04_TeoríaTFEA`) [@cv-teoria-tfea-2026].
+* Plantilla para elaborar la memoria de prácticas (`05_PlantillaPrácticas`) [@cv-plantilla-practicas-2026].
+* Enlace al Cliente Simulado por un Agente de IA.
+
+### Hitos
+
+* **H1.-** "Solicitud de proyecto": breve descripción proyecto + objetivos generales + entrevista (preguntas+respuestas) con el cliente simulado con un Agente IA.
+* **H2.-** Listas TFEA individuales (la memoria debe contener las listas individuales de cada miembro del grupo).
+* **H3.-** Listas consensuadas en clase.
+* **H4.-** Miniespecificaciones para Objetos, Operaciones, Restricciones y Rendimiento generadas a partir de la lista consensuada.
+* **H5.-** Listas refinadas a partir de la creación de las miniespecificaciones.
+
+### Entregables
+
+* Cada grupo, utilizando la plantilla de prácticas, generará un documento donde se describan los diferentes hitos de la práctica.
+* Se deberán justificar las modificaciones realizadas sobre las listas consensuadas para generar las listas refinadas.
+  * Si aparecen nuevos elementos, deberéis generar las miniespecificaciones correspondientes.
+  * Deberá quedar claro cuáles son las listas consensuadas y cuáles son las refinadas.
+* No es necesario hacer el EDT de la práctica.
+* Sí es necesario planificar/calendarizar la práctica con el *ProjectLibre*.
+
+### Normas para la entrega
+
+* La práctica se desarrollará empleando los grupos de 4 personas habituales.
+* La entrega es obligatoria y se realizará por medio del aula virtual.
+* Todos los grupos entregarán en el mismo plazo.
+* Es suficiente con que un integrante del grupo entregue la práctica.
+* La fecha máxima para entregar es el **7 de diciembre de 2026 a las 23:59**.
+
+### Factores relevantes para la puntuación
+
+* Estructura de la práctica.
+* Completitud del documento "Solicitud de proyecto".
+* Completitud de las listas individuales.
+* Detalle y completitud de las listas refinadas generadas:
+  * Miniespecificaciones.
+  * Justificación de las modificaciones.
+  * Adecuación de las listas al problema planteado.

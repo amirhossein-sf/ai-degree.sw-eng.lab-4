@@ -1,0 +1,32 @@
+---
+title: "Project Brief"
+---
+
+Short summary of what we need to deliver for **Lab 3 (TFEA)** [@cv-guion-tfea-2026].
+
+## Context
+
+We are **MLSoft**, hired by **Red Eléctrica de España (REE)** to build an AI platform for two things [@cv-anexo-ree-2026]:
+
+1. **Demand Forecasting (CECOEL):** combine multiple ML models, programmed demand, and real substation readings (`< 1.5%–2%` mean error) with an automatic optimizer, a **Public** web portal, and a **Private** mode (automated ETL, training/validation, model promotion).
+2. **Renewable Forecasting & Alerts (CECRE → CECOEL):** forecast short-term wind/solar generation and alert CECOEL early when synchronous backup is needed to protect the `50 Hz` grid.
+
+## Milestones to Cover
+
+- **H1 — Solicitud de proyecto:** brief description, general objectives, and curated Q&A from our simulated AI-client interview *(full verbatim transcript goes in Appendix A)*.
+- **H2 — Listas TFEA individuales:** individual lists (Objects, Operations, Constraints, Performance Criteria) from all 4 team members.
+- **H3 — Listas consensuadas en clase:** frozen baseline of the class consensus lists.
+- **H4 — Miniespecificaciones:** natural-language minispecs for every item in H3.
+- **H5 — Listas refinadas:** final refined lists clearly separated from H3, justification for every change (add/edit/merge/remove), plus new/updated minispecs.
+
+## Key Constraints
+
+- **Deadline:** `2026-12-07 23:59` (hard).
+- **Project scenario limits:** `10 months`, `~100,000 €`, NDA, 5-person dev team (`3 CS + 2 AI`), `< 1.5%–2%` error, `50 Hz` stability.
+- **Formatting:** deliverable filenames in `Upper_Snake` (ASCII); `.qmd` files in `kebab-case`.
+
+## Final Deliverables Checklist
+
+- [ ] **Report PDF:** `Grupo_L_Memoria_Practica_3_V1.0.pdf` (from `docs/`)
+- [ ] **ProjectLibre Plan:** `projectlibre/Grupo_L_Planificacion_Practica_3.pod` (+ `.xml` & `projectlibre/history.qmd`)
+- [ ] **Flat ZIP Archive:** `Grupo_L_Practica_3.zip` (via `./pack_deliverables.sh`)

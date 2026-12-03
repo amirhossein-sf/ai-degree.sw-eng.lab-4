@@ -1,0 +1,101 @@
+::: {.content-visible when-format="html"}
+```{=html}
+<style>
+  #title-block-header { display: none; }
+</style>
+```
+
+::: {.book-cover-html}
+![](assets/images/logo-usc.png){.cover-logo fig-alt="Logo USC"}
+
+::: {.cover-title}
+Análisis de Requisitos — TFEA (Práctica 3)
+:::
+
+::: {.cover-subtitle}
+Sistema de Predicción de Demanda Eléctrica y Generación Renovable (REE)
+:::
+
+::: {.cover-institution}
+**Grupo L**  
+Universidad de Santiago de Compostela  
+Grado en Inteligencia Artificial (2026–2027)
+:::
+
+::: {.cover-authors}
+Amirhossein Saeidifar  
+Miguel Rodríguez Couso  
+Nicolás Pintos González  
+Saeed O. S. Rusrus
+:::
+:::
+:::
+
+# Datos Generales de la Entrega {.unnumbered}
+
+::: {.callout-important}
+## Criterios de Evaluación y Éxito — WBS 1.1.2 *(eliminar este aviso antes de v1.0)*
+- **`01_GuiónPractica_TFEA_2026_2027.pdf`:** *Estructura de la práctica* conforme a `Plantilla_practicas.docx`; grupo de 4 personas; entrega obligatoria en Aula Virtual antes del **7 de diciembre de 2026 a las 23:59**.
+- **`Plantilla_practicas.docx`:** Completar portada, datos generales, miembros, tabla de autoría/firmas (*Preparado / Revisado / Aceptado*) e historial de versiones (`v1.0` debe coincidir con el nombre del fichero `Grupo_L_Memoria_Practica_3_V1.0.pdf`).
+- **`02_AnexoPracticaAnalisisRequisitos.pdf`:** El alcance ejecutivo debe situar correctamente el encargo de **Red Eléctrica de España (REE)** a **MLSoft** (predicción de demanda eléctrica y generación renovable en Península y Baleares).
+:::
+
+## Portada y Control del Documento {.unnumbered}
+
+| Campo | Detalle |
+| :--- | :--- |
+| **UNIVERSIDAD** | Universidad de Santiago de Compostela |
+| **TITULACIÓN** | Grado en Inteligencia Artificial |
+| **MATERIA** | Ingeniería del Software |
+| **PROFESOR** | Álvaro Vázquez Álvarez |
+| **CURSO ACADÉMICO** | `2026–2027` |
+| **TÍTULO DE LA PRÁCTICA** | Análisis de Requisitos — TFEA (Práctica 3) |
+| **SUBTÍTULO** | Sistema de Predicción de Demanda Eléctrica y Generación Renovable (REE) |
+| **GRUPO** | Grupo L |
+| **FECHA DE ENTREGA** | `2026-12-07` |
+| **VERSIÓN DEL DOCUMENTO** | `v1.0` |
+| **FICHERO ENTREGABLE** | `Grupo_L_Memoria_Practica_3_V1.0.pdf` |
+
+: Datos generales {.unnumbered tbl-colwidths="[30,70]"}
+
+### Miembros del Grupo L {.unnumbered}
+
+| Integrante | Rol Asignado en la Práctica |
+| :--- | :--- |
+| **Amirhossein Saeidifar** | Director del Proyecto |
+| **Nicolás Pintos González** | Responsable de Calidad |
+| **Miguel Rodríguez Couso** | Redactor Documental |
+| **Saeed O. S. Rusrus** | Gestor Documental |
+
+: Miembros del grupo {.unnumbered tbl-colwidths="[40,60]"}
+
+---
+
+## Aprobación y Autoría {.unnumbered}
+
+| Rol de Revisión | Nombre | Firma | Fecha |
+| :--- | :--- | :---: | :--- |
+| **PREPARADO POR** | Miguel Rodríguez Couso | ![](assets/images/signatures/firma-miguel.png){height=1.05cm} | `[YYYY-MM-DD]` |
+| **REVISADO POR** | Nicolás Pintos González | ![](assets/images/signatures/firma-nicolas.png){height=1.05cm} | `[YYYY-MM-DD]` |
+| **REVISADO POR** | Saeed O. S. Rusrus | ![](assets/images/signatures/firma-saeed.png){height=1.05cm} | `[YYYY-MM-DD]` |
+| **ACEPTADO POR** | Amirhossein Saeidifar | ![](assets/images/signatures/firma-amirhossein.png){height=1.05cm} | `[YYYY-MM-DD]` |
+
+: Aprobación y firmas {.unnumbered tbl-colwidths="[22,34,28,16]"}
+
+---
+
+## Control de Versiones {.unnumbered}
+
+| Versión | Fecha | Descripción del Cambio |
+| :--- | :--- | :--- |
+| `0.1` | `2026-12-03` | Estructura base de la memoria y reparto de módulos del Grupo L. |
+| `0.2` | `[YYYY-MM-DD]` | Borrador técnico completo de los hitos H1–H5 y planificación. |
+| `1.0` | `2026-12-07` | Revisión de calidad, validación final y cierre para entrega. |
+
+: Historial de versiones {.unnumbered tbl-colwidths="[10,16,74]"}
+
+---
+
+## Alcance Ejecutivo del Documento {.unnumbered}
+
+`[Resumir en 1–2 párrafos el objetivo de la Práctica 3 (captura y análisis de requisitos con TFEA para el sistema de predicción de demanda eléctrica y generación renovable de REE), los hitos H1–H5 desarrollados y la planificación en ProjectLibre.]`

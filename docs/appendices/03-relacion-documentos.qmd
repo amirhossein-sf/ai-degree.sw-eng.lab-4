@@ -1,0 +1,17 @@
+# Relación de documentos asociados {#sec-anexo-relacion-documentos}
+
+::: {.callout-important}
+## Criterios de Evaluación y Éxito — WBS 1.7.2 *(eliminar antes de v1.0)*
+- **`Plantilla_practicas.docx` & `01_GuiónPractica_TFEA_2026_2027.pdf`:** *Estructura de la práctica* — último anexo obligatorio inventariando todos los ficheros entregados en el paquete final (`Grupo_L_Memoria_Practica_3_V1.0.pdf` y `Grupo_L_Planificacion_Practica_3.pod`) con nombres normalizados (`Upper_Snake`, ASCII), software de visualización (con versión) y descripción exacta.
+:::
+
+## Inventario de Entregables del Paquete Final
+
+La @tbl-relacion-documentos recoge el inventario normalizado de todos los documentos que acompañan a esta memoria en el paquete de entrega del **Grupo L**:
+
+| Nombre del documento | Software de visualización (versión) | Descripción del documento |
+| :--- | :--- | :--- |
+| `Grupo_L_Memoria_Practica_3_V1.0.pdf` | Visor PDF estándar (Adobe Acrobat, Evince, navegador web) | Memoria técnica final (`v1.0`) con los hitos H1–H5, planificación y anexos de la Práctica 3 (TFEA). |
+| `Grupo_L_Planificacion_Practica_3.pod` | ProjectLibre (`1.9.x`) | Planificación y calendarización nativa de la práctica con tareas, dependencias, hitos y recursos del Grupo L. |
+
+: Documentos asociados a la entrega {#tbl-relacion-documentos tbl-colwidths="[36,24,40]"}

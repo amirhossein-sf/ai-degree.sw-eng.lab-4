@@ -1,0 +1,13 @@
+## Miniespecificaciones Nuevas y Actualizadas {#sec-h5-miniespecificaciones-delta}
+
+::: {.callout-note}
+## Criterios del Módulo — WBS 1.6.3 *(eliminar antes de v1.0)*
+- **`01_GuiónPractica_TFEA_2026_2027.pdf`:** Requisito obligatorio de entregable: **"Si aparecen nuevos elementos, deberéis generar las miniespecificaciones correspondientes."** Factor puntuable: **Detalle y completitud → Miniespecificaciones**.
+- **`02_AnexoPracticaAnalisisRequisitos.pdf`:** Cada nueva o actualizada miniespecificación debe ser 100 % fiel a los requisitos operativos, técnicos y de negocio de **REE / MLSoft** y coherente con los IDs de `@sec-h5-listas` y `@sec-h5-justificacion`.
+:::
+
+| ID | Categoría | Elemento (Nuevo / Actualizado) | Miniespecificación Definitiva |
+| :--- | :--- | :--- | :--- |
+| `[ID]` | `[Objeto / Operación / Restricción / Rendimiento]` | `[Nombre]` | `[Miniespecificación completa y coherente con H1 y H5.]` |
+
+: Miniespecificaciones de elementos nuevos y modificados en H5 {#tbl-h5-miniespecs-delta tbl-colwidths="[11,15,24,50]"}

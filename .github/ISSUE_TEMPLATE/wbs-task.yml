@@ -1,0 +1,80 @@
+name: "WBS Task"
+description: "Create a structured work-package task aligned with the project WBS and Definition of Done."
+title: "[WBS X.Y.Z] Short task title"
+labels: ["wbs-task"]
+body:
+  - type: input
+    id: wbs-code
+    attributes:
+      label: "WBS Code"
+      description: "Exact WBS code from meta/project/wbs.puml (e.g., 1.2.1)."
+      placeholder: "1.2.1"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: assigned-role
+    attributes:
+      label: "Assigned Role"
+      description: "Primary team role responsible for completing this task."
+      options:
+        - "Director (Director del Proyecto)"
+        - "Quality Manager (Responsable de Calidad)"
+        - "Document Writer (Redactor Documental)"
+        - "Document Manager (Gestor Documental)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: objective
+    attributes:
+      label: "Objective & Instructions"
+      description: "Clear, actionable description of what must be produced."
+      placeholder: "Describe the exact scope, sections, tables, or diagrams to create/update..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: required-inputs
+    attributes:
+      label: "Required Inputs (Read First)"
+      description: "List the exact files or sections the assignee must read before starting."
+      placeholder: |
+        - meta/project/brief.qmd
+        - meta/project/rules.qmd
+        - meta/references/01-practice-guide.qmd
+        - docs/[related-chapter.qmd]
+    validations:
+      required: true
+
+  - type: input
+    id: output-files
+    attributes:
+      label: "Exact Output File(s)"
+      description: "Only these file(s) may be edited in the Pull Request."
+      placeholder: "docs/chapters/_h4/01-objetos.qmd"
+    validations:
+      required: true
+
+  - type: input
+    id: theory-ref
+    attributes:
+      label: "Rules / Reference Section"
+      description: "Relevant section in meta/project/rules.qmd or meta/references/."
+      placeholder: "meta/project/rules.qmd — Naming & Traceability Rules"
+    validations:
+      required: true
+
+  - type: textarea
+    id: dod
+    attributes:
+      label: "Definition of Done (DoD) Acceptance Checklist"
+      description: "Verifiable criteria required to approve and merge the Pull Request."
+      value: |
+        - [ ] Matches the assigned WBS scope and output file(s) strictly.
+        - [ ] Follows all rules in `meta/project/rules.qmd`.
+        - [ ] All cross-references (`@sec-`, `@tbl-`, `@fig-`) and citations (`@key`) resolve cleanly.
+        - [ ] `quarto render docs --to typst` succeeds with zero errors.
+        - [ ] Visual check confirms clean formatting, no table overflow, and concise one-line captions.
+    validations:
+      required: true

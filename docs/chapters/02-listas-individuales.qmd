@@ -1,0 +1,23 @@
+# Listas TFEA Individuales (H2) {#sec-listas-individuales}
+
+::: {.callout-important}
+## Criterios de Evaluación y Éxito del Capítulo — H2 (`WBS 1.3`) *(eliminar antes de v1.0)*
+- **`01_GuiónPractica_TFEA_2026_2027.pdf`:**
+  - *Factor puntuable:* **Completitud de las listas individuales**.
+  - *Hito H2:* La memoria debe contener las **4 listas individuales** (una por cada integrante del Grupo L), elaboradas en base a la Solicitud de Proyecto (**H1**) y bajo el **punto de vista propio** de cada miembro, incluyendo siempre las **4 categorías TFEA**:
+    1. **Objetos:** los que forman parte del sistema, los producidos por el sistema y los usados por el sistema.
+    2. **Operaciones:** procesos o funciones que manipulan o interactúan con los objetos.
+    3. **Restricciones:** lenguaje, coste, tiempo de desarrollo, seguridad, despliegue, normativa, etc.
+    4. **Criterios de Rendimiento:** velocidad, precisión, frecuencia, disponibilidad, tiempos de respuesta, etc.
+- **`02_AnexoPracticaAnalisisRequisitos.pdf`:**
+  - Cada lista individual debe aterrizar elementos reales del escenario **MLSoft–REE** (CECOEL/CECRE, demanda `< 1,5 %–2 %`, `50 Hz`, modos Público/Privado, ETL, optimizador, telemedida `12 s`, NDA, producto *"llave en mano"*, `10 meses`, `100.000 €`, nube/servidores).
+- **Regla de autenticidad:** Conservar el enfoque individual real (sin sobreescribirlo con la lista consensuada) para que **H3** y **H5** reflejen la evolución real de TFEA.
+:::
+
+{{< include _h2/01-amirhossein.qmd >}}
+
+{{< include _h2/02-miguel.qmd >}}
+
+{{< include _h2/03-nicolas.qmd >}}
+
+{{< include _h2/04-saeed.qmd >}}

@@ -1,0 +1,92 @@
+---
+title: "Anexo Descriptivo (REE)"
+subtitle: "Original ES · 02_AnexoPracticaAnalisisRequisitos.pdf"
+---
+
+> **Fuente:** `02_AnexoPracticaAnalisisRequisitos.pdf` (Campus Virtual) [@cv-anexo-ree-2026].
+
+## Proyecto: Desarrollo de un sistema de predicción de demanda eléctrica y de generación de energía renovable para Red Eléctrica de España
+
+### Contexto
+
+Pertenecemos a la empresa **MLSoft**, que desarrolla sistemas basados en IA para la industria. Nuestro objetivo es desarrollar sistemas de predicción y optimización que ayuden a las empresas y organizaciones a mejorar sus procesos industriales y corporativos. En esta ocasión ha contactado con nosotros la empresa **Red Eléctrica de España** (REE, filial de Redeia) para mejorar sus sistemas de estimación de la demanda eléctrica y de generación de energías renovables.
+
+Para satisfacer la demanda de energía eléctrica a los consumidores en un determinado territorio, debe existir un sistema eléctrico constituido al menos por el siguiente conjunto de elementos que operan de forma coordinada (ver @fig-sistema-electrico):
+
+1. los centros o plantas de generación donde se produce la electricidad a partir de la fuente energética (centrales nucleares, hidroeléctricas, de ciclo combinado, parques eólicos, etc.),
+2. las líneas de transporte de la energía eléctrica de alta tensión (AT),
+3. las estaciones transformadoras y de distribución (subestaciones) que reducen la tensión o el voltaje de la línea (AT/MT, MT/BT),
+4. las líneas de distribución de media (MT) y baja tensión (BT) que llevan la electricidad hasta los puntos de consumo,
+5. un centro de control eléctrico desde el que se gestiona y opera el sistema de generación y transporte de energía.
+
+![Esquema del sistema eléctrico de la Península y Baleares (fuente: `www.ree.es` [@ree-sistema-electrico]).](../images/fig-000.png){#fig-sistema-electrico width=100%}
+
+> **Etiquetas del esquema:** Red Eléctrica opera y supervisa en tiempo real las instalaciones de generación y de transporte del sistema eléctrico español — (1) Centrales de generación; (2) Red de transporte 220 kV y 400 kV; (3) Subestación de transformación; (4) Red de distribución ≤ 132 kV; (3) Subestación de distribución; (5) Centro de Control Eléctrico; Consumo doméstico 220 V y 380 V; Consumo industrial de 132 kV a 12,5 kV.
+
+En su función de Operador del Sistema, REE tiene como misión garantizar en tiempo real el equilibrio instantáneo entre generación y demanda, la seguridad de las redes y la máxima integración de energía renovable en el sistema eléctrico. Para alcanzar dichos objetivos, REE cuenta con un sistema de gestión y control del sistema eléctrico (ver @fig-gestion-control-ree).
+
+![Esquema del sistema de gestión y control de REE (imagen generada por IA con Gemini).](../images/fig-001.png){#fig-gestion-control-ree width=100%}
+
+> **Etiquetas del esquema:**
+>
+> * **Fuentes y Generación:** Generación Renovable (Eólica, Solar, Hidráulica), Generación No Renovable, Interconexiones Internacionales, Red de Transporte (Subestaciones y Líneas de Alta Tensión) → Datos.
+> * **Centros de Control (Operación en Tiempo Real):**
+>   * **CECOEL (Centro de Control Eléctrico):** Supervisión y control de la red de transporte; Garantía de suministro 24/7; Resolución de incidencias y desvíos.
+>   * **CECRE (Centro de Control de Energías Renovables):** Integración segura de renovables; Previsión y control de generación verde; Consignas de limitación en tiempo real.
+> * **Procesamiento, Mercado y Gestión:**
+>   * **Programación y Mercado (OMIE / REE):** Previsión de la Demanda; Casación de ofertas de mercado; Gestión de mercados de operación (servicios de ajuste).
+>   * **Sistemas de Telecontrol y Comunicaciones:** Red de Fibra Óptica y Enlaces; SCADA/EMS.
+> * **Consumo y Distribución:** Subestaciones de Distribución; Grandes Consumidores / Redes de Distribución (captando datos y enviando consignas de regulación para equilibrar segundo a segundo la Generación con el Consumo).
+
+El **Centro de Control Eléctrico (CECOEL)** se encarga de garantizar en tiempo real el equilibrio entre generación (la electricidad que se produce) y demanda (la electricidad que se consume), estableciendo las previsiones de la demanda y operando en tiempo real las instalaciones de generación y transporte eléctrico (alta tensión). Dado que la tecnología de almacenamiento de energía eléctrica a gran escala es todavía muy limitada, la producción programada en las centrales eléctricas debe coincidir en cada instante con la demanda de los consumidores. Cuando se rompe esa balanza entre generación y demanda, se puede llegar a producir un apagón eléctrico por desequilibrio. Además, oscilaciones extremas de tensión y frecuencia en la red pueden provocar una pérdida de generación de suministro no programada y como consecuencia un apagón general, paralizando la actividad de todo el país ([https://cye-energia.com/apagon-electrico-causas/](https://cye-energia.com/apagon-electrico-causas/)) [@cye-apagon-electrico].
+
+> **Por lo tanto, estimar el consumo con alta precisión (generalmente con errores medios inferiores al 1,5%–2%) es imprescindible para gestionar eficientemente la producción eléctrica de las distintas centrales.**
+
+Por otro lado, a la hora de estimar la energía generada, hay que tener en cuenta el origen de la fuente energética. Mientras la generación de electricidad mediante fuentes de energía convencionales (de origen fósil o nuclear, potencia síncrona) permite planificar con antelación y detalle la cantidad de energía producida, las fuentes de energía renovables (hidroeléctrica, solar o eólica) tienen una producción de electricidad variable: su nivel de producción depende de las condiciones climáticas y no se puede prever con exactitud. Además, para asegurar la estabilidad de la frecuencia de red (**50 Hz**), es necesario que el porcentaje de energías solar y eólica (potencia asíncrona) que componen el "pool" eléctrico esté por debajo de un umbral de seguridad.
+
+Para gestionar esta variabilidad e integrar en el sistema eléctrico, sin poner en riesgo el suministro, la máxima producción de origen renovable posible, REE cuenta con el **Centro de Control de Energías Renovables (CECRE)**, integrado operativamente en el CECOEL. Desde él se gestiona y controla la generación de los productores de energías renovables instalados en España (península y Baleares).
+
+Los subprocesos de control y gestión principales que se ejecutan en el CECOEL y CECRE se recogen en la @fig-subprocesos-cecoel-cecre.
+
+![Esquema de los principales subprocesos de CECOEL y CECRE (imagen generada por IA con Gemini).](../images/fig-002.png){#fig-subprocesos-cecoel-cecre width=100%}
+
+> **Etiquetas del esquema:**
+>
+> * **CECOEL (Centro de Control Eléctrico):** SCADA / Estimador de Estado; Control de Balance y Frecuencia (AGC); Red de Transporte (Subestaciones 400/220 kV y Líneas); Generación Síncrona / Convencional (Ciclos combinados, Nuclear, Hidro); Análisis de Seguridad de Red (N-1) (simula contingencias y detecta restricciones técnicas); Control de Tensión y Reactiva; Gestión de Maniobras.
+> * **Bus de Intercambio Interno en Tiempo Real:** Márgenes dinámicos, restricciones y disponibilidad.
+> * **CECRE (Centro de Control de Energías Renovables):** Telemetría Renovables (datos cada 12 segundos desde Centros de Control de Generación — CCG, Eólica y Solar); Previsión a Corto Plazo; Cálculo de Capacidad Máxima (analiza el límite de evacuación del sistema); Supervisión Dinámica (Fault Ride-Through); Emisión de Consignas (Curtailment / Redespacho).
+> * **Entorno de Generación, Transporte y Mercado:** Datos de telemedida y control convencional, información interna, datos de telemetría y consignas de limitación renovable, límites de operación.
+
+### Requisitos y Contexto Operativo
+
+REE pide a MLSoft desarrollar un **módulo de estimación de la demanda eléctrica** que combine un subsistema de previsión que integre distintos modelos predictivos, con la demanda programada (casada en los mercados) y la demanda real instantánea medida en las subestaciones. Este módulo deberá implementar un **optimizador** que escoja la configuración más adecuada de entre los modelos predictivos implementados para poner en producción en un momento determinado en función de los datos actualizados.
+
+Además, MLSoft deberá desarrollar para CECRE otro **módulo de previsión de generación de energías renovables** y que alerte a CECOEL sobre la necesidad de arrancar generación síncrona (centrales basadas en energías no renovables o hidráulicas) cuando la previsión así lo indique.
+
+Como se puede apreciar en los subsistemas mostrados en la @fig-subprocesos-cecoel-cecre, REE dispone de la monitorización (SCADA, telemetrías, sensores...) para medir todas las variables necesarias que permitan desarrollar los modelos de predicción de demanda y de generación de renovables, aunque desconocemos cuáles son las más relevantes para nuestro problema. Además, también cuenta con los actuadores oportunos para poder interactuar con los diferentes subprocesos para control de la producción eléctrica y transporte.
+
+En la actualidad, la empresa REE almacena los datos en sus servidores, pero la empresa nos ha encargado **migrar sus datos y desplegar el sistema que desarrollemos en la nube, empleando los servicios de Google Cloud**.
+
+La gerencia de la empresa nos ha garantizado acceso total a sus procesos incluyendo información, datos, planos, etc. Pero deberemos firmar un **acuerdo de confidencialidad, NDA**, ya que la información es altamente confidencial.
+
+Después de tener algunas pequeñas conversaciones con la gerencia de REE, nos han trasladado que son conscientes de que los modelos de ML que se desarrollen habrá que reentrenarlos con frecuencia para realizar las predicciones a corto y medio plazo. Nos han insistido que buscan un **producto "llave en mano"**, de forma que ellos puedan realizar todos los procesos necesarios desde la propia aplicación sin depender de terceras empresas.
+
+Además, el módulo de estimación de la demanda eléctrica debe tener, al menos, **dos modos principales de uso**:
+
+* **Público:** una aplicación web que permita a los usuarios de REE (comercializadores eléctricos y clientes finales), a través de una interfaz amigable, visualizar en tiempo real las curvas de demanda real, programada y prevista por los modelos predictivos, pudiendo realizar consultas analíticas sobre el almacén de datos corporativo.
+* **Privado:** la aplicación tendrá un modo "privado" que permitirá a los operadores autorizados elegir entre distintos modelos predictivos para la previsión de la demanda, y realizar el entrenamiento y validación del modelo seleccionado a partir de datasets actualizados. El proceso ETL (preprocesamiento de datos) deberá de estar automatizado para generar los datasets a partir de los datos actualizados. La aplicación recogerá los datos de las curvas de demanda programadas y reales para realizar la optimización del modelo escogido. El operador podrá enviar y cargar directamente el modelo optimizado en la lista de modelos en explotación (inferencia).
+
+### Equipo y Perfil de la Empresa
+
+Para el desarrollo de la aplicación contamos con **3 ingenieros informáticos** y **2 graduados en IA**. Uno de los graduados en IA tiene una amplia experiencia como científico de datos en proyectos de diferente índole, pero nunca en el ámbito lácteo. Uno de los ingenieros informáticos tiene 10 años de experiencia desarrollando y gestionando proyectos de informática y ha participado activamente como analista-diseñador en los últimos trabajos, pero nunca relacionados con la IA. El resto del equipo tiene poca o nula experiencia laboral pero una buena formación base.
+
+Nuestra empresa MLSoft es de reciente creación y cuenta con una plantilla de tan sólo **10 personas**, pero esta puede ser una gran oportunidad para darnos a conocer dentro del sector. Nuestra infraestructura TI es nueva y no está completamente testeada, lo que nos genera dudas de sus capacidades.
+
+### Supuestos
+
+* **i)** El proyecto ha de ser desarrollado en **10 meses**. Existirán penalizaciones económicas por retrasos en la entrega.
+* **ii)** El coste de desarrollo aproximado, a falta de hacer un análisis económico completo, es de **100.000 €**.
+* **iii)** Consideramos que este desarrollo puede ser un trampolín para la empresa, por lo que hemos ajustado el presupuesto al máximo para obtener el proyecto.
+* **iv)** Sabemos que la competencia ha hecho una oferta de trabajo al científico de datos senior de nuestra empresa pero desconocemos su respuesta o sus intenciones futuras.
+* **v)** REE tiene una fuente importante de ingresos relacionada con ayudas públicas de la Unión Europea. Tenemos información de que las ayudas para el siguiente año todavía se están negociando en Europa con posibilidades reales de que España se vea afectada por una reducción importante.
+* **vi)** La aplicación de ML en la industria es todavía novedosa, pero las noticias reflejan que grandes empresas como **INDRA** están haciendo una apuesta muy fuerte por la Industria 4.0.

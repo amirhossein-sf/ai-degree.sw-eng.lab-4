@@ -1,0 +1,10 @@
+## Entrevista con el cliente simulado (versión curada) {#sec-h1-entrevista}
+
+::: {.callout-note}
+## Criterios del Módulo — WBS 1.2.2 *(eliminar antes de v1.0)*
+- **`01_GuiónPractica_TFEA_2026_2027.pdf`:** Incluir preguntas y respuestas de la entrevista con el cliente simulado por Agente IA (modelo `03_EntrevistaEjemplo`). Factor puntuable: **Completitud de la Solicitud de Proyecto**.
+- **`02_AnexoPracticaAnalisisRequisitos.pdf`:** Validar y concretar mediante la entrevista las incógnitas del anexo: variables relevantes de sensores/BD (`SCADA/EMS`, `12 s`, almacén corporativo), criterios de alerta **CECRE→CECOEL** (`50 Hz`, `N-1`, *Fault Ride-Through*, *curtailment*), usabilidad de modos Público/Privado, perfiles autorizados, estrategia de despliegue cloud/seguridad (confrontando la migración a Google Cloud del anexo con los requisitos de infraestructura crítica de REE) y políticas de calidad/trazabilidad.
+- Enlazar a la transcripción íntegra en `@sec-anexo-entrevista-completa` y usar etiquetas formales de diálogo.
+:::
+
+`[Incluir aquí las preguntas y respuestas clave curadas de la entrevista con el cliente simulado de REE y enlazar a la transcripción íntegra en @sec-anexo-entrevista-completa.]`
