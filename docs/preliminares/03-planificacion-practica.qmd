@@ -1,12 +1,13 @@
 # Planificación de la práctica {#sec-planificacion-practica}
 
 ::: {.callout-important}
-## Criterios de Evaluación y Éxito — WBS 1.1.3 *(eliminar este aviso antes de v1.0)*
+## Criterios de Evaluación y Éxito — WBS 1.1.3a & 1.1.3b *(eliminar este aviso antes de v1.0)*
 - **`01_GuiónPractica_TFEA_2026_2027.pdf`:**
   - *Entregable obligatorio:* **"Sí es necesario planificar/calendarizar la práctica con el ProjectLibre."**
   - *Normas:* Planificación del equipo de **4 personas** cubriendo todos los hitos **H1–H5** y cierre antes del **7 de diciembre de 2026 a las 23:59**.
-- **Consistencia y reproducibilidad (`Plantilla_practicas.docx` + `/projectlibre`):**
-  - Adjuntar `projectlibre/Grupo_L_Planificacion_Practica_3.pod` (y `.xml`), registrar parámetros y revisiones en `projectlibre/history.qmd`, e incluir aquí el diagrama de Gantt y la tabla resumen 100 % coherentes con el fichero `.pod`.
+- **División en dos pasos (`1.1.3a` → `1.1.3b`):**
+  - `1.1.3a`: Especificación canónica de tareas, fechas, dependencias, hitos y recursos en `projectlibre/history.qmd` y tabla resumen de este capítulo.
+  - `1.1.3b`: Carga exacta en ProjectLibre (`projectlibre/Grupo_L_Planificacion_Practica_3.pod` y `.xml`) e inserción del diagrama de Gantt 100 % coherente con `1.1.3a`.
 :::
 
 ## Cronograma, Hitos y Asignación de Recursos (ProjectLibre)

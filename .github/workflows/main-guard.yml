@@ -1,0 +1,28 @@
+name: Protect Main Branch (Watchdog)
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  check-direct-push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify commit arrived via Director or Pull Request merge
+        env:
+          ACTOR: ${{ github.actor }}
+          COMMIT_MSG: ${{ github.event.head_commit.message }}
+        run: |
+          if [ "$ACTOR" = "amirhossein-sf" ]; then
+            echo "OK: Push performed by Project Director ($ACTOR)."
+            exit 0
+          fi
+
+          if echo "$COMMIT_MSG" | grep -qE "^Merge pull request #[0-9]+"; then
+            echo "OK: Pull Request merge commit detected."
+            exit 0
+          fi
+
+          echo "::error::Direct push to 'main' by '$ACTOR' is not allowed. Create a branch from your GitHub Issue and open a Pull Request for Director approval."
+          exit 1

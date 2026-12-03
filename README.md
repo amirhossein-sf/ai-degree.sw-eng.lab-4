@@ -1,44 +1,70 @@
-# [Título de la Práctica] — Práctica [N] (Grupo L)
+# Análisis de Requisitos — TFEA · Práctica 3 (Grupo L)
 
 > **Universidad de Santiago de Compostela · Grado en Inteligencia Artificial (`2026–2027`)**  
-> **Materia:** Ingeniería del Software · **Grupo:** Grupo L
+> **Materia:** Ingeniería del Software · **Grupo:** Grupo L · **Entrega:** `2026-12-07 23:59`
 
-`[Resumen breve de 2–3 líneas sobre el objetivo de la práctica y el caso de estudio.]`
+Requirements analysis practice applying **TFEA (FAST)** to the **MLSoft – Red Eléctrica de España (REE)** demand & renewable forecasting system, including milestones **H1–H5** (`docs/`) and practice scheduling in **ProjectLibre** (`projectlibre/`).
+
+---
+
+## Golden Rule (Read First)
+
+> **Never push directly to `main`.** Click **Create a branch** inside your GitHub Issue, make your edits on that branch, and open a **Pull Request**. **Only the Director clicks Merge.**
+
+*(Direct pushes to `main` by non-directors automatically trigger a failed check in `.github/workflows/main-guard.yml`.)*
+
+---
+
+## Step-by-Step Team Workflow (GitHub)
+
+Follow these 6 steps for every assigned task:
+
+1. **Open your assigned Issue** in the **Issues** tab. Read:
+   - The **Exact Output File(s)** (do **not** edit any other file),
+   - Any **Required Corrections**, and
+   - The **Definition of Done (DoD)** checklist.
+2. **Create a branch from the Issue:**
+   - In the right sidebar of the Issue under **Development**, click **Create a branch**.
+   - Keep the suggested name (or use `wbs/X.Y.Z-short-name`) and run the 2 commands GitHub gives you:
+     ```bash
+     git fetch origin
+     git checkout <your-branch-name>
+     ```
+3. **Do the work in your assigned file(s):**
+   - Check the visible **Criterios de Evaluación y Éxito** box at the top of your `.qmd` file while writing.
+   - Keep formatting clean and follow [`meta/project/rules.qmd`](meta/project/rules.qmd).
+4. **Commit and push your branch:**
+   ```bash
+   git add <your-assigned-file>
+   git commit -m "wbs X.Y.Z: short summary of change"
+   git push -u origin <your-branch-name>
+   ```
+5. **Open a Pull Request (PR):**
+   - On GitHub, click the green **Compare & pull request** button.
+   - Include `Closes #<issue_number>` in the PR description and check off your DoD items.
+   - Click **Create pull request** and request review from the Director.
+6. **Wait for approval & merge:**
+   - **Do not click Merge yourself.** Once the Director approves and merges your PR into `main`, your Issue closes automatically.
+   - Before starting your next task, sync `main` locally:
+     ```bash
+     git checkout main
+     git pull origin main
+     ```
 
 ---
 
 ## Quick Links
 
-| Resource | Path / Link | Purpose |
+| Resource | Path | Purpose |
 | :--- | :--- | :--- |
-| **GitHub Project Board** | `[https://github.com/users/<owner>/projects/<N>]` | Task board, WBS issue status, and deadlines |
-| **Project Guide Hub** | [`meta/index.md`](meta/index.md) | Standalone multi-language Quarto guide (`meta/_site/`, EN default + ES switcher) |
-| **Project Brief** | [`meta/00-project-brief.md`](meta/00-project-brief.md) | Context, scope, constraints, and deliverables checklist |
-| **Theoretical References** | [`meta/01-theoretical-references.md`](meta/01-theoretical-references.md) | Core theory, formulas, pitfalls, and AI context rules |
-| **Course References (Campus Virtual)** | [`meta/references/course/en/`](meta/references/course/en/) · [`meta/references/course/es/`](meta/references/course/es/) | Official subject guides & annexes from Campus Virtual in Markdown + original diagrams (`meta/references/images/`) |
-| **Extra References** | [`meta/references/extra/en/`](meta/references/extra/en/) | Supplementary external papers, standards, or notes (outside Campus Virtual) |
-| **Toolbox & Cheatsheets** | [`meta/toolbox/index.md`](meta/toolbox/index.md) | Standalone guides for [Markdown](meta/toolbox/markdown.md), [Quarto](meta/toolbox/quarto.md), [Git](meta/toolbox/git.md), and [Diagrams](meta/toolbox/diagrams.md) |
-| **WBS Map (PlantUML)** | [`meta/wbs/wbs.puml`](meta/wbs/wbs.puml) | WBS hierarchy mapped to target deliverable files |
-
----
-
-## Team Roles
-
-| Role | Assigned Member | Core Responsibilities |
-| :--- | :--- | :--- |
-| **Director** *(Director del Proyecto)* | `[Nombre del integrante]` | Planning, GitHub Issues/WBS governance, coordination, and final sign-off |
-| **Quality Manager** *(Responsable de Calidad)* | `[Nombre del integrante]` | Rubric verification, theoretical/numerical audits, and PR quality review |
-| **Document Writer** *(Redactor Documental)* | `[Nombre del integrante]` | Technical drafting, narrative coherence, and terminology consistency |
-| **Document Manager** *(Gestor Documental)* | `[Nombre del integrante]` | Repository hygiene, Quarto/Typst layout, assets, and final ZIP packaging |
-
----
-
-## Mandatory Git & Quality Rules
-
-1. **No work without an assigned GitHub Issue:** Every task must correspond to an open WBS Issue (`.github/ISSUE_TEMPLATE/wbs-task.yml`) assigned to you before writing any content or code.
-2. **Edit only your assigned file(s):** Restrict changes strictly to the exact `.qmd`, diagram, or code file(s) listed in your Issue to avoid merge conflicts.
-3. **Never push directly to `main`:** Always create a dedicated feature branch (e.g., `wbs/1.2.1-short-name`) and open a Pull Request linking `Closes #<issue_number>`.
-4. **Pass the Definition of Done (DoD):** Every Pull Request must satisfy all items in `.github/pull_request_template.md` (scope met, valid cross-references, clean Quarto render, and compliance with `meta/01-theoretical-references.md`) before merge.
+| **Project Guide Home** | [`meta/index.qmd`](meta/index.qmd) | Internal governance hub (EN primary + ES course originals) |
+| **Project Brief** | [`meta/project/brief.qmd`](meta/project/brief.qmd) | Scope, milestones `H1`–`H5`, constraints & deliverables |
+| **WBS & Module Map** | [`meta/project/wbs.qmd`](meta/project/wbs.qmd) | Work breakdown, diagram ([`wbs.puml`](meta/project/wbs.puml)), file ownership & DoD |
+| **Task Definitions** | [`meta/project/tasks.qmd`](meta/project/tasks.qmd) | Full catalog of all 22 WBS tasks, corrections & waves |
+| **Rules & QA** | [`meta/project/rules.qmd`](meta/project/rules.qmd) | ID rules (`OBJ`/`OPE`/`RES`/`REN`), Lab 3 traps & AI prompt |
+| **Course References** | [`meta/references/`](meta/references/) · [`es/`](meta/references/es/) | Official Campus Virtual practice guide, REE annex & TFEA theory |
+| **Toolbox** | [`meta/toolbox/`](meta/toolbox/) | Cheatsheets for Markdown, Quarto, Git & Diagrams |
+| **ProjectLibre Log** | [`projectlibre/history.qmd`](projectlibre/history.qmd) | Reproducibility log for the practice `.pod` schedule |
 
 ---
 
@@ -46,59 +72,30 @@
 
 ```text
 .
-├── README.md                  # Teammate onboarding, rules, and quick commands
-├── .github/                   # GitHub Issue Form (WBS tasks) & PR template
-├── meta/                      # Standalone Quarto Project Guide (excluded from deliverable PDF)
-│   ├── _quarto.yml            # Builds multi-language HTML guide + Typst PDFs into meta/_site/ (gitignored)
-│   ├── references.bib         # BibTeX catalog for Campus Virtual course files & extra references
-│   ├── index.md               # English Home (default view)
-│   ├── es.md                  # Spanish Home (Course References ES only)
-│   ├── 00-project-brief.md    # Internal brief, scope & deliverables checklist
-│   ├── 01-theoretical-references.md
-│   ├── toolbox/               # Dedicated standalone cheatsheets & useful info
-│   │   ├── index.md
-│   │   ├── markdown.md
-│   │   ├── quarto.md
-│   │   ├── git.md
-│   │   └── diagrams.md
-│   ├── wbs/wbs.puml           # WBS hierarchy mapped to deliverable files
-│   └── references/
-│       ├── course/{en,es}/    # Official subject materials from Campus Virtual (.md)
-│       ├── extra/{en,es}/     # Supplementary external references (.md)
-│       └── images/            # Original untranslated diagrams extracted from source PDFs
-├── docs/                      # Deliverable Quarto/Typst book project
-├── references/                # Optional local-only archive for raw professor PDFs/DOCX (gitignored)
-├── _book/                     # Compiled deliverable Quarto output directory
-└── pack_deliverables.sh       # Flat ZIP packager for final submission
+├── README.md                  # Team workflow guide & quick links
+├── docs/                      # Deliverable Quarto/Typst report (H1–H5 + appendices)
+├── projectlibre/              # Deliverable ProjectLibre schedule (.pod, .xml, history.qmd)
+├── meta/                      # Internal governance guide (project/, references/, toolbox/)
+└── pack_deliverables.sh       # Flat ZIP packager for Campus Virtual submission
 ```
 
 ---
 
 ## Quick Commands
 
-### Render the Project Guide (`meta/` — ES & EN)
-
 ```bash
-# Compile HTML guide + ES & EN Typst PDFs into meta/_site/ (gitignored)
+# Live HTML preview of the internal Project Guide (meta/)
+quarto preview meta --to html
+
+# Live HTML preview of the deliverable report (docs/)
+quarto preview docs --to html
+
+# Render internal Project Guide (meta/_site/)
 quarto render meta
 
-# Compile PDFs only (ES & EN) or HTML only
-quarto render meta --to typst
-quarto render meta --to html
-```
-
-### Render the Deliverable Document (`docs/`)
-
-```bash
-# Compile PDF only (Typst)
+# Render deliverable report PDF (_book/Grupo_L_Memoria_Practica_3_V1.0.pdf)
 quarto render docs --to typst
 
-# Compile both PDF and HTML
-quarto render docs
-```
-
-### Package Final Deliverables into a Flat ZIP
-
-```bash
+# Package final flat ZIP (Grupo_L_Practica_3.zip)
 ./pack_deliverables.sh
 ```

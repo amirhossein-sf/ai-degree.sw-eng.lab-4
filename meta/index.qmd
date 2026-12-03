@@ -15,7 +15,7 @@ Internal workspace for planning, organizing, and tracking **Lab 3**. Everything 
 
 - **[Project Brief](project/brief.qmd)** — what we have to deliver, milestones `H1`–`H5`, and key constraints.
 - **[WBS & Module Map](project/wbs.qmd)** — full task breakdown, who touches which `.qmd` file, and Definition of Done.
-- **[Task Definitions](project/tasks.qmd)** — all 21 GitHub Issues with scope, required corrections, dependencies, and DoD checklists.
+- **[Task Definitions](project/tasks.qmd)** — all 22 GitHub Issues with scope, required corrections, dependencies, and DoD checklists.
 - **[Rules & QA](project/rules.qmd)** — writing conventions, common traps to avoid, and quick AI helper prompt.
 - **Course References (EN):** [Practice Guide](references/01-practice-guide.qmd) · [Descriptive Annex (REE)](references/02-descriptive-annex.qmd) · [FAST / TFEA Theory](references/03-fast-theory.qmd) *(use **ES** in the top bar for the original Spanish docs)*.
 - **Toolbox:** [Markdown](toolbox/markdown.qmd) · [Quarto](toolbox/quarto.qmd) · [Git & GitHub](toolbox/git.qmd) · [Diagrams](toolbox/diagrams.qmd).
