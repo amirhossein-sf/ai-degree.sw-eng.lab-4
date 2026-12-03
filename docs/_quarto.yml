@@ -24,6 +24,7 @@ book:
         - preliminares/03-planificacion-practica.qmd
     - part: "Documentación de la práctica"
       chapters:
+        - chapters/00-planificacion-projectlibre.qmd
         - chapters/01-solicitud-proyecto.qmd
         - chapters/02-listas-individuales.qmd
         - chapters/03-listas-consensuadas.qmd

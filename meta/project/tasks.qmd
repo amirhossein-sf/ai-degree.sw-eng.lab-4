@@ -40,30 +40,31 @@ flowchart LR
 
 ### `[WBS 1.1.2]` Cover, Document Control & Preliminaries
 - **Type:** Práctica | **Depends on:** `1.1.1` | **Owner:** Nicolás Pintos González
-- **Output:** `docs/index.qmd`, `docs/preliminares/01-descripcion-practica.qmd`, `docs/preliminares/02-equipo-trabajo.qmd`
-- **Objective:** Complete cover/metadata, executive scope, practice context (REE/MLSoft + H1–H5 links), and team workflow description.
+- **Output:** `docs/index.qmd`, `docs/preliminares/01-descripcion-practica.qmd`, `docs/preliminares/02-equipo-trabajo.qmd` *(do NOT edit `03-planificacion-practica.qmd` — maintained continuously by Director)*
+- **Objective:** Complete cover/metadata, executive scope, practice context (REE/MLSoft + H1–H5 links), and **real** team data & redefined roles (`02-equipo-trabajo.qmd`).
 - **DoD:**
   - [ ] Matches `Plantilla_practicas.docx` (cover, signatures, version log `v1.0` matching filename).
+  - [ ] `02-equipo-trabajo.qmd` reflects real team data & real roles (not simulated ProjectLibre roles).
   - [ ] Zero leftover template placeholders (`[...]`).
   - [ ] All `@sec-` links to chapters resolve cleanly.
 
 ### `[WBS 1.1.3a]` Canonical ProjectLibre Schedule Specification
 - **Type:** Práctica | **Depends on:** `1.1.1` | **Owner:** Nicolás Pintos González
-- **Output:** `projectlibre/history.qmd`, `docs/preliminares/03-planificacion-practica.qmd` *(summary table & narrative)*
-- **Objective:** Define the canonical practice schedule before app entry: calendar, team resources (4 Grupo L practice roles), tasks, durations, dependencies, milestones `H1`–`H5`, and hard deadline `07/12/2026 23:59`.
+- **Output:** `projectlibre/history.qmd`, `docs/chapters/00-planificacion-projectlibre.qmd` *(simulated roles, summary table & narrative)*
+- **Objective:** Define the canonical practice schedule before app entry: calendar, simulated SW-engineering roles, tasks, durations, dependencies, milestones `H1`–`H5`, and hard deadline `07/12/2026 23:59`.
 - **DoD:**
   - [ ] `projectlibre/history.qmd` contains complete UIDs, tasks, durations, predecessors, resources, and dates.
-  - [ ] Summary table in `03-planificacion-practica.qmd` matches `history.qmd` 100%.
+  - [ ] Simulated roles and summary table in `00-planificacion-projectlibre.qmd` match `history.qmd` 100%.
   - [ ] Approved by Director before `1.1.3b` begins.
 
 ### `[WBS 1.1.3b]` ProjectLibre App Entry & Exports
 - **Type:** Práctica | **Depends on:** `1.1.3a` | **Owner:** Saeed O. S. Rusrus
-- **Output:** `projectlibre/Grupo_L_Planificacion_Practica_3.pod`, `projectlibre/Grupo_L_Planificacion_Practica_3.xml`, Gantt image in `docs/assets/diagrams/`, figure embed in `docs/preliminares/03-planificacion-practica.qmd`
-- **Objective:** Enter the approved canonical schedule from `projectlibre/history.qmd` verbatim into ProjectLibre, export `.pod` + `.xml` + crisp Gantt chart, and embed the Gantt figure in Chapter `03`.
+- **Output:** `projectlibre/Grupo_L_Planificacion_Practica_3.pod`, `projectlibre/Grupo_L_Planificacion_Practica_3.xml`, Gantt image in `docs/assets/diagrams/`, figure embed in `docs/chapters/00-planificacion-projectlibre.qmd`
+- **Objective:** Enter the approved canonical schedule from `projectlibre/history.qmd` verbatim into ProjectLibre, export `.pod` + `.xml` + crisp Gantt chart, and embed the Gantt figure in `00-planificacion-projectlibre.qmd`.
 - **DoD:**
   - [ ] `.pod` and `.xml` saved in `/projectlibre` with exact target filenames.
   - [ ] Exported `.xml` matches `projectlibre/history.qmd` dates, durations, predecessors, and resources 100%.
-  - [ ] Gantt image embedded cleanly in `03-planificacion-practica.qmd`.
+  - [ ] Gantt image embedded cleanly in `00-planificacion-projectlibre.qmd`.
 
 ---
 
@@ -226,7 +227,7 @@ flowchart LR
 ### `[WBS 1.7.3]` Quality & Traceability Audit (QA)
 - **Type:** Internal | **Depends on:** All content tasks (`1.1.2`–`1.7.2`) | **Owner:** Amirhossein Saeidifar (Lead) · Miguel Rodríguez Couso (Domain Check) · Nicolás Pintos González (Structure & Refs Check)
 - **Output:** Cross-repo QA sign-off (PR / issue review)
-- **Objective:** Multi-perspective end-to-end verification of `H1 ↔ H3 ↔ H4 ↔ H5` traceability, numeric consistency (`<1,5 %–2 %`, `50 Hz`, `12 s`, `10 meses`, `100.000 €`), ProjectLibre `.pod` ↔ Chapter `03` consistency, and template compliance.
+- **Objective:** Multi-perspective end-to-end verification of `H1 ↔ H3 ↔ H4 ↔ H5` traceability, numeric consistency (`<1,5 %–2 %`, `50 Hz`, `12 s`, `10 meses`, `100.000 €`), ProjectLibre `.pod` ↔ `00-planificacion-projectlibre.qmd` consistency, final completion of `03-planificacion-practica.qmd` (screenshots + GitHub history), and template compliance.
 - **DoD:** Zero unresolved placeholders, zero leftover `*(eliminar antes de v1.0)*` guidance callouts, zero broken `@sec-`/`@tbl-`/`@fig-` refs, zero contradictions across chapters.
 
 ### `[WBS 1.7.4]` Final Build, Packaging & Submission

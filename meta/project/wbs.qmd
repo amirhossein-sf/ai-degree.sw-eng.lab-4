@@ -83,10 +83,10 @@ Detailed task instructions, required corrections, and per-task DoD checklists li
 | WBS | Issue | Milestone (Due) | Type | Deliverable / Work Package | Owner | Output File(s) |
 | :--- | :---: | :--- | :--- | :--- | :--- | :--- |
 | **1.1** | — | — | — | **Management, Preliminaries & Planning** | — | — |
-| `1.1.1` | `#1` | `M0` (Dec 3) | Internal | Governance, WBS & Base Skeleton | Amirhossein | `meta/project/`, `docs/_quarto.yml`, GitHub setup |
-| `1.1.2` | `#2` | `M1` (Dec 4) | Práctica | Cover, Doc Control & Preliminaries | Nicolás | `docs/index.qmd`, `docs/preliminares/01–02.qmd` |
-| `1.1.3a` | `#3` | `M1` (Dec 4) | Práctica | Canonical ProjectLibre Schedule Spec | Nicolás | `projectlibre/history.qmd`, `docs/preliminares/03-planificacion-practica.qmd` (tables) |
-| `1.1.3b` | `#4` | `M2` (Dec 5) | Práctica | ProjectLibre App Entry & Exports | Saeed | `projectlibre/*.pod`, `.xml`, Gantt asset + `03-planificacion-practica.qmd` (figure) |
+| `1.1.1` | `#1` | `M0` (Dec 3) | Internal | Governance, WBS & Methodology Log | Amirhossein | `meta/project/`, `docs/_quarto.yml`, `docs/preliminares/03-planificacion-practica.qmd` *(continuous to submission)* |
+| `1.1.2` | `#2` | `M1` (Dec 4) | Práctica | Cover, Doc Control & Preliminaries | Nicolás | `docs/index.qmd`, `docs/preliminares/01–02.qmd` *(real team data & roles)* |
+| `1.1.3a` | `#3` | `M1` (Dec 4) | Práctica | Canonical ProjectLibre Schedule Spec | Nicolás | `projectlibre/history.qmd`, `docs/chapters/00-planificacion-projectlibre.qmd` (roles & tables) |
+| `1.1.3b` | `#4` | `M2` (Dec 5) | Práctica | ProjectLibre App Entry & Exports | Saeed | `projectlibre/*.pod`, `.xml`, Gantt asset + `00-planificacion-projectlibre.qmd` (figure) |
 | **1.2** | — | — | Práctica | **H1 — Solicitud de Proyecto** *(wrapper: `01-solicitud-proyecto.qmd`)* | — | — |
 | `1.2.1` | `#5` | `M1` (Dec 4) | Práctica | Brief Description & General Objectives | Miguel | `docs/chapters/_h1/01-descripcion-objetivos.qmd` |
 | `1.2.2` | `#6` | `M1` (Dec 4) | Práctica | Curated AI-Client Interview Summary | Nicolás | `docs/chapters/_h1/02-entrevista-resumen.qmd` |

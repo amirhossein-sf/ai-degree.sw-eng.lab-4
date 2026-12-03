@@ -1,0 +1,50 @@
+# Planificación de la Práctica (ProjectLibre) {#sec-planificacion-projectlibre}
+
+::: {.callout-important}
+## Criterios de Evaluación y Éxito — WBS 1.1.3a & 1.1.3b *(eliminar este aviso antes de v1.0)*
+- **`01_GuiónPractica_TFEA_2026_2027.pdf`:**
+  - *Entregable obligatorio:* **"Sí es necesario planificar/calendarizar la práctica con el ProjectLibre."**
+  - *Normas:* Planificación del equipo de **4 personas** cubriendo todos los hitos **H1–H5** y cierre antes del **7 de diciembre de 2026 a las 23:59**.
+- **Alcance de roles:** Este capítulo recoge los **roles simulados** del escenario de ingeniería del software utilizados en el cronograma de ProjectLibre (distintos de los datos y roles reales del equipo recogidos en `@sec-equipo-trabajo`).
+- **División en dos pasos (`1.1.3a` → `1.1.3b`):**
+  - `1.1.3a`: Especificación canónica de tareas, fechas, dependencias, hitos y recursos en `projectlibre/history.qmd` y tabla resumen de este capítulo.
+  - `1.1.3b`: Carga exacta en ProjectLibre (`projectlibre/Grupo_L_Planificacion_Practica_3.pod` y `.xml`) e inserción del diagrama de Gantt 100 % coherente con `1.1.3a`.
+:::
+
+## Roles Simulados de la Práctica (Escenario ProjectLibre) {#sec-roles-simulados}
+
+`[Describir brevemente la asignación de roles simulados de ingeniería del software asumidos por los integrantes del Grupo L para modelar los recursos en ProjectLibre.]`
+
+| Integrante | Rol Simulado en la Práctica | Responsabilidades en el Cronograma |
+| :--- | :--- | :--- |
+| **Amirhossein Saeidifar** | `[Por asignar]` | `[Pendiente completar]` |
+| **Nicolás Pintos González** | `[Por asignar]` | `[Pendiente completar]` |
+| **Miguel Rodríguez Couso** | `[Por asignar]` | `[Pendiente completar]` |
+| **Saeed O. S. Rusrus** | `[Por asignar]` | `[Pendiente completar]` |
+
+: Roles simulados asignados en ProjectLibre {#tbl-roles-simulados tbl-colwidths="[24,26,50]"}
+
+::: {.callout-note}
+## Roles simulados que deben ser asignados *(eliminar este aviso antes de v1.0)*
+Los siguientes roles deben asignarse entre los integrantes del Grupo L en la tabla anterior:
+
+- **Analistas**
+- **Director proyecto**
+- **Responsable de calidad**
+- **Redactor documental**
+- **Gestor documental**
+:::
+
+## Cronograma, Hitos y Asignación de Recursos (ProjectLibre) {#sec-cronograma-projectlibre}
+
+`[Resumir la calendarización de la práctica modelada en ProjectLibre (fichero adjunto Grupo_L_Planificacion_Practica_3.pod): fecha de inicio, hitos H1–H5, fecha límite 07/12/2026 23:59, dependencias y reparto de carga entre los cuatro integrantes del Grupo L.]`
+
+| Código | Tarea / Hito | Responsable(s) | Inicio | Fin | Entregable Asociado |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `T-01` | `[Pendiente sincronizar con ProjectLibre]` | Grupo L | `[DD/MM/2026]` | `[DD/MM/2026]` | H1 — Solicitud |
+
+: Planificación resumida de la práctica en ProjectLibre {#tbl-planificacion-practica tbl-colwidths="[10,32,20,12,12,14]"}
+
+## Diagrama de Gantt {#sec-gantt-projectlibre}
+
+`[Insertar aquí la captura o exportación del diagrama de Gantt generado en ProjectLibre, guardado en docs/assets/diagrams/ o docs/assets/screenshots/.]`

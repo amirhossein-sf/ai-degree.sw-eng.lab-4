@@ -30,9 +30,9 @@ wbsDiagram {
 
 * 1.0 Práctica 3 — Análisis de Requisitos (TFEA · REE)
 ** 1.1 Gestión, Preliminares y Planificación
-*** 1.1.1 Gobernanza, WBS y Esqueleto Base\n(meta/project/ · docs/_quarto.yml · GitHub)
+*** 1.1.1 Gobernanza, WBS y Metodología\n(meta/project/ · docs/preliminares/03-planificacion-practica.qmd · GitHub)
 *** 1.1.2 Portada, Control y Preliminares\n(docs/index.qmd · docs/preliminares/01–02.qmd)
-*** 1.1.3a Especificación Canónica del Cronograma\n(projectlibre/history.qmd · docs/preliminares/03-planificacion-practica.qmd)
+*** 1.1.3a Especificación Canónica del Cronograma\n(projectlibre/history.qmd · docs/chapters/00-planificacion-projectlibre.qmd)
 *** 1.1.3b Carga en ProjectLibre y Exportables\n(projectlibre/*.pod · .xml · Gantt)
 ** 1.2 H1 — Solicitud de Proyecto\n(docs/chapters/01-solicitud-proyecto.qmd)
 *** 1.2.1 Descripción Breve y Objetivos Generales\n(docs/chapters/_h1/01-descripcion-objetivos.qmd)

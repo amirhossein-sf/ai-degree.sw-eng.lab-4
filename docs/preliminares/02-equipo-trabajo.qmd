@@ -2,37 +2,23 @@
 
 ::: {.callout-important}
 ## Criterios de Evaluación y Éxito — WBS 1.1.2 *(eliminar este aviso antes de v1.0)*
-- **`01_GuiónPractica_TFEA_2026_2027.pdf`:**
-  - *Factor puntuable:* **Estructura de la práctica** y objetivo *"Consolidar la metodología de trabajo en grupo"*.
-  - *Normas:* Grupo habitual de **4 personas** (Grupo L), indicando los roles asumidos en la práctica (*Director del Proyecto, Responsable de Calidad, Redactor Documental, Gestor Documental*) y la participación conjunta como **analistas** en las fases TFEA.
-- **`02_AnexoPracticaAnalisisRequisitos.pdf`:**
-  - No confundir el grupo de trabajo de la práctica (4 estudiantes del Grupo L) con el equipo técnico ficticio de **MLSoft** (`3` ingenieros informáticos + `2` graduados en IA dentro de una plantilla de `10` personas).
+- **`01_GuiónPractica_TFEA_2026_2027.pdf`:** *Estructura de la práctica* y objetivo *"Consolidar la metodología de trabajo en grupo"* (grupo de **4 personas**, Grupo L).
+- **Datos y roles reales:** Esta sección recoge los **datos reales y los roles reales** asumidos por cada estudiante durante el desarrollo de la Práctica 3 (los roles simulados para el cronograma de ProjectLibre se recogen por separado en `@sec-roles-simulados`).
 :::
 
-## Composición del Grupo L y Roles de Gobernanza
+## Composición Real del Grupo L y Roles de Trabajo
 
-`[Describir la composición del Grupo L (4 estudiantes del Grado en Inteligencia Artificial) y el reparto de roles asumidos en la práctica.]`
+`[Describir brevemente los datos reales del Grupo L (4 estudiantes del Grado en Inteligencia Artificial) y los roles reales redefinidos para la ejecución de la Práctica 3.]`
 
-| Integrante | Rol Oficial | Responsabilidades Principales |
+| Integrante | Rol Real en la Práctica | Responsabilidades Reales |
 | :--- | :--- | :--- |
-| **Amirhossein Saeidifar** | `[Por asignar]` | `[Responsabilidades asignadas]` |
-| **Nicolás Pintos González** | `[Por asignar]` | `[Responsabilidades asignadas]` |
-| **Miguel Rodríguez Couso** | `[Por asignar]` | `[Responsabilidades asignadas]` |
-| **Saeed O. S. Rusrus** | `[Por asignar]` | `[Responsabilidades asignadas]` |
+| **Amirhossein Saeidifar** | `[Por completar]` | `[Dirección, gestión, control de alcance y gatekeeper de calidad]` |
+| **Nicolás Pintos González** | `[Por completar]` | `[Pendiente completar]` |
+| **Miguel Rodríguez Couso** | `[Por completar]` | `[Pendiente completar]` |
+| **Saeed O. S. Rusrus** | `[Por completar]` | `[Pendiente completar]` |
 
-: Roles y responsabilidades del equipo {#tbl-equipo-trabajo tbl-colwidths="[22,24,54]"}
-
-::: {.callout-note}
-## Roles que deben ser asignados *(eliminar este aviso antes de v1.0)*
-Los siguientes roles deben asignarse entre los integrantes del Grupo L en la tabla anterior:
-
-- **Analistas**
-- **Director proyecto**
-- **Responsable de calidad**
-- **Redactor documental**
-- **Gestor documental**
-:::
+: Composición y roles reales del Grupo L {#tbl-equipo-trabajo tbl-colwidths="[24,26,50]"}
 
 ## Dinámica de Trabajo y Flujo Documental
 
-`[Describir brevemente cómo coordina el grupo las sesiones presenciales/telemáticas, el flujo de trabajo modular en Quarto/GitHub y el control de calidad mediante revisiones antes de integrar cada entregable.]`
+`[Describir brevemente cómo coordina el grupo las sesiones, el flujo modular en Quarto/GitHub (Issues, ramas, Pull Requests) y el control de calidad antes de integrar cada entregable.]`
