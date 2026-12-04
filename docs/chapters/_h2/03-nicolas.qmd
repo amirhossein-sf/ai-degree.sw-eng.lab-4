@@ -1,23 +1,60 @@
 ## Nicolás Pintos González {#sec-h2-nicolas}
 
-::: {.callout-note}
+::: callout-note
 ## Criterios del Módulo — WBS 1.3.3 *(eliminar antes de v1.0)*
+
 - **`01_GuiónPractica_TFEA_2026_2027.pdf`:** Completitud de la lista individual en las 4 categorías (*Objetos, Operaciones, Restricciones, Criterios de Rendimiento*) a partir de **H1**, manteniendo tu punto de vista auténtico.
 - **`02_AnexoPracticaAnalisisRequisitos.pdf`:** Reflejar el problema real **MLSoft–REE** (CECOEL, CECRE, modos Público/Privado, optimizador, ETL, alertas `50 Hz`, `< 1,5 %–2 %`, NDA, `10 meses`, `100.000 €`).
 :::
 
 ### Lista de Objetos
 
-- `[Elemento]`
+- Optimizador y selector.
+- Modelos de predicción de demanda.
+- Modelos de predicción de generación de energías renovables.
+- Aplicación web.
+- Programa ETL automatizado.
+- Gráficos y tablas para mostrar en el modo público de la aplicación.
+- Métodos de entrenamiento.
+- Infraestructura *Cloud Computing*.
+- Servidores de REE.
+- SCADA.
+- Base de datos de REE.
+- Histórico de datos de REE.
+- Consultas SQL.
+- Credenciales de seguridad.
 
 ### Lista de Operaciones
 
-- `[Elemento]`
+- Entrenamiento de modelos.
+- Validación de modelos.
+- Inferencia de modelos.
+- Selección de configuraciones.
+- Recopilación de datos de telemetría y meteorología.
+- Envío de alertas de CECRE a CECOEL.
+- Preprocesamiento de datos.
+- Realizar consultas SQL.
+- Generar *datasets* actualizados.
+- Predecir demanda energética.
+- Predecir generación de energías renovables.
+- Obtener datos para entrenar los modelos.
+- Realizar copias de seguridad.
 
 ### Lista de Restricciones
 
-- `[Elemento]`
+- Presupuesto: 100.000 euros.
+- Tiempo límite: 10 meses.
+- Acceso al modo privado exclusivo para operadores de sala de control, ingenieros especialistas de operación y administradores de sistemas de REE.
+- Para el modo público se necesita: visualización interactiva en tiempo real.
+- Facilidad para hacer las consultas (abstraer la formulación de la consulta).
+- Formatos para descargar datos de la aplicación: JSON, CSV.
+- El entrenamiento y la validación de modelos se deben hacer en el propio centro de computación de REE.
+- Cumplimiento de umbrales de calidad.
+- Prioridad absoluta a la seguridad del sistema. Garantizar el criterio N-1.
 
 ### Lista de Criterios de Rendimiento
 
-- `[Elemento]`
+- Índice de error medio de los modelos ≤ 1,5–2 %.
+- Desbalance ≤ 50 Hz.
+- Diseño de modo público fluido, rápido y *responsive*, con interfaz amigable.
+- Cada cuánto hay que refrescar los datos en el panel de control
