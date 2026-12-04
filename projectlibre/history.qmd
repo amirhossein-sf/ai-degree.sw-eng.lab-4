@@ -19,81 +19,84 @@ Este documento registra todos los parámetros, calendarios, recursos, tareas, de
 ## 2. Parámetros Globales del Proyecto
 
 - **Nombre del proyecto:** `Práctica 3 — Análisis de Requisitos (TFEA · REE)`
-- **Fecha de inicio:** `18/11/2026 17:30` *(excepción de horario laboral solo para el 18/11/2026: `17:30–20:00`, `2,5 h`)*
-- **Fecha de fin calculada (ASAP):** `04/12/2026 17:00`
-- **Fecha límite de entrega (hard deadline):** `07/12/2026 23:59` *(margen de seguridad de `1` día laborable / `3` días naturales)*
-- **Calendario base:** `Estándar` de ProjectLibre (`Lunes a Viernes`, `08:00–12:00` y `13:00–17:00`, `8 h/día`, `40 h/semana`), con **una única excepción de horario el miércoles `18/11/2026` (`17:30–20:00`, `2,5 h`)**. No existen festivos laborables en Galicia/España dentro de la ventana `18/11/2026`–`07/12/2026`.
+- **Fecha de inicio:** `18/11/2026 17:30`
+- **Fecha de fin calculada (ASAP):** `07/12/2026 20:00`
+- **Fecha límite de entrega (hard deadline):** `07/12/2026 23:59` *(margen de seguridad de `3 h 59 min` el día de entrega)*
+- **Calendario base:** `Calendario Grupo L` *(personalizado a partir de `Estándar`)*: `Lunes a Viernes`, mañana **`09:00–13:00`** (`4 h`) y tarde **`16:00–20:00`** (`4 h`), total **`8 h/día`** (`40 h/semana`), cubriendo la franja de prácticas de tarde (`17:30–20:00`) sin necesidad de excepciones por fecha. No existen festivos laborables en Galicia/España dentro de la ventana `18/11/2026`–`07/12/2026`.
 - **Tipo de tarea por defecto:** `Duración fija` (*Fixed Duration*) con `Condicionada por el esfuerzo = NO` (*Effort-Driven OFF*) y programación `Lo antes posible (ASAP)`
 
 ## 3. Recursos Asignados (Roles Simulados — Grupo L)
 
 | ID | Recurso | Rol Simulado | Calendario | Disponibilidad Máx. | Carga Total Planificada |
 |:-----------|:-----------|:-----------|:-----------|:----------:|:----------:|
-| `R1` | Amirhossein Saeidifar | Director proyecto · Analista (H2) | `Estándar` | `100 %` | `90,5 h` (`11,31 d`) |
-| `R2` | Miguel Rodríguez Couso | Redactor documental · Analista | `Estándar` | `100 %` | `78,5 h` (`9,81 d`) |
-| `R3` | Nicolás Pintos González | Responsable de calidad · Analista | `Estándar` | `100 %` | `86,5 h` (`10,81 d`) |
-| `R4` | Saeed O. S. Rusrus | Gestor documental · Analista | `Estándar` | `100 %` | `62,5 h` (`7,81 d`) |
+| `R1` | Amirhossein Saeidifar | Director proyecto · Analista (H2) | `Grupo L` | `100 %` | `85,0 h` (`10,63 d`) |
+| `R2` | Miguel Rodríguez Couso | Redactor documental · Analista | `Grupo L` | `100 %` | `73,0 h` (`9,13 d`) |
+| `R3` | Nicolás Pintos González | Responsable de calidad · Analista | `Grupo L` | `100 %` | `73,0 h` (`9,13 d`) |
+| `R4` | Saeed O. S. Rusrus | Gestor documental · Analista | `Grupo L` | `100 %` | `73,0 h` (`9,13 d`) |
 
-> **Verificación de nivelación:** `0` sobreasignaciones en todas las franjas laborables (`18/11/2026` – `04/12/2026`). Trabajo humano acumulado del equipo: **`318,0 h`**.
+> **Verificación de nivelación:** `0` sobreasignaciones en todas las franjas laborables (`18/11/2026` – `07/12/2026`). Trabajo humano acumulado del equipo: **`304,0 h`**.
 
 ## 4. Estructura de Tareas, Dependencias e Hitos
 
-Todas las precedencias son estrictas de tipo **Fin-a-Comienzo (`FS`)**. Las filas en negrita corresponden a tareas resumen (`Resumen`) e hitos de duración cero (`0 d`).
+Todas las precedencias son estrictas de tipo **Fin-a-Comienzo (`FS`)**. Las filas en negrita corresponden a tareas resumen (`Resumen`) e hitos de duración cero (`0 d`). La columna **Restricción** indica explícitamente el tipo de restricción a configurar en ProjectLibre (`ASAP` = *Lo antes posible*, `SNET` = *No empezar antes del*, `FNLT` = *Finalizar no más tarde del*).
 
-| UID | Código | Tarea / Hito | Tipo | Duración | Predecesoras | Recurso(s) | Inicio | Fin | Trabajo |
-|:------:|:------:|:-------|:-------|:------:|:------:|:-------|:-------|:-------|:------:|
-| **`1`** | **`1.0`** | **Práctica 3 — Análisis de Requisitos (TFEA · REE)** | Resumen | **`12,31 d`** (`98,5 h`) | — | — | `18/11/2026 17:30` | `04/12/2026 17:00` | `318 h` |
-| **`2`** | **`1.1`** | **Fase 1 — Arranque, Planificación y Solicitud del Proyecto (H1)** | Resumen | **`4,31 d`** (`34,5 h`) | — | — | `18/11/2026 17:30` | `24/11/2026 17:00` | `114 h` |
-| `3` | `1.1.1` | Análisis del enunciado (`01_Guión`, `02_Anexo`), organización del grupo y línea base de planificación | Tarea | `2,5 h` | — | `R1, R2, R3, R4` | `18/11/2026 17:30` | `18/11/2026 20:00` | `10 h` |
-| `4` | `1.1.2` | Preparación y realización de la entrevista al cliente simulado IA (REE) y captura de transcripción | Tarea | `2 d` | `3` | `R2, R3` | `19/11/2026 08:00` | `20/11/2026 17:00` | `32 h` |
-| `5` | `1.1.3` | Configuración del repositorio Quarto/GitHub, plantilla oficial y preliminares base | Tarea | `2 d` | `3` | `R1` | `19/11/2026 08:00` | `20/11/2026 17:00` | `16 h` |
-| `6` | `1.1.4` | Redacción de descripción breve y objetivos generales del proyecto (H1) | Tarea | `1 d` | `4, 5` | `R2` | `23/11/2026 08:00` | `23/11/2026 17:00` | `8 h` |
-| `7` | `1.1.5` | Curación de la entrevista con el cliente simulado (H1) y portada/preliminares | Tarea | `1 d` | `6` | `R2, R3` | `24/11/2026 08:00` | `24/11/2026 17:00` | `16 h` |
-| `8` | `1.1.6` | Maquetación de transcripción íntegra de la entrevista (Anexo A) y control documental | Tarea | `2 d` | `4, 5` | `R4` | `23/11/2026 08:00` | `24/11/2026 17:00` | `16 h` |
-| `9` | `1.1.7` | Gobierno del proyecto, WBS interno y seguimiento metodológico | Tarea | `2 d` | `5` | `R1` | `23/11/2026 08:00` | `24/11/2026 17:00` | `16 h` |
-| **`10`** | **`1.1.8`** | **Hito H1 — Solicitud del Proyecto completada** | Hito | **`0 d`** | `6, 7, 8, 9` | — | `24/11/2026 17:00` | `24/11/2026 17:00` | `0 h` |
-| **`11`** | **`1.2`** | **Fase 2 — Listas TFEA Individuales (H2)** | Resumen | **`1 d`** | — | — | `25/11/2026 08:00` | `25/11/2026 17:00` | `32 h` |
-| `12` | `1.2.1` | Lista TFEA individual — Amirhossein Saeidifar | Tarea | `1 d` | `10` | `R1` | `25/11/2026 08:00` | `25/11/2026 17:00` | `8 h` |
-| `13` | `1.2.2` | Lista TFEA individual — Miguel Rodríguez Couso | Tarea | `1 d` | `10` | `R2` | `25/11/2026 08:00` | `25/11/2026 17:00` | `8 h` |
-| `14` | `1.2.3` | Lista TFEA individual — Nicolás Pintos González | Tarea | `1 d` | `10` | `R3` | `25/11/2026 08:00` | `25/11/2026 17:00` | `8 h` |
-| `15` | `1.2.4` | Lista TFEA individual — Saeed O. S. Rusrus | Tarea | `1 d` | `10` | `R4` | `25/11/2026 08:00` | `25/11/2026 17:00` | `8 h` |
-| **`16`** | **`1.2.5`** | **Hito H2 — Listas TFEA individuales completadas** | Hito | **`0 d`** | `12, 13, 14, 15` | — | `25/11/2026 17:00` | `25/11/2026 17:00` | `0 h` |
-| **`17`** | **`1.3`** | **Fase 3 — Reunión TFEA y Listas Consensuadas en Clase (H3)** | Resumen | **`1 d`** | — | — | `26/11/2026 08:00` | `26/11/2026 17:00` | `32 h` |
-| `18` | `1.3.1` | Sesión conjunta de *brainstorming*, puesta en común y consolidación de la línea base consensuada (`OBJ`, `OPE`, `RES`, `REN`) | Tarea | `1 d` | `16` | `R1, R2, R3, R4` | `26/11/2026 08:00` | `26/11/2026 17:00` | `32 h` |
-| **`19`** | **`1.3.2`** | **Hito H3 — Listas TFEA consensuadas (línea base congelada)** | Hito | **`0 d`** | `18` | — | `26/11/2026 17:00` | `26/11/2026 17:00` | `0 h` |
-| **`20`** | **`1.4`** | **Fase 4 — Miniespecificaciones desde la Línea Base (H4)** | Resumen | **`2 d`** | — | — | `27/11/2026 08:00` | `30/11/2026 17:00` | `48 h` |
-| `21` | `1.4.1` | Miniespecificaciones de Objetos (`OBJ-01..16`) y Operaciones (`OPE-01..11`) | Tarea | `2 d` | `19` | `R2` | `27/11/2026 08:00` | `30/11/2026 17:00` | `16 h` |
-| `22` | `1.4.2` | Miniespecificaciones de Restricciones (`RES-01..10`) y Criterios de Rendimiento (`REN-01..03`), y especificación canónica ProjectLibre | Tarea | `2 d` | `19` | `R3` | `27/11/2026 08:00` | `30/11/2026 17:00` | `16 h` |
-| `23` | `1.4.3` | Control de alcance, revisión intermedia de *Pull Requests* y seguimiento | Tarea | `2 d` | `19` | `R1` | `27/11/2026 08:00` | `30/11/2026 17:00` | `16 h` |
-| **`24`** | **`1.4.4`** | **Hito H4 — Miniespecificaciones completadas** | Hito | **`0 d`** | `21, 22, 23` | — | `30/11/2026 17:00` | `30/11/2026 17:00` | `0 h` |
-| **`25`** | **`1.5`** | **Fase 5 — Listas Refinadas, Justificaciones y Anexos (H5)** | Resumen | **`3 d`** | — | — | `01/12/2026 08:00` | `03/12/2026 17:00` | `72 h` |
-| `26` | `1.5.1` | Discusión grupal de miniespecificaciones, listas refinadas definitivas y justificación técnica de cambios (H5) | Tarea | `1 d` | `24` | `R1, R2, R3, R4` | `01/12/2026 08:00` | `01/12/2026 17:00` | `32 h` |
-| `27` | `1.5.2` | Carga nativa en ProjectLibre (`.pod`, `.xml`) y exportación del diagrama de Gantt | Tarea | `1 d` | `22, 26` | `R4` | `02/12/2026 08:00` | `02/12/2026 17:00` | `8 h` |
-| `28` | `1.5.3` | Validación preliminar de trazabilidad (`H1↔H3↔H4`) y revisión de consistencia | Tarea | `1 d` | `26` | `R3` | `02/12/2026 08:00` | `02/12/2026 17:00` | `8 h` |
-| `29` | `1.5.4` | Redacción de miniespecificaciones nuevas y actualizadas (delta H5) | Tarea | `1 d` | `26, 28` | `R3` | `03/12/2026 08:00` | `03/12/2026 17:00` | `8 h` |
-| `30` | `1.5.5` | Consolidación de anexos finales (Bibliografía `references.bib` y Relación de documentos) | Tarea | `1 d` | `26, 27` | `R4` | `03/12/2026 08:00` | `03/12/2026 17:00` | `8 h` |
-| `31` | `1.5.6` | Revisión de *Pull Requests* de H5 y actualización metodológica | Tarea | `1 d` | `27, 28` | `R1` | `03/12/2026 08:00` | `03/12/2026 17:00` | `8 h` |
-| **`32`** | **`1.5.7`** | **Hito H5 — Listas refinadas, miniespecificaciones delta y anexos completados** | Hito | **`0 d`** | `29, 30, 31` | — | `03/12/2026 17:00` | `03/12/2026 17:00` | `0 h` |
-| **`33`** | **`1.6`** | **Fase 6 — Auditoría de Calidad (QA), Compilación y Entrega Final** | Resumen | **`1 d`** | — | — | `04/12/2026 08:00` | `04/12/2026 17:00` | `20 h` |
-| `34` | `1.6.1` | Auditoría integral de calidad (QA): trazabilidad `H1–H5`, consistencia numérica, limpieza de avisos y referencias | Tarea | `0,5 d` (`4 h`) | `32` | `R1, R2, R3` | `04/12/2026 08:00` | `04/12/2026 12:00` | `12 h` |
-| `35` | `1.6.2` | Compilación final del PDF (`Grupo_L_Memoria_Practica_3_V1.0.pdf`), empaquetado ZIP plano y entrega en Aula Virtual | Tarea | `0,5 d` (`4 h`) | `34` | `R1, R4` | `04/12/2026 13:00` | `04/12/2026 17:00` | `8 h` |
-| **`36`** | **`1.6.3`** | **Entrega final en Aula Virtual (`FNLT 07/12/2026 23:59`)** | Hito | **`0 d`** | `35` | — | `04/12/2026 17:00` | `04/12/2026 17:00` | `0 h` |
+| UID | Código | Tarea / Hito | Tipo | Duración | Predecesoras | Recurso(s) | Restricción | Inicio | Fin | Trabajo |
+|:-----:|:-----:|:------|:------|:-----:|:-----:|:------|:------|:------|:------|:-----:|
+| **`1`** | **`1.0`** | **Práctica 3 — Análisis de Requisitos (TFEA · REE)** | Resumen | **`13,31 d`** (`106,5 h`) | — | — | `—` | `18/11/2026 17:30` | `07/12/2026 20:00` | `304 h` |
+| **`2`** | **`1.1`** | **Fase 1 — Arranque, Planificación y Solicitud del Proyecto (H1)** | Resumen | **`3,31 d`** (`26,5 h`) | — | — | `—` | `18/11/2026 17:30` | `23/11/2026 20:00` | `90 h` |
+| `3` | `1.1.1` | Sesión de arranque en clase: análisis del enunciado y entrevista al cliente simulado IA (REE) | Tarea | `2,5 h` | — | `R1, R2, R3, R4` | **`SNET 18/11 17:30`** | `18/11/2026 17:30` | `18/11/2026 20:00` | `10 h` |
+| `4` | `1.1.2` | Revisión de la transcripción de la entrevista, organización del grupo y estructuración de requisitos iniciales | Tarea | `1 d` | `3` | `R2, R3` | `ASAP` | `19/11/2026 09:00` | `19/11/2026 20:00` | `16 h` |
+| `5` | `1.1.3` | Configuración del repositorio Quarto/GitHub, plantilla oficial y preliminares base | Tarea | `1 d` | `3` | `R1` | `ASAP` | `19/11/2026 09:00` | `19/11/2026 20:00` | `8 h` |
+| `6` | `1.1.4` | Redacción de descripción breve, objetivos generales y síntesis/reducción de la entrevista (H1) | Tarea | `2 d` | `4, 5` | `R2` | `ASAP` | `20/11/2026 09:00` | `23/11/2026 20:00` | `16 h` |
+| `7` | `1.1.5` | Portada, preliminares y migración a Quarto de la entrevista curada (H1) | Tarea | `1 d` | `4, 5` | `R3` | `ASAP` | `20/11/2026 09:00` | `20/11/2026 20:00` | `8 h` |
+| `8` | `1.1.6` | Maquetación de transcripción íntegra de la entrevista (Anexo A) y control documental | Tarea | `2 d` | `4, 5` | `R4` | `ASAP` | `20/11/2026 09:00` | `23/11/2026 20:00` | `16 h` |
+| `9` | `1.1.7` | Gobierno del proyecto, WBS interno y seguimiento metodológico | Tarea | `2 d` | `5` | `R1` | `ASAP` | `20/11/2026 09:00` | `23/11/2026 20:00` | `16 h` |
+| **`10`** | **`1.1.8`** | **Hito H1 — Solicitud del Proyecto completada** | Hito | **`0 d`** | `6, 7, 8, 9` | — | `ASAP` | `23/11/2026 20:00` | `23/11/2026 20:00` | `0 h` |
+| **`11`** | **`1.2`** | **Fase 2 — Listas TFEA Individuales (H2)** | Resumen | **`1 d`** | — | — | `—` | `24/11/2026 09:00` | `24/11/2026 20:00` | `32 h` |
+| `12` | `1.2.1` | Lista TFEA individual — Amirhossein Saeidifar | Tarea | `1 d` | `10` | `R1` | `ASAP` | `24/11/2026 09:00` | `24/11/2026 20:00` | `8 h` |
+| `13` | `1.2.2` | Lista TFEA individual — Miguel Rodríguez Couso | Tarea | `1 d` | `10` | `R2` | `ASAP` | `24/11/2026 09:00` | `24/11/2026 20:00` | `8 h` |
+| `14` | `1.2.3` | Lista TFEA individual — Nicolás Pintos González | Tarea | `1 d` | `10` | `R3` | `ASAP` | `24/11/2026 09:00` | `24/11/2026 20:00` | `8 h` |
+| `15` | `1.2.4` | Lista TFEA individual — Saeed O. S. Rusrus | Tarea | `1 d` | `10` | `R4` | `ASAP` | `24/11/2026 09:00` | `24/11/2026 20:00` | `8 h` |
+| **`16`** | **`1.2.5`** | **Hito H2 — Listas TFEA individuales completadas** | Hito | **`0 d`** | `12, 13, 14, 15` | — | `ASAP` | `24/11/2026 20:00` | `24/11/2026 20:00` | `0 h` |
+| **`17`** | **`1.3`** | **Fase 3 — Reunión TFEA en Clase y Listas Consensuadas Globales (H3)** | Resumen | **`2,5 h`** (`0,31 d`) | — | — | `—` | `25/11/2026 17:30` | `25/11/2026 20:00` | `10 h` |
+| `18` | `1.3.1` | Reunión TFEA en clase con todos los grupos (*brainstorming*) y consolidación de las listas consensuadas globales | Tarea | `2,5 h` | `16` | `R1, R2, R3, R4` | **`SNET 25/11 17:30`** | `25/11/2026 17:30` | `25/11/2026 20:00` | `10 h` |
+| **`19`** | **`1.3.2`** | **Hito H3 — Listas TFEA consensuadas globales (línea base congelada)** | Hito | **`0 d`** | `18` | — | `ASAP` | `25/11/2026 20:00` | `25/11/2026 20:00` | `0 h` |
+| **`20`** | **`1.4`** | **Fase 4 — Miniespecificaciones desde la Línea Base (H4)** | Resumen | **`4 d`** | — | — | `—` | `26/11/2026 09:00` | `01/12/2026 20:00` | `72 h` |
+| `21` | `1.4.1` | Miniespecificaciones de Objetos y Operaciones | Tarea | `3 d` | `19` | `R2` | `ASAP` | `26/11/2026 09:00` | `30/11/2026 20:00` | `24 h` |
+| `22` | `1.4.2` | Miniespecificaciones de Restricciones, Criterios de Rendimiento y especificación canónica ProjectLibre | Tarea | `2 d` | `19` | `R3` | `ASAP` | `26/11/2026 09:00` | `27/11/2026 20:00` | `16 h` |
+| `23` | `1.4.3` | Cierre en Quarto de Criterios de Rendimiento y preparación de bibliografía y anexos | Tarea | `2 d` | `19` | `R4` | `ASAP` | `26/11/2026 09:00` | `27/11/2026 20:00` | `16 h` |
+| `24` | `1.4.4` | Control de alcance, revisión intermedia y seguimiento | Tarea | `2 d` | `22, 23` | `R1` | `ASAP` | `30/11/2026 09:00` | `01/12/2026 20:00` | `16 h` |
+| **`25`** | **`1.4.5`** | **Hito H4 — Miniespecificaciones completadas** | Hito | **`0 d`** | `21, 22, 23, 24` | — | `ASAP` | `01/12/2026 20:00` | `01/12/2026 20:00` | `0 h` |
+| **`26`** | **`1.5`** | **Fase 5 — Listas Refinadas, Justificaciones y Anexos (H5)** | Resumen | **`3 d`** | — | — | `—` | `02/12/2026 09:00` | `04/12/2026 20:00` | `80 h` |
+| `27` | `1.5.1` | Discusión grupal de miniespecificaciones, listas refinadas definitivas y justificación técnica de cambios (H5) | Tarea | `1 d` | `25` | `R1, R2, R3, R4` | `ASAP` | `02/12/2026 09:00` | `02/12/2026 20:00` | `32 h` |
+| `28` | `1.5.2` | Carga nativa en ProjectLibre (`.pod`) y exportación del diagrama de Gantt | Tarea | `1 d` | `22, 27` | `R4` | `ASAP` | `03/12/2026 09:00` | `03/12/2026 20:00` | `8 h` |
+| `29` | `1.5.3` | Validación preliminar de trazabilidad (`H1↔H3↔H4`) y revisión de consistencia | Tarea | `1 d` | `27` | `R3` | `ASAP` | `03/12/2026 09:00` | `03/12/2026 20:00` | `8 h` |
+| `30` | `1.5.4` | Redacción de miniespecificaciones nuevas y actualizadas | Tarea | `1 d` | `27, 29` | `R3` | `ASAP` | `04/12/2026 09:00` | `04/12/2026 20:00` | `8 h` |
+| `31` | `1.5.5` | Consolidación de anexos finales (Bibliografía y Relación de documentos) | Tarea | `1 d` | `27, 28` | `R4` | `ASAP` | `04/12/2026 09:00` | `04/12/2026 20:00` | `8 h` |
+| `32` | `1.5.6` | Revisión de *Pull Requests* de H5 y actualización metodológica/evidencias | Tarea | `2 d` | `27` | `R1` | `ASAP` | `03/12/2026 09:00` | `04/12/2026 20:00` | `16 h` |
+| **`33`** | **`1.5.7`** | **Hito H5 — Listas refinadas, miniespecificaciones delta y anexos completados** | Hito | **`0 d`** | `30, 31, 32` | — | `ASAP` | `04/12/2026 20:00` | `04/12/2026 20:00` | `0 h` |
+| **`34`** | **`1.6`** | **Fase 6 — Auditoría de Calidad (QA), Compilación y Entrega Final** | Resumen | **`1 d`** | — | — | `—` | `07/12/2026 09:00` | `07/12/2026 20:00` | `20 h` |
+| `35` | `1.6.1` | Auditoría integral de calidad (QA): trazabilidad `H1–H5`, consistencia numérica, limpieza de avisos y referencias | Tarea | `0,5 d` (`4 h`) | `33` | `R1, R2, R3` | `ASAP` | `07/12/2026 09:00` | `07/12/2026 13:00` | `12 h` |
+| `36` | `1.6.2` | Compilación final del PDF (`Grupo_L_Memoria_Practica_3_V1.0.pdf`), empaquetado ZIP plano y entrega en Aula Virtual | Tarea | `0,5 d` (`4 h`) | `35` | `R1, R4` | `ASAP` | `07/12/2026 16:00` | `07/12/2026 20:00` | `8 h` |
+| **`37`** | **`1.6.3`** | **Entrega final en Aula Virtual** | Hito | **`0 d`** | `36` | — | **`FNLT 07/12 23:59`** | `07/12/2026 20:00` | `07/12/2026 20:00` | `0 h` |
 
 ## 5. Instrucciones de Reproducibilidad en ProjectLibre (para WBS 1.1.3b)
 
-1. Crear proyecto nuevo en **ProjectLibre** con nombre `Práctica 3 — Análisis de Requisitos (TFEA · REE)`, fecha de inicio **`18/11/2026 17:30`** y calendario base `Estándar` (`L–V`, `8 h/día`).
-2. **Paso obligatorio antes de introducir tareas:** abrir `Calendario → Cambiar calendario laboral`, seleccionar únicamente el miércoles **`18/11/2026`** y configurar **Período laborable no predeterminado: `17:30` a `20:00`** (`2,5 h`). El resto de días laborables se dejan en el horario `Estándar` (`08:00–12:00` y `13:00–17:00`).
-3. Dar de alta los cuatro recursos `R1`–`R4` en la hoja de recursos con disponibilidad máxima `100 %` y calendario `Estándar`.
-4. Introducir las filas `UID 1`–`36` respetando la jerarquía de sangrado (`1.0` → `1.1`–`1.6` → subtareas e hitos). Configurar todas las tareas técnicas como **`Duración fija`** con **`Condicionada por el esfuerzo = NO`** antes de asignar recursos (`UID 3` tiene duración `2,5 h`).
-5. Enlazar las predecesoras (`FS`) exactamente según la tabla de la Sección 4 y fijar la restricción **`Finalizar no más tarde del (FNLT) 07/12/2026 23:59`** únicamente en `UID 36`.
-6. Verificar en la vista de **Uso de recursos** que existen **`0` sobreasignaciones**, que el trabajo total suma **`318 h`**, que `UID 4` y `UID 5` arrancan el `19/11/2026 08:00` y que el cierre ocurre el **`04/12/2026 17:00`** (con margen de `1` día laborable antes de `07/12/2026 23:59`).
-7. Guardar el fichero nativo en `projectlibre/Grupo_L_Planificacion_Practica_3.pod`, exportar `projectlibre/Grupo_L_Planificacion_Practica_3.xml` y generar la imagen nítida del diagrama de Gantt en `docs/assets/diagrams/` para insertarla en `docs/chapters/00-planificacion-projectlibre.qmd`.
+1.  Crear proyecto nuevo en **ProjectLibre** con nombre `Práctica 3 — Análisis de Requisitos (TFEA · REE)` y fecha de inicio **`18/11/2026 17:30`**.
+2.  **Paso obligatorio antes de introducir tareas:** abrir `Calendario → Cambiar calendario laboral → Nuevo` para crear el calendario **`Grupo L`** (como copia de `Estándar`), configurar de **Lunes a Viernes** los tramos **`09:00–13:00`** y **`16:00–20:00`** (`8 h/día`, `40 h/semana`, sábados y domingos no laborables) y asignarlo como **calendario base del proyecto** (*Archivo → Información del proyecto → Calendario: `Grupo L`*).
+3.  Dar de alta los cuatro recursos `R1`–`R4` en la hoja de recursos con disponibilidad máxima `100 %` y calendario base **`Grupo L`**.
+4.  Introducir las filas `UID 1`–`37` respetando la jerarquía de sangrado (`1.0` → `1.1`–`1.6` → subtareas e hitos). Configurar todas las tareas técnicas como **`Duración fija`** con **`Condicionada por el esfuerzo = NO`** antes de asignar recursos (`UID 3` y `UID 18` tienen duración `2,5 h`).
+5.  Enlazar las predecesoras (`FS`) exactamente según la tabla de la Sección 4 y configurar las **tres únicas restricciones explícitas de fecha** indicadas en la columna **Restricción** (el resto queda en `ASAP` por defecto):
+    - **`UID 3` (`1.1.1`):** `No empezar antes del (SNET) 18/11/2026 17:30` (sesión presencial inicial en clase: `17:30–20:00`).
+    - **`UID 18` (`1.3.1`):** `No empezar antes del (SNET) 25/11/2026 17:30` (sesión presencial en clase con todos los grupos: `17:30–20:00`).
+    - **`UID 37` (`1.6.3`):** `Finalizar no más tarde del (FNLT) 07/12/2026 23:59` (plazo máximo en Aula Virtual).
+6.  Verificar en la vista de **Uso de recursos** que existen **`0` sobreasignaciones**, que el trabajo total suma **`304 h`**, que `UID 3` cae el `18/11/2026 17:30–20:00`, `UID 4` y `UID 5` arrancan el `19/11/2026 09:00`, `UID 18` cae el `25/11/2026 17:30–20:00` y el cierre ocurre el **`07/12/2026 20:00`** (con margen de `3 h 59 min` antes de `07/12/2026 23:59`).
+7.  Guardar el fichero nativo en `projectlibre/Grupo_L_Planificacion_Practica_3.pod`, exportar una copia de solo lectura en `projectlibre/Grupo_L_Planificacion_Practica_3.xml` únicamente para auditoría en texto plano *(**nunca reimportar el `.xml` sobre el `.pod`**)* y generar la imagen nítida del diagrama de Gantt en `docs/assets/diagrams/` para insertarla en `docs/chapters/00-planificacion-projectlibre.qmd`.
 
-::: {.callout-warning}
-## AVISO IMPORTANTE PARA WBS 1.1.3b (Saeed) — Excepción obligatoria del 18/11/2026
-El arranque del proyecto el **miércoles `18/11/2026` a las `17:30`** (`UID 3`: `17:30–20:00`, `2,5 h`) es una **excepción puntual aplicada SOLO al día `18/11/2026`** dentro del calendario `Estándar` (`Calendario → Cambiar calendario laboral → 18/11/2026 → Período laborable no predeterminado: 17:30–20:00`).
+::: callout-warning
+## AVISO IMPORTANTE PARA WBS 1.1.3b (Saeed) — Calendario `Grupo L` y restricciones `SNET`/`FNLT`
 
-**Si no añades esta excepción antes de introducir `UID 3`**, ProjectLibre considerará `17:30` fuera de horario laboral y empujará automáticamente todas las tareas a partir del `19/11/2026 08:00`, descuadrando el cronograma completo. El resto de días (`19/11/2026` – `07/12/2026`) mantienen el calendario `Estándar` sin modificaciones.
+Antes de introducir las tareas, crea y asigna el calendario personalizado **`Grupo L`** (`L–V`: **`09:00–13:00`** y **`16:00–20:00`**, `8 h/día`) tanto al **proyecto** como a los **4 recursos (`R1`–`R4`)**.
 :::
 
 ## 6. Historial de Revisiones del Cronograma
@@ -101,4 +104,4 @@ El arranque del proyecto el **miércoles `18/11/2026` a las `17:30`** (`UID 3`: 
 | Versión | Fecha | Autor | Cambios realizados | Fichero asociado |
 |:--------------|:--------------|:--------------|:--------------|:--------------|
 | `0.1` | `2026-12-03` | Amirhossein Saeidifar | Creación del registro inicial de reproducibilidad y estructura `/projectlibre`. | `history.qmd` |
-| `0.2` | `2026-12-04` | Nicolás Pintos González | Definición canónica completa del cronograma (`UID 1`–`36`, `R1`–`R4`, calendario `Estándar` con excepción `18/11/2026 17:30–20:00`, hitos `H1`–`H5`, `0` sobreasignaciones y cierre `04/12/2026 17:00` con `FNLT 07/12/2026 23:59`), sincronizada con `00-planificacion-projectlibre.qmd`. | `history.qmd`, `00-planificacion-projectlibre.qmd` |
+| `0.2` | `2026-12-04` | Nicolás Pintos González | Definición canónica completa del cronograma (`UID 1`–`37`, `R1`–`R4`, calendario personalizado `Grupo L` `09:00–13:00` / `16:00–20:00`, inicio `18/11/2026 17:30`, hitos `H1`–`H5`, `0` sobreasignaciones y cierre `07/12/2026 20:00` con `FNLT 07/12/2026 23:59`), sincronizada con `00-planificacion-projectlibre.qmd`. | `history.qmd`, `00-planificacion-projectlibre.qmd` |
