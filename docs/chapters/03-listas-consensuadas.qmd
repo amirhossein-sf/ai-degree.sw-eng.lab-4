@@ -10,13 +10,28 @@
   - Sirve de línea base frente al problema real **MLSoft–REE** para auditar posteriormente en **H4/H5** qué elementos clave del anexo faltan, sobran o contienen contradicciones (p. ej., nube, telemedida `12 s`, precisión `< 1,5 %–2 %`, generación síncrona/asíncrona, modos Público/Privado, producto *"llave en mano"*).
 :::
 
-`[Introducir brevemente que este capítulo recoge la línea base inmutable de las cuatro listas consensuadas en clase, base directa para las miniespecificaciones (@sec-miniespecificaciones) y el refinamiento posterior (@sec-listas-refinadas).]`
+Este capítulo recoge la **línea base congelada** de las cuatro listas TFEA consensuadas durante la primera parte de la reunión en clase (puesta en común mediante *brainstorming* a partir de las listas individuales de @sec-listas-individuales, sin discutir ni depurar prematuramente sus elementos). Con el fin de garantizar una trazabilidad completa a lo largo de la metodología TFEA, cada elemento recibe un identificador único estable (`OBJ-01`–`OBJ-16`, `OPE-01`–`OPE-11`, `RES-01`–`RES-10` y `REN-01`–`REN-03`) y se conserva fielmente tal como se acordó en la sesión —manteniendo intactas posibles imprecisiones, erratas de consenso o clasificaciones preliminares—. Estas cuatro listas sirven de entrada directa para la redacción de las miniespecificaciones en @sec-miniespecificaciones (**H4**) y constituyen la referencia inmutable frente a la cual se documentan y justifican todas las incorporaciones, modificaciones y reclasificaciones de las listas refinadas definitivas en @sec-listas-refinadas (**H5**).
 
 ## Lista Consensuada de Objetos {#sec-h3-objetos}
 
 | ID | Elemento Consensuado |
 | :--- | :--- |
-| `OBJ-01` | `[Pendiente cargar lista consensuada en clase]` |
+| `OBJ-01` | Curvas de demanda (demanda real, programada y prevista) |
+| `OBJ-02` | Base de datos donde guardar los datos históricos |
+| `OBJ-03` | Datos históricos |
+| `OBJ-04` | Datos meteorológicos |
+| `OBJ-05` | Subestaciones |
+| `OBJ-06` | Sensores de telemetría |
+| `OBJ-07` | Interfaz web |
+| `OBJ-08` | Credenciales de seguridad |
+| `OBJ-09` | Copia de seguridad |
+| `OBJ-10` | Nube de Google |
+| `OBJ-11` | Servidores |
+| `OBJ-12` | Modelos predictivos |
+| `OBJ-13` | Interfaz gráfica privada |
+| `OBJ-14` | Operadores autorizados |
+| `OBJ-15` | Alertas |
+| `OBJ-16` | Optimizador |
 
 : Lista consensuada de objetos {#tbl-h3-objetos tbl-colwidths="[16,84]"}
 
@@ -24,7 +39,17 @@
 
 | ID | Elemento Consensuado |
 | :--- | :--- |
-| `OPE-01` | `[Pendiente cargar lista consensuada en clase]` |
+| `OPE-01` | Previsión de demanda |
+| `OPE-02` | Visualización de datos |
+| `OPE-03` | Previsión de generación de renovables |
+| `OPE-04` | Envío de alertas |
+| `OPE-05` | Entrenar modelos |
+| `OPE-06` | Validar modelos |
+| `OPE-07` | Visualización de la demanda |
+| `OPE-08` | Preprocesamiento de datos |
+| `OPE-09` | Hacer consultas analíticas |
+| `OPE-10` | Habilitar accesos |
+| `OPE-11` | Copias de seguridad |
 
 : Lista consensuada de operaciones {#tbl-h3-operaciones tbl-colwidths="[16,84]"}
 
@@ -32,7 +57,16 @@
 
 | ID | Elemento Consensuado |
 | :--- | :--- |
-| `RES-01` | `[Pendiente cargar lista consensuada en clase]` |
+| `RES-01` | Presupuesto máx. < 100.000 € |
+| `RES-02` | Plazo de desarrollo < 10 meses |
+| `RES-03` | Política conservadora en planificación |
+| `RES-04` | Política conservadora en seguridad |
+| `RES-05` | Acuerdo de confidencialidad |
+| `RES-06` | Cumplimiento de umbrales de calidad |
+| `RES-07` | Integración con infraestructuras existentes |
+| `RES-08` | Disponibilidad interrumpida |
+| `RES-09` | Modelos ejecutados en Google Cloud |
+| `RES-10` | Errores de modelos predictivos de demanda < 1,5 % del valor real |
 
 : Lista consensuada de restricciones {#tbl-h3-restricciones tbl-colwidths="[16,84]"}
 
@@ -40,6 +74,8 @@
 
 | ID | Elemento Consensuado |
 | :--- | :--- |
-| `REN-01` | `[Pendiente cargar lista consensuada en clase]` |
+| `REN-01` | Frecuencia de recogida de datos de telemetría cada 10/15 segundos |
+| `REN-02` | Visualización de nuevos datos cada 30 segundos |
+| `REN-03` | Reentreno de modelos diarios |
 
 : Lista consensuada de criterios de rendimiento {#tbl-h3-rendimiento tbl-colwidths="[16,84]"}
