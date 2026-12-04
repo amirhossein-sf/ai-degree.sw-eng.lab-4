@@ -1,24 +1,31 @@
 # Descripción del grupo de trabajo {#sec-equipo-trabajo}
 
-::: {.callout-important}
+::: callout-important
 ## Criterios de Evaluación y Éxito — WBS 1.1.2 *(eliminar este aviso antes de v1.0)*
+
 - **`01_GuiónPractica_TFEA_2026_2027.pdf`:** *Estructura de la práctica* y objetivo *"Consolidar la metodología de trabajo en grupo"* (grupo de **4 personas**, Grupo L).
 - **Datos y roles reales:** Esta sección recoge los **datos reales y los roles reales** asumidos por cada estudiante durante el desarrollo de la Práctica 3 (los roles simulados para el cronograma de ProjectLibre se recogen por separado en `@sec-roles-simulados`).
 :::
 
 ## Composición Real del Grupo L y Roles de Trabajo
 
-`[Describir brevemente los datos reales del Grupo L (4 estudiantes del Grado en Inteligencia Artificial) y los roles reales redefinidos para la ejecución de la Práctica 3.]`
+La práctica ha sido desarrollada por el **Grupo L**, integrado por cuatro estudiantes del Grado en Inteligencia Artificial de la Universidad de Santiago de Compostela (curso `2026–2027`). Conviene distinguir la composición real del grupo de trabajo académico del equipo técnico ficticio descrito en el anexo del caso **MLSoft–REE** (`3` ingenieros informáticos y `2` graduados en IA). Asimismo, tras la revisión metodológica efectuada el `03/12/2026` (@sec-planificacion-practica), los **roles reales** asumidos por cada estudiante durante la ejecución efectiva de la Práctica 3 se recogen en la @tbl-equipo-trabajo de forma independiente a los **roles simulados** empleados para modelar recursos en ProjectLibre (@sec-roles-simulados).
+
+En consonancia con la metodología **TFEA**, tres integrantes del equipo ejercen el rol compartido de **analistas de requisitos** a lo largo de **H1–H5** (entrevista al cliente simulado, extracción y consenso de requisitos, redacción de miniespecificaciones y depuración), mientras que la Dirección del Proyecto participa igualmente como **analista en H2** (aportando su lista individual obligatoria) y concentra el resto de su dedicación en el gobierno del repositorio, el control de alcance y la función de *gatekeeper* de calidad antes de cada integración. El reparto recogido en la @tbl-equipo-trabajo refleja tanto la colaboración inicial previa a GitHub —más informal y apoyada en carpetas compartidas de OneDrive— como la asignación estructurada por módulos adoptada a partir del `03/12/2026`.
 
 | Integrante | Rol Real en la Práctica | Responsabilidades Reales |
-| :--- | :--- | :--- |
-| **Amirhossein Saeidifar** | `[Por completar]` | `[Dirección, gestión, control de alcance y gatekeeper de calidad]` |
-| **Nicolás Pintos González** | `[Por completar]` | `[Pendiente completar]` |
-| **Miguel Rodríguez Couso** | `[Por completar]` | `[Pendiente completar]` |
-| **Saeed O. S. Rusrus** | `[Por completar]` | `[Pendiente completar]` |
+|:-----------------------|:-----------------------|:-----------------------|
+| **Amirhossein Saeidifar** | **Director del Proyecto y *Gatekeeper* de Calidad · Analista (H2)** | **Como Director y *Gatekeeper* de Calidad:** dirección y coordinación general del equipo, diseño de la estructura WBS y gobernanza en GitHub (Issues `#1–#22`, hitos `M0–M4` y protección de `main`), seguimiento metodológico continuo (@sec-planificacion-practica), revisión y aprobación obligatoria de cada *Pull Request*, liderazgo de la auditoría final de calidad (QA) y validación de la entrega. **Como Analista (H2):** análisis de la Solicitud del Proyecto y elaboración de su lista TFEA individual obligatoria (**H2**). |
+| **Nicolás Pintos González** | **Responsable de Calidad · Analista** | **Como Analista:** diseño y realización conjunta con Miguel de la entrevista al cliente simulado en la fase previa a GitHub, y formalización en Quarto de la versión curada (**H1**); lista individual (**H2**); consolidación de la línea base consensuada (**H3**); y redacción de miniespecificaciones de restricciones (**H4**) y de elementos nuevos/modificados (**H5**). **Como Responsable de Calidad:**  portada y preliminares, especificación canónica del cronograma ProjectLibre (`history.qmd` y tablas de @sec-planificacion-projectlibre) y auditoría de estructura y referencias cruzadas en QA. |
+| **Miguel Rodríguez Couso** | **Redactor Documental · Analista** | **Como Analista:** diseño y realización conjunta con Nicolás de la entrevista al cliente simulado y primera síntesis/reducción de la misma en la fase inicial; redacción de la descripción del proyecto y objetivos generales (**H1**); lista individual (**H2**); miniespecificaciones de objetos y operaciones (**H4**); y elaboración de las listas TFEA refinadas definitivas con justificación técnica de modificaciones (**H5**). **Como Redactor Documental:** cohesión expositiva, rigor terminológico del dominio eléctrico REE y verificación de dominio en QA. |
+| **Saeed O. S. Rusrus** | **Gestor Documental · Analista** | **Como Analista:** elaboración de su lista individual (**H2**) y redacción de las miniespecificaciones de criterios de rendimiento (**H4**). **Como Gestor Documental:** carga nativa del cronograma aprobado en ProjectLibre (`.pod`, `.xml` y diagrama de Gantt), incorporación de la transcripción íntegra de la entrevista (@sec-anexo-entrevista-completa), bibliografía (`references.bib`), relación de documentos asociados, compilación de la memoria final y empaquetado del entregable. |
 
-: Composición y roles reales del Grupo L {#tbl-equipo-trabajo tbl-colwidths="[24,26,50]"}
+: Composición y roles reales del Grupo L
 
 ## Dinámica de Trabajo y Flujo Documental
 
-`[Describir brevemente cómo coordina el grupo las sesiones, el flujo modular en Quarto/GitHub (Issues, ramas, Pull Requests) y el control de calidad antes de integrar cada entregable.]`
+La coordinación del Grupo L combina sesiones conjuntas de trabajo dentro y fuera del aula con un flujo de ingeniería documental modular diseñado para garantizar trazabilidad y evitar conflictos de edición concurrente:
+
+- **Descomposición modular y aislamiento de ficheros (Quarto + Typst):** La memoria se divide en módulos `.qmd` independientes alineados 1 a 1 con un desglose interno de paquetes de trabajo (**WBS**). Cada integrante edita exclusivamente los ficheros asignados a su tarea, compilándose todo el conjunto en una memoria unificada en formato `PDF` (vía Typst) y `HTML`.
+- **Gestión de tareas e hitos en GitHub:** Cada paquete de trabajo se formaliza como una *Issue* de GitHub (`#1`–`#22`) con dependencias explícitas, criterios de evaluación visibles en cabecera y criterios de aceptación (*Definition of Done*), agrupadas en cinco hitos internos (`M0`–`M4`) previos a la fecha límite oficial (`07/12/2026`).
+- **Control de versiones y puerta de calidad mediante *Pull Requests*:** Queda restringida la escritura directa sobre la rama `main`. Cada tarea se desarrolla en una rama aislada vinculada a su *Issue* y se integra únicamente tras superar una revisión formal mediante *Pull Request* verificada por la Dirección del Proyecto, comprobando ausencia de marcadores pendientes, validez de referencias cruzadas (`@sec-`, `@tbl-`, `@fig-`) y consistencia técnica con la línea base TFEA.
