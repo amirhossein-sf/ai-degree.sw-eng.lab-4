@@ -13,14 +13,14 @@
 
 ## Roles Simulados de la Práctica (Escenario ProjectLibre) {#sec-roles-simulados}
 
-`[Describir brevemente la asignación de roles simulados de ingeniería del software asumidos por los integrantes del Grupo L para modelar los recursos en ProjectLibre.]`
+Para modelar de manera rigurosa los recursos en **ProjectLibre**, los cuatro integrantes del **Grupo L** asumen los cinco roles simulados de ingeniería del software exigidos en el planteamiento de la práctica (**Director proyecto**, **Responsable de calidad**, **Redactor documental**, **Gestor documental** y **Analistas**), recogidos en la @tbl-roles-simulados. Todos los recursos operan al `100 %` de disponibilidad bajo el calendario `Estándar` (`L–V`, `8 h/día`), diferenciándose expresamente esta asignación de planificación de la organización real documentada en @sec-equipo-trabajo.
 
 | Integrante | Rol Simulado en la Práctica | Responsabilidades en el Cronograma |
 | :--- | :--- | :--- |
-| **Amirhossein Saeidifar** | `[Por asignar]` | `[Pendiente completar]` |
-| **Nicolás Pintos González** | `[Por asignar]` | `[Pendiente completar]` |
-| **Miguel Rodríguez Couso** | `[Por asignar]` | `[Pendiente completar]` |
-| **Saeed O. S. Rusrus** | `[Por asignar]` | `[Pendiente completar]` |
+| **Amirhossein Saeidifar** (`R1`) | **Director proyecto · Analista (H2)** | Coordinación general, arranque y gobierno del proyecto (`1.1.1`, `1.1.3`, `1.1.7`), elaboración de su lista individual (**H2**, `1.2.1`), sesión de consenso (**H3**, `1.3.1`), control de alcance y revisión de entregas (`1.4.3`, `1.5.1`, `1.5.6`), liderazgo de auditoría QA (`1.6.1`) y validación de la entrega final (`1.6.2`). |
+| **Miguel Rodríguez Couso** (`R2`) | **Redactor documental · Analista** | Análisis inicial y entrevista al cliente simulado (`1.1.1`, `1.1.2`), redacción de descripción/objetivos y apoyo en curación (**H1**, `1.1.4`, `1.1.5`), lista individual (**H2**, `1.2.2`), consenso (**H3**, `1.3.1`), miniespecificaciones de objetos y operaciones (**H4**, `1.4.1`), elaboración de listas refinadas y justificaciones (**H5**, `1.5.1`) y verificación de dominio en QA (`1.6.1`). |
+| **Nicolás Pintos González** (`R3`) | **Responsable de calidad · Analista** | Análisis inicial y entrevista al cliente simulado (`1.1.1`, `1.1.2`), curación de entrevista y preliminares (**H1**, `1.1.5`), lista individual (**H2**, `1.2.3`), consenso (**H3**, `1.3.1`), miniespecificaciones de restricciones y criterios de rendimiento junto con la especificación canónica ProjectLibre (**H4**, `1.4.2`), discusión grupal de refinamiento, trazabilidad y miniespecificaciones delta (**H5**, `1.5.1`, `1.5.3`, `1.5.4`) y auditoría QA (`1.6.1`). |
+| **Saeed O. S. Rusrus** (`R4`) | **Gestor documental · Analista** | Arranque inicial (`1.1.1`), transcripción íntegra de la entrevista (Anexo A, `1.1.6`), lista individual (**H2**, `1.2.4`), consenso (**H3**, `1.3.1`), discusión grupal de refinamiento (`1.5.1`), carga nativa en ProjectLibre y exportación Gantt (`1.5.2`), anexos finales (`1.5.5`) y compilación/empaquetado de la entrega (`1.6.2`). |
 
 : Roles simulados asignados en ProjectLibre {#tbl-roles-simulados tbl-colwidths="[24,26,50]"}
 
@@ -37,13 +37,56 @@ Los siguientes roles deben asignarse entre los integrantes del Grupo L en la tab
 
 ## Cronograma, Hitos y Asignación de Recursos (ProjectLibre) {#sec-cronograma-projectlibre}
 
-`[Resumir la calendarización de la práctica modelada en ProjectLibre (fichero adjunto Grupo_L_Planificacion_Practica_3.pod): fecha de inicio, hitos H1–H5, fecha límite 07/12/2026 23:59, dependencias y reparto de carga entre los cuatro integrantes del Grupo L.]`
+La planificación formal de la práctica modelada para **ProjectLibre** (fichero entregable `Grupo_L_Planificacion_Practica_3.pod`, respaldado por el registro canónico `projectlibre/history.qmd`) cubre una ventana de **`98,5 h` (`12,31` días laborables)** desde el **miércoles `18/11/2026` a las `17:30`** hasta el **viernes `04/12/2026` a las `17:00`**, dejando un margen de seguridad de **`1` día laborable (`3` días naturales)** antes del plazo límite obligatorio del **7 de diciembre de 2026 a las 23:59** (modelado mediante la restricción `FNLT 07/12/2026 23:59` en el hito de entrega `1.6.3`).
+
+El cronograma emplea el calendario **`Estándar`** de ProjectLibre (`Lunes a Viernes`, `08:00–12:00` y `13:00–17:00`, `8 h/día`, sin festivos laborables en el periodo) junto con **una única excepción de jornada el miércoles `18/11/2026` (`17:30–20:00`, `2,5 h`)** para reflejar el inicio real en la sesión de prácticas sin desplazar el resto de jornadas. Todas las tareas utilizan tipo **`Duración fija`** no condicionada por el esfuerzo (*Effort-Driven OFF*) y dependencias estrictas **Fin-a-Comienzo (`FS`)** que enlazan secuencialmente los cinco hitos TFEA (**H1**–**H5**) y el cierre de calidad. El trabajo humano total asciende a **`318,0 h`** repartidas entre los cuatro recursos (`R1`: `90,5 h`; `R2`: `78,5 h`; `R3`: `86,5 h`; `R4`: `62,5 h`) con **`0` sobreasignaciones**. La @tbl-planificacion-practica resume todas las fases, tareas e hitos en total correspondencia con `projectlibre/history.qmd`.
 
 | Código | Tarea / Hito | Responsable(s) | Inicio | Fin | Entregable Asociado |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `T-01` | `[Pendiente sincronizar con ProjectLibre]` | Grupo L | `[DD/MM/2026]` | `[DD/MM/2026]` | H1 — Solicitud |
+| **`1.1`** | **Fase 1 — Arranque, Planificación y Solicitud (H1)** | Grupo L (`4,31 d`) | `18/11/2026` | `24/11/2026` | Bloque H1 |
+| `1.1.1` | Análisis del enunciado, organización y planificación base (`17:30–20:00`, `2,5 h`) | `R1, R2, R3, R4` | `18/11/2026` | `18/11/2026` | Plan inicial |
+| `1.1.2` | Entrevista al cliente simulado IA y captura de transcripción | `R2, R3` | `19/11/2026` | `20/11/2026` | Entrevista REE |
+| `1.1.3` | Repositorio Quarto/GitHub, plantilla y preliminares base | `R1` | `19/11/2026` | `20/11/2026` | Estructura base |
+| `1.1.4` | Descripción breve y objetivos generales | `R2` | `23/11/2026` | `23/11/2026` | H1 (`01`) |
+| `1.1.5` | Curación de entrevista y portada/preliminares | `R2, R3` | `24/11/2026` | `24/11/2026` | H1 (`02`) y Prelim. |
+| `1.1.6` | Maquetación de transcripción íntegra (Anexo A) | `R4` | `23/11/2026` | `24/11/2026` | Anexo A |
+| `1.1.7` | Gobierno del proyecto, WBS interno y seguimiento | `R1` | `23/11/2026` | `24/11/2026` | Gobierno WBS |
+| **`1.1.8`** | **Hito H1 — Solicitud del Proyecto completada (`0 d`)** | Grupo L | `24/11/2026` | `24/11/2026` | **H1** |
+| **`1.2`** | **Fase 2 — Listas TFEA Individuales (H2)** | Grupo L (`1 d`) | `25/11/2026` | `25/11/2026` | Bloque H2 |
+| `1.2.1` | Lista TFEA individual — Amirhossein Saeidifar | `R1` | `25/11/2026` | `25/11/2026` | H2 (`01`) |
+| `1.2.2` | Lista TFEA individual — Miguel Rodríguez Couso | `R2` | `25/11/2026` | `25/11/2026` | H2 (`02`) |
+| `1.2.3` | Lista TFEA individual — Nicolás Pintos González | `R3` | `25/11/2026` | `25/11/2026` | H2 (`03`) |
+| `1.2.4` | Lista TFEA individual — Saeed O. S. Rusrus | `R4` | `25/11/2026` | `25/11/2026` | H2 (`04`) |
+| **`1.2.5`** | **Hito H2 — Listas TFEA individuales completadas (`0 d`)** | Grupo L | `25/11/2026` | `25/11/2026` | **H2** |
+| **`1.3`** | **Fase 3 — Reunión TFEA y Listas Consensuadas (H3)** | Grupo L (`1 d`) | `26/11/2026` | `26/11/2026` | Bloque H3 |
+| `1.3.1` | Sesión de *brainstorming* y línea base consensuada | `R1, R2, R3, R4` | `26/11/2026` | `26/11/2026` | H3 (congelada) |
+| **`1.3.2`** | **Hito H3 — Listas consensuadas congeladas (`0 d`)** | Grupo L | `26/11/2026` | `26/11/2026` | **H3** |
+| **`1.4`** | **Fase 4 — Miniespecificaciones (H4)** | Grupo L (`2 d`) | `27/11/2026` | `30/11/2026` | Bloque H4 |
+| `1.4.1` | Miniespecificaciones de Objetos y Operaciones | `R2` | `27/11/2026` | `30/11/2026` | H4 (`OBJ`/`OPE`) |
+| `1.4.2` | Miniespecificaciones de Restricciones y Rendimiento + spec ProjectLibre | `R3` | `27/11/2026` | `30/11/2026` | H4 (`RES`/`REN`) y Spec |
+| `1.4.3` | Control de alcance y revisión intermedia de PRs | `R1` | `27/11/2026` | `30/11/2026` | Revisión H4 |
+| **`1.4.4`** | **Hito H4 — Miniespecificaciones completadas (`0 d`)** | Grupo L | `30/11/2026` | `30/11/2026` | **H4** |
+| **`1.5`** | **Fase 5 — Listas Refinadas, Justificaciones y Anexos (H5)** | Grupo L (`3 d`) | `01/12/2026` | `03/12/2026` | Bloque H5 |
+| `1.5.1` | Discusión grupal, listas refinadas y justificación de cambios | `R1, R2, R3, R4` | `01/12/2026` | `01/12/2026` | H5 (`01`, `02`) |
+| `1.5.2` | Carga nativa ProjectLibre (`.pod`/`.xml`) y Gantt | `R4` | `02/12/2026` | `02/12/2026` | `.pod`, `.xml`, Gantt |
+| `1.5.3` | Validación preliminar de trazabilidad (`H1↔H3↔H4`) | `R3` | `02/12/2026` | `02/12/2026` | Check trazabilidad |
+| `1.5.4` | Miniespecificaciones nuevas y actualizadas (delta H5) | `R3` | `03/12/2026` | `03/12/2026` | H5 (`03`) |
+| `1.5.5` | Anexos finales (Bibliografía y Relación de documentos) | `R4` | `03/12/2026` | `03/12/2026` | Anexos B y C |
+| `1.5.6` | Revisión de *Pull Requests* de H5 y seguimiento | `R1` | `03/12/2026` | `03/12/2026` | Cierre H5 |
+| **`1.5.7`** | **Hito H5 — Listas refinadas y anexos completados (`0 d`)** | Grupo L | `03/12/2026` | `03/12/2026` | **H5** |
+| **`1.6`** | **Fase 6 — QA, Compilación y Entrega Final** | Grupo L (`1 d`) | `04/12/2026` | `04/12/2026` | Entrega v1.0 |
+| `1.6.1` | Auditoría integral de calidad (QA) y referencias | `R1, R2, R3` | `04/12/2026` | `04/12/2026` | Acta QA (`4 h`) |
+| `1.6.2` | Compilación PDF, ZIP plano y entrega en Aula Virtual | `R1, R4` | `04/12/2026` | `04/12/2026` | PDF + `.pod` (`4 h`) |
+| **`1.6.3`** | **Entrega final en Aula Virtual (`FNLT 07/12 23:59`, `0 d`)** | Grupo L | `04/12/2026` | `04/12/2026` | **Cierre oficial** |
 
 : Planificación resumida de la práctica en ProjectLibre {#tbl-planificacion-practica tbl-colwidths="[10,32,20,12,12,14]"}
+
+::: {.callout-warning}
+## AVISO IMPORTANTE PARA WBS 1.1.3b (Saeed) — Excepción de horario del 18/11/2026 *(eliminar este aviso antes de v1.0)*
+El inicio del proyecto el **miércoles `18/11/2026` a las `17:30`** (`1.1.1` / `UID 3`, duración `2,5 h`: `17:30–20:00`) debe configurarse en **ProjectLibre** como una **excepción de horario laboral aplicada SOLO al día `18/11/2026`** (*Calendario → Cambiar calendario laboral → seleccionar `18/11/2026` → Período laborable no predeterminado: `17:30–20:00`*).
+
+Si no se configura esta excepción en ese único día, ProjectLibre considerará las `17:30` fuera del calendario `Estándar` (`08:00–17:00`) y desplazará todas las fechas. Del `19/11/2026` al `07/12/2026` se mantiene intacto el horario `Estándar` (`8 h/día`). Véanse los pasos detallados en `projectlibre/history.qmd` (Sección 5).
+:::
 
 ## Diagrama de Gantt {#sec-gantt-projectlibre}
 
