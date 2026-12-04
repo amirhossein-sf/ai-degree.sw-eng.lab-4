@@ -8,16 +8,28 @@
 
 ### Lista de Objetos
 
-- `[Elemento]`
+- Curvas de demanda.
+- Sensores de telemetría.
+- Alertas de CECRE a CECOEL.
+- Bus interno para la comunicación entre CECRE y CECOEL.
+- Operadores en general.
+- Datos históricos.
 
 ### Lista de Operaciones
 
-- `[Elemento]`
+- Calcular la demanda.
+- Anticipar a corto plazo la cantidad de energía que se va a generar en el CECRE.
+- Emitir las alertas entre el CECRE y el CECOEL.
+- Consultar los datos históricos.
+- Visualizar la situación en tiempo real en la sala de control.
 
 ### Lista de Restricciones
 
-- `[Elemento]`
+- Los errores de los modelos predictivos de demanda deben ser < 1,5% del valor real.
+- Contamos con un presupuesto de unos 100.000 €.
+- Cumplir con el acuerdo de confidencialidad que nos hace firmar la empresa.
 
 ### Lista de Criterios de Rendimiento
 
-- `[Elemento]`
+- Poder recuperar el sistema rápido mediante copias de seguridad si ocurre algún fallo.
+- Que el sistema funcione las 24 horas todos los días sin tener que estar tocando ajustes a mano.
