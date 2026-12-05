@@ -3,7 +3,7 @@
 ::: {.content-visible when-format="html"}
 ::: {.callout-note}
 ## Alcance, DoD y Criterios QA — WBS 1.6.2
-- **`01_GuiónPractica_TFEA_2026_2027.pdf`:** Factor puntuable directo (**Justificación de las modificaciones**). Explicar el motivo de **cada** alta, eliminación, modificación, agrupación o reclasificación aplicada sobre `@sec-listas-consensuadas` a raíz de la discusión en grupo de las miniespecificaciones (**H4**).
+- **`01_GuiónPractica_TFEA_2026_2027.pdf` y `04_TeoriaTFEA.pdf` (§2.VI):** Factor puntuable directo (**Justificación de las modificaciones**). Explicar el motivo de **cada** alta, eliminación, modificación, agrupación o reclasificación aplicada sobre `@sec-listas-consensuadas` a raíz de la discusión en grupo de las miniespecificaciones (**H4**), y recoger brevemente los **aspectos no abordables** o diferidos fuera de la reunión TFEA.
 - **`02_AnexoPracticaAnalisisRequisitos.pdf`:** Justificar con base en el anexo y la entrevista todas las correcciones técnicas clave: generación **síncrona** (no asíncrona) en alertas, *disponibilidad ininterrumpida*, reconciliación entre **Google Cloud** (anexo) y arquitectura híbrida/seguridad crítica (entrevista), telemedida cada **`12 s`** (no `10/15 s`), frecuencia de reentrenamiento y reclasificación de precisión (`< 1,5 %–2 %`) y `24/7` a **Criterios de Rendimiento**.
 :::
 :::
@@ -13,3 +13,7 @@
 | `[ID]` | `[Alta / Modificación / Reclasificación / Agrupación / Baja]` | `[Nombre]` | `[Razón concreta derivada de la discusión de H4, el anexo o la entrevista.]` |
 
 : Registro justificado de modificaciones sobre las listas consensuadas {#tbl-h5-justificacion tbl-colwidths="[14,16,24,46]"}
+
+### Aspectos No Abordables en la Reunión TFEA {#sec-h5-no-abordables}
+
+`[Listar en 3–4 viñetas los aspectos técnicos, contractuales o de diseño que quedan fuera del alcance de esta reunión TFEA y se difieren a fases posteriores (p. ej., dimensionamiento exacto de servidores/GPU a aprovisionar por Sistemas de REE, selección final de hiperparámetros de modelos IA y redacción jurídica detallada del NDA).]`

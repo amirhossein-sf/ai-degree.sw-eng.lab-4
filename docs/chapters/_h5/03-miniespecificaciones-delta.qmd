@@ -13,3 +13,14 @@
 | `[ID]` | `[Objeto / Operación / Restricción / Rendimiento]` | `[Nombre]` | `[Miniespecificación completa y coherente con H1 y H5.]` |
 
 : Miniespecificaciones de elementos nuevos y modificados en H5 {#tbl-h5-miniespecs-delta tbl-colwidths="[11,15,24,50]"}
+
+## Criterios Preliminares de Validación y Cierre TFEA {#sec-h5-validacion}
+
+::: {.content-visible when-format="html"}
+::: {.callout-note}
+## Alcance, DoD y Criterios QA — Cierre TFEA (`04_TeoriaTFEA.pdf` §2.VII y §3)
+- Recoger de forma concisa (`4–6` criterios comprobables derivados directamente de **H5**) cómo validará REE que el sistema cumple los requisitos esenciales, y cerrar indicando que las listas refinadas y miniespecificaciones definitivas conforman el **borrador preliminar de especificaciones** previo a la ERS formal. *(Mantener breve: el foco principal evaluable de la práctica es H5.)*
+:::
+:::
+
+`[Sintetizar en 4–6 criterios verificables de aceptación del sistema (p. ej., error medio < 1,5 %–2 %, alertas tempranas CECRE→CECOEL para 50 Hz y N-1, ingesta SCADA cada 12 s sin bloqueo, aislamiento Modo Público/Privado y autonomía «llave en mano») y cerrar indicando que el conjunto H5 constituye el borrador preliminar de especificaciones listo para la fase siguiente de Ingeniería de Requisitos.]`

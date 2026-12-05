@@ -9,6 +9,7 @@
     2. **Justificación de las modificaciones** (justificar cada alta, modificación, agrupación o eliminación sobre las listas consensuadas de **H3**).
     3. **Adecuación de las listas al problema planteado**.
   - *Requisito clave de entregable:* **"Deberá quedar claro cuáles son las listas consensuadas y cuáles son las refinadas."**
+  - *Alineación con `04_TeoriaTFEA.pdf` (§2.VII y §3):* Como cierre conciso tras cumplir el alcance prioritario de H5, incluir una lista breve de **criterios preliminares de validación del sistema** y dejar constancia de que H5 + miniespecificaciones conforman el **borrador preliminar de especificaciones**.
 - **`02_AnexoPracticaAnalisisRequisitos.pdf`:**
   - Las listas refinadas finales deben cubrir **el 100 % del escenario MLSoft–REE** sin contradicciones internas:
     - **CECOEL:** estimación de demanda `< 1,5 %–2 %`, optimizador multi-modelo, demanda programada **OMIE** + demanda real en subestaciones `220/400 kV`, **Modo Público** (curvas tiempo real, consultas analíticas sobre almacén corporativo, exportación) y **Modo Privado** (ETL automatizado, selección/entrenamiento/validación de modelos, carga a explotación/inferencia).
