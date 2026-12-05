@@ -33,11 +33,13 @@ Saeed O. S. Rusrus
 
 # Datos Generales de la Entrega {.unnumbered}
 
+::: {.content-visible when-format="html"}
 ::: {.callout-important}
-## Criterios de Evaluación y Éxito — WBS 1.1.2 *(eliminar este aviso antes de v1.0)*
+## Alcance, DoD y Criterios QA — WBS 1.1.2
 - **`01_GuiónPractica_TFEA_2026_2027.pdf`:** *Estructura de la práctica* conforme a `Plantilla_practicas.docx`; grupo de 4 personas; entrega obligatoria en Aula Virtual antes del **7 de diciembre de 2026 a las 23:59**.
 - **`Plantilla_practicas.docx`:** Completar portada, datos generales, miembros, tabla de autoría/firmas (*Preparado / Revisado / Aceptado*) e historial de versiones (`v1.0` debe coincidir con el nombre del fichero `Grupo_L_Memoria_Practica_3_V1.0.pdf`).
 - **`02_AnexoPracticaAnalisisRequisitos.pdf`:** El alcance ejecutivo debe situar correctamente el encargo de **Red Eléctrica de España (REE)** a **MLSoft** (predicción de demanda eléctrica y generación renovable en Península y Baleares).
+:::
 :::
 
 ## Portada y Control del Documento {.unnumbered}
@@ -60,25 +62,26 @@ Saeed O. S. Rusrus
 
 ### Miembros del Grupo L {.unnumbered}
 
-| Integrante | Rol Asignado en la Práctica |
+::: {.content-visible when-format="html"}
+::: {.callout-note}
+## Aviso para los integrantes del grupo — Roles reales vs. escenario simulado
+Esta práctica incluye un **escenario simulado** en el que el equipo asume los roles técnicos exigidos por el ejercicio (*Analistas, Director proyecto, Responsable de calidad, Redactor documental, Gestor documental*), detallados en la segunda parte del documento (`@sec-roles-simulados`).
+
+En esta **primera parte del libro** se documentan los **roles reales** con los que desarrollamos el proyecto:
+
+- **Primera parte del libro:** trata sobre **nosotros como grupo real** (quiénes somos, nuestros roles reales, nuestra WBS interna y nuestra metodología de trabajo).
+- **Segunda parte del libro (*Documentación de la práctica*):** desarrolla los **ejercicios propios de la práctica** (planificación simulada en ProjectLibre e hitos H1–H5).
+:::
+:::
+
+| Integrante | Rol Real en el Proyecto |
 | :--- | :--- |
-| **Amirhossein Saeidifar** | `[Por asignar]` |
-| **Nicolás Pintos González** | `[Por asignar]` |
-| **Miguel Rodríguez Couso** | `[Por asignar]` |
-| **Saeed O. S. Rusrus** | `[Por asignar]` |
+| **Amirhossein Saeidifar** | Director del Proyecto y *Gatekeeper* de Calidad · Analista (H2) |
+| **Nicolás Pintos González** | Responsable de Calidad y Documentación Técnica · Analista |
+| **Miguel Rodríguez Couso** | Redactor Técnico y Especialista de Dominio · Analista |
+| **Saeed O. S. Rusrus** | Gestor Documental y Empaquetado · Analista |
 
 : Miembros del grupo {.unnumbered tbl-colwidths="[40,60]"}
-
-::: {.callout-note}
-## Roles que deben ser asignados *(eliminar este aviso antes de v1.0)*
-Los siguientes roles deben asignarse entre los integrantes del Grupo L en la tabla anterior:
-
-- **Analistas**
-- **Director proyecto**
-- **Responsable de calidad**
-- **Redactor documental**
-- **Gestor documental**
-:::
 
 ---
 
@@ -86,10 +89,10 @@ Los siguientes roles deben asignarse entre los integrantes del Grupo L en la tab
 
 | Rol de Revisión | Nombre | Firma | Fecha |
 | :--- | :--- | :---: | :--- |
-| **PREPARADO POR** | Miguel Rodríguez Couso | ![](assets/images/signatures/firma-miguel.png){height=1.05cm} | `[YYYY-MM-DD]` |
-| **REVISADO POR** | Nicolás Pintos González | ![](assets/images/signatures/firma-nicolas.png){height=1.05cm} | `[YYYY-MM-DD]` |
-| **REVISADO POR** | Saeed O. S. Rusrus | ![](assets/images/signatures/firma-saeed.png){height=1.05cm} | `[YYYY-MM-DD]` |
-| **ACEPTADO POR** | Amirhossein Saeidifar | ![](assets/images/signatures/firma-amirhossein.png){height=1.05cm} | `[YYYY-MM-DD]` |
+| **PREPARADO POR** | Miguel Rodríguez Couso | ![](assets/images/signatures/firma-miguel.png){height=1.05cm} | `2026-12-06` |
+| **REVISADO POR** | Nicolás Pintos González | ![](assets/images/signatures/firma-nicolas.png){height=1.05cm} | `2026-12-07` |
+| **REVISADO POR** | Saeed O. S. Rusrus | ![](assets/images/signatures/firma-saeed.png){height=1.05cm} | `2026-12-07` |
+| **ACEPTADO POR** | Amirhossein Saeidifar | ![](assets/images/signatures/firma-amirhossein.png){height=1.05cm} | `2026-12-07` |
 
 : Aprobación y firmas {.unnumbered tbl-colwidths="[22,34,28,16]"}
 
@@ -100,7 +103,7 @@ Los siguientes roles deben asignarse entre los integrantes del Grupo L en la tab
 | Versión | Fecha | Descripción del Cambio |
 | :--- | :--- | :--- |
 | `0.1` | `2026-12-03` | Estructura base de la memoria y reparto de módulos del Grupo L. |
-| `0.2` | `[YYYY-MM-DD]` | Borrador técnico completo de los hitos H1–H5 y planificación. |
+| `0.2` | `2026-12-06` | Borrador técnico completo de los hitos H1–H5 y planificación. |
 | `1.0` | `2026-12-07` | Revisión de calidad, validación final y cierre para entrega. |
 
 : Historial de versiones {.unnumbered tbl-colwidths="[10,16,74]"}
@@ -109,4 +112,6 @@ Los siguientes roles deben asignarse entre los integrantes del Grupo L en la tab
 
 ## Alcance Ejecutivo del Documento {.unnumbered}
 
-`[Resumir en 1–2 párrafos el objetivo de la Práctica 3 (captura y análisis de requisitos con TFEA para el sistema de predicción de demanda eléctrica y generación renovable de REE), los hitos H1–H5 desarrollados y la planificación en ProjectLibre.]`
+Esta memoria técnica recoge el proceso completo de captura, análisis, especificación y refinamiento de requisitos realizado por el **Grupo L** en la **Práctica 3** de la materia *Ingeniería del Software* (Grado en Inteligencia Artificial, USC, curso `2026–2027`). Tomando como caso de estudio el encargo de **Red Eléctrica de España (REE)** a **MLSoft** para desarrollar un sistema inteligente de predicción de demanda eléctrica (**CECOEL**) y de previsión de generación renovable (**CECRE**) en la Península y Baleares, el equipo aplica las **Técnicas Facilitadas de Especificación de Aplicaciones (TFEA)** con un enfoque colaborativo orientado a eliminar ambigüedades desde las fases iniciales del proyecto.
+
+El documento articula de forma trazable los cinco hitos exigidos en la práctica: la *Solicitud del Proyecto* junto con la entrevista curada al cliente simulado (**H1**, @sec-solicitud-proyecto), las listas TFEA individuales de los cuatro integrantes (**H2**, @sec-listas-individuales), la línea base inmutable de listas consensuadas en clase (**H3**, @sec-listas-consensuadas), las miniespecificaciones en lenguaje natural (**H4**, @sec-miniespecificaciones) y las listas definitivas refinadas con la justificación técnica de cada modificación y sus miniespecificaciones nuevas o actualizadas (**H5**, @sec-listas-refinadas). Asimismo, se documentan la metodología real de trabajo del equipo (@sec-planificacion-practica), la planificación formal de la práctica en **ProjectLibre** (@sec-planificacion-projectlibre, adjunta en `Grupo_L_Planificacion_Practica_3.pod`) y la transcripción íntegra de la entrevista (@sec-anexo-entrevista-completa).
