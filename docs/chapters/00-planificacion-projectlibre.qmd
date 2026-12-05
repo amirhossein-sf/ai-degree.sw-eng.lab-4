@@ -1,49 +1,101 @@
 # Planificación de la Práctica (ProjectLibre) {#sec-planificacion-projectlibre}
 
+::: {.content-visible when-format="html"}
 ::: {.callout-important}
-## Criterios de Evaluación y Éxito — WBS 1.1.3a & 1.1.3b *(eliminar este aviso antes de v1.0)*
+## Alcance, DoD y Criterios QA — WBS 1.1.3a & 1.1.3b
+
 - **`01_GuiónPractica_TFEA_2026_2027.pdf`:**
   - *Entregable obligatorio:* **"Sí es necesario planificar/calendarizar la práctica con el ProjectLibre."**
   - *Normas:* Planificación del equipo de **4 personas** cubriendo todos los hitos **H1–H5** y cierre antes del **7 de diciembre de 2026 a las 23:59**.
-- **Alcance de roles:** Este capítulo recoge los **roles simulados** del escenario de ingeniería del software utilizados en el cronograma de ProjectLibre (distintos de los datos y roles reales del equipo recogidos en `@sec-equipo-trabajo`).
+- **Separación de roles (sin redundancia):** Este capítulo recoge exclusivamente los **roles simulados** del escenario de ingeniería del software modelados en ProjectLibre; los **roles reales** del equipo se mantienen en una única fuente en `@sec-equipo-trabajo`.
 - **División en dos pasos (`1.1.3a` → `1.1.3b`):**
   - `1.1.3a`: Especificación canónica de tareas, fechas, dependencias, hitos y recursos en `projectlibre/history.qmd` y tabla resumen de este capítulo.
   - `1.1.3b`: Carga exacta en ProjectLibre (`projectlibre/Grupo_L_Planificacion_Practica_3.pod` y `.xml`) e inserción del diagrama de Gantt 100 % coherente con `1.1.3a`.
 :::
+:::
 
 ## Roles Simulados de la Práctica (Escenario ProjectLibre) {#sec-roles-simulados}
 
-`[Describir brevemente la asignación de roles simulados de ingeniería del software asumidos por los integrantes del Grupo L para modelar los recursos en ProjectLibre.]`
+Para modelar los recursos en **ProjectLibre**, los cuatro integrantes del **Grupo L** asumen los cinco roles simulados exigidos en el planteamiento del ejercicio (**Director proyecto**, **Responsable de calidad**, **Redactor documental**, **Gestor documental** y **Analistas**), resumidos en la @tbl-roles-simulados. Los recursos se modelan bajo el calendario personalizado **`Grupo L`** (`L–V`, `09:00–13:00` y `16:00–20:00`, `8 h/día`, línea base al `100 %` de disponibilidad). Esta asignación de escenario es independiente de los roles reales del grupo documentados en @sec-equipo-trabajo.
+
+::: {.content-visible when-format="html"}
+::: {.callout-warning}
+## Revisión pendiente antes de entrega (Dirección) — Disponibilidad (`100 %`) y responsabilidades
+- **Disponibilidad con Práctica 4 en paralelo:** El modelo inicial asume `100 %` de disponibilidad para cada recurso (`R1`–`R4`). Al incorporarse la **Práctica 4** en paralelo, ningún integrante dispondrá del `100 %` simultáneo en ambas prácticas; revisar y ajustar porcentajes de disponibilidad/unidades antes de la entrega final.
+- **Responsabilidades (`R3`/`R4`) y ubicación:** Revisar antes del cierre la asignación detallada de responsabilidades en `@tbl-roles-simulados` y asegurar referencias breves sin redundancia respecto a `@sec-equipo-trabajo`.
+:::
+:::
 
 | Integrante | Rol Simulado en la Práctica | Responsabilidades en el Cronograma |
-| :--- | :--- | :--- |
-| **Amirhossein Saeidifar** | `[Por asignar]` | `[Pendiente completar]` |
-| **Nicolás Pintos González** | `[Por asignar]` | `[Pendiente completar]` |
-| **Miguel Rodríguez Couso** | `[Por asignar]` | `[Pendiente completar]` |
-| **Saeed O. S. Rusrus** | `[Por asignar]` | `[Pendiente completar]` |
+|:-----------------------|:-----------------------|:-----------------------|
+| **Amirhossein Saeidifar** (`R1`) | **Director proyecto · Analista (H2)** | Coordinación general, arranque y gobierno del proyecto (`1.1.1`, `1.1.3`, `1.1.7`), elaboración de su lista individual (**H2**, `1.2.1`), sesión de consenso (**H3**, `1.3.1`), control de alcance y revisión de entregas (`1.4.4`, `1.5.1`, `1.5.6`), liderazgo de auditoría QA (`1.6.1`) y validación de la entrega final (`1.6.2`). |
+| **Miguel Rodríguez Couso** (`R2`) | **Redactor documental · Analista** | Arranque y entrevista al cliente simulado (`1.1.1`, `1.1.2`), redacción de descripción, objetivos y reducción de la entrevista (**H1**, `1.1.4`), lista individual (**H2**, `1.2.2`), consenso (**H3**, `1.3.1`), miniespecificaciones de objetos y operaciones (**H4**, `1.4.1`), elaboración de listas refinadas y justificaciones (**H5**, `1.5.1`) y verificación de dominio en QA (`1.6.1`). |
+| **Nicolás Pintos González** (`R3`) | **Responsable de calidad · Analista** | Arranque y entrevista al cliente simulado (`1.1.1`, `1.1.2`), portada, preliminares y migración a Quarto de la entrevista (**H1**, `1.1.5`), lista individual (**H2**, `1.2.3`), consenso (**H3**, `1.3.1`), miniespecificaciones de restricciones, borrador de rendimiento y especificación canónica ProjectLibre (**H4**, `1.4.2`), discusión grupal de refinamiento, trazabilidad y miniespecificaciones delta (**H5**, `1.5.1`, `1.5.3`, `1.5.4`) y auditoría QA (`1.6.1`). |
+| **Saeed O. S. Rusrus** (`R4`) | **Gestor documental · Analista** | Arranque inicial (`1.1.1`), transcripción íntegra de la entrevista (Anexo A, `1.1.6`), lista individual (**H2**, `1.2.4`), consenso (**H3**, `1.3.1`), cierre en Quarto de criterios de rendimiento y preparación de bibliografía/anexos (**H4**, `1.4.3`), discusión grupal de refinamiento (`1.5.1`), carga nativa en ProjectLibre y exportación Gantt (`1.5.2`), anexos finales (`1.5.5`) y compilación/empaquetado de la entrega (`1.6.2`). |
 
 : Roles simulados asignados en ProjectLibre {#tbl-roles-simulados tbl-colwidths="[24,26,50]"}
 
+::: {.content-visible when-format="html"}
 ::: {.callout-note}
-## Roles simulados que deben ser asignados *(eliminar este aviso antes de v1.0)*
-Los siguientes roles deben asignarse entre los integrantes del Grupo L en la tabla anterior:
-
-- **Analistas**
-- **Director proyecto**
-- **Responsable de calidad**
-- **Redactor documental**
-- **Gestor documental**
+## Lista de control de roles simulados del escenario (solo vista HTML)
+Confirmar que los cinco roles del ejercicio quedan cubiertos en `@tbl-roles-simulados`: **Analistas**, **Director proyecto**, **Responsable de calidad**, **Redactor documental** y **Gestor documental** *(para los roles reales del grupo véase `@sec-equipo-trabajo`)*.
+:::
 :::
 
 ## Cronograma, Hitos y Asignación de Recursos (ProjectLibre) {#sec-cronograma-projectlibre}
 
-`[Resumir la calendarización de la práctica modelada en ProjectLibre (fichero adjunto Grupo_L_Planificacion_Practica_3.pod): fecha de inicio, hitos H1–H5, fecha límite 07/12/2026 23:59, dependencias y reparto de carga entre los cuatro integrantes del Grupo L.]`
+La planificación formal de la práctica modelada para **ProjectLibre** (fichero entregable `Grupo_L_Planificacion_Practica_3.pod`, respaldado por el registro canónico `projectlibre/history.qmd`) cubre una ventana de **`106,5 h` (`13,31` días laborables)** desde el **miércoles `18/11/2026` a las `17:30`** hasta el **lunes `07/12/2026` a las `20:00`**, dejando un margen de seguridad de **`3 h 59 min`** antes del plazo límite obligatorio del **7 de diciembre de 2026 a las 23:59** (modelado mediante la restricción `FNLT 07/12/2026 23:59` en el hito de entrega `1.6.3`).
+
+El cronograma emplea el calendario personalizado **`Grupo L`** (`Lunes a Viernes`, mañana **`09:00–13:00`** y tarde **`16:00–20:00`**, `8 h/día`, sin festivos laborables en el periodo), que cubre de forma natural la franja de prácticas de tarde (`17:30–20:00`) sin requerir excepciones puntuales por fecha. Todas las tareas utilizan tipo **`Duración fija`** no condicionada por el esfuerzo (*Effort-Driven OFF*) y dependencias estrictas **Fin-a-Comienzo (`FS`)** que enlazan secuencialmente los cinco hitos TFEA (**H1**–**H5**) y el cierre de calidad. El trabajo humano total asciende a **`304,0 h`** repartidas de forma equilibrada entre los cuatro recursos (`R1`: `85,0 h`; `R2`: `73,0 h`; `R3`: `73,0 h`; `R4`: `73,0 h`) con **`0` sobreasignaciones**. La @tbl-planificacion-practica resume todas las fases, tareas e hitos en total correspondencia con `projectlibre/history.qmd`.
 
 | Código | Tarea / Hito | Responsable(s) | Inicio | Fin | Entregable Asociado |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| `T-01` | `[Pendiente sincronizar con ProjectLibre]` | Grupo L | `[DD/MM/2026]` | `[DD/MM/2026]` | H1 — Solicitud |
+|:-----------|:-----------|:-----------|:-----------|:-----------|:-----------|
+| **`1.1`** | **Fase 1 — Arranque, Planificación y Solicitud (H1)** | Grupo L (`3,31 d`) | `18/11/2026` | `23/11/2026` | Bloque H1 |
+| `1.1.1` | Sesión de arranque en clase: análisis y entrevista IA (`17:30–20:00`, `2,5 h`) | `R1, R2, R3, R4` | `18/11/2026` | `18/11/2026` | Entrevista REE |
+| `1.1.2` | Revisión de transcripción, organización y requisitos iniciales | `R2, R3` | `19/11/2026` | `19/11/2026` | Borrador H1 |
+| `1.1.3` | Repositorio Quarto/GitHub, plantilla y preliminares base | `R1` | `19/11/2026` | `19/11/2026` | Estructura base |
+| `1.1.4` | Descripción breve, objetivos y reducción de la entrevista | `R2` | `20/11/2026` | `23/11/2026` | H1 (`01`, borrador `02`) |
+| `1.1.5` | Portada, preliminares y migración a Quarto de la entrevista | `R3` | `20/11/2026` | `20/11/2026` | H1 (`02`) y Prelim. |
+| `1.1.6` | Maquetación de transcripción íntegra (Anexo A) | `R4` | `20/11/2026` | `23/11/2026` | Anexo A |
+| `1.1.7` | Gobierno del proyecto, WBS interno y seguimiento | `R1` | `20/11/2026` | `23/11/2026` | Gobierno WBS |
+| **`1.1.8`** | **Hito H1 — Solicitud del Proyecto completada (`0 d`)** | Grupo L | `23/11/2026` | `23/11/2026` | **H1** |
+| **`1.2`** | **Fase 2 — Listas TFEA Individuales (H2)** | Grupo L (`1 d`) | `24/11/2026` | `24/11/2026` | Bloque H2 |
+| `1.2.1` | Lista TFEA individual — Amirhossein Saeidifar | `R1` | `24/11/2026` | `24/11/2026` | H2 (`01`) |
+| `1.2.2` | Lista TFEA individual — Miguel Rodríguez Couso | `R2` | `24/11/2026` | `24/11/2026` | H2 (`02`) |
+| `1.2.3` | Lista TFEA individual — Nicolás Pintos González | `R3` | `24/11/2026` | `24/11/2026` | H2 (`03`) |
+| `1.2.4` | Lista TFEA individual — Saeed O. S. Rusrus | `R4` | `24/11/2026` | `24/11/2026` | H2 (`04`) |
+| **`1.2.5`** | **Hito H2 — Listas TFEA individuales completadas (`0 d`)** | Grupo L | `24/11/2026` | `24/11/2026` | **H2** |
+| **`1.3`** | **Fase 3 — Reunión TFEA en Clase y Listas Consensuadas Globales (H3)** | Grupo L (`2,5 h`) | `25/11/2026` | `25/11/2026` | Bloque H3 |
+| `1.3.1` | Reunión TFEA en clase con todos los grupos y listas consensuadas globales (`17:30–20:00`) | `R1, R2, R3, R4` | `25/11/2026` | `25/11/2026` | H3 (congelada) |
+| **`1.3.2`** | **Hito H3 — Listas consensuadas globales congeladas (`0 d`)** | Grupo L | `25/11/2026` | `25/11/2026` | **H3** |
+| **`1.4`** | **Fase 4 — Miniespecificaciones (H4)** | Grupo L (`4 d`) | `26/11/2026` | `01/12/2026` | Bloque H4 |
+| `1.4.1` | Miniespecificaciones de Objetos y Operaciones | `R2` | `26/11/2026` | `30/11/2026` | H4 (`OBJ`/`OPE`) |
+| `1.4.2` | Miniespecificaciones de Restricciones, borrador REN y spec ProjectLibre | `R3` | `26/11/2026` | `27/11/2026` | H4 (`RES`) y Spec |
+| `1.4.3` | Cierre en Quarto de Criterios de Rendimiento y prep. anexos | `R4` | `26/11/2026` | `27/11/2026` | H4 (`REN`) y Bib. |
+| `1.4.4` | Control de alcance y revisión intermedia de PRs | `R1` | `30/11/2026` | `01/12/2026` | Revisión H4 |
+| **`1.4.5`** | **Hito H4 — Miniespecificaciones completadas (`0 d`)** | Grupo L | `01/12/2026` | `01/12/2026` | **H4** |
+| **`1.5`** | **Fase 5 — Listas Refinadas, Justificaciones y Anexos (H5)** | Grupo L (`3 d`) | `02/12/2026` | `04/12/2026` | Bloque H5 |
+| `1.5.1` | Discusión grupal, listas refinadas y justificación de cambios | `R1, R2, R3, R4` | `02/12/2026` | `02/12/2026` | H5 (`01`, `02`) |
+| `1.5.2` | Carga nativa ProjectLibre (`.pod`/`.xml`) y Gantt | `R4` | `03/12/2026` | `03/12/2026` | `.pod`, `.xml`, Gantt |
+| `1.5.3` | Validación preliminar de trazabilidad (`H1↔H3↔H4`) | `R3` | `03/12/2026` | `03/12/2026` | Check trazabilidad |
+| `1.5.4` | Miniespecificaciones nuevas y actualizadas (delta H5) | `R3` | `04/12/2026` | `04/12/2026` | H5 (`03`) |
+| `1.5.5` | Anexos finales (Bibliografía y Relación de documentos) | `R4` | `04/12/2026` | `04/12/2026` | Anexos B y C |
+| `1.5.6` | Revisión de *Pull Requests* de H5 y actualización metodológica | `R1` | `03/12/2026` | `04/12/2026` | Cierre H5 |
+| **`1.5.7`** | **Hito H5 — Listas refinadas y anexos completados (`0 d`)** | Grupo L | `04/12/2026` | `04/12/2026` | **H5** |
+| **`1.6`** | **Fase 6 — QA, Compilación y Entrega Final** | Grupo L (`1 d`) | `07/12/2026` | `07/12/2026` | Entrega v1.0 |
+| `1.6.1` | Auditoría integral de calidad (QA) y referencias | `R1, R2, R3` | `07/12/2026` | `07/12/2026` | Acta QA (`4 h`) |
+| `1.6.2` | Compilación PDF, ZIP plano y entrega en Aula Virtual | `R1, R4` | `07/12/2026` | `07/12/2026` | PDF + `.pod` (`4 h`) |
+| **`1.6.3`** | **Entrega final en Aula Virtual (`FNLT 07/12 23:59`, `0 d`)** | Grupo L | `07/12/2026` | `07/12/2026` | **Cierre oficial** |
 
 : Planificación resumida de la práctica en ProjectLibre {#tbl-planificacion-practica tbl-colwidths="[10,32,20,12,12,14]"}
+
+::: {.content-visible when-format="html"}
+::: {.callout-warning}
+## Nota interna para WBS 1.1.3b — Calendario `Grupo L` y restricciones `SNET`/`FNLT`
+
+Antes de introducir las tareas en **ProjectLibre**, crea el calendario personalizado **`Grupo L`** (copia de `Estándar`) con horario **`L–V: 09:00–13:00` y `16:00–20:00`** (`8 h/día`) y asígnalo tanto al proyecto como a los 4 recursos (`R1`–`R4`). Recuerda aplicar las tres restricciones indicadas en `projectlibre/history.qmd` (**`SNET 18/11/2026 17:30`** en `UID 3`, **`SNET 25/11/2026 17:30`** en `UID 18` y **`FNLT 07/12/2026 23:59`** en `UID 37`), dejando el resto en `ASAP`. *(Nota sobre `.xml`: exportar solo para auditoría, nunca reimportar sobre `.pod`.)*
+:::
+:::
 
 ## Diagrama de Gantt {#sec-gantt-projectlibre}
 
