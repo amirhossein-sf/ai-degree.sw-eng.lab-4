@@ -5,6 +5,10 @@
 
 Aplicación Python con interfaz gráfica para predicción de series temporales (caso **REE / MLSoft**) desarrollada bajo el marco **Scrum** con **Taiga**, **Git** y **GitHub**.
 
+> **Separación de alcances del proyecto:**
+> - **Alcance Scrum del producto (Taiga):** Historias de Usuario del cliente (`US #1`–`#7`), investigación inicial, código (`src/`), pruebas (`tests/`) y documentación técnica de usuario (`README.md`, `US #7`).
+> - **Alcance documental de la asignatura (GitHub Issues / WBS):** Memoria académica formal en `docs/` (compilada a PDF) y registro documental del proceso, sin duplicar tarjetas de Taiga.
+
 ---
 
 ## Guía de Instalación y Despliegue *(Entregable Software)*

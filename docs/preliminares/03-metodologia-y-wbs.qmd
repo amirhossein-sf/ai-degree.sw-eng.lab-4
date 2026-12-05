@@ -8,6 +8,15 @@
 :::
 :::
 
+## Separación entre el Alcance Scrum y el Alcance Documental de la Asignatura {#sec-separacion-alcances}
+
+Con el fin de mantener una gestión transparente y evitar duplicidades entre herramientas, el Grupo L distingue explícitamente dos ámbitos complementarios de trabajo dentro del proyecto:
+
+1. **Alcance Scrum del producto (gestionado en Taiga):** Comprende exclusivamente el desarrollo ágil del producto software solicitado por el *Product Owner* (`US #1`–`#7`), incluyendo la configuración inicial del repositorio, la fase de investigación y refinamiento de historias de usuario, la implementación del código (`src/`), las pruebas (`tests/`) y la documentación técnica orientada a la operación y mantenimiento del sistema (`README.md`, `US #7`). Todo el ciclo Scrum (*Product Backlog*, *Sprint Backlog*, tablero de tareas y gráfico *Burndown*) tiene a **Taiga** como fuente única de verdad.
+2. **Alcance documental de la memoria académica (gestionado mediante GitHub Issues y WBS interna):** Comprende los entregables propios de la evaluación universitaria que no forman parte del *Product Backlog* del cliente (la redacción modular de esta memoria en `docs/`, el registro estructurado de la investigación previa y evidencias de proceso, los informes individuales y el control de calidad del PDF final).
+
+Ambos ámbitos conviven en un único repositorio de GitHub sin acoplamiento innecesario: las ramas y los *Pull Requests* enlazan las contribuciones técnicas con su Historia de Usuario en Taiga (`US#<N>`) y las contribuciones de la memoria con su *Issue* de GitHub (`Closes #<N>`), garantizando trazabilidad completa de extremo a extremo.
+
 ## Estructura de Desglose de Trabajo (WBS) {#sec-wbs-interno}
 
 La @fig-wbs-interno y la @tbl-wbs-modulos recogen el desglose completo de entregables de la Práctica 4 con aislamiento de ficheros para evitar conflictos en paralelo.

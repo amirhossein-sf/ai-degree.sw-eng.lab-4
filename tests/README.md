@@ -1,5 +1,5 @@
-# `tests/` — Pruebas del Software
+# `tests/` — Pruebas del Proyecto
 
-Directorio reservado para las pruebas del código Python en `src/` (requisito estructural de US `#1`).
+Directorio reservado para las pruebas del software en `src/`.
 
-> La estrategia concreta de pruebas (por ejemplo, `pytest`) se acordará durante el Sprint. *(Nota: por especificación de la práctica, el plan de pruebas y sus resultados no se incluyen en la memoria PDF.)*
+El equipo decidirá el enfoque, la estructura y los contenidos de este directorio (así como cualquier nota o documentación interna que consideremos útil mantener para nuestro propio trabajo).

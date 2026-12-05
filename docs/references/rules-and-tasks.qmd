@@ -3,17 +3,27 @@ title: "Guía de Arranque, Reglas y Lista Pre-Sesión (Mié. 09/12)"
 lang: es
 ---
 
-> **Solo vista HTML** — Referencia interna para el Grupo L y agentes. Excluido del PDF (`Typst`).
+> **Solo vista HTML** — Referencia interna para el Grupo L. Excluido del PDF (`Typst`).
 
-## Prioridad Inmediata: Preparación Antes de la Sesión del Miércoles `2026-12-09`
+## Separación Clara de Alcances (Uso Interno del Equipo)
 
-1. **Acceso a Taiga verificado** para los 4 integrantes *(URL/credenciales locales en `_handoff/taiga-access.local.md`, nunca en Git)*.
-2. **Confirmar rol de Scrum Master (SM)** (1 persona del grupo; todos somos Dev Team; el profesor es Product Owner).
-3. **H1 — Revisar y estimar el Product Backlog** publicado por el PO en Taiga (comprender cada Historia de Usuario y anotar dudas para el PO el miércoles `09/12`).
+Para evitar duplicar seguimiento y mantener una única fuente de verdad, el proyecto separa explícitamente **dos alcances distintos**:
+
+| Alcance | Herramienta Principal | Qué Cubre | Repositorio / Ficheros |
+| :--- | :--- | :--- | :--- |
+| **1. Alcance Scrum del Producto** *(desarrollo ágil con el PO)* | **Taiga** *(Product Backlog, Sprints, Taskboard, Burndown)* | Historias de Usuario del cliente (`US #1`–`#7`), incluida la fase de investigación inicial sobre las historias, el incremento software Python + GUI, las pruebas y la documentación técnica de operación/usuario (`US #7`). | `src/`, `tests/`, `README.md` |
+| **2. Alcance Documental de la Memoria Académica** *(entregable de la asignatura)* | **GitHub Issues** *(WBS interna + Pull Requests)* | Memoria formal en PDF para el profesor (uso de Scrum, gestión Git/GitHub, explicación del software, informes individuales, anexos y QA), además de la documentación asociada a cada fase de investigación o hito. | `docs/` (`_book/Grupo_L_Memoria_Practica_4_V1.0.pdf`) |
+
+- **Regla de enlace (sin duplicar tarjetas):** Las tareas Scrum viven en Taiga; las tareas de la memoria académica viven en GitHub Issues. Los Pull Requests enlazan ambos mundos citando `Taiga: US#<N>` (cuando corresponde a Scrum) y/o `Closes #<issue>` (cuando corresponde a documentación WBS).
+
+## Prioridad Inmediata: Arranque del Repositorio e Investigación Inicial (H1)
+
+1. **Clonar el repositorio y verificar acceso:** Cada integrante clona el repo en local, comprueba el entorno y confirma su funcionamiento (requisito de `US #1`).
+2. **Investigación inicial de las Historias de Usuario (`US #2`–`#7`):** Dado que las historias del Backlog requieren clarificación técnica y funcional antes del Sprint Planning, se abre una fase de investigación en Scrum cuya parte documental queda registrada en GitHub Issues.
+3. **Confirmar rol de Scrum Master (SM)** (1 persona del grupo; todos somos Dev Team; el profesor es Product Owner).
 4. **Preparar decisiones abiertas para Sprint Planning (H2)** *(sin prejuzgar antes del acuerdo del equipo)*:
-   - Arquitectura base de `src/`, selección de librerías Python de series temporales y framework de GUI.
+   - Arquitectura base de `src/` y `tests/`, librerías Python de series temporales y framework de GUI.
    - Convención de estilo de código, política de ramas/commits y Definition of Done (DoD).
-5. **Configurar el repositorio remoto en GitHub** y protección de `main`.
 
 ## Reglas Clave de la Práctica 4
 
