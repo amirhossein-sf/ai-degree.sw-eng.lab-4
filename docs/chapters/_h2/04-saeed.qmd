@@ -8,16 +8,57 @@
 
 ### Lista de Objetos
 
-- `[Elemento]`
+- Demanda eléctrica (programada en los mercados y real medida en subestaciones)
+- Predicción de demanda
+- Modelo predictivo
+- Optimizador de modelos
+- Previsión de generación renovable (eólica y solar)
+- Datos meteorológicos
+- Datos de telemedida (`SCADA/EMS`, cada `12 s`)
+- Base de datos de series temporales y almacén de datos corporativo
+- Proceso ETL (carga y limpieza de datos)
+- Alerta de riesgo de frecuencia
+- Límites de seguridad de la red (criterio `N-1`)
+- Centros de control: CECOEL y CECRE
+- Usuarios: operador de sala de control, ingeniero eléctrico de REE, usuario público
+- Modo privado (entrenamiento y gestión de modelos)
+- Portal web público
+- Registro de trazabilidad (predicciones, modelos activos, datos y alertas)
 
 ### Lista de Operaciones
 
-- `[Elemento]`
+- Recoger e integrar los datos de telemedida, mercado y meteorología (ETL)
+- Predecir la demanda eléctrica a corto plazo
+- Comparar la demanda programada con la demanda real y calcular el desvío
+- Seleccionar automáticamente el mejor modelo en producción (optimizador)
+- Entrenar, validar y promover modelos desde el modo privado
+- Prever la generación eólica y solar
+- Comprobar la previsión renovable contra los límites de seguridad de la red
+- Generar y enviar alertas a CECOEL con la magnitud en MW
+- Mostrar predicciones y alertas en la sala de control
+- Publicar datos agregados en el portal público (consulta y descarga de series)
+- Registrar cada predicción, modelo y alerta para poder revisarla después
+- Gestionar usuarios y permisos de acceso
 
 ### Lista de Restricciones
 
-- `[Elemento]`
+- El error medio de la predicción de demanda debe ser menor del `1,5 %–2 %`
+- El sistema debe funcionar `24/7` sin interrupciones
+- Debe integrarse con la infraestructura existente de REE (`SCADA/EMS`, fibra óptica, bases de datos), sin sustituirla
+- Se debe cumplir el acuerdo de confidencialidad (NDA)
+- El núcleo operativo y el modo privado deben estar dentro de la red interna / nube privada de REE
+- El portal público debe estar aislado en una nube externa y ser de solo lectura
+- Solo el personal autorizado puede entrenar o cambiar modelos
+- Entrega como solución «llave en mano»
+- Plazo máximo del proyecto: `10 meses`
+- Presupuesto máximo: `100.000 €`
 
 ### Lista de Criterios de Rendimiento
 
-- `[Elemento]`
+- Error de predicción de demanda por debajo del `1,5 %–2 %`
+- Procesar los datos de telemedida al ritmo de llegada (cada `12 s`)
+- Emitir las alertas con antelación suficiente para arrancar generación síncrona y mantener los `50 Hz`
+- Alta disponibilidad del sistema (funcionamiento continuo `24/7`)
+- Interfaz del modo privado sencilla e intuitiva para los ingenieros
+- Respuesta rápida del portal público en consultas y descargas
+- Trazabilidad completa: toda predicción y alerta se puede verificar después
