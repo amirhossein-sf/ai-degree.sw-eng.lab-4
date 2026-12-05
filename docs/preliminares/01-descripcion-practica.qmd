@@ -1,13 +1,15 @@
 # Descripción de la práctica {#sec-descripcion-practica}
 
-::: callout-important
-## Criterios de Evaluación y Éxito — WBS 1.1.2 *(eliminar este aviso antes de v1.0)*
+::: {.content-visible when-format="html"}
+::: {.callout-important}
+## Alcance, DoD y Criterios QA — WBS 1.1.2
 
 - **`01_GuiónPractica_TFEA_2026_2027.pdf`:**
   - *Factor puntuable:* **Estructura de la práctica** (contextualización en Ingeniería del Software, objetivos de aprendizaje TFEA, enfoque colaborativo frente a la mentalidad "nosotros y ellos" y consolidación de *brainstorming*).
   - *Alcance:* Enlazar expresamente los 5 hitos (**H1–H5**) y la planificación en **ProjectLibre**, respetando el plazo (**7 de diciembre de 2026, 23:59**).
 - **`02_AnexoPracticaAnalisisRequisitos.pdf`:**
   - Situar la continuidad con el escenario **MLSoft–REE** (sistema eléctrico peninsular y balear, **CECOEL** y **CECRE**, precisión de demanda `< 1,5 %–2 %`, frecuencia `50 Hz`, producto *"llave en mano"*, **NDA**, migración/despliegue cloud y supuestos de `10 meses` con penalizaciones y `~100.000 €`).
+:::
 :::
 
 ## Contextualización Académica y Entorno del Problema
@@ -26,5 +28,5 @@ Para garantizar un suministro continuo y seguro, el sistema eléctrico español 
 - **Objetivo general:** Comprender la importancia de una correcta captura de requisitos y aplicar de forma rigurosa la metodología **TFEA** en equipo —consolidando el trabajo colaborativo y la técnica de *brainstorming*— para capturar, consensuar, especificar y refinar los requisitos iniciales del sistema de predicción de demanda eléctrica y generación renovable de REE.
 - **Alcance cubierto:** El documento desarrolla de forma secuencial y trazable los cinco hitos de la práctica: la *Solicitud del Proyecto* y la entrevista curada con el cliente simulado en @sec-solicitud-proyecto (**H1**), las listas TFEA individuales de cada integrante en @sec-listas-individuales (**H2**), las listas consensuadas en clase congeladas como línea base en @sec-listas-consensuadas (**H3**), las miniespecificaciones en lenguaje natural de todos sus elementos en @sec-miniespecificaciones (**H4**) y las listas refinadas definitivas con justificación de cambios y miniespecificaciones nuevas o actualizadas en @sec-listas-refinadas (**H5**). El alcance se completa con la metodología real y evolución del grupo (@sec-planificacion-practica), la planificación formal de la práctica en **ProjectLibre** (@sec-planificacion-projectlibre) y los anexos de soporte (@sec-anexo-entrevista-completa, @sec-anexo-bibliografia y @sec-anexo-relacion-documentos).
 - **Restricciones y condicionantes:**
-  - *Condicionantes académicos de la práctica:* Realización en el grupo habitual de **4 personas** (**Grupo L**), entrega obligatoria en el Aula Virtual antes del **7 de diciembre de 2026 a las 23:59**, interacción con un cliente simulado mediante **Agente IA** para la obtención de requisitos, respeto a la estructura de la plantilla oficial y calendarización obligatoria de la práctica en **ProjectLibre** (sin requerirse la elaboración formal de una EDT entregable).
+  - *Condicionantes académicos de la práctica:* Realización en el grupo habitual de **4 personas** (**Grupo L**), entrega obligatoria en el Aula Virtual antes del **7 de diciembre de 2026 a las 23:59**, interacción con un cliente simulado mediante **Agente IA** para la obtención de requisitos, respeto a la estructura de la plantilla oficial y calendarización obligatoria de la práctica en **ProjectLibre**.
   - *Supuestos y restricciones del escenario MLSoft–REE:* Plazo máximo de desarrollo de **10 meses** sujeto a penalizaciones económicas por retraso; presupuesto ajustado de aproximadamente **100.000 €**; firma obligatoria de un acuerdo de confidencialidad (**NDA**) para el acceso a datos, planos y procesos críticos de REE; entrega de un producto **"llave en mano"** que otorgue autonomía operativa sin dependencia de terceros; exigencias técnicas de precisión (**error medio \< 1,5 %–2 %**) y estabilidad de red (**50 Hz**); planteamiento inicial de migración y despliegue en nube (*Google Cloud* en el anexo descriptivo, contrastado durante la entrevista con las restricciones de seguridad de infraestructuras críticas de REE y reconciliado en **H5**); y condicionantes internos de MLSoft, empresa de reciente creación con una plantilla de `10` personas (`3` ingenieros informáticos y `2` graduados en IA asignados al proyecto) e infraestructura TI nueva aún no completamente validada.

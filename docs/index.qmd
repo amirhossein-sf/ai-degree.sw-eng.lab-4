@@ -33,11 +33,13 @@ Saeed O. S. Rusrus
 
 # Datos Generales de la Entrega {.unnumbered}
 
+::: {.content-visible when-format="html"}
 ::: {.callout-important}
-## Criterios de Evaluación y Éxito — WBS 1.1.2 *(eliminar este aviso antes de v1.0)*
+## Alcance, DoD y Criterios QA — WBS 1.1.2
 - **`01_GuiónPractica_TFEA_2026_2027.pdf`:** *Estructura de la práctica* conforme a `Plantilla_practicas.docx`; grupo de 4 personas; entrega obligatoria en Aula Virtual antes del **7 de diciembre de 2026 a las 23:59**.
 - **`Plantilla_practicas.docx`:** Completar portada, datos generales, miembros, tabla de autoría/firmas (*Preparado / Revisado / Aceptado*) e historial de versiones (`v1.0` debe coincidir con el nombre del fichero `Grupo_L_Memoria_Practica_3_V1.0.pdf`).
 - **`02_AnexoPracticaAnalisisRequisitos.pdf`:** El alcance ejecutivo debe situar correctamente el encargo de **Red Eléctrica de España (REE)** a **MLSoft** (predicción de demanda eléctrica y generación renovable en Península y Baleares).
+:::
 :::
 
 ## Portada y Control del Documento {.unnumbered}
@@ -60,25 +62,26 @@ Saeed O. S. Rusrus
 
 ### Miembros del Grupo L {.unnumbered}
 
-| Integrante | Rol Asignado en la Práctica |
+::: {.content-visible when-format="html"}
+::: {.callout-note}
+## Aviso para los integrantes del grupo — Roles reales vs. escenario simulado
+Esta práctica incluye un **escenario simulado** en el que el equipo asume los roles técnicos exigidos por el ejercicio (*Analistas, Director proyecto, Responsable de calidad, Redactor documental, Gestor documental*), detallados en la segunda parte del documento (`@sec-roles-simulados`).
+
+En esta **primera parte del libro** se documentan los **roles reales** con los que desarrollamos el proyecto:
+
+- **Primera parte del libro:** trata sobre **nosotros como grupo real** (quiénes somos, nuestros roles reales, nuestra WBS interna y nuestra metodología de trabajo).
+- **Segunda parte del libro (*Documentación de la práctica*):** desarrolla los **ejercicios propios de la práctica** (planificación simulada en ProjectLibre e hitos H1–H5).
+:::
+:::
+
+| Integrante | Rol Real en el Proyecto |
 | :--- | :--- |
-| **Amirhossein Saeidifar** | Director del Proyecto · Analista (H2) |
-| **Nicolás Pintos González** | Responsable de Calidad · Analista |
-| **Miguel Rodríguez Couso** | Redactor Documental · Analista |
-| **Saeed O. S. Rusrus** | Gestor Documental · Analista |
+| **Amirhossein Saeidifar** | Director del Proyecto y *Gatekeeper* de Calidad · Analista (H2) |
+| **Nicolás Pintos González** | Responsable de Calidad y Documentación Técnica · Analista |
+| **Miguel Rodríguez Couso** | Redactor Técnico y Especialista de Dominio · Analista |
+| **Saeed O. S. Rusrus** | Gestor Documental y Empaquetado · Analista |
 
 : Miembros del grupo {.unnumbered tbl-colwidths="[40,60]"}
-
-::: {.callout-note}
-## Roles que deben ser asignados *(eliminar este aviso antes de v1.0)*
-Los siguientes roles deben asignarse entre los integrantes del Grupo L en la tabla anterior:
-
-- **Analistas**
-- **Director proyecto**
-- **Responsable de calidad**
-- **Redactor documental**
-- **Gestor documental**
-:::
 
 ---
 
