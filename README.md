@@ -34,7 +34,7 @@ quarto preview docs --profile web --to quarto-kit-html
 quarto render docs --to typst
 
 # Sincronizar o verificar la extensión fijada quarto-kit@v0.1.1
-./scripts/sync-quarto-kit.sh --dry-run
+./scripts/sync-quarto-kit.sh --source <ruta-o-owner/repo> --dry-run
 ```
 
 ## Estructura del Repositorio

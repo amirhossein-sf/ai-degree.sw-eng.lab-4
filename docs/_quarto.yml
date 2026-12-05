@@ -44,9 +44,6 @@ book:
 
 bibliography: references.bib
 
-filters:
-  - quarto-kit
-
 doc-meta:
   layout: book
   header-left: "Desarrollo Ágil con Scrum — Práctica 4"
@@ -64,6 +61,10 @@ doc-meta:
 format:
   quarto-kit-html: default
   typst:
+    filters:
+      - _extensions/quarto-kit/filters/code-include.lua
+      - at: pre-finalize
+        path: _extensions/quarto-kit/filters/typst-meta.lua
     papersize: a4
     toc: true
     toc-depth: 3

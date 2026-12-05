@@ -1,6 +1,6 @@
 # Changes here will be overwritten by Copier; do not edit manually.
 _commit: v0.1.0
-_src_path: /home/amirhossein/pro/projects/kits/projects-kit
+_src_path: projects-kit
 affiliation: Universidad de Santiago de Compostela · Grado en Inteligencia Artificial
     (2026–2027)
 authors: Amirhossein Saeidifar, Miguel Rodríguez Couso, Nicolás Pintos González, Saeed
@@ -17,5 +17,5 @@ project_slug: lab-4-scrum
 project_summary: Aplicación Python con interfaz gráfica para predicción de series
     temporales (REE / MLSoft) desarrollada con Scrum, Taiga y GitHub.
 quarto_kit_ref: v0.1.1
-quarto_kit_source: ${HOME}/pro/projects/kits/quarto-kit
+quarto_kit_source: ""
 repo_owner: amirhossein-sf

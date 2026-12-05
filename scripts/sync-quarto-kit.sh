@@ -7,7 +7,7 @@ set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 DOCS_DIR="${ROOT_DIR}/docs"
-DEFAULT_SOURCE="${HOME}/pro/projects/kits/quarto-kit"
+DEFAULT_SOURCE=""
 DEFAULT_REF="v0.1.1"
 SOURCE="${QUARTO_KIT_SOURCE:-${DEFAULT_SOURCE}}"
 REF="${QUARTO_KIT_REF:-${DEFAULT_REF}}"
@@ -45,6 +45,12 @@ while [[ $# -gt 0 ]]; do
 done
 
 SOURCE="$(expand_home_path "${SOURCE}")"
+
+if [[ -z "${SOURCE}" ]]; then
+  echo "ERROR: Specify a quarto-kit source via --source <path-or-owner/repo> or QUARTO_KIT_SOURCE." >&2
+  usage >&2
+  exit 1
+fi
 
 if [[ ! -d "${DOCS_DIR}" ]]; then
   echo "ERROR: docs/ directory not found at ${DOCS_DIR}" >&2
