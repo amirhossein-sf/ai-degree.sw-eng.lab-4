@@ -1,11 +1,219 @@
 # Transcripción íntegra de la entrevista con el cliente simulado {#sec-anexo-entrevista-completa}
 
-::: {.content-visible when-format="html"}
 ::: {.callout-important}
-## Alcance, DoD y Criterios QA — WBS 1.7.1
+## Criterios de Evaluación y Éxito — WBS 1.7.1 *(eliminar antes de v1.0)*
 - **`01_GuiónPractica_TFEA_2026_2027.pdf`:** Respalda de forma íntegra y trazable el hito **H1** (*entrevista con preguntas + respuestas con el cliente simulado por Agente IA*), referenciado desde `@sec-h1-entrevista`.
 - **`02_AnexoPracticaAnalisisRequisitos.pdf` & `Plantilla_practicas.docx`:** Conservar fielmente todas las preguntas y respuestas de la sesión sobre el sistema **REE** (incluyendo enlace de origen), ubicando este anexo técnico **antes** de los dos anexos finales obligatorios (*Bibliografía* y *Relación de documentos*).
 :::
-:::
 
-`[Incluir aquí la transcripción completa y fiel de la sesión con el cliente simulado de REE (con enlace de sesión y formato claro de turnos de pregunta/respuesta), referenciada desde @sec-h1-entrevista.]`
+**Enlace de la sesión original (Gemini):** <https://gemini.google.com/app/88e4cc78ec414948>
+
+A continuación se recoge, de forma literal y en orden cronológico, la conversación completa mantenida por el equipo de análisis de **MLSoft** con el representante de **Red Eléctrica de España (REE)** simulado por un agente de IA. La versión curada de las preguntas clave se encuentra en @sec-h1-entrevista.
+
+#### Turno 1 {.unnumbered}
+
+**Analista (MLSoft):** Hola, buenos días. Soy el director de proyecto de MLSoft y vengo a mantener nuestra primera reunión para conocer vuestras necesidades sobre el nuevo sistema de predicción para el CECOEL y el CECRE
+
+**Cliente (REE):** Buenos días. Bienvenido a Red Eléctrica.
+
+Como sabes, nuestro trabajo aquí en el entorno del CECOEL y el CECRE es garantizar en todo momento el equilibrio instantáneo entre la generación y la demanda en la red de transporte peninsular y balear. Dado que nuestra capacidad de almacenamiento a gran escala es limitada y el peso de las renovables es cada vez mayor, necesitamos anticiparnos con mucha exactitud para mantener la estabilidad del sistema y la frecuencia en los 50 Hz.
+
+Para lograrlo, necesitamos que desarrolléis una solución basada en inteligencia artificial que cubra dos grandes bloques operativos: por un lado, un **módulo de estimación de la demanda eléctrica**, y por otro, un **módulo de previsión de generación renovable** para apoyar las decisiones del CECRE.
+
+Nosotros ya disponemos de toda la infraestructura física y de telecomunicaciones desplegada —red de fibra, enlaces SCADA/EMS y telemedida en tiempo real—, así que el encargo se centra puramente en el desarrollo de este software predictivo y su integración operativa.
+
+¿Por dónde te gustaría empezar a detallar los requisitos?
+
+#### Turno 2 {.unnumbered}
+
+**Analista (MLSoft):** ¿Cuales son los objetivos principales que queréis que cumpla el producto?
+
+**Cliente (REE):** Los objetivos principales del nuevo sistema se dividen en dos grandes pilares operativos para apoyar nuestras salas de control (CECOEL y CECRE) y garantizar en todo momento la seguridad del suministro y la estabilidad de la red a **50 Hz**:
+
+1.  **Anticipar y optimizar la estimación de la demanda eléctrica:** Necesitamos un sistema que combine distintas técnicas predictivas con los datos de la demanda programada (casada en mercado) y la demanda real que medimos en las subestaciones. El objetivo es minimizar al máximo el desvío —exigimos mantener los errores medios por debajo del **1,5% - 2%**— para poder programar con eficiencia la producción de las centrales. Además, este módulo debe servir tanto a nuestros operadores internos (para entrenar, ajustar y poner en producción los mejores modelos) como al exterior, ofreciendo transparencia en tiempo real a comercializadores y consumidores.
+
+2.  **Prever la generación renovable a corto plazo y alertar sobre la estabilidad del sistema:** Para el CECRE, el objetivo es anticipar la producción eólica y solar. Como esta generación es asíncrona y dependiente de la meteorología, su peso en el *mix* energético tiene un límite de seguridad para no comprometer la inercia ni la frecuencia de la red. El sistema debe ser capaz de cruzar esa previsión renovable con los umbrales de seguridad y **emitir alertas tempranas al CECOEL** cuando sea necesario arrancar generación síncrona de respaldo (ciclos combinados, hidráulica, etc.).
+
+En definitiva, buscamos una herramienta de apoyo a la decisión que nos dé margen de maniobra ante la variabilidad renovable y nos permita mantener el equilibrio instantáneo entre generación y consumo con la máxima precisión.
+
+¿Sobre cuál de estos dos módulos te gustaría profundizar primero?
+
+#### Turno 3 {.unnumbered}
+
+**Analista (MLSoft):** ¿Cuanto conocimiento tenéis sobre informática y el uso de modelos de IA?
+
+**Cliente (REE):** Nuestro perfil en el equipo de operación de REE es eminentemente de **ingeniería eléctrica y control de sistemas de potencia**. Dominamos a la perfección la física de la red de transporte en 220 kV y 400 kV, la regulación de frecuencia, los flujos de carga y la operación de los subsistemas SCADA/EMS y de telemedida.
+
+Sin embargo, **no somos especialistas en ciencia de datos ni en desarrollo de inteligencia artificial**. Contamos con toda la infraestructura de captura y almacenamiento de datos históricos y en tiempo real (como las telemedidas cada 12 segundos de los Centros de Control de Generación), pero desconocemos qué arquitecturas de algoritmos son las más adecuadas, qué variables concretas tienen mayor peso estadístico para entrenar los modelos o cómo estructurar los procesos ETL de manera óptima.
+
+Precisamente por eso hemos contratado a MLSoft: esperamos vuestro asesoramiento experto en esa capa de inteligencia artificial para diseñar, entrenar y poner en explotación los modelos, mientras nosotros os aportamos todo el conocimiento del dominio eléctrico y las reglas de operación de la red.
+
+¿Qué información técnica necesitáis de nuestra infraestructura o de nuestros datos para empezar a plantear vuestra propuesta de modelos?
+
+#### Turno 4 {.unnumbered}
+
+**Analista (MLSoft):** Bajo qué criterios deberían mandarse las notificaciones de CECRE a CECOEL?. Sabemos que debe activarse si disminuyen los niveles de generación de energía renovables, pero podríais profundizar más en esto?
+
+**Cliente (REE):** Las notificaciones y alertas desde el CECRE hacia el CECOEL se rigen por un doble criterio operativo: **mantener el equilibrio potencia-frecuencia (50 Hz)** ante caídas de recurso, y **garantizar la estabilidad dinámica y la inercia del sistema** ante excesos de generación asíncrona.
+
+En concreto, el sistema debe disparar una alerta a través del bus interno en tres escenarios críticos:
+
+-   **Déficit de cobertura por caída de recurso (Rampas descendentes):** Cuando la previsión a corto plazo detecta una bajada brusca en la producción eólica o solar que comprometa la cobertura de la curva de demanda esperada. En ese caso, el CECOEL necesita tiempo de antelación para dar consignas de arranque o subida de carga a las centrales de respaldo (ciclos combinados o hidráulica) y compensar ese hueco antes de que caiga la frecuencia.
+
+-   **Superación del umbral máximo de penetración asíncrona:** La generación eólica y solar se conecta a la red mediante electrónica de potencia (inversores) y no aporta inercia mecánica rotatoria como los alternadores síncronos. Si la previsión indica que el porcentaje de renovables en el *pool* va a superar el límite de seguridad establecido para ese escenario de demanda, el sistema debe alertar al CECOEL para acoplar grupos síncronos adicionales (o, en última instancia, para que el CECRE aplique limitaciones o *curtailment* a los parques).
+
+-   **Desviaciones críticas respecto a la telemetría en tiempo real:** Si el cruce entre la telemedida real que nos llega cada 12 segundos desde los Centros de Control de Generación (CCG) y la predicción a muy corto plazo muestra un desvío sustancial o se prevé saturación en la capacidad máxima de evacuación de algún nudo de la red de transporte (220 kV o 400 kV), comprometiéndose el criterio de seguridad N-1 o la respuesta ante huecos de tensión (*Fault Ride-Through*).
+
+Para cada alerta, el sistema no solo debe notificar el evento, sino indicar la **magnitud del desvío previsto en MW** y la **ventana temporal** en la que se va a producir, de modo que el operador de CECOEL sepa exactamente cuánta potencia síncrona debe movilizar y con qué urgencia.
+
+¿Necesitáis aclarar algún otro aspecto sobre la integración entre ambos centros o pasamos a detallar los requisitos de los módulos de software?
+
+#### Turno 5 {.unnumbered}
+
+**Analista (MLSoft):** Alguna vez habeis implementado algún otro software parecido en la empresa?
+
+**Cliente (REE):** Sí, por supuesto. En Red Eléctrica llevamos años utilizando herramientas de previsión estadística y modelos clásicos integrados en nuestros sistemas de operación, tanto para publicar las curvas de demanda real, prevista y programada como para realizar las estimaciones de generación eólica en el CECRE.
+
+Sin embargo, aquellos desarrollos eran sistemas más rígidos, basados en modelos estadísticos tradicionales que requieren mucha calibración manual y que hoy en día se quedan cortos ante la volatilidad y el volumen actual de potencia renovable conectada a la red. Nunca antes habíamos abordado una plataforma unificada como esta, que combine múltiples modelos de inteligencia artificial auto-optimizables en producción con un entorno de reentrenamiento para nuestros operadores y la generación automática de alertas de estabilidad hacia el CECOEL.
+
+¿Necesitáis saber algo más sobre nuestros sistemas actuales o queréis entrar en los requisitos funcionales de los módulos?
+
+*Fuentes citadas por el agente:*
+
+1.  [REE demanda - Red Eléctrica](https://demanda.ree.es/)
+
+#### Turno 6 {.unnumbered}
+
+**Analista (MLSoft):** Muy interesante, gracias. Como os imagináis trabajando con un software como el que nos estáis pidiendo?
+
+**Cliente (REE):** En el día a día operativo, este software tiene que integrarse de forma transparente en nuestro flujo de trabajo continuo 24/7, sin añadir fricción a la toma de decisiones en las salas de control. Visualizamos tres escenarios de uso bien diferenciados según el perfil del usuario:
+
+-   **En la sala de control (Operación en tiempo real):** Para los operadores del CECOEL y del CECRE, el sistema debe funcionar en segundo plano como un copiloto inteligente. No queremos que tengan que estar ajustando parámetros en mitad de un turno crítico; el optimizador debe seleccionar automáticamente en producción el modelo de demanda más preciso en cada momento y cruzar los datos con la telemedida real y la casación de mercado. Si el módulo renovable detecta un riesgo de desvío o de inestabilidad en los 50 Hz, la alerta debe saltar directamente en sus consolas a través del bus interno para que puedan dar consignas de arranque síncrono o redespacho de inmediato.
+
+-   **En el entorno de ingeniería y análisis (Modo Privado):** Fuera de la operación crítica en tiempo real, nuestros ingenieros autorizados entrarán al entorno privado para auditar el rendimiento de los modelos. Necesitamos poder lanzar procesos ETL automatizados que nutran los *datasets* con las últimas curvas reales y programadas, probar distintas arquitecturas de IA, reentrenarlas, validar que el error medio se mantiene por debajo de ese 1,5% - 2% y, una vez validado un modelo, promoverlo con un clic a la lista de modelos en explotación.
+
+-   **De cara al exterior (Modo Público):** Por otro lado, comercializadores y consumidores finales accederán a través de un portal web público e intuitivo. Allí podrán consultar en tiempo real las curvas de demanda (real, programada y prevista) y realizar consultas analíticas sobre el histórico de nuestro almacén de datos corporativo sin comprometer en absoluto el rendimiento ni la seguridad de los sistemas internos de control.
+
+¿Qué detalles técnicos o funcionales de alguno de estos entornos necesitáis que concretemos más?
+
+#### Turno 7 {.unnumbered}
+
+**Analista (MLSoft):** Que caracterísiticas "user-friendly" quereis que tenga el modo público de la aplicación web?
+
+**Cliente (REE):** Para el **Modo Público**, nuestro objetivo es que tanto los comercializadores eléctricos como cualquier consumidor final puedan consultar el estado del sistema de forma directa, intuitiva y transparente, sin necesidad de conocimientos técnicos avanzados.
+
+En concreto, la aplicación web debe ofrecer:
+
+-   **Visualización interactiva en tiempo real:** Gráficos claros donde se superpongan las tres curvas fundamentales —**demanda real** (medida en subestaciones), **demanda programada** (casada en mercado) y **demanda prevista** por vuestro sistema— permitiendo hacer zoom en tramos horarios concretos y ver los valores exactos en MW al pasar el cursor.
+
+-   **Consultas analíticas sencillas:** Filtros ágiles por rangos de fechas, franjas horarias o sistemas (Península y Baleares) para que el usuario pueda explorar el histórico de nuestro almacén de datos corporativo sin tener que escribir consultas complejas.
+
+-   **Descarga directa de datos:** Opciones rápidas para exportar las series consultadas en formatos abiertos estándar (como CSV o JSON), algo que los agentes del mercado y analistas externos valoran mucho para sus propios estudios.
+
+-   **Accesibilidad y rendimiento:** Un diseño web limpio, *responsive* (que funcione bien tanto en ordenador como en dispositivos móviles) y capaz de absorber picos de tráfico externos sin afectar en absoluto al rendimiento de los sistemas internos de operación del CECOEL.
+
+Por supuesto, este portal público debe estar completamente aislado a nivel de seguridad de nuestro Modo Privado, mostrando únicamente los resultados de inferencia y el almacén histórico autorizado, sin acceso alguno a la configuración ni al entrenamiento de los modelos.
+
+¿Necesitáis concretar algún aspecto sobre la seguridad, el volumen de usuarios o los detalles del Modo Privado?
+
+#### Turno 8 {.unnumbered}
+
+**Analista (MLSoft):** Que tipos de datos deberían recoger los sensores?
+
+**Cliente (REE):** En nuestra infraestructura actual de transporte y generación ya tenemos desplegada toda la sensórica y los sistemas de telemedida en campo, por lo que no debéis preocuparos por el hardware ni por instalar nuevos equipos.
+
+De nuestros subsistemas SCADA/EMS y de los Centros de Control de Generación (CCG) recogemos continuamente variables eléctricas y de estado de la red cada 12 segundos, entre las que destacan:
+
+-   **Magnitudes eléctricas en subestaciones (220 kV y 400 kV):** Flujos de potencia activa (MW) y reactiva (MVAr), niveles de tensión (kV), intensidad (A) y la frecuencia instantánea del sistema (50 Hz) para calcular la demanda real instantánea.
+
+-   **Telemedida de generación renovable (en CECRE):** Producción activa y reactiva en tiempo real de los parques eólicos y plantas solares conectadas, estado de disponibilidad de los aerogeneradores o inversores, y la consigna de limitación (*curtailment*) activa en cada instalación.
+
+-   **Estado topológico de la red:** Posición de interruptores, seccionadores y transformadores, que nos permite conocer la capacidad máxima de evacuación en cada nudo.
+
+-   **Datos de mercado y programación:** Las curvas de demanda y generación programada que nos llegan tras la casación en el mercado (OMIE) y los redespachos técnicos.
+
+Además de estas variables eléctricas, en nuestros sistemas también se integran datos meteorológicos (velocidad y dirección del viento, irradiancia solar, temperatura).
+
+Ahora bien, como os comentaba antes, nosotros garantizamos la captura y el almacenamiento de todos estos flujos de datos, pero **necesitamos vuestro asesoramiento como expertos en IA** para determinar cuáles de estas variables tienen verdadero peso estadístico para vuestros modelos predictivos, cómo debemos cruzarlas y qué frecuencia de muestreo os conviene más para los procesos ETL.
+
+¿Necesitáis conocer el formato o la arquitectura de nuestras bases de datos para diseñar esa ingesta?
+
+#### Turno 9 {.unnumbered}
+
+**Analista (MLSoft):** Sí. De hecho, nos gustaría conocer en detalle la estructura de vuestra base de datos para el proceso de perfilado y el desarrollo de las consultas SQL.
+
+**Cliente (REE):** Nuestros sistemas de operación están estructurados en dos capas de almacenamiento bien diferenciadas para no comprometer el rendimiento de los subsistemas críticos en tiempo real:
+
+1.  **Base de datos histórica de telemedida (Series Temporales):** Es el repositorio donde se vuelcan las lecturas recibidas cada **12 segundos** desde los subsistemas SCADA/EMS y los Centros de Control de Generación (CCG). Las tablas están indexadas por marca temporal (*timestamp* UTC/CET), identificador único del punto de medida (subestación de 220/400 kV, nudo o parque generador), tipo de magnitud eléctrica (MW, MVAr, kV, Hz) y un campo de calidad del dato (flags de validez de la telemetría).
+
+2.  **Almacén de Datos Corporativo (Data Warehouse relacional):** Aquí es donde se consolidan las curvas agregadas (generalmente en resoluciones diezminutales y horarias) junto con la información de mercado procedente de OMIE (demanda y generación programada), redespachos técnicos, histórico meteorológico y topología de red. Este almacén es precisamente el que deberá alimentar tanto los procesos ETL de vuestro Modo Privado como las consultas analíticas del Modo Público.
+
+Por motivos de seguridad de infraestructuras críticas, los esquemas físicos exactos, diccionarios de tablas y credenciales de acceso a entornos de desarrollo os los entregará nuestro departamento de Sistemas una vez firmada la apertura técnica del proyecto.
+
+Vuestro sistema deberá conectarse mediante conectores SQL estándar de solo lectura hacia este Data Warehouse corporativo (y hacia los buses de publicación en tiempo real), garantizando que ninguna consulta externa o proceso de entrenamiento de IA pueda bloquear o degradar las tablas operativas del CECOEL y el CECRE.
+
+¿Tenéis alguna duda más sobre el acceso a los datos o queréis pasar a revisar otros requisitos del proyecto?
+
+#### Turno 10 {.unnumbered}
+
+**Analista (MLSoft):** Sobre el histórico de datos, cuales son los datos más antiguos que conservais?
+
+**Cliente (REE):** En nuestro Almacén de Datos Corporativo conservamos series históricas consolidadas de demanda, generación por tecnologías y casación de mercado desde hace **más de 15 años** (prácticamente desde que se digitalizaron los registros sistemáticos del operador del sistema).
+
+No obstante, hay un matiz operativo importante que debéis tener en cuenta para vuestros procesos ETL:
+
+-   **Datos más antiguos (10-15 años):** Tienen una granularidad horaria y corresponden a una topología de red y a un *mix* energético muy distinto al actual, con mucha menos potencia solar fotovoltaica y eólica instalada.
+
+-   **Datos recientes (últimos 5-7 años):** Ya cuentan con resolución diezminutal en el Data Warehouse y con la telemedida de 12 segundos en la base de series temporales, reflejando con mucha mayor fidelidad la penetración renovable actual y los patrones modernos de consumo.
+
+Nosotros ponemos a vuestra disposición todo el histórico completo, pero como especialistas en ciencia de datos, esperamos que nos recomendéis qué ventana temporal es la más óptima para entrenar los modelos sin introducir sesgos por cambios estructurales en la red.
+
+¿Tenéis alguna otra consulta sobre los datos o queréis pasar a abordar otros requisitos del proyecto?
+
+#### Turno 11 {.unnumbered}
+
+**Analista (MLSoft):** Quienes deberían estar autorizados para acceder al modo privado de la app y qué conocimientos tienen sobre el funcionamiento de software de IA?
+
+**Cliente (REE):** Al **Modo Privado** únicamente debe tener acceso personal interno autorizado y acreditado de Red Eléctrica, organizado bajo un estricto control de roles y permisos:
+
+-   **Operadores de sala de control (CECOEL y CECRE):** Tendrán acceso operativo para supervisar en tiempo real qué modelo está en explotación, consultar las métricas de desvío y recibir las alertas de generación y demanda.
+
+-   **Ingenieros especialistas de operación y programación:** Serán los únicos con permisos para lanzar los procesos ETL de actualización de *datasets*, entrenar y validar nuevos modelos predictivos, y promoverlos a producción cuando demuestren que mantienen el margen de error por debajo del **1,5% - 2%**.
+
+-   **Administradores de sistemas de REE:** Encargados únicamente de la gestión de usuarios, credenciales y auditoría de seguridad, sin intervenir en la configuración funcional de los modelos.
+
+*Fuentes citadas por el agente:*
+
+1.  [Centros de Control Eléctrico - Red Eléctrica](https://www.ree.es/es/operacion/garantia-suministro-electrico/centros-control-cecoel)
+
+#### Turno 12 {.unnumbered}
+
+**Analista (MLSoft):** Que tipo de infraestructura de computación en la nube quereis que usemos para este proyecto?
+
+**Cliente (REE):** Por normativas de seguridad y protección de infraestructuras críticas nacionales, **la parte operativa y el Modo Privado de este sistema no pueden alojarse en una nube pública convencional**.
+
+La arquitectura debe seguir un esquema híbrido o segmentado que nuestro departamento de Sistemas ya tiene estandarizado:
+
+-   **Núcleo operativo y Modo Privado (*On-Premise* / Nube Privada de REE):** Todo el procesamiento de datos de telemedida, la ejecución de los procesos ETL, el entrenamiento de los modelos y el motor de inferencia en tiempo real deben desplegarse dentro de nuestros propios centros de procesamiento de datos (CPD) en una infraestructura *on-premise* (o nube privada corporativa aislada). El acceso a los buses de tiempo real del CECOEL y del CECRE debe permanecer estrictamente dentro de nuestro perímetro de red corporativo, sin exposición a internet.
+
+-   **Portal web del Modo Público (Zona Desmilitarizada / Nube gestionada):** Para la interfaz pública dirigida a comercializadores y usuarios finales, sí admitimos un despliegue en una infraestructura *cloud* externa (o en nuestra DMZ perimetral) que absorba los picos de tráfico y garantice alta disponibilidad. Eso sí, este entorno público solo podrá consumir datos ya procesados y publicados desde nuestro almacén de datos mediante APIs de solo lectura completamente aisladas de la red de control.
+
+En cuanto a los detalles técnicos concretos de servidores, capacidad de cómputo (CPU/GPU para el entrenamiento) o contenedores que necesitéis para vuestros algoritmos de IA, esperamos que seáis vosotros quienes dimensionéis los requisitos mínimos de hardware para que nuestro equipo de Sistemas os aprovisione las máquinas virtuales o nodos correspondientes dentro de nuestra infraestructura interna.
+
+¿Necesitáis alguna aclaración más sobre los requisitos de despliegue o queréis abordar otros aspectos del proyecto?
+
+#### Turno 13 {.unnumbered}
+
+**Analista (MLSoft):** Quereis que los modelos sigan alguna política de la empresa a la hora de responder y dar resultados?
+
+**Cliente (REE):** A nivel corporativo y operativo, los modelos y el sistema en su conjunto deben regirse por nuestras políticas de **seguridad del suministro, transparencia de mercado y trazabilidad operativa**:
+
+1.  **Prioridad absoluta a la seguridad del sistema (Criterio conservador):** En caso de incertidumbre elevada en las predicciones renovables o ante situaciones meteorológicas extremas, las alertas del módulo del CECRE deben seguir una política conservadora orientada a garantizar el criterio N-1 y la frecuencia de 50 Hz. Preferimos recibir una alerta preventiva temprana para tener un grupo síncrono listo para acoplar, antes que arriesgarnos a un déficit de inercia o a un disparo por subfrecuencia.
+
+2.  **Trazabilidad y auditabilidad de las decisiones:** Dado que somos el Operador del Sistema y nuestras decisiones de redespacho técnico o limitación (*curtailment*) tienen impacto económico directo en los agentes del mercado, el sistema no puede actuar como una "caja negra" opaca. Cada predicción puesta en producción por el optimizador y cada alerta enviada al CECOEL debe quedar registrada con su marca temporal, el modelo activo, los datos de entrada utilizados y el margen de error estimado, para poder auditar cualquier incidencia a posteriori.
+
+3.  **Neutralidad y transparencia en el Modo Público:** Los resultados expuestos a comercializadores y consumidores finales deben ajustarse a nuestra política de información pública: datos objetivos, verificados, sin sesgos comerciales y con total separación respecto a la información confidencial de operación o telemetría individual de instalaciones concretas (en el portal público solo se muestran curvas agregadas del sistema peninsular y balear).
+
+4.  **Cumplimiento de umbrales de calidad:** Ningún modelo reentrenado en el Modo Privado podrá ser promovido a la lista de explotación si en su validación no demuestra mantener el error medio por debajo del **1,5% - 2%** exigido por operación.
+
+¿Necesitáis aclarar algún otro criterio normativo o pasamos a revisar otros aspectos del proyecto?
