@@ -1,0 +1,52 @@
+# Optional Post-Push CI Watchdog for `main`
+# IMPORTANT: This workflow is an informational post-push check ONLY.
+# It does NOT enforce branch protection or block pushes before they land.
+# For real enforcement, configure GitHub Branch Protection Rules / Rulesets
+# in Repository Settings -> Rules.
+
+name: Main Push Watchdog (Advisory)
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  check-direct-push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check whether push came from repository owner or merged Pull Request
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ACTOR: ${{ github.actor }}
+          DEFAULT_OWNER: ${{ github.repository_owner }}
+          CONFIGURED_OWNER: "amirhossein-sf"
+          COMMIT_MSG: ${{ github.event.head_commit.message }}
+          REPO: ${{ github.repository }}
+          SHA: ${{ github.sha }}
+        run: |
+          ALLOWED_OWNER="${CONFIGURED_OWNER:-$DEFAULT_OWNER}"
+          if [ -n "$ALLOWED_OWNER" ] && [ "$ACTOR" = "$ALLOWED_OWNER" ]; then
+            echo "OK: Push performed by allowed repository owner ($ACTOR)."
+            exit 0
+          fi
+
+          # Check associated merged PR via GitHub API (covers Merge, Squash, and Rebase merges)
+          MERGED_PR_COUNT="$(gh api "repos/${REPO}/commits/${SHA}/pulls" --jq '[.[] | select(.merged_at != null)] | length' 2>/dev/null || echo 0)"
+          if [ "${MERGED_PR_COUNT:-0}" -gt 0 ]; then
+            echo "OK: Commit belongs to a merged Pull Request (${MERGED_PR_COUNT} linked)."
+            exit 0
+          fi
+
+          # Fallback commit-message heuristic for standard merge or squash commits
+          if printf '%s\n' "$COMMIT_MSG" | head -n 1 | grep -qE '^(Merge pull request #[0-9]+|.*\(#([0-9]+)\)$)'; then
+            echo "OK: Pull Request merge/squash commit message detected."
+            exit 0
+          fi
+
+          echo "::warning::Direct push to 'main' by '$ACTOR' detected. Prefer creating a branch and opening a Pull Request."
+          exit 1

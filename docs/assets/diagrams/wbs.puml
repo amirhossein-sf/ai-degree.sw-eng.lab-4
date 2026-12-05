@@ -1,0 +1,58 @@
+@startwbs
+<style>
+wbsDiagram {
+  BackgroundColor #FFFFFF
+  LineColor #4C1D95
+  FontName sans-serif
+  FontSize 11
+  MaximumWidth 260
+  :depth(0) {
+    BackgroundColor #4C1D95
+    FontColor #FFFFFF
+    FontStyle bold
+  }
+  :depth(1) {
+    BackgroundColor #6D28D9
+    FontColor #FFFFFF
+    FontStyle bold
+  }
+  :depth(2) {
+    BackgroundColor #F5F3FF
+    FontColor #1E1B4B
+  }
+}
+</style>
+
+* 1.0 Práctica 4 — Desarrollo Ágil con Scrum\n(REE / MLSoft · Grupo L · Entrega 22/12/2026)
+
+** 1.1 Gestión, Entorno y Preliminares
+*** 1.1.1 Gobernanza, Esqueleto y WBS [Internal]\n(docs/_quarto*.yml · AGENTS.md · wbs.puml · .github/)
+*** 1.1.2 Portada, Equipo y Metodología\n(docs/index.qmd · docs/preliminares/01–03.qmd)
+
+** 1.2 Artefactos Scrum y Seguimiento (H1–H5)
+*** 1.2.1 Estimación Backlog y Sprint Planning (H1–H2)\n(Taiga Backlog & Sprint Backlog)
+*** 1.2.2 Evidencias Daily, Review y Retro (H3–H5)\n(Taiga Taskboard · Burndown · Actas)
+*** 1.2.3 Memoria: Uso de Scrum\n(docs/chapters/01-uso-scrum.qmd)
+
+** 1.3 Incremento de Software (Python + GUI)
+*** 1.3.1 Arquitectura Base y Estilo de Código\n(src/ · pyproject.toml · guía estilo)
+*** 1.3.2 Ingesta CSV y Modelos de Series Temporales\n(src/ · entrenamiento, validación y visualización)
+*** 1.3.3 Persistencia, Reentrenamiento y Optimización\n(src/ · guardado, carga y métrica optimizada)
+*** 1.3.4 Interfaz Gráfica de Usuario (GUI)\n(src/ · flujo completo de usuario)
+
+** 1.4 Documentación Técnica y Repositorio
+*** 1.4.1 Memoria: Gestión Git y GitHub\n(docs/chapters/02-gestion-git-github.qmd)
+*** 1.4.2 Memoria: Explicación del Software\n(docs/chapters/03-explicacion-software.qmd)
+*** 1.4.3 README del Software (Instalación y Manual)\n(README.md · docs/assets/screenshots/)
+
+** 1.5 Aportaciones Individuales del Equipo
+*** 1.5.1 Trabajo Individual — Amirhossein\n(docs/chapters/_individual/01-amirhossein.qmd)
+*** 1.5.2 Trabajo Individual — Miguel\n(docs/chapters/_individual/02-miguel.qmd)
+*** 1.5.3 Trabajo Individual — Nicolás\n(docs/chapters/_individual/03-nicolas.qmd)
+*** 1.5.4 Trabajo Individual — Saeed\n(docs/chapters/_individual/04-saeed.qmd)
+
+** 1.6 Cierre, QA y Entrega Final
+*** 1.6.1 Anexos (Bibliografía y Documentos)\n(docs/appendices/01–02.qmd · references.bib)
+*** 1.6.2 Auditoría QA Integral [Internal]\n(Trazabilidad evidencias · PDF visual)
+*** 1.6.3 Compilación PDF y Entrega Aula Virtual\n(_book/Grupo_L_Memoria_Practica_4_V1.0.pdf)
+@endwbs

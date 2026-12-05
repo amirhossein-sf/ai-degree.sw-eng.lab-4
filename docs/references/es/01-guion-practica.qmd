@@ -1,0 +1,90 @@
+---
+title: "Guión de la Práctica — Scrum (ES)"
+lang: es
+---
+
+# GrIA - Ingeniería de Software
+## Desarrollo ágil con Scrum
+**Práctica entregable | 2026-2027**
+
+---
+
+### Práctica Desarrollo ágil con Scrum
+
+#### Descripción
+Una vez aprobada la Solicitud del proyecto el cliente nos ha contratado para realizar la aplicación. Se ha decidido desarrollar el software solicitado usando Scrum, con un equipo de 4 desarrolladores (Dev Team). Un desarrollador del grupo tendrá también el rol de Scrum Master (SM). El profesor formará parte del equipo como Product Owner (PO), pero NO como desarrollador. Como Product Owner, el profesor puede cambiar las funcionalidades del software (añadir, eliminar o modificar) en cualquier momento, y será el encargado de priorizar dichas funcionalidades.
+
+La aplicación deberá realizar lo recogido en el anexo de visión del proyecto. Para el desarrollo podréis usar las herramientas y librerías Python que consideréis necesarias, pero es obligatorio el uso de Taiga, Git y GitHub. El uso de VS Code es altamente recomendable pero podéis hacer uso de cualquier otro IDE que consideréis.
+
+#### Objetivos
+Esta práctica tiene por objetivos:
+* Aplicar los roles y artefactos de Scrum (Product Owner, Scrum Master y Developers; Product Backlog, Sprint Backlog e Incremento) en un contexto de desarrollo software realista.
+* Gestionar el valor y el alcance de forma iterativa, priorizando el Product Backlog según valor de negocio, riesgo técnico y dependencias, y defendiendo el Sprint Goal frente a cambios no planificados durante el Sprint.
+* Entregar incrementos potencialmente desplegables al final de cada Sprint, definiendo y respetando una Definition of Done (DoD) explícita que incluya control de versiones, revisiones de código, pruebas automatizadas y criterios mínimos de calidad.
+* Coordinar el trabajo diario mediante ingeniería colaborativa, utilizando ramas, pull/merge requests, integración continua y seguimiento transparente del estado de las tareas en el tablero.
+
+#### Metodología
+Para el desarrollo de la aplicación se usará el marco de Scrum siguiendo las orientaciones vistas en las sesiones expositivas.
+
+#### Material
+* Escenario propuesto (`02_Anexo Vision Proyecto`).
+* Manual de Taiga (`03_ManualTaiga_io`).
+* Enlace al servidor Taiga con las cuentas de usuario.
+* Product Backlog gestionado por el Product Owner.
+* Roles para la práctica.
+
+#### Hitos
+* **H1.- Product Backlog:** estimación y comprensión de las historias de usuario.
+* **H2.- Sprint Planning:** objetivo del Sprint, selección de historias y creación del Sprint Backlog.
+* **H3.- Realización diaria del Daily Scrum** durante el desarrollo del incremento del producto.
+* **H4.- Sprint Review:** Presentación del incremento al cliente.
+* **H5.- Sprint Retrospective:** Análisis del resultado y propuestas de mejora para los siguientes Sprint.
+
+#### Entregables
+Cada grupo, utilizando la plantilla de prácticas, entregará una memoria donde se explique:
+
+1. **Cómo habéis usado Scrum, incluyendo:**
+   a. Una descripción de los roles de cada miembro del grupo.
+   b. Una explicación de cómo se han aplicado los eventos de Scrum (reuniones), incluyendo un calendario de eventos.
+   c. Ejemplos de problemas encontrados y cómo se han resuelto.
+   d. Un listado de los artefactos de Scrum que se han generado.
+2. **Cómo habéis gestionado el repositorio y el código del proyecto (Git + GitHub), incluyendo:**
+   a. Enlace al repositorio de GitHub del grupo.
+   b. Flujo de trabajo con ramas, cómo se han gestionado los merges para integrar el código de cada miembro, etc.
+   c. Política de nombrado de commits.
+3. **Explicación del software desarrollado, incluyendo:**
+   a. La arquitectura del software, con diagramas si es necesario.
+   b. Las guías o normas de estilo de código usadas.
+   c. Patrones de diseño u otros aspectos de diseño utilizados y que consideréis relevantes.
+4. **El trabajo individual realizado por cada miembro del equipo de desarrollo, incluyendo:**
+   a. Un listado de las tareas realizadas (se pueden incluir capturas de pantalla de Taiga).
+   b. Una explicación de los aspectos del desarrollo en los que se ha centrado (interfaz, ficheros, pruebas, etc.).
+   c. Lo aprendido al realizar dichas tareas.
+   d. Cómo ha gestionado su repositorio Git individual.
+   e. Para el/la Scrum Master: cómo ha desempeñado dicho rol, problemas encontrados, cómo los ha resuelto y lo que ha aprendido.
+
+*Para esta práctica no se incluirán los siguientes apartados:*
+* *El plan de pruebas y resultados obtenidos.*
+* *Los flujos de trabajo (workflows/actions) realizados con GitHub Actions para integración y/o entrega continuas (CI/CD).*
+
+Además, el equipo de desarrollo deberá realizar la documentación del software, incluida en el archivo `README.md` del repositorio y redactada en formato Markdown, con los siguientes contenidos mínimos:
+1. Una guía de instalación/despliegue: instrucciones para que alguien pueda ejecutar la aplicación.
+2. Un manual de usuario, con capturas de pantalla, que explique cómo se usan las distintas funcionalidades implementadas.
+
+#### Normas para la entrega
+* La práctica se desarrollará empleando los grupos de 4 personas habituales.
+* La entrega es obligatoria y se realizará por medio del aula virtual indicando en la memoria el enlace al repositorio GitHub con el código del incremento.
+* Todos los grupos entregarán la memoria en el mismo plazo, aunque el incremento del sprint finalice antes.
+* Es suficiente con que un integrante del grupo entregue la práctica.
+* **La fecha máxima para entregar la memoria es el 22 de diciembre de 2026 a las 23:59.**
+
+#### Factores relevantes para la puntuación
+Se valorarán los siguientes elementos recogidos en la memoria:
+* La calidad del trabajo en equipo.
+* Las funcionalidades implementadas.
+* La organización del proyecto y su adecuación a Scrum (Sprint Backlog, Daily Scrums y tareas del sprint).
+* Las aportaciones individuales al proyecto (código realizado, número de tareas, responsabilidades, etc.).
+
+En la memoria se deberán presentar evidencias claras de lo realizado (por ejemplo, tareas en Taiga, commits, capturas de pantalla, etc.).
+
+Además, se valorará también la calidad del código y documentación del repositorio GitHub.

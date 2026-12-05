@@ -1,0 +1,83 @@
+---
+title: "Manual de Taiga (ES)"
+lang: es
+---
+
+# Manual de la plataforma Taiga: gestión de proyectos ágiles
+
+Taiga es una plataforma de gestión de proyectos ágiles pensada para trabajar con Scrum y Kanban. En Scrum, organiza el trabajo desde las necesidades del producto (Backlog) hasta la ejecución diaria de cada iteración (Taskboard o tablero del sprint).
+
+*(Imagen: Tablero de trabajo en Taiga. Fuente: Taiga Community)*
+
+---
+
+## Conceptos clave y módulos en Taiga
+
+| Módulo / Concepto | Función en Scrum | Uso habitual |
+| :--- | :--- | :--- |
+| **Backlog** | Lista priorizada de Historias de usuario (HU) y Sprints. | Ordenar requisitos de mayor a menor valor y planificar sprints. |
+| **Historia de usuario (HU)** | Funcionalidad o requisito descrito desde el usuario final. | Se estima con puntos y se divide en tareas técnicas o funcionales. |
+| **Sprint** | Periodo fijo de trabajo (por ejemplo, 1 o 2 semanas). | Agrupa las HU comprometidas para entregar valor incremental. |
+| **Taskboard** | Tablero del sprint activo dividido por estados de avance. | Mover tareas entre columnas y actualizar horas o bloqueos en la daily. |
+| **Issues** | Incidencias, errores (bugs) o consultas puntuales. | Registrar fallos o dudas; pueden convertirse en HU o vincularse al trabajo. |
+| **Burndown chart** | Gráfico de trabajo restante frente al tiempo del sprint. | Detectar desviaciones de ritmo antes de que cierre el sprint. |
+
+---
+
+## Flujo de trabajo Scrum paso a paso
+
+1. **Crear y priorizar el Backlog:** Entra en el módulo Backlog, añade las historias de usuario con criterios de aceptación claros y ordénalas por prioridad.
+2. **Estimar las historias:** Asigna puntos de historia a cada HU según su complejidad y esfuerzo relativo.
+3. **Configurar e iniciar el Sprint:** Crea un sprint con fecha de inicio y fin, arrastra o asigna las HU seleccionadas al sprint y ábrelo para comenzar.
+4. **Desglosar en tareas:** Dentro de cada HU del sprint, crea las tareas concretas necesarias para completarla y asígnalas a los miembros del equipo.
+5. **Ejecutar el día a día en el Taskboard:** Durante el sprint, mueve las tareas por las columnas de estado (por ejemplo, *New*, *In progress*, *Ready for test*, *Closed*) y marca las incidencias o bloqueos relevantes.
+6. **Revisar y cerrar el Sprint:** Al finalizar el plazo, comprueba qué HU quedaron terminadas, revisa el burndown chart y cierra el sprint moviendo lo no terminado al Backlog o al siguiente sprint si corresponde.
+
+### Buenas prácticas iniciales
+* **Mantén el Backlog limpio:** Revisa y refina las próximas historias antes de cada planificación para que lleguen claras al equipo.
+* **Divide en tareas pequeñas:** Procura que las tareas del Taskboard duren pocas horas o como máximo un día para reflejar el avance real.
+* **Actualiza el estado a diario:** Mueve las tarjetas de forma continua, no solo al final de la jornada, para que el tablero y el burndown sean fiables.
+
+---
+
+## Uso de Taiga en la Daily Meeting
+
+La Daily dura como máximo 15 minutos y sirve para sincronizar el avance hacia el objetivo del sprint y detectar impedimentos a tiempo.
+
+* **Prepara el Taskboard antes de empezar:** Abre el tablero del sprint activo con las historias de usuario (HU) y tareas visibles. Si usas filtros, muestra solo el trabajo del equipo o los elementos bloqueados para no perder tiempo buscando tarjetas.
+* **Sigue el flujo de las tarjetas, no un turno mecánico:** Recorre las HU en curso o las tareas que cambiaron de estado desde ayer. Cada persona aclara qué avanzó hacia la meta del sprint, qué hará hoy y qué frena la entrega.
+* **Marca los bloqueos al instante:** Si aparece un impedimento técnico, una dependencia externa o una duda funcional, marca la tarea o historia como bloqueada en Taiga y anota el motivo en los comentarios para no olvidarlo tras la reunión.
+* **Evita resolver problemas largos en directo:** Si una tarea requiere depuración, diseño o negociación de alcance, anótala como seguimiento posterior (*parking lot* o tarea nueva) y continúa con el resto del tablero.
+
+---
+
+## Uso de Taiga en la Sprint Retrospective
+
+La Retrospective analiza cómo trabajó el equipo durante el sprint y define mejoras concretas para el siguiente.
+
+* **Revisa datos objetivos como punto de partida:** Consulta el Burndown chart y el cierre del Taskboard para ver dónde se acumularon tareas, qué HU quedaron abiertas y si hubo picos de bloqueos o incidencias (Issues) inesperadas.
+* **Conecta hechos del tablero con dinámicas de equipo:** Usa las tarjetas atascadas, los cambios tardíos de estado o las tareas no estimadas como disparadores neutros para preguntar qué ocurrió en el proceso, sin señalar culpables.
+* **Registra acuerdos accionables como tareas o HU:** Convierte las mejoras decididas en elementos concretos en Taiga —por ejemplo, una tarea técnica en el siguiente sprint o una acción de mejora del flujo— con responsable claro y criterio de cierre verificable.
+* **Limita los acuerdos a lo asumible:** Elige uno o dos cambios realistas para el próximo sprint y revísalos al inicio de la siguiente retrospectiva para comprobar si funcionaron.
+
+---
+
+## Preparación previa en el Product Backlog
+
+Antes de abrir la sesión de planificación, el Backlog debe estar refinado para que el debate se centre en el valor y la capacidad, no en descifrar requisitos ambiguos.
+
+* **Prioridad clara de arriba abajo:** Ordena las historias de usuario (HU) según su prioridad de negocio o dependencia técnica para que las candidatas al sprint encabecen la lista.
+* **Criterios de aceptación definidos:** Verifica que las HU prioritarias tengan condiciones de cierre comprobables y un alcance acotado. Si una historia es demasiado grande, divídela antes de planificar.
+* **Estimaciones visibles:** Revisa que las HU candidatas cuenten con puntos de historia asignados (por ejemplo, escala de Fibonacci) y comprueba la velocidad histórica o capacidad disponible del equipo en sprints anteriores.
+
+---
+
+## Dinámica de la Sprint Planning paso a paso
+
+Organizar la Sprint Planning en Taiga consiste en convertir el Backlog priorizado y estimado en un compromiso realista de trabajo para el próximo ciclo. La herramienta actúa como registro vivo del acuerdo entre el Product Owner y el equipo de desarrollo, evitando que la planificación se limite a arrastrar tarjetas sin criterio.
+
+1. **Definir el objetivo del sprint:** Acordad qué resultado concreto aportará el sprint y anótalo en la cabecera o descripción del sprint en Taiga como referencia común.
+2. **Seleccionar HU según capacidad:** Arrastra o asigna las HU más prioritarias al sprint en creación mientras sumas sus puntos de historia. Detente cuando la suma se acerque a la capacidad realista del equipo, considerando festivos, entregas paralelas o disponibilidad real.
+3. **Desglosar cada HU en tareas:** Entra en cada historia seleccionada y crea las tareas técnicas o funcionales necesarias para completarla. Mantén cada tarea pequeña (idealmente de unas pocas horas a un día) para facilitar el seguimiento diario.
+4. **Repartir y validar el compromiso:** Asigna responsables a las tareas donde el equipo ya tenga claridad, comprueba si aparecen dependencias ocultas o huecos de estimación y confirma que todo el equipo asume el plan como alcanzable.
+5. **Iniciar el sprint:** Una vez cerrado el alcance, activa el sprint en Taiga para que pase a ser el sprint activo y alimente el Taskboard y el Burndown chart.

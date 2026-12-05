@@ -1,0 +1,16 @@
+---
+title: "Roles Oficiales de la Práctica (ES)"
+lang: es
+---
+
+
+Roles para la práctica
+Requisitos do completado
+
+Los roles para la práctica son:
+
+    Producto Owner (PO): Profesor
+    Scrum Master (SM).
+    Equipo de desarrollo.
+
+Solo una persona del grupo podrá tener el rol de Scrum Master. Todos tendréis el rol de equipo de desarrollo. El rol de Product Owner estará reservado al profesor.

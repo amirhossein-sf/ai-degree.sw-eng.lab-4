@@ -1,0 +1,20 @@
+---
+title: "Anexo de Visión del Producto (ES)"
+lang: es
+---
+
+# GrIA - Ingeniería de Software
+## Desarrollo ágil con Scrum
+**Anexo de visión del proyecto | 2026-2027**
+
+---
+
+### Proyecto: desarrollo de un sistema de predicción de demanda eléctrica y de generación de energía renovable para Red Eléctrica de España
+
+#### Declaración de Visión del Producto
+Para Red Eléctrica de España (REE, filial de Redeia) —en concreto sus centros operativos CECOEL y CECRE, operadores autorizados, comercializadores eléctricos y clientes finales—, el sistema de estimación de demanda eléctrica y previsión de generación renovable desarrollado por MLSoft es una plataforma integral «llave en mano» desplegada en un proveedor de Cloud que combina modelos de aprendizaje automático con datos de demanda programada, demanda real instantánea y telemetría renovable para estimar la demanda (con precisión objetivo orientada a errores medios inferiores al 1,5%-2%), predecir la generación renovable, alertar sobre la necesidad de arrancar generación síncrona y permitir el reentrenamiento y despliegue autónomo de modelos sin depender de terceros.
+
+A diferencia de soluciones fragmentadas o dependientes de mantenimiento externo, nuestro producto debe ofrecer operación autosuficiente desde la propia aplicación, modos diferenciados de acceso (público y privado) y soporte a la estabilidad de frecuencia de red y al equilibrio generación-demanda en tiempo real.
+
+#### Producto inicial
+Queremos una aplicación que nos permita crear y visualizar modelos de predicción de series temporales a partir de datos almacenados en archivos de texto (csv), y obtener la métrica general de un modelo optimizado a partir de los modelos entrenados y validados. También queremos que permita guardar los modelos, cargarlos, reentrenarlos con los nuevos datos y obtener un nuevo modelo optimizado. La aplicación debe tener una interfaz gráfica que me permita hacer todo lo anterior.

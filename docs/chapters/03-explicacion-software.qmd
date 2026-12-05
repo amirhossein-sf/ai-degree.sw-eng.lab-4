@@ -1,0 +1,25 @@
+# Explicación del Software Desarrollado {#sec-explicacion-software}
+
+::: {.content-visible when-format="html"}
+::: {.callout-important}
+## Alcance, DoD y Criterios QA — WBS 1.4.2 (Entregable §3)
+- **`01_GuiónPractica_Scrum_2026_2027.pdf`:** Debe incluir obligatoriamente:
+  1. **Arquitectura del software**, con diagramas si es necesario.
+  2. **Guías o normas de estilo de código** usadas.
+  3. **Patrones de diseño** u otros aspectos de diseño relevantes.
+- **`02_AnexoVisionProducto.pdf`:** Explicar cómo el diseño soporta las funcionalidades implementadas (ingesta CSV, entrenamiento/validación/visualización de modelos de series temporales, métrica de modelo optimizado, guardado/carga/reentrenamiento e interfaz gráfica).
+- **Exclusión explícita:** No incluir plan de pruebas ni resultados obtenidos en la memoria.
+:::
+:::
+
+## Arquitectura del Software
+
+`[Describir la arquitectura decidida por el equipo en el Sprint y añadir diagramas de componentes/flujo en docs/assets/diagrams/.]`
+
+## Guías y Normas de Estilo de Código
+
+`[Documentar las convenciones de estilo Python acordadas por el equipo (p. ej., PEP 8, formateador/linter, tipado, docstrings).]`
+
+## Patrones y Decisiones de Diseño Relevantes
+
+`[Explicar los patrones de diseño y decisiones técnicas clave adoptadas durante el desarrollo del incremento.]`

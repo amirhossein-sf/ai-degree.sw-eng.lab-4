@@ -1,0 +1,38 @@
+# HTML-only working profile (extends docs/_quarto.yml).
+# Usage: quarto preview docs --profile web --to quarto-kit-html
+# Typst PDF deliverables (`quarto render docs --to typst`) ignore this file completely.
+
+project:
+  render:
+    - "index.qmd"
+    - "preliminares/*.qmd"
+    - "chapters/*.qmd"
+    - "appendices/*.qmd"
+    - "references/*.qmd"
+    - "references/es/*.qmd"
+
+book:
+  chapters:
+    - index.qmd
+    - part: "Información sobre la práctica y organización del equipo"
+      chapters:
+        - preliminares/01-descripcion-practica.qmd
+        - preliminares/02-equipo-trabajo.qmd
+        - preliminares/03-metodologia-y-wbs.qmd
+    - part: "Memoria técnica del desarrollo ágil (Scrum)"
+      chapters:
+        - chapters/01-uso-scrum.qmd
+        - chapters/02-gestion-git-github.qmd
+        - chapters/03-explicacion-software.qmd
+        - chapters/04-trabajo-individual.qmd
+    - part: "Referencias de la Práctica y Toolbox (Solo HTML)"
+      chapters:
+        - references/rules-and-tasks.qmd
+        - references/01-practice-guide.qmd
+        - references/02-product-vision.qmd
+        - references/03-taiga-manual.qmd
+        - references/es/01-guion-practica.qmd
+        - references/es/02-anexo-vision.qmd
+        - references/es/03-manual-taiga.qmd
+        - references/es/04-roles.qmd
+        - references/toolbox.qmd

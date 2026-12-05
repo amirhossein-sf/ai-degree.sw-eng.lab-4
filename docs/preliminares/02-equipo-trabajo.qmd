@@ -1,0 +1,19 @@
+# Organización del Equipo de Trabajo {#sec-equipo-trabajo}
+
+::: {.content-visible when-format="html"}
+::: {.callout-important}
+## Alcance, DoD y Criterios QA — WBS 1.1.2
+- **`roles.md` / `01_GuiónPractica_Scrum_2026_2027.pdf`:** Confirmar los roles oficiales (PO = profesor; exactamente 1 Scrum Master dentro del grupo; todos los integrantes como Equipo de Desarrollo) y la dinámica de coordinación del Grupo L.
+:::
+:::
+
+## Composición y Roles del Grupo L
+
+| Integrante | Rol Scrum | Foco Principal Acordado |
+| :--- | :--- | :--- |
+| **Amirhossein Saeidifar** | `[Por confirmar]` | `[Por acordar en Sprint Planning]` |
+| **Miguel Rodríguez Couso** | `[Por confirmar]` | `[Por acordar en Sprint Planning]` |
+| **Nicolás Pintos González** | `[Por confirmar]` | `[Por acordar en Sprint Planning]` |
+| **Saeed O. S. Rusrus** | `[Por confirmar]` | `[Por acordar en Sprint Planning]` |
+
+: Composición y roles del Grupo L {#tbl-equipo-trabajo tbl-colwidths="[28,24,48]"}

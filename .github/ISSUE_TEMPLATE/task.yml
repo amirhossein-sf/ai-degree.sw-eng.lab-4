@@ -1,0 +1,46 @@
+name: "Project Task"
+description: "Structured task definition with explicit scope, target files, and Definition of Done."
+title: "[Task] Short actionable title"
+labels: ["task"]
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: "Objective"
+      description: "Clear description of what this task must produce."
+      placeholder: "Describe the deliverable, section, analysis, or fix required..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: inputs
+    attributes:
+      label: "Reference Inputs"
+      description: "Relevant files, specifications, or prior issues to consult first."
+      placeholder: |
+        - docs/_project-context.yml
+        - docs/<relevant-file.qmd>
+    validations:
+      required: false
+
+  - type: input
+    id: output-files
+    attributes:
+      label: "Target File(s)"
+      description: "File(s) expected to be created or modified in the Pull Request."
+      placeholder: "docs/chapters/01-overview.qmd"
+    validations:
+      required: true
+
+  - type: textarea
+    id: dod
+    attributes:
+      label: "Definition of Done (DoD)"
+      description: "Verifiable criteria required before merging the Pull Request."
+      value: |
+        - [ ] Matches the stated objective and target file scope.
+        - [ ] Cross-references (`@sec-`, `@tbl-`, `@fig-`) and citations resolve cleanly.
+        - [ ] `quarto render docs` succeeds with zero errors.
+        - [ ] Rendered HTML and Typst PDF outputs visually checked.
+    validations:
+      required: true

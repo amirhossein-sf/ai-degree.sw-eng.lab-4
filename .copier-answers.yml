@@ -1,0 +1,21 @@
+# Changes here will be overwritten by Copier; do not edit manually.
+_commit: v0.1.0
+_src_path: /home/amirhossein/pro/projects/kits/projects-kit
+affiliation: Universidad de Santiago de Compostela · Grado en Inteligencia Artificial
+    (2026–2027)
+authors: Amirhossein Saeidifar, Miguel Rodríguez Couso, Nicolás Pintos González, Saeed
+    O. S. Rusrus
+doc_lang: es
+doc_type: book
+include_github: true
+include_main_guard: true
+organization: Grupo L
+project_lead: Amirhossein Saeidifar
+project_methodology: Scrum (Taiga + GitHub PRs) · Quarto + Typst
+project_name: Desarrollo Ágil con Scrum — Práctica 4
+project_slug: lab-4-scrum
+project_summary: Aplicación Python con interfaz gráfica para predicción de series
+    temporales (REE / MLSoft) desarrollada con Scrum, Taiga y GitHub.
+quarto_kit_ref: v0.1.1
+quarto_kit_source: ${HOME}/pro/projects/kits/quarto-kit
+repo_owner: amirhossein-sf

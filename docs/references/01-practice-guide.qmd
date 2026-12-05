@@ -1,0 +1,90 @@
+---
+title: "Practice Guide — Agile Development with Scrum (EN)"
+lang: en
+---
+
+# GrIA - Software Engineering
+## Agile Development with Scrum
+**Deliverable Assignment | 2026-2027**
+
+---
+
+### Agile Development with Scrum Assignment
+
+#### Description
+Once the project proposal was approved, the client hired us to build the application. It has been decided to develop the requested software using Scrum, with a team of 4 developers (Dev Team). One developer in the group will also take on the role of Scrum Master (SM). The professor will be part of the team as the Product Owner (PO), but NOT as a developer. As Product Owner, the professor can change the software functionalities (add, remove, or modify) at any time, and will be in charge of prioritizing these functionalities.
+
+The application must fulfill what is stated in the project vision appendix. For development, you may use whatever Python tools and libraries you consider necessary, but the use of Taiga, Git, and GitHub is mandatory. The use of VS Code is highly recommended, though you may use any other IDE you prefer.
+
+#### Objectives
+The objectives of this assignment are:
+* Apply Scrum roles and artifacts (Product Owner, Scrum Master, and Developers; Product Backlog, Sprint Backlog, and Increment) in a realistic software development context.
+* Iteratively manage value and scope by prioritizing the Product Backlog according to business value, technical risk, and dependencies, and defending the Sprint Goal against unplanned changes during the Sprint.
+* Deliver potentially releasable increments at the end of each Sprint, defining and respecting an explicit Definition of Done (DoD) that includes version control, code reviews, automated testing, and minimum quality criteria.
+* Coordinate daily work through collaborative engineering, using branches, pull/merge requests, continuous integration, and transparent tracking of task statuses on the board.
+
+#### Methodology
+To develop the application, the Scrum framework will be used following the guidelines covered in the lectures.
+
+#### Materials
+* Proposed scenario (`02_Anexo Vision Proyecto`).
+* Taiga manual (`03_ManualTaiga_io`).
+* Link to the Taiga server with user accounts.
+* Product Backlog managed by the Product Owner.
+* Roles for the assignment.
+
+#### Milestones
+* **M1.- Product Backlog:** estimation and understanding of user stories.
+* **M2.- Sprint Planning:** Sprint goal, selection of stories, and creation of the Sprint Backlog.
+* **M3.- Daily execution of the Daily Scrum** during the development of the product increment.
+* **M4.- Sprint Review:** Presentation of the increment to the client.
+* **M5.- Sprint Retrospective:** Analysis of results and improvement proposals for subsequent Sprints.
+
+#### Deliverables
+Using the assignment template, each group will submit a report explaining:
+
+1. **How you used Scrum, including:**
+   a. A description of each group member's role.
+   b. An explanation of how Scrum events (meetings) were applied, including an event calendar.
+   c. Examples of problems encountered and how they were resolved.
+   d. A list of the Scrum artifacts generated.
+2. **How you managed the project repository and code (Git + GitHub), including:**
+   a. Link to the group's GitHub repository.
+   b. Branching workflow, how merges were managed to integrate each member's code, etc.
+   c. Commit naming policy.
+3. **Explanation of the developed software, including:**
+   a. The software architecture, with diagrams if necessary.
+   b. The code style guides or standards used.
+   c. Design patterns or other design aspects used that you consider relevant.
+4. **The individual work carried out by each member of the development team, including:**
+   a. A list of tasks completed (Taiga screenshots may be included).
+   b. An explanation of the development aspects focused on (interface, files, testing, etc.).
+   c. Lessons learned while performing these tasks.
+   d. How their individual Git repository was managed.
+   e. For the Scrum Master: how they performed this role, problems encountered, how they solved them, and what they learned.
+
+*For this assignment, the following sections will NOT be included:*
+* *The test plan and obtained results.*
+* *Workflows/actions created with GitHub Actions for continuous integration and/or continuous delivery (CI/CD).*
+
+Additionally, the development team must create software documentation, included in the repository's `README.md` file and written in Markdown format, containing at least:
+1. An installation/deployment guide: instructions so that anyone can run the application.
+2. A user manual, with screenshots, explaining how to use the various implemented functionalities.
+
+#### Submission Rules
+* The assignment will be carried out using the usual groups of 4 people.
+* Submission is mandatory and will be done via the virtual classroom, indicating in the report the link to the GitHub repository containing the increment's code.
+* All groups will submit the report by the same deadline, even if the sprint increment finishes earlier.
+* It is sufficient for one member of the group to submit the assignment.
+* **The deadline for submitting the report is December 22, 2026, at 23:59.**
+
+#### Relevant Grading Factors
+The following elements included in the report will be evaluated:
+* The quality of teamwork.
+* The implemented functionalities.
+* Project organization and adherence to Scrum (Sprint Backlog, Daily Scrums, and sprint tasks).
+* Individual contributions to the project (code written, number of tasks, responsibilities, etc.).
+
+Clear evidence of the work done must be presented in the report (e.g., Taiga tasks, commits, screenshots, etc.).
+
+Furthermore, the quality of the code and documentation in the GitHub repository will also be evaluated.

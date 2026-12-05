@@ -1,0 +1,20 @@
+---
+title: "Product Vision Annex — REE / MLSoft (EN)"
+lang: en
+---
+
+# GrIA - Software Engineering
+## Agile Development with Scrum
+**Project Vision Appendix | 2026-2027**
+
+---
+
+### Project: Development of an Electricity Demand and Renewable Energy Generation Forecasting System for Red Eléctrica de España
+
+#### Product Vision Statement
+For Red Eléctrica de España (REE, a subsidiary of Redeia)—specifically its CECOEL and CECRE control centers, authorized operators, electricity marketers, and end customers—the electricity demand estimation and renewable generation forecasting system developed by MLSoft is a comprehensive "turnkey" platform deployed on a Cloud provider. It combines machine learning models with scheduled demand data, real-time instantaneous demand, and renewable telemetry to estimate demand (with a target accuracy aimed at average errors below 1.5%–2%), forecast renewable generation, alert on the need to start up synchronous generation, and enable autonomous model retraining and deployment without relying on third parties.
+
+Unlike fragmented solutions or those dependent on external maintenance, our product must offer self-sufficient operation directly from the application, differentiated access modes (public and private), and support for grid frequency stability and real-time generation-demand balance.
+
+#### Initial Product
+We want an application that allows us to create and visualize time-series forecasting models from data stored in text files (CSV), and obtain the overall metric of an optimized model based on the trained and validated models. We also want it to allow saving models, loading them, retraining them with new data, and obtaining a new optimized model. The application must have a graphical user interface (GUI) that allows me to perform all of the above.

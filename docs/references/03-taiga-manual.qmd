@@ -1,0 +1,83 @@
+---
+title: "Taiga Platform Manual (EN)"
+lang: en
+---
+
+# Taiga Platform Manual: Agile Project Management
+
+Taiga is an agile project management platform designed for working with Scrum and Kanban. In Scrum, it organizes work from product needs (Backlog) to the daily execution of each iteration (Taskboard or sprint board).
+
+*(Image: Taiga workflow board. Source: Taiga Community)*
+
+---
+
+## Key Concepts and Modules in Taiga
+
+| Module / Concept | Role in Scrum | Common Use |
+| :--- | :--- | :--- |
+| **Backlog** | Prioritized list of User Stories (US) and Sprints. | Order requirements from highest to lowest value and plan sprints. |
+| **User Story (US)** | Functionality or requirement described from the end user's perspective. | Estimated with points and broken down into technical or functional tasks. |
+| **Sprint** | Fixed period of work (e.g., 1 or 2 weeks). | Groups committed User Stories to deliver incremental value. |
+| **Taskboard** | Active sprint board divided by progress statuses. | Move tasks between columns and update hours or blockers during the daily meeting. |
+| **Issues** | Incidents, bugs, or specific queries. | Log failures or questions; they can be converted into User Stories or linked to work. |
+| **Burndown chart** | Chart of remaining work versus sprint time. | Detect pace deviations before the sprint closes. |
+
+---
+
+## Step-by-Step Scrum Workflow
+
+1. **Create and prioritize the Backlog:** Enter the Backlog module, add user stories with clear acceptance criteria, and order them by priority.
+2. **Estimate the stories:** Assign story points to each US according to its complexity and relative effort.
+3. **Configure and start the Sprint:** Create a sprint with a start and end date, drag or assign the selected User Stories to the sprint, and open it to begin.
+4. **Break down into tasks:** Within each User Story in the sprint, create the specific tasks needed to complete it and assign them to team members.
+5. **Execute day-to-day work on the Taskboard:** During the sprint, move tasks across status columns (e.g., *New*, *In progress*, *Ready for test*, *Closed*) and flag any relevant incidents or blockers.
+6. **Review and close the Sprint:** When the deadline arrives, check which User Stories are finished, review the burndown chart, and close the sprint by moving unfinished items back to the Backlog or to the next sprint, as appropriate.
+
+### Initial Best Practices
+* **Keep the Backlog clean:** Review and refine upcoming stories before each planning session so they reach the team clearly defined.
+* **Break down into small tasks:** Ensure Taskboard tasks take only a few hours or at most a day to accurately reflect real progress.
+* **Update statuses daily:** Move cards continuously, not just at the end of the day, so the board and burndown chart remain reliable.
+
+---
+
+## Using Taiga in the Daily Meeting
+
+The Daily meeting lasts a maximum of 15 minutes and serves to synchronize progress toward the sprint goal and detect impediments early.
+
+* **Prepare the Taskboard before starting:** Open the active sprint board with User Stories (US) and tasks visible. If using filters, show only the team's work or blocked items to avoid wasting time searching for cards.
+* **Follow the flow of the cards, not a mechanical turn:** Go through the User Stories in progress or tasks whose status changed since yesterday. Each person clarifies what progress they made toward the sprint goal, what they will do today, and what is slowing down delivery.
+* **Flag blockers immediately:** If a technical impediment, external dependency, or functional question arises, mark the task or story as blocked in Taiga and note the reason in the comments so it isn't forgotten after the meeting.
+* **Avoid solving lengthy problems live:** If a task requires debugging, design, or scope negotiation, note it for later follow-up (*parking lot* or a new task) and move on with the rest of the board.
+
+---
+
+## Using Taiga in the Sprint Retrospective
+
+The Retrospective analyzes how the team worked during the sprint and defines concrete improvements for the next one.
+
+* **Review objective data as a starting point:** Check the Burndown chart and Taskboard closure to see where tasks piled up, which User Stories remained open, and if there were spikes in blockers or unexpected Issues.
+* **Connect board facts with team dynamics:** Use stuck cards, late status changes, or unestimated tasks as neutral triggers to ask what happened in the process, without pointing fingers.
+* **Record actionable agreements as tasks or US:** Turn decided improvements into concrete items in Taiga—for example, a technical task in the next sprint or a workflow improvement action—with a clear owner and verifiable completion criteria.
+* **Limit agreements to what is manageable:** Choose one or two realistic changes for the next sprint and review them at the start of the following retrospective to check if they worked.
+
+---
+
+## Prior Preparation in the Product Backlog
+
+Before opening the planning session, the Backlog must be refined so the discussion focuses on value and capacity rather than deciphering ambiguous requirements.
+
+* **Clear top-to-bottom priority:** Order User Stories (US) according to their business priority or technical dependency so sprint candidates sit at the top of the list.
+* **Defined acceptance criteria:** Verify that priority User Stories have verifiable completion conditions and a bounded scope. If a story is too large, split it before planning.
+* **Visible estimations:** Check that candidate User Stories have assigned story points (e.g., Fibonacci scale) and review historical velocity or available team capacity from previous sprints.
+
+---
+
+## Step-by-Step Sprint Planning Dynamics
+
+Organizing Sprint Planning in Taiga consists of turning the prioritized and estimated Backlog into a realistic work commitment for the upcoming cycle. The tool acts as a living record of the agreement between the Product Owner and the development team, preventing planning from becoming merely dragging cards around without criteria.
+
+1. **Define the sprint goal:** Agree on what concrete result the sprint will deliver and write it in the sprint header or description in Taiga as a shared reference.
+2. **Select US based on capacity:** Drag or assign the highest-priority User Stories to the sprint being created while adding up their story points. Stop when the total approaches the team's realistic capacity, accounting for holidays, parallel deliverables, or actual availability.
+3. **Break down each US into tasks:** Open each selected story and create the technical or functional tasks required to complete it. Keep each task small (ideally from a few hours to one day) to facilitate daily tracking.
+4. **Assign and validate the commitment:** Assign owners to tasks where the team already has clarity, check for hidden dependencies or estimation gaps, and confirm that the entire team accepts the plan as achievable.
+5. **Start the sprint:** Once the scope is locked in, activate the sprint in Taiga so it becomes the active sprint and populates the Taskboard and Burndown chart.

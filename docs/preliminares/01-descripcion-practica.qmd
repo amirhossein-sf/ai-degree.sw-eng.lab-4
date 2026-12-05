@@ -1,0 +1,17 @@
+# Descripción de la Práctica y Visión del Producto {#sec-descripcion-practica}
+
+::: {.content-visible when-format="html"}
+::: {.callout-important}
+## Alcance, DoD y Criterios QA — WBS 1.1.2
+- **`01_GuiónPractica_Scrum_2026_2027.pdf`:** Contextualizar el desarrollo ágil con Scrum (equipo de 4 desarrolladores + 1 SM + docente como PO; obligatorio Taiga, Git y GitHub; hitos **H1–H5**; entrega **22/12/2026 23:59**).
+- **`02_AnexoVisionProducto.pdf`:** Resumir la visión del producto REE / MLSoft y el alcance del **producto inicial** (app Python con GUI para crear/visualizar modelos de series temporales desde `.csv`, métrica de modelo optimizado, guardar, cargar y reentrenar con nuevos datos).
+:::
+:::
+
+## Contexto Académico y Visión del Producto
+
+`[Resumir brevemente la continuidad con el caso MLSoft–REE (@cv-vision-ree-2026) y los objetivos de aprendizaje de la Práctica 4 (@cv-guion-scrum-2026).]`
+
+## Alcance del Producto Inicial y Hitos (`H1`–`H5`)
+
+`[Resumir las capacidades del producto inicial solicitado y enlazar los capítulos de la memoria: @sec-uso-scrum, @sec-gestion-git-github, @sec-explicacion-software y @sec-trabajo-individual.]`

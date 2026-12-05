@@ -1,0 +1,34 @@
+# Uso de Scrum {#sec-uso-scrum}
+
+::: {.content-visible when-format="html"}
+::: {.callout-important}
+## Alcance, DoD y Criterios QA — WBS 1.2.3 (Entregable §1)
+- **`01_GuiónPractica_Scrum_2026_2027.pdf`:** Debe incluir obligatoriamente:
+  1. Descripción de los **roles** de cada miembro del grupo (PO = profesor, 1 SM, Dev Team).
+  2. Explicación de cómo se aplicaron los **eventos de Scrum** (`H1`–`H5`: Backlog, Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective), incluyendo un **calendario de eventos**.
+  3. **Ejemplos de problemas encontrados** y cómo se resolvieron.
+  4. **Listado de los artefactos de Scrum** generados (Product Backlog, Sprint Backlog, Incremento, DoD, Burndown) con evidencias/capturas de Taiga.
+:::
+:::
+
+## Roles del Equipo Scrum
+
+`[Describir el reparto de roles Scrum del Grupo L (remitiendo a @tbl-equipo-trabajo para evitar redundancia) y la interacción con el Product Owner.]`
+
+## Eventos de Scrum y Calendario
+
+`[Explicar cómo se ejecutaron el refinamiento/estimación del Product Backlog (H1), Sprint Planning (H2), Daily Scrums (H3), Sprint Review (H4) y Sprint Retrospective (H5).]`
+
+| Fecha | Evento Scrum | Participantes | Resultado / Evidencia |
+| :--- | :--- | :--- | :--- |
+| `[YYYY-MM-DD]` | `[Evento]` | `[PO / SM / Dev Team]` | `[Resumen y captura/enlace Taiga]` |
+
+: Calendario de eventos Scrum {#tbl-calendario-scrum tbl-colwidths="[16,24,22,38]"}
+
+## Problemas Encontrados y Resolución
+
+`[Documentar ejemplos concretos de impedimentos, bloqueos o cambios del Product Owner y cómo se resolvieron.]`
+
+## Artefactos de Scrum Generados
+
+`[Listar los artefactos generados en Taiga y GitHub (Product Backlog, Sprint Backlog, Definition of Done, Incremento, Burndown chart) acompañados de capturas de evidencia.]`

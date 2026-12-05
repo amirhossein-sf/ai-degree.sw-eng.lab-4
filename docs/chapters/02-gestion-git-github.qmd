@@ -1,0 +1,24 @@
+# Gestión del Repositorio y del Código (Git y GitHub) {#sec-gestion-git-github}
+
+::: {.content-visible when-format="html"}
+::: {.callout-important}
+## Alcance, DoD y Criterios QA — WBS 1.4.1 (Entregable §2)
+- **`01_GuiónPractica_Scrum_2026_2027.pdf`:** Debe incluir obligatoriamente:
+  1. **Enlace al repositorio de GitHub** del grupo.
+  2. **Flujo de trabajo con ramas** y cómo se gestionaron los *merges* / *Pull Requests* para integrar el código de cada miembro.
+  3. **Política de nombrado de commits**.
+- **Exclusión explícita:** No incluir flujos de trabajo (workflows/actions) de CI/CD en la memoria.
+:::
+:::
+
+## Enlace al Repositorio de GitHub
+
+- **Repositorio oficial del Grupo L:** `[Insertar URL del repositorio GitHub]`
+
+## Flujo de Trabajo con Ramas e Integración (*Merges* / PRs)
+
+`[Documentar la estrategia de ramas y revisión mediante Pull Requests acordada por el equipo, con capturas/evidencias de integración.]`
+
+## Política de Nombrado de *Commits*
+
+`[Documentar la convención de commits acordada (p. ej., Conventional Commits: feat:, fix:, docs:, refactor:, chore:) y ejemplos reales del repositorio.]`

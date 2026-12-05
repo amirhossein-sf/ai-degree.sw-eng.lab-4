@@ -1,0 +1,23 @@
+---
+title: "Guía de Arranque, Reglas y Lista Pre-Sesión (Mié. 09/12)"
+lang: es
+---
+
+> **Solo vista HTML** — Referencia interna para el Grupo L y agentes. Excluido del PDF (`Typst`).
+
+## Prioridad Inmediata: Preparación Antes de la Sesión del Miércoles `2026-12-09`
+
+1. **Acceso a Taiga verificado** para los 4 integrantes *(URL/credenciales locales en `_handoff/taiga-access.local.md`, nunca en Git)*.
+2. **Confirmar rol de Scrum Master (SM)** (1 persona del grupo; todos somos Dev Team; el profesor es Product Owner).
+3. **H1 — Revisar y estimar el Product Backlog** publicado por el PO en Taiga (comprender cada Historia de Usuario y anotar dudas para el PO el miércoles `09/12`).
+4. **Preparar decisiones abiertas para Sprint Planning (H2)** *(sin prejuzgar antes del acuerdo del equipo)*:
+   - Arquitectura base de `src/`, selección de librerías Python de series temporales y framework de GUI.
+   - Convención de estilo de código, política de ramas/commits y Definition of Done (DoD).
+5. **Configurar el repositorio remoto en GitHub** y protección de `main`.
+
+## Reglas Clave de la Práctica 4
+
+- **Plazo máximo de entrega (Aula Virtual):** `2026-12-22 23:59` (memoria PDF + enlace a GitHub + `README.md` con guía de instalación y manual de usuario con capturas).
+- **Exclusiones obligatorias en la memoria:** No incluir plan de pruebas/resultados ni workflows CI/CD de GitHub Actions.
+- **Trazabilidad y evidencias:** Capturar evidencias reales desde el día 1 (capturas de Taiga, Burndown, historial de commits y PRs en GitHub).
+- **Aislamiento modular:** Cada integrante edita su propio archivo en `docs/chapters/_individual/` y trabaja siempre en ramas + Pull Requests.

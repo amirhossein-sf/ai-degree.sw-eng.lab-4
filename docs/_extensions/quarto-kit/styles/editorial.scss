@@ -1,0 +1,195 @@
+/*-- scss:defaults --*/
+$qk-void: #0C0517 !default;
+$qk-plum: #180A2E !default;
+$qk-neon: #B535FF !default;
+$qk-magenta: #DF6BFF !default;
+$qk-accent: #7C2AE8 !default;
+$qk-tint: #F8F4FF !default;
+$qk-border: #E7D5FF !default;
+$qk-ink: #171024 !default;
+$qk-muted: #5E5470 !default;
+
+$font-family-sans-serif: "Open Sans", "Noto Sans", system-ui, -apple-system, sans-serif !default;
+$headings-font-family: "Montserrat", "Open Sans", "Noto Sans", system-ui, sans-serif !default;
+$font-family-monospace: "Source Code Pro", "Noto Sans Mono", ui-monospace, monospace !default;
+$primary: $qk-accent !default;
+$link-color: $qk-accent !default;
+
+/*-- scss:rules --*/
+:root {
+  --qk-void: #{$qk-void};
+  --qk-plum: #{$qk-plum};
+  --qk-neon: #{$qk-neon};
+  --qk-magenta: #{$qk-magenta};
+  --qk-accent: #{$qk-accent};
+  --qk-tint: #{$qk-tint};
+  --qk-border: #{$qk-border};
+  --qk-ink: #{$qk-ink};
+  --qk-muted: #{$qk-muted};
+  --quarto-body-line-height: 1.68;
+}
+
+body {
+  color: var(--qk-ink);
+}
+
+/* Editorial heading hierarchy */
+h1, .h1 {
+  font-family: $headings-font-family;
+  font-weight: 700;
+  color: var(--qk-ink);
+  letter-spacing: -0.015em;
+  border-bottom: 1px solid var(--qk-border);
+  padding-bottom: 0.35rem;
+}
+
+main h1:not(.title) {
+  border-left: 4px solid var(--qk-neon);
+  padding-left: 0.65rem;
+}
+
+h2, .h2 {
+  font-family: $headings-font-family;
+  font-weight: 600;
+  color: var(--qk-accent);
+  letter-spacing: -0.01em;
+}
+
+h3, .h3 {
+  font-family: $headings-font-family;
+  font-weight: 600;
+  color: var(--qk-ink);
+}
+
+/* Editorial tables */
+table.table, table {
+  font-size: 0.9rem;
+  border-collapse: collapse;
+  width: 100%;
+  border-top: 2px solid var(--qk-accent);
+  border-bottom: 1px solid var(--qk-border);
+}
+
+table thead th {
+  font-family: $headings-font-family;
+  font-size: 0.84rem;
+  font-weight: 600;
+  background-color: var(--qk-tint) !important;
+  color: var(--qk-accent) !important;
+  border-bottom: 1px solid var(--qk-border) !important;
+  vertical-align: middle;
+}
+
+table tbody td {
+  border-bottom: 1px solid var(--qk-border);
+  vertical-align: top;
+}
+
+table td, table th {
+  padding: 0.5rem 0.65rem;
+}
+
+/* Blockquotes */
+blockquote {
+  background-color: var(--qk-tint);
+  border-left: 3.5px solid var(--qk-neon);
+  border-radius: 0 4px 4px 0;
+  padding: 0.75rem 1.1rem;
+  color: var(--qk-ink);
+  font-family: "Noto Serif", "Libertinus Serif", Georgia, serif;
+  font-style: italic;
+}
+
+/* Inline code pills */
+p code, li code, td code {
+  background-color: var(--qk-tint);
+  color: var(--qk-ink);
+  padding: 0.1rem 0.35rem;
+  border-radius: 3px;
+  font-size: 0.88em;
+}
+
+/* Source code blocks and execution outputs */
+div.sourceCode {
+  background-color: var(--qk-tint);
+  border: 1px solid var(--qk-border);
+  border-left: 3px solid var(--qk-accent);
+  border-radius: 4px;
+}
+
+pre, code {
+  font-size: 0.9em;
+}
+
+.cell-output pre,
+.cell-output-stdout pre {
+  background-color: #FFFFFF;
+  border: 1px solid var(--qk-border);
+  border-left: 3px solid var(--qk-neon);
+  border-radius: 4px;
+  padding: 0.7rem 0.9rem;
+  color: var(--qk-ink);
+  font-size: 0.86em;
+}
+
+/* Optional HTML document cover block */
+.qk-cover-html {
+  text-align: center;
+  padding: 2.5rem 2rem;
+  margin-bottom: 2rem;
+  border: 1px solid var(--qk-border);
+  border-top: 5px solid var(--qk-accent);
+  border-radius: 8px;
+  background: linear-gradient(180deg, #FFFFFF 0%, var(--qk-tint) 100%);
+  box-shadow: 0 2px 12px rgba(12, 5, 23, 0.06);
+}
+
+.qk-cover-html .cover-logo {
+  max-width: 200px;
+  height: auto;
+  margin: 0 auto 1.4rem auto;
+  display: block;
+}
+
+.qk-cover-html .cover-title {
+  font-family: $headings-font-family;
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: var(--qk-ink);
+  line-height: 1.25;
+  margin-bottom: 0.45rem;
+}
+
+.qk-cover-html .cover-subtitle {
+  font-size: 1.12rem;
+  color: var(--qk-muted);
+  margin-bottom: 1.5rem;
+}
+
+.qk-cover-html .cover-meta {
+  font-size: 0.96rem;
+  color: var(--qk-ink);
+  line-height: 1.65;
+  margin-bottom: 1.25rem;
+}
+
+.qk-cover-html .cover-contributors {
+  font-size: 0.92rem;
+  color: var(--qk-accent);
+  line-height: 1.6;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--qk-border);
+}
+
+/* Generic status badges */
+.qk-badge {
+  display: inline-block;
+  font-family: $headings-font-family;
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 0.14rem 0.5rem;
+  border-radius: 4px;
+  background-color: var(--qk-tint);
+  color: var(--qk-accent);
+  border: 1px solid var(--qk-border);
+}

@@ -1,0 +1,33 @@
+# Quarto caches and rendered outputs
+.quarto/
+**/.quarto/
+_book/
+docs/_book/
+_site/
+docs/_site/
+_freeze/
+docs/_freeze/
+*_files/
+*_cache/
+site_libs/
+search.json
+*.pdf
+*.html
+*.typ
+!docs/_extensions/**/*.typ
+
+# Execution & Python artifacts
+**/*.quarto_ipynb*
+__pycache__/
+*.pyc
+.venv/
+
+# OS & editor junk
+.DS_Store
+*~
+*.swp
+
+# Internal session handoff logs & local credentials (never push to shared remote)
+_handoff/
+*.local.md
+docs/references/pdfs/

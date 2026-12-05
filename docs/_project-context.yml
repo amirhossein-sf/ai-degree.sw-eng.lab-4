@@ -1,0 +1,37 @@
+# Human-maintained project context rendered ONLY in HTML outputs (never in Typst PDF).
+html-banner:
+  title: "Contexto del Proyecto — Práctica 4 (Scrum)"
+  open: auto
+  badges:
+    - "lab-4-scrum"
+    - "Inicio"
+    - "Entrega 2026-12-22"
+  summary: "Aplicación Python con interfaz gráfica para predicción de series temporales (REE / MLSoft) desarrollada con Scrum, Taiga y GitHub."
+  fields:
+    - label: "Metodología"
+      value: "Scrum (Taiga + GitHub PRs) · Quarto + Typst"
+    - label: "Responsable"
+      value: "Amirhossein Saeidifar"
+    - label: "Organización"
+      value: "Grupo L · USC GrIA (2026–2027)"
+    - label: "Autoría"
+      value: "Amirhossein Saeidifar, Miguel Rodríguez Couso, Nicolás Pintos González, Saeed O. S. Rusrus"
+  items:
+    - "Trabajar en ramas dedicadas y abrir Pull Requests hacia main."
+    - "Sin plan de pruebas ni flujos CI/CD en la memoria (excluidos por enunciado)."
+    - "Vista completa con referencias oficiales: quarto preview docs --profile web --to quarto-kit-html"
+  links:
+    - label: "Metodología y WBS"
+      href: "preliminares/03-metodologia-y-wbs.html"
+    - label: "Uso de Scrum"
+      href: "chapters/01-uso-scrum.html"
+
+html-footer:
+  text: "Vista HTML de trabajo · Editar archivos fuente .qmd, no salidas generadas."
+  links:
+    - label: "Quarto Guide"
+      href: "https://quarto.org/docs/guide/"
+    - label: "Typst Docs"
+      href: "https://typst.app/docs/"
+    - label: "Taiga Docs"
+      href: "https://docs.taiga.io/"

@@ -1,0 +1,11 @@
+---
+title: "Toolbox — Enlaces Externos"
+lang: es
+---
+
+> **Solo vista HTML** — Enlaces oficiales externos de apoyo (`projects-kit`). Excluido del PDF (`Typst`).
+
+- **Scrum & Taiga:** [Taiga Documentation](https://docs.taiga.io/) · [The Scrum Guide](https://scrumguides.org/)
+- **Documentación:** [Quarto Guide](https://quarto.org/docs/guide/) · [Typst Docs](https://typst.app/docs/) · [PlantUML WBS](https://plantuml.com/wbs-diagram)
+- **Git & GitHub:** [Git Docs](https://git-scm.com/doc) · [GitHub Pull Requests](https://docs.github.com/en/pull-requests) · [Conventional Commits](https://www.conventionalcommits.org/)
+- **Python:** [Python Packaging Guide](https://packaging.python.org/) · [PEP 8 Style Guide](https://peps.python.org/pep-0008/)

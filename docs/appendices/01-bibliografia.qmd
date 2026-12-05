@@ -1,0 +1,11 @@
+# Bibliografía {#sec-anexo-bibliografia}
+
+::: {.content-visible when-format="html"}
+::: {.callout-note}
+## Alcance, DoD y Criterios QA — WBS 1.6.1
+- Mantener *Bibliografía* y *Relación de documentos* como los dos últimos anexos. Actualizar `docs/references.bib` con toda fuente técnica o librería citada.
+:::
+:::
+
+::: {#refs}
+:::
