@@ -19,8 +19,20 @@ search.json
 # Execution & Python artifacts
 **/*.quarto_ipynb*
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 .venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+.env
 
 # OS & editor junk
 .DS_Store

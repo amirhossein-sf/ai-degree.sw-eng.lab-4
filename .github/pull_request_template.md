@@ -1,6 +1,7 @@
-## Linked Issue
+## Linked Issue / Taiga Reference
 
-Closes #<issue_number>
+- **GitHub Issue (docs/WBS):** `Closes #<issue_number>` *(or `N/A`)*
+- **Taiga Reference (Scrum US/Task):** `US#<N> / Task #<M>` *(or `N/A`)*
 
 ## Summary of Changes
 
@@ -9,7 +10,7 @@ Closes #<issue_number>
 
 ## Verification Checklist
 
-- [ ] **Scope:** Changes stay strictly within the assigned task scope.
-- [ ] **Cross-references & citations:** All `@sec-*`, `@tbl-*`, `@fig-*`, and `@key` links resolve cleanly.
-- [ ] **Clean render:** `quarto render docs` completes without errors or visual defects.
-- [ ] **No generated artifacts:** No `_book/`, `.quarto/`, `*.pdf`, or `*.html` build outputs were committed.
+- [ ] **Scope:** Changes stay strictly within the assigned task/story scope.
+- [ ] **Code (`src/` / `tests/`):** Runs cleanly without breaking existing functionality *(if applicable)*.
+- [ ] **Docs (`docs/`):** Cross-references (`@sec-*`, `@tbl-*`, `@fig-*`) resolve and `quarto render docs --to typst` completes cleanly *(if applicable)*.
+- [ ] **Clean repo:** No generated artifacts (`_book/`, `.quarto/`, `*.pdf`, `*.html`, `__pycache__/`) or local secrets (`_handoff/`, `*.local.md`) committed.

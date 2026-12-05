@@ -28,7 +28,7 @@ body:
     attributes:
       label: "Target File(s)"
       description: "File(s) expected to be created or modified in the Pull Request."
-      placeholder: "docs/chapters/01-overview.qmd"
+      placeholder: "docs/preliminares/01-descripcion-practica.qmd or src/<module>.py"
     validations:
       required: true
 
@@ -39,8 +39,8 @@ body:
       description: "Verifiable criteria required before merging the Pull Request."
       value: |
         - [ ] Matches the stated objective and target file scope.
-        - [ ] Cross-references (`@sec-`, `@tbl-`, `@fig-`) and citations resolve cleanly.
-        - [ ] `quarto render docs` succeeds with zero errors.
-        - [ ] Rendered HTML and Typst PDF outputs visually checked.
+        - [ ] Code (`src/` / `tests/`): runs cleanly and follows team style conventions (if applicable).
+        - [ ] Docs (`docs/`): cross-references (`@sec-`, `@tbl-`, `@fig-`) resolve and `quarto render docs --to typst` succeeds cleanly (if applicable).
+        - [ ] No generated build artifacts (`_book/`, `.quarto/`, `*.pdf`, `*.html`, `__pycache__/`) or secrets committed.
     validations:
       required: true

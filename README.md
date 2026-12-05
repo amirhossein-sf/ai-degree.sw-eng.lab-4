@@ -43,6 +43,7 @@ quarto render docs --to typst
 ├── .github/                   # Plantillas de PR/Issue y watchdog main-guard.yml
 ├── scripts/sync-quarto-kit.sh # Sincronización fijada de quarto-kit@v0.1.1
 ├── src/                       # Código fuente de la aplicación Python + GUI
+├── tests/                     # Pruebas del software (Python)
 └── docs/                      # Memoria Quarto + Typst (WBS, capítulos y referencias HTML-only)
 ```
 
