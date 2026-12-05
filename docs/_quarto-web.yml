@@ -1,0 +1,43 @@
+# HTML-only working profile (extends docs/_quarto.yml).
+# Usage: quarto preview docs --profile web --to html
+# Typst PDF deliverables (`quarto render docs --to typst`) ignore this file completely.
+
+project:
+  render:
+    - "index.qmd"
+    - "preliminares/*.qmd"
+    - "chapters/*.qmd"
+    - "appendices/*.qmd"
+    - "references/*.qmd"
+    - "references/es/*.qmd"
+
+bibliography:
+  - references.bib
+  - references/course-references.bib
+
+book:
+  chapters:
+    - index.qmd
+    - part: "Información sobre la práctica a realizar"
+      chapters:
+        - preliminares/01-descripcion-practica.qmd
+        - preliminares/02-equipo-trabajo.qmd
+        - preliminares/03-planificacion-practica.qmd
+    - part: "Documentación de la práctica"
+      chapters:
+        - chapters/00-planificacion-projectlibre.qmd
+        - chapters/01-solicitud-proyecto.qmd
+        - chapters/02-listas-individuales.qmd
+        - chapters/03-listas-consensuadas.qmd
+        - chapters/04-miniespecificaciones.qmd
+        - chapters/05-listas-refinadas.qmd
+    - part: "Referencias de la Práctica y Toolbox (Solo HTML)"
+      chapters:
+        - references/rules-and-tasks.qmd
+        - references/01-practice-guide.qmd
+        - references/02-descriptive-annex.qmd
+        - references/03-fast-theory.qmd
+        - references/es/01-guion-practica.qmd
+        - references/es/02-anexo-descriptivo.qmd
+        - references/es/03-teoria-tfea.qmd
+        - references/toolbox.qmd

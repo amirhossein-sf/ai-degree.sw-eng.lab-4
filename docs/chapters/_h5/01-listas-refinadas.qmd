@@ -1,9 +1,11 @@
 ## Listas TFEA Refinadas (Versión Definitiva) {#sec-h5-listas}
 
+::: {.content-visible when-format="html"}
 ::: {.callout-note}
-## Criterios del Módulo — WBS 1.6.1 *(eliminar antes de v1.0)*
+## Alcance, DoD y Criterios QA — WBS 1.6.1
 - **`01_GuiónPractica_TFEA_2026_2027.pdf`:** Presentar claramente las 4 listas definitivas (*Objetos, Operaciones, Restricciones, Criterios de Rendimiento*) diferenciadas de **H3** (`@sec-listas-consensuadas`), indicando el estado de cada elemento (*Mantenido / Modificado / Reclasificado / Añadido*).
 - **`02_AnexoPracticaAnalisisRequisitos.pdf`:** Verificar **adecuación total al problema MLSoft–REE**: incluir todos los elementos faltantes en H3 (bus interno CECOEL–CECRE, datos OMIE, BD series temporales `12 s` vs. almacén corporativo, trazabilidad/auditoría, optimizador y promoción a inferencia, exportación `CSV/JSON`, producto *"llave en mano"*, aislamiento Público/Privado, usabilidad para ingenieros eléctricos, y criterios de rendimiento medibles `< 1,5 %–2 %`, `24/7`, `12 s`, antelación de alertas, picos de tráfico y recuperación).
+:::
 :::
 
 ### Objetos Refinados

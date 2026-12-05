@@ -7,7 +7,7 @@ body:
     id: wbs-code
     attributes:
       label: "WBS Code"
-      description: "Exact WBS code from meta/project/wbs.puml (e.g., 1.2.1)."
+      description: "Exact WBS code from docs/assets/diagrams/wbs.puml (e.g., 1.2.1)."
       placeholder: "1.2.1"
     validations:
       required: true
@@ -40,9 +40,9 @@ body:
       label: "Required Inputs (Read First)"
       description: "List the exact files or sections the assignee must read before starting."
       placeholder: |
-        - meta/project/brief.qmd
-        - meta/project/rules.qmd
-        - meta/references/01-practice-guide.qmd
+        - docs/preliminares/03-planificacion-practica.qmd
+        - docs/references/rules-and-tasks.qmd
+        - docs/references/01-practice-guide.qmd
         - docs/[related-chapter.qmd]
     validations:
       required: true
@@ -60,8 +60,8 @@ body:
     id: theory-ref
     attributes:
       label: "Rules / Reference Section"
-      description: "Relevant section in meta/project/rules.qmd or meta/references/."
-      placeholder: "meta/project/rules.qmd — Naming & Traceability Rules"
+      description: "Relevant section in docs/references/rules-and-tasks.qmd or docs/references/."
+      placeholder: "docs/references/rules-and-tasks.qmd — Reglas de Trazabilidad y Calidad"
     validations:
       required: true
 
@@ -72,7 +72,7 @@ body:
       description: "Verifiable criteria required to approve and merge the Pull Request."
       value: |
         - [ ] Matches the assigned WBS scope and output file(s) strictly.
-        - [ ] Follows all rules in `meta/project/rules.qmd`.
+        - [ ] Follows all rules in `docs/references/rules-and-tasks.qmd`.
         - [ ] All cross-references (`@sec-`, `@tbl-`, `@fig-`) and citations (`@key`) resolve cleanly.
         - [ ] `quarto render docs --to typst` succeeds with zero errors.
         - [ ] Visual check confirms clean formatting, no table overflow, and concise one-line captions.

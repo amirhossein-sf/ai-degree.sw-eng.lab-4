@@ -1,13 +1,15 @@
 # Miniespecificaciones (H4) {#sec-miniespecificaciones}
 
+::: {.content-visible when-format="html"}
 ::: {.callout-important}
-## Criterios de Evaluación y Éxito del Capítulo — H4 (`WBS 1.5`) *(eliminar antes de v1.0)*
+## Alcance, DoD y Criterios QA — H4 (`WBS 1.5`)
 - **`01_GuiónPractica_TFEA_2026_2027.pdf`:**
   - *Factor puntuable:* **Detalle y completitud de las listas refinadas generadas → Miniespecificaciones**.
   - *Hito H4:* Reparto entre los miembros del grupo de **todos los elementos** de las 4 listas consensuadas (**H3**) para redactar sus **miniespecificaciones** (descripción clara y precisa en lenguaje natural para cada objeto, operación, restricción y criterio de rendimiento).
   - *Base para H5:* La discusión en grupo de estas miniespecificaciones permite detectar ambigüedades, errores, redundancias y elementos faltantes que se refinarán y justificarán en `@sec-listas-refinadas`.
 - **`02_AnexoPracticaAnalisisRequisitos.pdf`:**
   - Cada miniespecificación debe respetar con precisión el dominio **REE / MLSoft**: arquitectura del sistema eléctrico (`220/400 kV`, subestaciones, **CECOEL**, **CECRE**, bus interno), telemedida `SCADA/EMS` y CCG (`12 s`), mercado **OMIE**, estabilidad a `50 Hz` (`N-1`, *Fault Ride-Through*, *curtailment*, generación síncrona de respaldo), modos **Público** y **Privado** (ETL automatizado, entrenamiento/validación, optimizador, carga a inferencia), producto *"llave en mano"*, **NDA**, despliegue cloud/infraestructura y supuestos (`10 meses`, `100.000 €`).
+:::
 :::
 
 {{< include _h4/01-objetos.qmd >}}

@@ -1,9 +1,11 @@
 ## Descripción breve del proyecto {#sec-h1-descripcion}
 
+::: {.content-visible when-format="html"}
 ::: {.callout-note}
-## Criterios del Módulo — WBS 1.2.1 *(eliminar antes de v1.0)*
+## Alcance, DoD y Criterios QA — WBS 1.2.1
 - **`01_GuiónPractica_TFEA_2026_2027.pdf`:** Breve descripción en lenguaje natural + objetivos generales (*¿por qué y para qué?*). Factor puntuable: **Completitud de la Solicitud de Proyecto**.
 - **`02_AnexoPracticaAnalisisRequisitos.pdf`:** Cubrir ambos módulos (estimación de demanda para **CECOEL** con error `< 1,5 %–2 %`, optimizador y modos Público/Privado + previsión renovable para **CECRE** con alertas de arranque síncrono para estabilidad a `50 Hz`), infraestructura existente de REE (`SCADA/EMS`, telemedida `12 s`) y necesidades de seguridad/confidencialidad (**NDA**) y autonomía (*"llave en mano"*).
+:::
 :::
 
 El proyecto consiste en desarrollar un sistema de predicción y optimización basado en inteligencia artificial para Red Eléctrica de España (REE), orientado a apoyar la operación continua (`24/7`) del Centro de Control Eléctrico (CECOEL) y del Centro de Control de Energías Renovables (CECRE) sobre la red de transporte peninsular y balear.

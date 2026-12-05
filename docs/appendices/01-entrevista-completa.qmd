@@ -1,9 +1,11 @@
 # Transcripción íntegra de la entrevista con el cliente simulado {#sec-anexo-entrevista-completa}
 
+::: {.content-visible when-format="html"}
 ::: {.callout-important}
-## Criterios de Evaluación y Éxito — WBS 1.7.1 *(eliminar antes de v1.0)*
+## Alcance, DoD y Criterios QA — WBS 1.7.1
 - **`01_GuiónPractica_TFEA_2026_2027.pdf`:** Respalda de forma íntegra y trazable el hito **H1** (*entrevista con preguntas + respuestas con el cliente simulado por Agente IA*), referenciado desde `@sec-h1-entrevista`.
 - **`02_AnexoPracticaAnalisisRequisitos.pdf` & `Plantilla_practicas.docx`:** Conservar fielmente todas las preguntas y respuestas de la sesión sobre el sistema **REE** (incluyendo enlace de origen), ubicando este anexo técnico **antes** de los dos anexos finales obligatorios (*Bibliografía* y *Relación de documentos*).
+:::
 :::
 
 `[Incluir aquí la transcripción completa y fiel de la sesión con el cliente simulado de REE (con enlace de sesión y formato claro de turnos de pregunta/respuesta), referenciada desde @sec-h1-entrevista.]`

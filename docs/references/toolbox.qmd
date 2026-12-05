@@ -1,0 +1,23 @@
+---
+title: "Toolbox — Enlaces Externos"
+lang: es
+---
+
+> **Solo vista HTML** — Referencias oficiales externas recomendadas para el flujo documental y de planificación del Grupo L. No se incluye en el entregable PDF (`Typst`).
+
+## Documentación y Compilación
+
+- [Quarto Guide](https://quarto.org/docs/guide/) — Autoría de libros, referencias cruzadas (`@sec-`, `@tbl-`, `@fig-`), inclusiones (`{{< include >}}`) y perfiles.
+- [Quarto Conditional Content](https://quarto.org/docs/authoring/conditional.html) — Bloques exclusivos de vista HTML (`content-visible when-format="html"`).
+- [Typst Documentation](https://typst.app/docs/) — Maquetación, encabezados, tablas y exportación a PDF.
+
+## Control de Versiones y Colaboración
+
+- [Git Documentation](https://git-scm.com/doc) — Ramas, sincronización (`pull --rebase`) y resolución de conflictos.
+- [GitHub Pull Requests & Issues](https://docs.github.com/en/pull-requests) — Creación de ramas desde Issues, vinculación (`Closes #N`) y revisión por PR.
+- [Conventional Commits](https://www.conventionalcommits.org/) — Prefijos normalizados (`feat:`, `fix:`, `docs:`, `chore:`, `refactor:`).
+
+## Diagramas y Planificación
+
+- [PlantUML WBS Diagrams](https://plantuml.com/wbs-diagram) — Sintaxis y exportación SVG/PNG para `docs/assets/diagrams/wbs.puml`.
+- [ProjectLibre Community](https://www.projectlibre.com/) — Modelado de cronogramas (`.pod`) y exportación MSPDI XML (`.xml`) solo para auditoría.

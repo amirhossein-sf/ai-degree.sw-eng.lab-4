@@ -1,9 +1,11 @@
 ## Miniespecificaciones de Operaciones {#sec-h4-operaciones}
 
+::: {.content-visible when-format="html"}
 ::: {.callout-note}
-## Criterios del Módulo — WBS 1.5.2 *(eliminar antes de v1.0)*
+## Alcance, DoD y Criterios QA — WBS 1.5.2
 - **`01_GuiónPractica_TFEA_2026_2027.pdf`:** Miniespecificación clara en lenguaje natural para **100 % de las operaciones** de `@sec-h3-operaciones` (qué objetos manipula/produce, quién la activa y qué objetivo cumple).
 - **`02_AnexoPracticaAnalisisRequisitos.pdf`:** Alinear cada proceso con la operativa real de REE: estimación de demanda (combinando modelos + demanda programada OMIE + demanda real en subestaciones), optimización y carga a inferencia, previsión renovable y alertas **CECRE→CECOEL** (`50 Hz`), ETL automatizado, entrenamiento/validación en Modo Privado, visualización y consultas analíticas en Modo Público, control de accesos y copias de seguridad.
+:::
 :::
 
 | ID | Operación | Miniespecificación |

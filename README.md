@@ -31,12 +31,12 @@ Follow these 6 steps for every assigned task:
      git checkout <your-branch-name>
      ```
 3. **Do the work in your assigned file(s):**
-   - Check the visible **Criterios de Evaluación y Éxito** box at the top of your `.qmd` file while writing.
-   - Keep formatting clean and follow [`meta/project/rules.qmd`](meta/project/rules.qmd).
+   - Check the HTML-only **Alcance, DoD y Criterios QA** box at the top of your `.qmd` file while writing.
+   - Keep formatting clean and follow [`docs/references/rules-and-tasks.qmd`](docs/references/rules-and-tasks.qmd).
 4. **Commit and push your branch:**
    ```bash
    git add <your-assigned-file>
-   git commit -m "wbs X.Y.Z: short summary of change"
+   git commit -m "docs: short summary of change"
    git push -u origin <your-branch-name>
    ```
 5. **Open a Pull Request (PR):**
@@ -57,13 +57,10 @@ Follow these 6 steps for every assigned task:
 
 | Resource | Path | Purpose |
 | :--- | :--- | :--- |
-| **Project Guide Home** | [`meta/index.qmd`](meta/index.qmd) | Internal governance hub (EN primary + ES course originals) |
-| **Project Brief** | [`meta/project/brief.qmd`](meta/project/brief.qmd) | Scope, milestones `H1`–`H5`, constraints & deliverables |
-| **WBS & Module Map** | [`meta/project/wbs.qmd`](meta/project/wbs.qmd) | Work breakdown, diagram ([`wbs.puml`](meta/project/wbs.puml)), file ownership & DoD |
-| **Task Definitions** | [`meta/project/tasks.qmd`](meta/project/tasks.qmd) | Full catalog of all 22 WBS tasks, corrections & waves |
-| **Rules & QA** | [`meta/project/rules.qmd`](meta/project/rules.qmd) | ID rules (`OBJ`/`OPE`/`RES`/`REN`), Lab 3 traps & AI prompt |
-| **Course References** | [`meta/references/`](meta/references/) · [`es/`](meta/references/es/) | Official Campus Virtual practice guide, REE annex & TFEA theory |
-| **Toolbox** | [`meta/toolbox/`](meta/toolbox/) | Cheatsheets for Markdown, Quarto, Git & Diagrams |
+| **Methodology & WBS (Part I)** | [`docs/preliminares/03-planificacion-practica.qmd`](docs/preliminares/03-planificacion-practica.qmd) | Real team methodology, WBS diagram ([`wbs.puml`](docs/assets/diagrams/wbs.puml)) & module ownership |
+| **Rules, Milestones & QA** | [`docs/references/rules-and-tasks.qmd`](docs/references/rules-and-tasks.qmd) | `M0`–`M4` milestones, ID rules (`OBJ`/`OPE`/`RES`/`REN`) & Lab 3 traps *(HTML-only)* |
+| **Course References (EN/ES)** | [`docs/references/`](docs/references/) · [`es/`](docs/references/es/) | Official Campus Virtual practice guide, REE annex & TFEA theory *(HTML-only)* |
+| **Toolbox (External Links)** | [`docs/references/toolbox.qmd`](docs/references/toolbox.qmd) | Official Quarto, Typst, GitHub, PlantUML & ProjectLibre docs *(HTML-only)* |
 | **ProjectLibre Log** | [`projectlibre/history.qmd`](projectlibre/history.qmd) | Reproducibility log for the practice `.pod` schedule |
 
 ---
@@ -73,9 +70,9 @@ Follow these 6 steps for every assigned task:
 ```text
 .
 ├── README.md                  # Team workflow guide & quick links
-├── docs/                      # Deliverable Quarto/Typst report (H1–H5 + appendices)
+├── AGENTS.md                  # Repository guardrails
+├── docs/                      # Deliverable Quarto/Typst report (Part I–II, H1–H5, appendices + HTML-only references/)
 ├── projectlibre/              # Deliverable ProjectLibre schedule (.pod, .xml, history.qmd)
-├── meta/                      # Internal governance guide (project/, references/, toolbox/)
 └── pack_deliverables.sh       # Flat ZIP packager for Campus Virtual submission
 ```
 
@@ -84,16 +81,13 @@ Follow these 6 steps for every assigned task:
 ## Quick Commands
 
 ```bash
-# Live HTML preview of the internal Project Guide (meta/)
-quarto preview meta --to html
+# Live HTML preview including HTML-only References, Rules & Toolbox (--profile web)
+quarto preview docs --profile web --to html
 
-# Live HTML preview of the deliverable report (docs/)
-quarto preview docs --to html
+# Render working HTML book with References & Toolbox
+quarto render docs --profile web --to html
 
-# Render internal Project Guide (meta/_site/)
-quarto render meta
-
-# Render deliverable report PDF (_book/Grupo_L_Memoria_Practica_3_V1.0.pdf)
+# Render deliverable report PDF (_book/Grupo_L_Memoria_Practica_3_V1.0.pdf — zero HTML-only sections)
 quarto render docs --to typst
 
 # Package final flat ZIP (Grupo_L_Practica_3.zip)

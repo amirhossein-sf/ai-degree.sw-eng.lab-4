@@ -1,8 +1,10 @@
 # Relación de documentos asociados {#sec-anexo-relacion-documentos}
 
+::: {.content-visible when-format="html"}
 ::: {.callout-important}
-## Criterios de Evaluación y Éxito — WBS 1.7.2 *(eliminar antes de v1.0)*
+## Alcance, DoD y Criterios QA — WBS 1.7.2
 - **`Plantilla_practicas.docx` & `01_GuiónPractica_TFEA_2026_2027.pdf`:** *Estructura de la práctica* — último anexo obligatorio inventariando todos los ficheros entregados en el paquete final (`Grupo_L_Memoria_Practica_3_V1.0.pdf` y `Grupo_L_Planificacion_Practica_3.pod`) con nombres normalizados (`Upper_Snake`, ASCII), software de visualización (con versión) y descripción exacta.
+:::
 :::
 
 ## Inventario de Entregables del Paquete Final

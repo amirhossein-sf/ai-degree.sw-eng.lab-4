@@ -1,9 +1,11 @@
 # Planificación y Metodología de la Práctica {#sec-planificacion-practica}
 
+::: {.content-visible when-format="html"}
 ::: {.callout-important}
-## Criterios de Evaluación y Éxito — Dirección (actualización continua hasta entrega) *(eliminar este aviso antes de v1.0)*
-- **Metodología y Lecciones Aprendidas (protocolo permanente del Grupo L):** Mantenido por el **Director del Proyecto** a lo largo de toda la práctica hasta el cierre (`07/12/2026`), documentando el proceso real de trabajo (línea base de la Práctica 2, fase previa a GitHub, transición a GitHub Issues/PRs, sesión con el docente, redefinición de roles, evidencias visuales y resumen final del historial en GitHub).
-- **Nota de separación:** La planificación formal de la práctica en ProjectLibre (con los roles simulados y el diagrama de Gantt) se desarrolla en `@sec-planificacion-projectlibre`.
+## Alcance, DoD y Criterios QA — Dirección (actualización continua hasta entrega)
+- **Metodología y Lecciones Aprendidas (protocolo permanente del Grupo L):** Mantenido por el **Director del Proyecto** a lo largo de toda la práctica hasta el cierre (`07/12/2026`), documentando el proceso real de trabajo (línea base de la Práctica 2, fase previa a GitHub, transición a GitHub Issues/PRs, sesión con el docente, redefinición de roles, WBS interno, evidencias visuales y resumen final del historial en GitHub).
+- **Nota de separación:** La planificación formal del escenario en ProjectLibre (con los roles simulados y el diagrama de Gantt) se desarrolla en `@sec-planificacion-projectlibre`.
+:::
 :::
 
 ## Metodología de Trabajo, Evolución del Proceso y Lecciones Aprendidas {#sec-metodologia-evolucion}
@@ -20,16 +22,33 @@ En la fase inicial de gestión (Práctica 2), al asumir el rol de dirección y c
 
 ### Transición a GitHub, Revisión Docente y Redefinición de Roles (`03/12/2026`)
 
-* **Migración a GitHub y estructuración del repositorio (`03/12/2026`):** A partir de la descripción de la práctica y de la base teórica de la asignatura, se diseñó una estructura interna de desglose de trabajo (**WBS**, recogida en `meta/project/wbs.puml` / `meta/project/wbs.qmd`) que cubriese el alcance completo. Con esa base se dividieron adecuadamente los módulos **Quarto (`.qmd`)**, generando primero todo el alcance como secciones plantilla aisladas para evitar conflictos entre integrantes. Además, se extrajeron de la documentación oficial los **criterios de evaluación y éxito** y se colocaron de forma visible en la cabecera de cada página/módulo. Sobre esa estructura se crearon las tareas (**GitHub Issues**, `#1`–`#22`) con hitos y fechas límite (`M0`–`M4`), dependencias, criterios de aceptación (*Definition of Done*), ramas aisladas por tarea y revisión obligatoria mediante **Pull Requests** antes de integrar cambios en `main`.
+* **Migración a GitHub y estructuración del repositorio (`03/12/2026`):** A partir de la descripción de la práctica y de la base teórica de la asignatura, se diseñó una estructura interna de desglose de trabajo (**WBS**, recogida en @sec-wbs-interno y fuente `docs/assets/diagrams/wbs.puml`) que cubriese el alcance completo. Con esa base se dividieron adecuadamente los módulos **Quarto (`.qmd`)**, generando primero todo el alcance como secciones plantilla aisladas para evitar conflictos entre integrantes. Además, se extrajeron de la documentación oficial los **criterios de evaluación, alcance y DoD** y se colocaron de forma visible en la cabecera de cada módulo (vista HTML de trabajo). Sobre esa estructura se crearon las tareas (**GitHub Issues**, `#1`–`#22`) con hitos y fechas límite (`M0`–`M4`), dependencias, criterios de aceptación (*Definition of Done*), ramas aisladas por tarea y revisión obligatoria mediante **Pull Requests** antes de integrar cambios en `main`.
 * **Sesión de evaluación con el profesor (`03/12/2026`, `16:00–17:00`):** Se revisaron los procesos iniciales del grupo y la evolución desde la primera etapa de dirección. A partir de las indicaciones del docente sobre el sentido de las prácticas de Ingeniería del Software, se identificó la necesidad de detallar de forma completa el proceso real seguido por el equipo en esta memoria y no limitarse únicamente al resultado final.
-* **Redefinición de roles (`03/12/2026`):** Los roles reales del equipo se han redefinido para esta práctica (`[actualizar el reparto definitivo en @sec-equipo-trabajo]`). En concreto, el **Director del Proyecto** asume un papel centrado en la dirección, la gestión, el control del alcance y la función de *gatekeeper* de calidad durante toda la Práctica 3, revisando y aprobando cada entrega parcial antes de su integración.
+* **Redefinición de roles (`03/12/2026`):** Los roles reales del equipo se han redefinido para esta práctica (@sec-equipo-trabajo). En concreto, el **Director del Proyecto** asume un papel centrado en la dirección, la gestión, el control del alcance y la función de *gatekeeper* de calidad durante toda la Práctica 3, revisando y aprobando cada entrega parcial antes de su integración.
 
-### Evidencias Visuales del Proceso (WBS y Capturas de Ejemplo)
+## Estructura de Desglose de Trabajo Interna (WBS) y Reparto de Módulos {#sec-wbs-interno}
 
-`[Insertar las siguientes figuras de soporte visual del proceso de gestión una vez capturadas/exportadas:]`
+Para coordinar el trabajo paralelo sin conflictos de edición, el alcance completo se descompuso en `22` paquetes de trabajo aislados (`#1`–`#22`), mapeados 1 a 1 con ficheros `.qmd` independientes (véase la @fig-wbs-interno y la @tbl-wbs-modulos).
 
-* **WBS interno de organización del trabajo:** `[Copiar meta/project/wbs.svg en docs/assets/diagrams/wbs-interno.svg e insertarlo aquí como figura de referencia de los paquetes de trabajo y módulos .qmd.]`
-* **Ejemplo de cabecera con criterios de evaluación y éxito:** `[Guardar captura en docs/assets/screenshots/ejemplo-criterios-modulo.png mostrando el bloque de criterios extraídos de los documentos oficiales al inicio de un módulo .qmd.]`
+![Estructura de desglose de trabajo interna (WBS) del Grupo L para la Práctica 3.](../assets/diagrams/wbs.svg){#fig-wbs-interno width=100%}
+
+| Bloque WBS | Issues | Hitos (`M0`–`M4`) | Módulos / Artefactos Asociados |
+| :--- | :--- | :--- | :--- |
+| **1.1 Gestión, Preliminares y Planificación** | `#1`–`#4` | `M0`, `M1`, `M2` | `docs/index.qmd`, `docs/preliminares/*`, `docs/chapters/00-planificacion-projectlibre.qmd`, `projectlibre/*` |
+| **1.2 H1 — Solicitud de Proyecto** | `#5`, `#6` | `M1` | `docs/chapters/01-solicitud-proyecto.qmd` + `_h1/*` |
+| **1.3 H2 — Listas TFEA Individuales** | `#7`–`#10` | `M1` | `docs/chapters/02-listas-individuales.qmd` + `_h2/*` |
+| **1.4 H3 — Listas Consensuadas (Congelada)** | `#11` | `M1` | `docs/chapters/03-listas-consensuadas.qmd` |
+| **1.5 H4 — Miniespecificaciones** | `#12`–`#15` | `M2` | `docs/chapters/04-miniespecificaciones.qmd` + `_h4/*` |
+| **1.6 H5 — Listas Refinadas y Justificaciones** | `#16`–`#18` | `M3` | `docs/chapters/05-listas-refinadas.qmd` + `_h5/*` |
+| **1.7 Anexos, QA y Entrega Final** | `#19`–`#22` | `M1`, `M3`, `M4` | `docs/appendices/*`, `docs/references.bib`, `pack_deliverables.sh` |
+
+: Resumen de paquetes de trabajo internos (WBS) y aislamiento modular {#tbl-wbs-modulos tbl-colwidths="[30,12,16,42]"}
+
+### Evidencias Visuales del Proceso (Capturas de Ejemplo)
+
+`[Insertar las siguientes capturas de soporte visual del proceso de gestión una vez capturadas/exportadas:]`
+
+* **Ejemplo de cabecera HTML con alcance, DoD y criterios QA:** `[Guardar captura en docs/assets/screenshots/ejemplo-criterios-modulo.png mostrando el bloque de criterios extraídos de los documentos oficiales al inicio de un módulo .qmd.]`
 * **Ejemplo de gestión en GitHub (Issues, hitos M0–M4 y Pull Request):** `[Guardar capturas en docs/assets/screenshots/ejemplo-github-issues.png y docs/assets/screenshots/ejemplo-github-pr.png mostrando el reparto de tareas, dependencias y revisión previa a main.]`
 
 ### Resumen del Historial de Actividad en GitHub

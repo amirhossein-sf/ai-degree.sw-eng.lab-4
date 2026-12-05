@@ -1,13 +1,15 @@
 # Listas TFEA Consensuadas en Clase (H3) {#sec-listas-consensuadas}
 
+::: {.content-visible when-format="html"}
 ::: {.callout-important}
-## Criterios de Evaluación y Éxito del Capítulo — H3 (`WBS 1.4`) *(eliminar antes de v1.0)*
+## Alcance, DoD y Criterios QA — H3 (`WBS 1.4`)
 - **`01_GuiónPractica_TFEA_2026_2027.pdf`:**
   - *Hito H3:* **Listas consensuadas en clase** resultantes de la 1.ª parte de la reunión TFEA (puesta en común mediante *brainstorming* sin eliminar ni discutir prematuramente).
   - *Requisito clave de entregable:* **"Deberá quedar claro cuáles son las listas consensuadas y cuáles son las refinadas."**
   - *Trazabilidad:* Asignar un ID estable (`OBJ-01..N`, `OPE-01..N`, `RES-01..N`, `REN-01..N`) y congelar esta línea base sin mezclar miniespecificaciones (que van en **H4**) ni correcciones posteriores (que van justificadas en **H5**).
 - **`02_AnexoPracticaAnalisisRequisitos.pdf`:**
   - Sirve de línea base frente al problema real **MLSoft–REE** para auditar posteriormente en **H4/H5** qué elementos clave del anexo faltan, sobran o contienen contradicciones (p. ej., nube, telemedida `12 s`, precisión `< 1,5 %–2 %`, generación síncrona/asíncrona, modos Público/Privado, producto *"llave en mano"*).
+:::
 :::
 
 Este capítulo recoge la **línea base congelada** de las cuatro listas TFEA consensuadas durante la primera parte de la reunión en clase (puesta en común mediante *brainstorming* a partir de las listas individuales de @sec-listas-individuales, sin discutir ni depurar prematuramente sus elementos). Con el fin de garantizar una trazabilidad completa a lo largo de la metodología TFEA, cada elemento recibe un identificador único estable (`OBJ-01`–`OBJ-16`, `OPE-01`–`OPE-11`, `RES-01`–`RES-10` y `REN-01`–`REN-03`) y se conserva fielmente tal como se acordó en la sesión —manteniendo intactas posibles imprecisiones, erratas de consenso o clasificaciones preliminares—. Estas cuatro listas sirven de entrada directa para la redacción de las miniespecificaciones en @sec-miniespecificaciones (**H4**) y constituyen la referencia inmutable frente a la cual se documentan y justifican todas las incorporaciones, modificaciones y reclasificaciones de las listas refinadas definitivas en @sec-listas-refinadas (**H5**).

@@ -1,7 +1,8 @@
 # Listas Refinadas y Justificación de Modificaciones (H5) {#sec-listas-refinadas}
 
+::: {.content-visible when-format="html"}
 ::: {.callout-important}
-## Criterios de Evaluación y Éxito del Capítulo — H5 (`WBS 1.6`) *(eliminar antes de v1.0)*
+## Alcance, DoD y Criterios QA — H5 (`WBS 1.6`)
 - **`01_GuiónPractica_TFEA_2026_2027.pdf`:**
   - *Factor puntuable principal:* **Detalle y completitud de las listas refinadas generadas**, desglosado en tres criterios obligatorios:
     1. **Miniespecificaciones** (generar miniespecificaciones para todo elemento nuevo o modificado).
@@ -13,6 +14,7 @@
     - **CECOEL:** estimación de demanda `< 1,5 %–2 %`, optimizador multi-modelo, demanda programada **OMIE** + demanda real en subestaciones `220/400 kV`, **Modo Público** (curvas tiempo real, consultas analíticas sobre almacén corporativo, exportación) y **Modo Privado** (ETL automatizado, selección/entrenamiento/validación de modelos, carga a explotación/inferencia).
     - **CECRE → CECOEL:** previsión renovable eólica/solar a corto plazo, telemedida CCG cada `12 s`, bus interno, alertas tempranas de arranque de **generación síncrona**, estabilidad a **`50 Hz`**, criterio **`N-1`**, *Fault Ride-Through* y *curtailment*.
     - **Restricciones y supuestos críticos:** producto **"llave en mano"**, **NDA**, plazo **`10 meses`** (con penalizaciones), coste **`~100.000 €`**, reconciliación explícita entre la migración a **Google Cloud** del anexo y la arquitectura híbrida/seguridad de infraestructuras críticas de la entrevista, riesgos del entorno (equipo MLSoft `3` informáticos + `2` IA, infraestructura TI nueva, retención del científico de datos senior, ayudas UE, competencia INDRA).
+:::
 :::
 
 {{< include _h5/01-listas-refinadas.qmd >}}

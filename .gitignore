@@ -1,3 +1,6 @@
+# Internal session handoff logs (never push to shared remote)
+_handoff/
+
 # Hidden files and hidden directories (.quarto, .venv, .vscode, etc.)
 .*
 **/.*/
@@ -16,10 +19,9 @@
 _book/
 docs/_book/
 docs/_site/
-meta/_site/
 _site/
 
-# Generated / binary office and rendered outputs (keeps docs/assets/ and meta/ sources + images tracked)
+# Generated / binary office and rendered outputs (keeps docs/ sources + images tracked)
 *.pdf
 *.html
 *.zip

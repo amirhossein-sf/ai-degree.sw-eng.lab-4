@@ -2,10 +2,10 @@
 // Incluido en include-before-body para prevalecer sobre los valores por defecto de orange-book.
 
 // Metadatos del encabezado institucional (actualizar en cada nueva práctica)
-#let doc-practice = "[Título de la Práctica]"
+#let doc-practice = "Análisis de Requisitos — TFEA (Práctica 3)"
 #let doc-course   = "ENSO GrIA"
-#let doc-filename = "Grupo_L_Memoria_Practica_N_V1.0.pdf"
-#let doc-date     = "[YYYY-MM-DD]"
+#let doc-filename = "Grupo_L_Memoria_Practica_3_V1.0.pdf"
+#let doc-date     = "2026-12-07"
 
 #set page(
   paper: "a4",
