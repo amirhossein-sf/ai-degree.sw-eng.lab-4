@@ -1,20 +1,30 @@
 # Planificación de la Práctica (ProjectLibre) {#sec-planificacion-projectlibre}
 
+::: {.content-visible when-format="html"}
 ::: {.callout-important}
-## Criterios de Evaluación y Éxito — WBS 1.1.3a & 1.1.3b *(eliminar este aviso antes de v1.0)*
+## Alcance, DoD y Criterios QA — WBS 1.1.3a & 1.1.3b
 
 - **`01_GuiónPractica_TFEA_2026_2027.pdf`:**
   - *Entregable obligatorio:* **"Sí es necesario planificar/calendarizar la práctica con el ProjectLibre."**
   - *Normas:* Planificación del equipo de **4 personas** cubriendo todos los hitos **H1–H5** y cierre antes del **7 de diciembre de 2026 a las 23:59**.
-- **Alcance de roles:** Este capítulo recoge los **roles simulados** del escenario de ingeniería del software utilizados en el cronograma de ProjectLibre (distintos de los datos y roles reales del equipo recogidos en `@sec-equipo-trabajo`).
+- **Separación de roles (sin redundancia):** Este capítulo recoge exclusivamente los **roles simulados** del escenario de ingeniería del software modelados en ProjectLibre; los **roles reales** del equipo se mantienen en una única fuente en `@sec-equipo-trabajo`.
 - **División en dos pasos (`1.1.3a` → `1.1.3b`):**
   - `1.1.3a`: Especificación canónica de tareas, fechas, dependencias, hitos y recursos en `projectlibre/history.qmd` y tabla resumen de este capítulo.
   - `1.1.3b`: Carga exacta en ProjectLibre (`projectlibre/Grupo_L_Planificacion_Practica_3.pod` y `.xml`) e inserción del diagrama de Gantt 100 % coherente con `1.1.3a`.
 :::
+:::
 
 ## Roles Simulados de la Práctica (Escenario ProjectLibre) {#sec-roles-simulados}
 
-Para modelar de manera rigurosa los recursos en **ProjectLibre**, los cuatro integrantes del **Grupo L** asumen los cinco roles simulados de ingeniería del software exigidos en el planteamiento de la práctica (**Director proyecto**, **Responsable de calidad**, **Redactor documental**, **Gestor documental** y **Analistas**), recogidos en la @tbl-roles-simulados. Todos los recursos operan al `100 %` de disponibilidad bajo el calendario personalizado **`Grupo L`** (`L–V`, `09:00–13:00` y `16:00–20:00`, `8 h/día`), diferenciándose expresamente esta asignación de planificación de la organización real documentada en @sec-equipo-trabajo.
+Para modelar los recursos en **ProjectLibre**, los cuatro integrantes del **Grupo L** asumen los cinco roles simulados exigidos en el planteamiento del ejercicio (**Director proyecto**, **Responsable de calidad**, **Redactor documental**, **Gestor documental** y **Analistas**), resumidos en la @tbl-roles-simulados. Los recursos se modelan bajo el calendario personalizado **`Grupo L`** (`L–V`, `09:00–13:00` y `16:00–20:00`, `8 h/día`, línea base al `100 %` de disponibilidad). Esta asignación de escenario es independiente de los roles reales del grupo documentados en @sec-equipo-trabajo.
+
+::: {.content-visible when-format="html"}
+::: {.callout-warning}
+## Revisión pendiente antes de entrega (Dirección) — Disponibilidad (`100 %`) y responsabilidades
+- **Disponibilidad con Práctica 4 en paralelo:** El modelo inicial asume `100 %` de disponibilidad para cada recurso (`R1`–`R4`). Al incorporarse la **Práctica 4** en paralelo, ningún integrante dispondrá del `100 %` simultáneo en ambas prácticas; revisar y ajustar porcentajes de disponibilidad/unidades antes de la entrega final.
+- **Responsabilidades (`R3`/`R4`) y ubicación:** Revisar antes del cierre la asignación detallada de responsabilidades en `@tbl-roles-simulados` y asegurar referencias breves sin redundancia respecto a `@sec-equipo-trabajo`.
+:::
+:::
 
 | Integrante | Rol Simulado en la Práctica | Responsabilidades en el Cronograma |
 |:-----------------------|:-----------------------|:-----------------------|
@@ -25,16 +35,11 @@ Para modelar de manera rigurosa los recursos en **ProjectLibre**, los cuatro int
 
 : Roles simulados asignados en ProjectLibre {#tbl-roles-simulados tbl-colwidths="[24,26,50]"}
 
+::: {.content-visible when-format="html"}
 ::: {.callout-note}
-## Roles simulados que deben ser asignados *(eliminar este aviso antes de v1.0)*
-
-Los siguientes roles deben asignarse entre los integrantes del Grupo L en la tabla anterior:
-
-- **Analistas**
-- **Director proyecto**
-- **Responsable de calidad**
-- **Redactor documental**
-- **Gestor documental**
+## Lista de control de roles simulados del escenario (solo vista HTML)
+Confirmar que los cinco roles del ejercicio quedan cubiertos en `@tbl-roles-simulados`: **Analistas**, **Director proyecto**, **Responsable de calidad**, **Redactor documental** y **Gestor documental** *(para los roles reales del grupo véase `@sec-equipo-trabajo`)*.
+:::
 :::
 
 ## Cronograma, Hitos y Asignación de Recursos (ProjectLibre) {#sec-cronograma-projectlibre}
@@ -84,10 +89,12 @@ El cronograma emplea el calendario personalizado **`Grupo L`** (`Lunes a Viernes
 
 : Planificación resumida de la práctica en ProjectLibre {#tbl-planificacion-practica tbl-colwidths="[10,32,20,12,12,14]"}
 
+::: {.content-visible when-format="html"}
 ::: {.callout-warning}
-## AVISO IMPORTANTE PARA WBS 1.1.3b (Saeed) — Calendario `Grupo L` y restricciones `SNET`/`FNLT` *(eliminar este aviso antes de v1.0)*
+## Nota interna para WBS 1.1.3b — Calendario `Grupo L` y restricciones `SNET`/`FNLT`
 
 Antes de introducir las tareas en **ProjectLibre**, crea el calendario personalizado **`Grupo L`** (copia de `Estándar`) con horario **`L–V: 09:00–13:00` y `16:00–20:00`** (`8 h/día`) y asígnalo tanto al proyecto como a los 4 recursos (`R1`–`R4`). Recuerda aplicar las tres restricciones indicadas en `projectlibre/history.qmd` (**`SNET 18/11/2026 17:30`** en `UID 3`, **`SNET 25/11/2026 17:30`** en `UID 18` y **`FNLT 07/12/2026 23:59`** en `UID 37`), dejando el resto en `ASAP`. *(Nota sobre `.xml`: exportar solo para auditoría, nunca reimportar sobre `.pod`.)*
+:::
 :::
 
 ## Diagrama de Gantt {#sec-gantt-projectlibre}

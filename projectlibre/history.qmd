@@ -34,7 +34,8 @@ Este documento registra todos los parámetros, calendarios, recursos, tareas, de
 | `R3` | Nicolás Pintos González | Responsable de calidad · Analista | `Grupo L` | `100 %` | `73,0 h` (`9,13 d`) |
 | `R4` | Saeed O. S. Rusrus | Gestor documental · Analista | `Grupo L` | `100 %` | `73,0 h` (`9,13 d`) |
 
-> **Verificación de nivelación:** `0` sobreasignaciones en todas las franjas laborables (`18/11/2026` – `07/12/2026`). Trabajo humano acumulado del equipo: **`304,0 h`**.
+> **Verificación de nivelación:** `0` sobreasignaciones en todas las franjas laborables (`18/11/2026` – `07/12/2026`). Trabajo humano acumulado del equipo: **`304,0 h`**.  
+> **Revisión pendiente antes de entrega:** Al incorporarse la Práctica 4 en paralelo, revisar la disponibilidad máxima (`100 %`) y el reparto final de responsabilidades (referencia única de narrativa en `docs/chapters/00-planificacion-projectlibre.qmd`, `@sec-roles-simulados`).
 
 ## 4. Estructura de Tareas, Dependencias e Hitos
 
