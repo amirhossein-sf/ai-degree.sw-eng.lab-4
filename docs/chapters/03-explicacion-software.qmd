@@ -16,6 +16,21 @@
 
 `[Describir la arquitectura decidida por el equipo en el Sprint y añadir diagramas de componentes/flujo en docs/assets/diagrams/.]`
 
+### Investigación técnica inicial (`WBS 1.2.1a` — US #2–#7)
+
+**Dudas para el Product Owner:**
+
+1. En los CSV de entrada (US #2, US #4 y US #5), ¿qué columnas y periodicidad traen los datos de demanda real instantánea, programada y prevista, y qué horizontes se consideran corto y medio plazo?
+2. En previsión y optimización (US #2 y US #6), ¿qué tipos de modelos se contemplan y bajo qué métrica o criterio elige el optimizador la mejor configuración con datos nuevos?
+3. Para el paso a explotación y el modo privado (US #3 y US #4), ¿cómo se entiende la carga directa en inferencia sin depender de terceros y qué debe separar exactamente el modo privado?
+4. En el visualizador de demanda (US #5), ¿cómo se va a simular o refrescar el «tiempo real» y cómo hay que calcular o mostrar los desvíos entre series?
+5. En documentación (US #7), ¿qué guías de operación y mantenimiento hacen falta para dejar el sistema listo de forma autónoma sin duplicar la memoria académica?
+
+**Ideas iniciales para debatir en Sprint Planning (sin cerrar nada):**
+
+* Dividir el código en módulos claros: lectura/validación de CSV, modelos y optimización, guardado/carga de modelos y la interfaz (separando operación y modo privado).
+* Librerías a valorar: `pandas` y `numpy` para los datos, `scikit-learn`, `statsmodels` o `scipy` para modelos y optimización, `joblib` para guardar modelos y `matplotlib` o `plotly` (junto con `streamlit` u otra opción sencilla) para gráficos e interfaz.
+
 ## Guías y Normas de Estilo de Código
 
 `[Documentar las convenciones de estilo Python acordadas por el equipo (p. ej., PEP 8, formateador/linter, tipado, docstrings).]`
