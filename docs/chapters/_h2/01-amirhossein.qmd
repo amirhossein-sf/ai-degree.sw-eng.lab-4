@@ -10,16 +10,33 @@
 
 ### Lista de Objetos
 
-- `[Elemento]`
+- Base de datos histórica.
+- Datos meteorológicos (viento, temperatura, etc.).
+- Datos de mercado.
+- Modelos predictivos.
+- Optimizador de modelos en producción.
+- Predicciones, métricas y registros de trazabilidad.
+- Curvas de información (datos agregados).
+- Interfaz gráfica privada (Modo Privado) e interfaz web (Modo Público).
+- Usuarios del sistema (ingenieros eléctricos y usuarios públicos).
 
 ### Lista de Operaciones
 
-- `[Elemento]`
+- Cargar y actualizar datos históricos, meteorológicos y de mercado.
+- Entrenar, reentrenar y validar modelos predictivos.
+- Seleccionar el mejor modelo en producción según los datos actuales.
+- Generar predicciones con el modelo activo.
+- Registrar la trazabilidad de predicciones, modelos y métricas.
+- Visualizar curvas de información.
 
 ### Lista de Restricciones
 
-- `[Elemento]`
+- Que los ingenieros eléctricos puedan usar el Modo Privado sin tener que programar ni ajustar parámetros complejos de los modelos.
+- El Modo Público debe estar aislado del núcleo y del Modo Privado, mostrando solo datos agregados y de solo lectura.
+- Entregar un producto «llave en mano» para que REE pueda reentrenar modelos sin depender de terceros.
 
 ### Lista de Criterios de Rendimiento
 
-- `[Elemento]`
+- Validar solo modelos que cumplan el umbral de precisión exigido.
+- Responder con rapidez a las consultas en la aplicación web pública.
+- Completar el entrenamiento y la generación de predicciones en tiempos asumibles para la operativa diaria.
