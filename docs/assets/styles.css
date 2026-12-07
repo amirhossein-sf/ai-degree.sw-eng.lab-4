@@ -58,3 +58,51 @@ table td, table th {
   padding-top: 1rem;
   border-top: 1px solid #D6DFE8;
 }
+
+/* HTML-only non-deliverable boxed framing (Working-vs-Deliverable Contract) */
+.content-visible .callout,
+.callout.callout-style-default {
+  border-radius: 6px;
+  border-width: 1px;
+  border-left-width: 5px;
+  box-shadow: 0 1px 3px rgba(16, 42, 67, 0.06);
+  margin: 1rem 0 1.25rem 0;
+}
+
+.callout.callout-note {
+  border-color: #BFDBFE;
+  border-left-color: #2563EB;
+  background-color: #F8FBFF;
+}
+
+.callout.callout-tip {
+  border-color: #BBF7D0;
+  border-left-color: #16A34A;
+  background-color: #F7FDF9;
+}
+
+.callout.callout-warning {
+  border-color: #FDE68A;
+  border-left-color: #D97706;
+  background-color: #FFFDF5;
+}
+
+.callout.callout-caution {
+  border-color: #FED7AA;
+  border-left-color: #EA580C;
+  background-color: #FFF9F5;
+}
+
+.callout.callout-important {
+  border-color: #FECACA;
+  border-left-color: #DC2626;
+  background-color: #FFF8F8;
+}
+
+.html-working-box {
+  border: 1px solid #D6DFE8;
+  border-radius: 8px;
+  background-color: #FCFDFE;
+  padding: 1.25rem 1.4rem;
+  margin-top: 0.75rem;
+}

@@ -3,7 +3,12 @@ title: "FAST / TFEA Theory"
 subtitle: "EN translation · 04_TeoriaTFEA.pdf (David Mera Pérez)"
 ---
 
-> **Source:** `04_TeoriaTFEA.pdf` (Campus Virtual) [@cv-teoria-tfea-2026].
+:::: {.content-visible when-format="html"}
+
+::: {.callout-note}
+## HTML-Only Course Reference
+**Source:** `04_TeoriaTFEA.pdf` (Campus Virtual) [@cv-teoria-tfea-2026]. Rendered exclusively in the working HTML view (`--profile web`) and excluded from Typst PDF deliverables.
+:::
 
 ## FAST
 
@@ -221,3 +226,5 @@ Objects that are part of the system environment, objects the system must produce
 ### Alarm
 
 - ???
+
+::::

@@ -3,7 +3,12 @@ title: "Descriptive Annex (REE)"
 subtitle: "EN translation · 02_AnexoPracticaAnalisisRequisitos.pdf"
 ---
 
-> **Source:** `02_AnexoPracticaAnalisisRequisitos.pdf` (Campus Virtual) [@cv-anexo-ree-2026].
+:::: {.content-visible when-format="html"}
+
+::: {.callout-note}
+## HTML-Only Course Reference
+**Source:** `02_AnexoPracticaAnalisisRequisitos.pdf` (Campus Virtual) [@cv-anexo-ree-2026]. Rendered exclusively in the working HTML view (`--profile web`) and excluded from Typst PDF deliverables.
+:::
 
 ## Project: Development of an Electrical Demand and Renewable Energy Generation Prediction System for Red Eléctrica de España
 
@@ -90,3 +95,5 @@ Our company, MLSoft, is newly created and has a staff of only **10 people**, but
 * **iv)** We know that a competitor has made a job offer to our company's senior data scientist, though we do not know their response or future intentions.
 * **v)** REE has an important source of revenue related to European Union public subsidies. We have information that subsidies for next year are still being negotiated in Europe with real possibilities that Spain will be severely affected by a major reduction.
 * **vi)** The application of ML in industry is still novel, though news reports indicate that large companies such as **INDRA** are making a very strong commitment to Industry 4.0.
+
+::::

@@ -3,7 +3,12 @@ title: "Anexo Descriptivo (REE)"
 subtitle: "Original ES · 02_AnexoPracticaAnalisisRequisitos.pdf"
 ---
 
-> **Fuente:** `02_AnexoPracticaAnalisisRequisitos.pdf` (Campus Virtual) [@cv-anexo-ree-2026].
+:::: {.content-visible when-format="html"}
+
+::: {.callout-note}
+## Referencia Oficial del Curso (Solo Vista HTML)
+**Fuente:** `02_AnexoPracticaAnalisisRequisitos.pdf` (Campus Virtual) [@cv-anexo-ree-2026]. Visible únicamente en la vista HTML de trabajo (`--profile web`) y excluida del entregable Typst PDF.
+:::
 
 ## Proyecto: Desarrollo de un sistema de predicción de demanda eléctrica y de generación de energía renovable para Red Eléctrica de España
 
@@ -90,3 +95,5 @@ Nuestra empresa MLSoft es de reciente creación y cuenta con una plantilla de ta
 * **iv)** Sabemos que la competencia ha hecho una oferta de trabajo al científico de datos senior de nuestra empresa pero desconocemos su respuesta o sus intenciones futuras.
 * **v)** REE tiene una fuente importante de ingresos relacionada con ayudas públicas de la Unión Europea. Tenemos información de que las ayudas para el siguiente año todavía se están negociando en Europa con posibilidades reales de que España se vea afectada por una reducción importante.
 * **vi)** La aplicación de ML en la industria es todavía novedosa, pero las noticias reflejan que grandes empresas como **INDRA** están haciendo una apuesta muy fuerte por la Industria 4.0.
+
+::::

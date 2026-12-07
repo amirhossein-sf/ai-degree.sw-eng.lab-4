@@ -3,7 +3,12 @@ title: "Teoría TFEA"
 subtitle: "Original ES · 04_TeoriaTFEA.pdf (David Mera Pérez)"
 ---
 
-> **Fuente:** `04_TeoriaTFEA.pdf` (Campus Virtual) [@cv-teoria-tfea-2026].
+:::: {.content-visible when-format="html"}
+
+::: {.callout-note}
+## Referencia Oficial del Curso (Solo Vista HTML)
+**Fuente:** `04_TeoriaTFEA.pdf` (Campus Virtual) [@cv-teoria-tfea-2026]. Visible únicamente en la vista HTML de trabajo (`--profile web`) y excluida del entregable Typst PDF.
+:::
 
 ## TFEA
 
@@ -221,3 +226,5 @@ Objetos que formen parte del entorno del sistema, objetos que debe producir el s
 ### Alarma
 
 - ???
+
+::::

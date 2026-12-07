@@ -3,7 +3,12 @@ title: "Guión de la Práctica (TFEA)"
 subtitle: "Original ES · 01_GuiónPractica_TFEA_2026_2027.pdf"
 ---
 
-> **Fuente:** `01_GuiónPractica_TFEA_2026_2027.pdf` (Campus Virtual) [@cv-guion-tfea-2026].
+:::: {.content-visible when-format="html"}
+
+::: {.callout-note}
+## Referencia Oficial del Curso (Solo Vista HTML)
+**Fuente:** `01_GuiónPractica_TFEA_2026_2027.pdf` (Campus Virtual) [@cv-guion-tfea-2026]. Visible únicamente en la vista HTML de trabajo (`--profile web`) y excluida del entregable Typst PDF.
+:::
 
 ## Práctica: Análisis de requisitos — Técnicas para Facilitar las Especificaciones de la Aplicación (TFEA)
 
@@ -95,3 +100,5 @@ Esta práctica tiene por objetivos:
   * Miniespecificaciones.
   * Justificación de las modificaciones.
   * Adecuación de las listas al problema planteado.
+
+::::

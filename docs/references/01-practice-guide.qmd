@@ -3,7 +3,12 @@ title: "Practice Guide (TFEA)"
 subtitle: "EN translation · 01_GuiónPractica_TFEA_2026_2027.pdf"
 ---
 
-> **Source:** `01_GuiónPractica_TFEA_2026_2027.pdf` (Campus Virtual) [@cv-guion-tfea-2026].
+:::: {.content-visible when-format="html"}
+
+::: {.callout-note}
+## HTML-Only Course Reference
+**Source:** `01_GuiónPractica_TFEA_2026_2027.pdf` (Campus Virtual) [@cv-guion-tfea-2026]. Rendered exclusively in the working HTML view (`--profile web`) and excluded from Typst PDF deliverables.
+:::
 
 ## Practice: Requirements Analysis — Facilitated Application Specification Techniques (FAST)
 
@@ -95,3 +100,5 @@ The objectives of this practice are:
   * Minispecifications.
   * Justification of modifications.
   * Suitability/alignment of the lists to the posed problem.
+
+::::

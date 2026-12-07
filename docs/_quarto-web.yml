@@ -1,8 +1,10 @@
 # HTML-only working profile (extends docs/_quarto.yml).
 # Usage: quarto preview docs --profile web --to html
+# Outputs to ../_site so working previews stay isolated from deliverable _book/ PDFs.
 # Typst PDF deliverables (`quarto render docs --to typst`) ignore this file completely.
 
 project:
+  output-dir: ../_site
   render:
     - "index.qmd"
     - "preliminares/*.qmd"
@@ -23,9 +25,9 @@ book:
         - preliminares/01-descripcion-practica.qmd
         - preliminares/02-equipo-trabajo.qmd
         - preliminares/03-planificacion-practica.qmd
-    - part: "Documentación de la práctica"
-      chapters:
         - chapters/00-planificacion-projectlibre.qmd
+    - part: "Desarrollo de la práctica"
+      chapters:
         - chapters/01-solicitud-proyecto.qmd
         - chapters/02-listas-individuales.qmd
         - chapters/03-listas-consensuadas.qmd
