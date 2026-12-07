@@ -12,7 +12,27 @@
 
 | ID | Elemento Refinado | Estado respecto a H3 |
 | :--- | :--- | :--- |
-| `OBJ-01` | `[Elemento definitivo]` | `[Mantenido / Modificado / Añadido]` |
+| `OBJ-01` | Curvas de demanda (real, programada `OMIE` y prevista) | `Modificado` |
+| `OBJ-02` | Almacén histórico y corporativo de datos (`Data Warehouse` de REE) | `Modificado` |
+| `OBJ-03` | Datos históricos | `Mantenido` |
+| `OBJ-04` | Datos meteorológicos | `Mantenido` |
+| `OBJ-05` | Subestaciones | `Mantenido` |
+| `OBJ-06` | Sensores de telemetría (`SCADA/EMS` y CCG cada `12 s`) | `Modificado` |
+| `OBJ-07` | Interfaz web pública | `Modificado` |
+| `OBJ-08` | Credenciales de seguridad | `Mantenido` |
+| `OBJ-09` | Copias de seguridad (datos, modelos y registros) | `Modificado` |
+| `OBJ-10` | Infraestructura híbrida y servidores internos de REE | `Modificado` |
+| `OBJ-11` | Servidores | `Mantenido` |
+| `OBJ-12` | Modelos predictivos | `Mantenido` |
+| `OBJ-13` | Interfaz gráfica privada (modo privado) | `Modificado` |
+| `OBJ-14` | Operadores autorizados | `Mantenido` |
+| `OBJ-15` | Alertas `CECRE→CECOEL` de generación síncrona (`50 Hz` y `N-1`) | `Modificado` |
+| `OBJ-16` | Optimizador | `Mantenido` |
+| `OBJ-17` | Datos de mercado `OMIE` (demanda programada) | `Añadido` |
+| `OBJ-18` | Base de datos de series temporales (`12 s`) | `Añadido` |
+| `OBJ-19` | Bus de comunicación interno `CECOEL–CECRE` | `Añadido` |
+| `OBJ-20` | Registro de auditoría (*audit log*) | `Añadido` |
+| `OBJ-21` | Archivos exportados (`CSV/JSON`) | `Añadido` |
 
 : Lista refinada de objetos {#tbl-h5-objetos tbl-colwidths="[14,62,24]"}
 
@@ -20,7 +40,18 @@
 
 | ID | Elemento Refinado | Estado respecto a H3 |
 | :--- | :--- | :--- |
-| `OPE-01` | `[Elemento definitivo]` | `[Mantenido / Modificado / Añadido]` |
+| `OPE-01` | Previsión de demanda (`OMIE`, telemedida real y modelos para `50 Hz`) | `Modificado` |
+| `OPE-02` | Visualización de datos | `Mantenido` |
+| `OPE-03` | Previsión de generación de renovables | `Mantenido` |
+| `OPE-04` | Envío de alertas `CECRE→CECOEL` por bus interno | `Modificado` |
+| `OPE-05` | Entrenar y reentrenar modelos en modo privado | `Modificado` |
+| `OPE-06` | Validar modelos | `Mantenido` |
+| `OPE-07` | Visualización interactiva de la demanda en modo público | `Modificado` |
+| `OPE-08` | Preprocesamiento automático (`ETL`) de datos | `Modificado` |
+| `OPE-09` | Consultas analíticas y exportación de datos (`CSV/JSON`) | `Modificado` |
+| `OPE-10` | Habilitar accesos | `Mantenido` |
+| `OPE-11` | Copias de seguridad | `Mantenido` |
+| `OPE-12` | Promoción y carga operativa de modelos a inferencia | `Añadido` |
 
 : Lista refinada de operaciones {#tbl-h5-operaciones tbl-colwidths="[14,62,24]"}
 
@@ -28,7 +59,18 @@
 
 | ID | Elemento Refinado | Estado respecto a H3 |
 | :--- | :--- | :--- |
-| `RES-01` | `[Elemento definitivo]` | `[Mantenido / Modificado / Añadido]` |
+| `RES-01` | Presupuesto máx. < 100.000 € | `Mantenido` |
+| `RES-02` | Plazo de desarrollo < 10 meses | `Mantenido` |
+| `RES-03` | Política conservadora en planificación | `Mantenido` |
+| `RES-04` | Política conservadora en seguridad (`50 Hz`, `N-1`, *Fault Ride-Through*, *curtailment*) | `Modificado` |
+| `RES-05` | Acuerdo de confidencialidad | `Mantenido` |
+| `RES-06` | Cumplimiento de umbrales de calidad y trazabilidad | `Modificado` |
+| `RES-07` | Integración no invasiva con infraestructuras existentes de REE | `Modificado` |
+| `RES-08` | Arquitectura híbrida y seguridad crítica frente a nube pública externa | `Modificado` |
+| `RES-09` | Entrega como producto «llave en mano» | `Añadido` |
+| `RES-10` | Usabilidad sin programación en modo privado | `Añadido` |
+| `RES-11` | Aislamiento estricto entre modo público, privado y red crítica | `Añadido` |
+| `RES-12` | Limitaciones de recursos y entorno de MLSoft (equipo reducido, TI nueva, retención, UE, INDRA) | `Añadido` |
 
 : Lista refinada de restricciones {#tbl-h5-restricciones tbl-colwidths="[14,62,24]"}
 
@@ -36,6 +78,12 @@
 
 | ID | Elemento Refinado | Estado respecto a H3 |
 | :--- | :--- | :--- |
-| `REN-01` | `[Elemento definitivo]` | `[Mantenido / Modificado / Añadido]` |
+| `REN-01` | Frecuencia de telemetría (`SCADA/EMS` y CCG) cada `12 s` | `Modificado` |
+| `REN-02` | Actualización visual en pantallas cada `30 s` máximo | `Modificado` |
+| `REN-03` | Reentrenamiento de modelos bajo demanda en modo privado | `Modificado` |
+| `REN-04` | Error medio de estimación de demanda `< 1,5 %–2 %` | `Reclasificado` |
+| `REN-05` | Disponibilidad ininterrumpida `24/7` del sistema | `Reclasificado` |
+| `REN-06` | Antelación y latencia de alertas `CECRE→CECOEL` y respuesta ante picos de tráfico | `Añadido` |
+| `REN-07` | Tiempo de recuperación ante fallos (`RTO`) | `Añadido` |
 
 : Lista refinada de criterios de rendimiento {#tbl-h5-rendimiento tbl-colwidths="[14,62,24]"}
