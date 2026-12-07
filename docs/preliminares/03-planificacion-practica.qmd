@@ -18,7 +18,7 @@ En la fase inicial de gestión (Práctica 2), al asumir el rol de dirección y c
 
 ### Fase Previa a GitHub (Historial Inicial de la Práctica 3)
 
-`[Completar con fechas reales (DD/MM/2026 – 02/12/2026) — pendiente de asignar/cubrir en Fase 2: describir brevemente el trabajo inicial realizado en OneDrive antes de migrar a GitHub — análisis del enunciado, entrevista con el cliente simulado, borradores iniciales compartidos y 1.ª parte de la reunión TFEA presencial en clase para listas consensuadas (25/11/2026, 17:30–20:00).]`
+`[Completar con fechas reales (DD/MM/2026 – 02/12/2026) — pendiente de completar tras la auditoría de fechas reales en OneDrive y planificación conjunta: describir brevemente el trabajo inicial realizado en OneDrive antes de migrar a GitHub — análisis del enunciado, entrevista con el cliente simulado, borradores iniciales compartidos y 1.ª parte de la reunión TFEA presencial en clase para listas consensuadas (25/11/2026, 17:30–20:00).]`
 
 ### Transición a GitHub, Revisión Docente y Redefinición de Roles (`03/12/2026`)
 
@@ -44,13 +44,13 @@ Para coordinar el trabajo paralelo sin conflictos de edición, el alcance comple
 
 : Resumen de paquetes de trabajo internos (WBS) y aislamiento modular {#tbl-wbs-modulos tbl-colwidths="[30,12,16,42]"}
 
-### Evidencias Visuales del Proceso (Capturas de Ejemplo)
+## Evidencias Visuales del Proceso (Capturas de Ejemplo)
 
 `[Insertar las siguientes capturas de soporte visual del proceso de gestión una vez capturadas/exportadas:]`
 
 * **Ejemplo de cabecera HTML con alcance, DoD y criterios QA:** `[Guardar captura en docs/assets/screenshots/ejemplo-criterios-modulo.png mostrando el bloque de criterios extraídos de los documentos oficiales al inicio de un módulo .qmd.]`
 * **Ejemplo de gestión en GitHub (Issues, hitos M0–M4 y Pull Request):** `[Guardar capturas en docs/assets/screenshots/ejemplo-github-issues.png y docs/assets/screenshots/ejemplo-github-pr.png mostrando el reparto de tareas, dependencias y revisión previa a main.]`
 
-### Resumen del Historial de Actividad en GitHub
+## Resumen del Historial de Actividad en GitHub
 
-`[Incluir al cierre de la práctica (07/12/2026) un resumen verificable del historial en GitHub: Issues completados, Pull Requests revisados/fusionados, fechas clave y principales commits como evidencia del proceso seguido.]`
+`[Incluir al cierre de la práctica un resumen verificable del historial en GitHub: Issues completados, Pull Requests revisados/fusionados, fechas clave y principales commits como evidencia del proceso seguido.]`

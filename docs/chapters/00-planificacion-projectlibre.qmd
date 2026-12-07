@@ -1,14 +1,16 @@
 # Planificación de la Práctica (ProjectLibre) {#sec-planificacion-projectlibre}
 
+::: {.content-visible when-format="html"}
 ::: {.callout-important}
-## Criterios de Evaluación y Éxito — WBS 1.1.3a & 1.1.3b *(eliminar este aviso antes de v1.0)*
+## Alcance, DoD y Criterios QA — WBS 1.1.3a & 1.1.3b
 - **`01_GuiónPractica_TFEA_2026_2027.pdf`:**
   - *Entregable obligatorio:* **"Sí es necesario planificar/calendarizar la práctica con el ProjectLibre."**
-  - *Normas:* Planificación del equipo de **4 personas** cubriendo todos los hitos **H1–H5** y cierre antes del **7 de diciembre de 2026 a las 23:59**.
-- **Alcance de roles:** Este capítulo recoge los **roles simulados** del escenario de ingeniería del software utilizados en el cronograma de ProjectLibre (distintos de los datos y roles reales del equipo recogidos en `@sec-equipo-trabajo`).
+  - *Normas:* Planificación del equipo de **4 personas** cubriendo todos los hitos **H1–H5**.
+- **Alcance de roles:** Este capítulo recoge el modelado de recursos y roles del equipo en el cronograma de ProjectLibre, en coherencia con @sec-equipo-trabajo.
 - **División en dos pasos (`1.1.3a` → `1.1.3b`):**
-  - `1.1.3a`: Especificación canónica de tareas, fechas, dependencias, hitos y recursos en `projectlibre/history.qmd` y tabla resumen de este capítulo.
+  - `1.1.3a`: Especificación canónica de tareas, fechas, dependencias, hitos y recursos en `projectlibre/history.qmd` y tabla resumen de este capítulo (reabierta en `#3` para alinear la planificación conjunta).
   - `1.1.3b`: Carga exacta en ProjectLibre (`projectlibre/Grupo_L_Planificacion_Practica_3.pod` y `.xml`) e inserción del diagrama de Gantt 100 % coherente con `1.1.3a`.
+:::
 :::
 
 ## Roles Simulados de la Práctica (Escenario ProjectLibre) {#sec-roles-simulados}
@@ -24,8 +26,9 @@
 
 : Roles simulados asignados en ProjectLibre {#tbl-roles-simulados tbl-colwidths="[24,26,50]"}
 
+::: {.content-visible when-format="html"}
 ::: {.callout-note}
-## Roles simulados que deben ser asignados *(eliminar este aviso antes de v1.0)*
+## Roles del escenario (ProjectLibre)
 Los siguientes roles deben asignarse entre los integrantes del Grupo L en la tabla anterior:
 
 - **Analistas**
@@ -33,6 +36,7 @@ Los siguientes roles deben asignarse entre los integrantes del Grupo L en la tab
 - **Responsable de calidad**
 - **Redactor documental**
 - **Gestor documental**
+:::
 :::
 
 ## Cronograma, Hitos y Asignación de Recursos (ProjectLibre) {#sec-cronograma-projectlibre}

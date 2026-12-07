@@ -4,7 +4,7 @@
 ::: {.callout-note}
 ## Alcance, DoD y Criterios QA — WBS 1.6.3
 - **`01_GuiónPractica_TFEA_2026_2027.pdf`:** Requisito obligatorio de entregable: **"Si aparecen nuevos elementos, deberéis generar las miniespecificaciones correspondientes."** Factor puntuable: **Detalle y completitud → Miniespecificaciones**.
-- **`02_AnexoPracticaAnalisisRequisitos.pdf`:** Cada nueva o actualizada miniespecificación debe ser 100 % fiel a los requisitos operativos, técnicos y de negocio de **REE / MLSoft** y coherente con los IDs de `@sec-h5-listas` y `@sec-h5-justificacion`.
+- **`02_AnexoPracticaAnalisisRequisitos.pdf`:** Cada nueva o actualizada miniespecificación debe ser 100 % fiel a los requisitos operativos, técnicos y de negocio de **REE / MLSoft** y coherente con los IDs de @sec-h5-listas y @sec-h5-justificacion.
 :::
 :::
 
