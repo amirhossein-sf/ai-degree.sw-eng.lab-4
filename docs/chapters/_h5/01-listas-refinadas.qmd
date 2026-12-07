@@ -31,7 +31,7 @@
 | `OBJ-17` | Datos de mercado `OMIE` (demanda programada) | `Añadido` |
 | `OBJ-18` | Base de datos de series temporales (`12 s`) | `Añadido` |
 | `OBJ-19` | Bus de comunicación interno `CECOEL–CECRE` | `Añadido` |
-| `OBJ-20` | Registro de auditoría (*audit log*) | `Añadido` |
+| `OBJ-20` | Registro de auditoría | `Añadido` |
 | `OBJ-21` | Archivos exportados (`CSV/JSON`) | `Añadido` |
 
 : Lista refinada de objetos {#tbl-h5-objetos tbl-colwidths="[14,62,24]"}
@@ -62,7 +62,7 @@
 | `RES-01` | Presupuesto máx. < 100.000 € | `Mantenido` |
 | `RES-02` | Plazo de desarrollo < 10 meses | `Mantenido` |
 | `RES-03` | Política conservadora en planificación | `Mantenido` |
-| `RES-04` | Política conservadora en seguridad (`50 Hz`, `N-1`, *Fault Ride-Through*, *curtailment*) | `Modificado` |
+| `RES-04` | Política conservadora en seguridad (`50 Hz`, `N-1`) | `Modificado` |
 | `RES-05` | Acuerdo de confidencialidad | `Mantenido` |
 | `RES-06` | Cumplimiento de umbrales de calidad y trazabilidad | `Modificado` |
 | `RES-07` | Integración no invasiva con infraestructuras existentes de REE | `Modificado` |
@@ -84,6 +84,6 @@
 | `REN-04` | Error medio de estimación de demanda `< 1,5 %–2 %` | `Reclasificado` |
 | `REN-05` | Disponibilidad ininterrumpida `24/7` del sistema | `Reclasificado` |
 | `REN-06` | Antelación y latencia de alertas `CECRE→CECOEL` y respuesta ante picos de tráfico | `Añadido` |
-| `REN-07` | Tiempo de recuperación ante fallos (`RTO`) | `Añadido` |
+| `REN-07` | Tiempo de recuperación ante fallos | `Añadido` |
 
 : Lista refinada de criterios de rendimiento {#tbl-h5-rendimiento tbl-colwidths="[14,62,24]"}
