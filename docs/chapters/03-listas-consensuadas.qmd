@@ -1,4 +1,4 @@
-# Listas TFEA Consensuadas en Clase (H3) {#sec-listas-consensuadas}
+# Lista TFEA Consensuada (H3) {#sec-listas-consensuadas}
 
 ::: {.content-visible when-format="html"}
 ::: {.callout-important}
@@ -11,6 +11,17 @@
   - Sirve de línea base frente al problema real **MLSoft–REE** para auditar posteriormente en **H4/H5** qué elementos clave del anexo faltan, sobran o contienen contradicciones (p. ej., nube, telemedida `12 s`, precisión `< 1,5 %–2 %`, generación síncrona/asíncrona, modos Público/Privado, producto *"llave en mano"*).
 :::
 :::
+
+::: {.content-visible when-format="html"}
+::: {.callout-warning}
+## Pendiente (Dirección) — Equipo TFEA
+- Completar @sec-h3-equipo-tfea con el **Equipo TFEA** (*fictional/scenario roles* de la reunión TFEA: cliente REE, equipo MLSoft y moderador).
+:::
+:::
+
+## Equipo TFEA {#sec-h3-equipo-tfea}
+
+`[Pendiente: completar la composición del Equipo TFEA (roles del escenario: cliente REE, equipo MLSoft y moderador).]`
 
 ## Contexto de la Reunión TFEA y Aceptación de la Propuesta {#sec-h3-aceptacion}
 

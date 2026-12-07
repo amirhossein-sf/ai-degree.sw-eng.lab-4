@@ -22,9 +22,9 @@ book:
         - preliminares/01-descripcion-practica.qmd
         - preliminares/02-equipo-trabajo.qmd
         - preliminares/03-planificacion-practica.qmd
-    - part: "Documentación de la práctica"
-      chapters:
         - chapters/00-planificacion-projectlibre.qmd
+    - part: "Desarrollo de la práctica"
+      chapters:
         - chapters/01-solicitud-proyecto.qmd
         - chapters/02-listas-individuales.qmd
         - chapters/03-listas-consensuadas.qmd
@@ -64,9 +64,9 @@ format:
               dy: 20.0cm,
               align(center, text(size: 12.5pt, fill: rgb("#102A43"))[
                 #set par(leading: 0.75em)
-                #strong[Grupo L] \
-                Universidad de Santiago de Compostela \
-                Grado en Inteligencia Artificial (2026–2027)
+                #strong[Universidad de Santiago de Compostela] \
+                Grado en Inteligencia Artificial (2026–2027) \
+                #strong[Grupo L]
               ]),
             )
             place(

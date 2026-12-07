@@ -1,10 +1,10 @@
-# Planificación y Metodología de la Práctica {#sec-planificacion-practica}
+# Metodología y gestión del proyecto {#sec-planificacion-practica}
 
 ::: {.content-visible when-format="html"}
 ::: {.callout-important}
 ## Alcance, DoD y Criterios QA — Dirección (actualización continua hasta entrega)
-- **Metodología y Lecciones Aprendidas (protocolo permanente del Grupo L):** Mantenido por el **Director del Proyecto** a lo largo de toda la práctica hasta el cierre (`07/12/2026`), documentando el proceso real de trabajo (línea base de la Práctica 2, fase previa a GitHub, transición a GitHub Issues/PRs, sesión con el docente, redefinición de roles, WBS interno, evidencias visuales y resumen final del historial en GitHub).
-- **Nota de separación:** La planificación formal del escenario en ProjectLibre (con los roles simulados y el diagrama de Gantt) se desarrolla en `@sec-planificacion-projectlibre`.
+- **Metodología y Lecciones Aprendidas (protocolo permanente del Grupo L):** Mantenido por el **Director del Proyecto** a lo largo de toda la práctica hasta el cierre, documentando el proceso real de trabajo.
+- **Nota de separación:** La planificación formal de la práctica en ProjectLibre (cronograma y diagrama de Gantt) se desarrolla en @sec-planificacion-projectlibre.
 :::
 :::
 
@@ -18,17 +18,17 @@ En la fase inicial de gestión (Práctica 2), al asumir el rol de dirección y c
 
 ### Fase Previa a GitHub (Historial Inicial de la Práctica 3)
 
-`[Completar con fechas reales (DD/MM/2026 – 02/12/2026): describir brevemente el trabajo inicial realizado antes de migrar a GitHub — análisis del enunciado, entrevista con el cliente simulado, borradores iniciales compartidos y sesión en clase de listas consensuadas.]`
+`[Completar con fechas reales (DD/MM/2026 – 02/12/2026) — pendiente de asignar/cubrir en Fase 2: describir brevemente el trabajo inicial realizado en OneDrive antes de migrar a GitHub — análisis del enunciado, entrevista con el cliente simulado, borradores iniciales compartidos y 1.ª parte de la reunión TFEA presencial en clase para listas consensuadas (25/11/2026, 17:30–20:00).]`
 
 ### Transición a GitHub, Revisión Docente y Redefinición de Roles (`03/12/2026`)
 
 * **Migración a GitHub y estructuración del repositorio (`03/12/2026`):** A partir de la descripción de la práctica y de la base teórica de la asignatura, se diseñó una estructura interna de desglose de trabajo (**WBS**, recogida en @sec-wbs-interno y fuente `docs/assets/diagrams/wbs.puml`) que cubriese el alcance completo. Con esa base se dividieron adecuadamente los módulos **Quarto (`.qmd`)**, generando primero todo el alcance como secciones plantilla aisladas para evitar conflictos entre integrantes. Además, se extrajeron de la documentación oficial los **criterios de evaluación, alcance y DoD** y se colocaron de forma visible en la cabecera de cada módulo (vista HTML de trabajo). Sobre esa estructura se crearon las tareas (**GitHub Issues**, `#1`–`#22`) con hitos y fechas límite (`M0`–`M4`), dependencias, criterios de aceptación (*Definition of Done*), ramas aisladas por tarea y revisión obligatoria mediante **Pull Requests** antes de integrar cambios en `main`.
 * **Sesión de evaluación con el profesor (`03/12/2026`, `16:00–17:00`):** Se revisaron los procesos iniciales del grupo y la evolución desde la primera etapa de dirección. A partir de las indicaciones del docente sobre el sentido de las prácticas de Ingeniería del Software, se identificó la necesidad de detallar de forma completa el proceso real seguido por el equipo en esta memoria y no limitarse únicamente al resultado final.
-* **Redefinición de roles (`03/12/2026`):** Los roles reales del equipo se han redefinido para esta práctica (@sec-equipo-trabajo). En concreto, el **Director del Proyecto** asume un papel centrado en la dirección, la gestión, el control del alcance y la función de *gatekeeper* de calidad durante toda la Práctica 3, revisando y aprobando cada entrega parcial antes de su integración.
+* **Redefinición de roles (`03/12/2026`):** Los roles del equipo se han redefinido para esta práctica (@sec-equipo-trabajo). En concreto, el **Director del Proyecto** asume un papel centrado en la dirección, la gestión, el control del alcance y la responsabilidad de calidad durante toda la Práctica 3, revisando y aprobando cada entrega parcial antes de su integración.
 
 ## Estructura de Desglose de Trabajo Interna (WBS) y Reparto de Módulos {#sec-wbs-interno}
 
-Para coordinar el trabajo paralelo sin conflictos de edición, el alcance completo se descompuso en `22` paquetes de trabajo aislados (`#1`–`#22`), mapeados 1 a 1 con ficheros `.qmd` independientes (véase la @fig-wbs-interno y la @tbl-wbs-modulos).
+Para coordinar el trabajo paralelo sin conflictos de edición, el alcance completo se descompuso en `22` paquetes de trabajo aislados (`#1`–`#22`), mapeados 1 a 1 con ficheros `.qmd` independientes (véase la @fig-wbs-interno y la @tbl-wbs-modulos). Dado que esta WBS interna queda fuera del alcance evaluable de la entrega y se emplea únicamente para organización interna del equipo, no aplica todas las restricciones y buenas prácticas formales vistas en clase; su descomposición se ha diseñado de forma lo más ágil posible para facilitar la definición y gestión de las tareas (*Issues*).
 
 ![Estructura de desglose de trabajo interna (WBS) del Grupo L para la Práctica 3.](../assets/diagrams/wbs.svg){#fig-wbs-interno width=100%}
 

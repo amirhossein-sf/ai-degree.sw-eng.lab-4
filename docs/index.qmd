@@ -17,9 +17,9 @@ Sistema de Predicción de Demanda Eléctrica y Generación Renovable (REE)
 :::
 
 ::: {.cover-institution}
-**Grupo L**  
 Universidad de Santiago de Compostela  
-Grado en Inteligencia Artificial (2026–2027)
+Grado en Inteligencia Artificial (2026–2027)  
+**Grupo L**
 :::
 
 ::: {.cover-authors}
@@ -34,11 +34,20 @@ Saeed O. S. Rusrus
 # Datos Generales de la Entrega {.unnumbered}
 
 ::: {.content-visible when-format="html"}
-::: {.callout-important}
-## Alcance, DoD y Criterios QA — WBS 1.1.2
-- **`01_GuiónPractica_TFEA_2026_2027.pdf`:** *Estructura de la práctica* conforme a `Plantilla_practicas.docx`; grupo de 4 personas; entrega obligatoria en Aula Virtual antes del **7 de diciembre de 2026 a las 23:59**.
-- **`Plantilla_practicas.docx`:** Completar portada, datos generales, miembros, tabla de autoría/firmas (*Preparado / Revisado / Aceptado*) e historial de versiones (`v1.0` debe coincidir con el nombre del fichero `Grupo_L_Memoria_Practica_3_V1.0.pdf`).
-- **`02_AnexoPracticaAnalisisRequisitos.pdf`:** El alcance ejecutivo debe situar correctamente el encargo de **Red Eléctrica de España (REE)** a **MLSoft** (predicción de demanda eléctrica y generación renovable en Península y Baleares).
+::: {.callout-warning}
+## Pendientes y decisiones abiertas (Dirección)
+- **Replanificación de ProjectLibre (@sec-planificacion-projectlibre):** Resolver inconsistencias de cronología (fase previa en OneDrive, ancla confirmada de la 1.ª parte de la reunión TFEA presencial en clase el `25/11/2026` `17:30–20:00`, frente a migración a GitHub el `03/12/2026`), disponibilidad/horas (`100 %` / `304 h` con Práctica 4 en paralelo) y dependencias, y rehacer la carga nativa (faltan `.pod`, `.xml` y Gantt válido; PR `#36` retenida). *(Ya ubicado como Capítulo 4 dentro de la Parte I.)*
+- **Control de Versiones (`index.qmd`):** Decidir si mantener la tabla de Control de Versiones o eliminarla al emplear Git.
+- **Objetivo general (@sec-descripcion-practica):** Evaluar posible ampliación del apartado *Objetivo general*.
+- **Dinámica de Trabajo y Flujo Documental (@sec-dinamica-trabajo):** Evaluar posible ampliación del apartado *Dinámica de Trabajo y Flujo Documental*.
+- **Roles y encuadre Parte I / Parte II (@sec-equipo-trabajo y @sec-roles-simulados):** Afinar de forma concisa y coherente la relación entre integrantes y roles del proyecto, y confirmar los títulos finales de roles.
+- **Proceso real y evidencias (@sec-planificacion-practica):** Asignar y completar el historial previo a GitHub (OneDrive), las capturas de evidencias visuales y el resumen final de actividad en GitHub (Issue `#1` ya cerrada).
+- **Deduplicación en H1 (@sec-h1-supuestos):** Revisar el bloque movido desde @sec-descripcion-practica frente al resto de H1 para evitar repeticiones.
+- **Fecha/contexto de la entrevista (@sec-h1-entrevista):** Indicar cuándo tuvo lugar la entrevista (sesión presencial en clase), alineando fecha y detalles al cerrar la planificación/cronogramas.
+- **Equipo TFEA (@sec-h3-equipo-tfea):** Completar la sección vacía del *Equipo TFEA* en H3 aplicando los roles ficticios del escenario (cliente REE, equipo MLSoft y moderador).
+- **Lista individual pendiente (no bloqueante):** Completar H2 de Amirhossein (`#7`, @sec-h2-amirhossein).
+- **Bibliografía y enlaces HTML:** Poblar `docs/references.bib` y añadir citas para @sec-anexo-bibliografia (actualmente sin referencias citadas), y corregir referencias cruzadas entre comillas invertidas en cabeceras HTML de H1–H5 y anexos.
+- **PRs abiertas y cierre (Fase 2, tras sellar `main`):** Revisar y procesar PRs `#31`–`#36` (restaurar filtro HTML-only en `#31`, verificar `RES-03` en `#32`, revisar `#33`–`#35`, rehacer `#36`), completar H5 (`#16`–`#18`), anexos finales (`#20`) y QA/empaquetado (`#21`–`#22`).
 :::
 :::
 
@@ -62,26 +71,12 @@ Saeed O. S. Rusrus
 
 ### Miembros del Grupo L {.unnumbered}
 
-::: {.content-visible when-format="html"}
-::: {.callout-note}
-## Aviso para los integrantes del grupo — Roles reales vs. escenario simulado
-Esta práctica incluye un **escenario simulado** en el que el equipo asume los roles técnicos exigidos por el ejercicio (*Analistas, Director proyecto, Responsable de calidad, Redactor documental, Gestor documental*), detallados en la segunda parte del documento (`@sec-roles-simulados`).
+- Amirhossein Saeidifar
+- Miguel Rodríguez Couso
+- Nicolás Pintos González
+- Saeed O. S. Rusrus
 
-En esta **primera parte del libro** se documentan los **roles reales** con los que desarrollamos el proyecto:
-
-- **Primera parte del libro:** trata sobre **nosotros como grupo real** (quiénes somos, nuestros roles reales, nuestra WBS interna y nuestra metodología de trabajo).
-- **Segunda parte del libro (*Documentación de la práctica*):** desarrolla los **ejercicios propios de la práctica** (planificación simulada en ProjectLibre e hitos H1–H5).
-:::
-:::
-
-| Integrante | Rol Real en el Proyecto |
-| :--- | :--- |
-| **Amirhossein Saeidifar** | Director del Proyecto y *Gatekeeper* de Calidad · Analista (H2) |
-| **Nicolás Pintos González** | Responsable de Calidad y Documentación Técnica · Analista |
-| **Miguel Rodríguez Couso** | Redactor Técnico y Especialista de Dominio · Analista |
-| **Saeed O. S. Rusrus** | Gestor Documental y Empaquetado · Analista |
-
-: Miembros del grupo {.unnumbered tbl-colwidths="[40,60]"}
+Para el detalle de roles y responsabilidades del equipo, véase @sec-equipo-trabajo.
 
 ---
 
@@ -107,11 +102,3 @@ En esta **primera parte del libro** se documentan los **roles reales** con los q
 | `1.0` | `2026-12-07` | Revisión de calidad, validación final y cierre para entrega. |
 
 : Historial de versiones {.unnumbered tbl-colwidths="[10,16,74]"}
-
----
-
-## Alcance Ejecutivo del Documento {.unnumbered}
-
-Esta memoria técnica recoge el proceso completo de captura, análisis, especificación y refinamiento de requisitos realizado por el **Grupo L** en la **Práctica 3** de la materia *Ingeniería del Software* (Grado en Inteligencia Artificial, USC, curso `2026–2027`). Tomando como caso de estudio el encargo de **Red Eléctrica de España (REE)** a **MLSoft** para desarrollar un sistema inteligente de predicción de demanda eléctrica (**CECOEL**) y de previsión de generación renovable (**CECRE**) en la Península y Baleares, el equipo aplica las **Técnicas Facilitadas de Especificación de Aplicaciones (TFEA)** con un enfoque colaborativo orientado a eliminar ambigüedades desde las fases iniciales del proyecto.
-
-El documento articula de forma trazable los cinco hitos exigidos en la práctica: la *Solicitud del Proyecto* junto con la entrevista curada al cliente simulado (**H1**, @sec-solicitud-proyecto), las listas TFEA individuales de los cuatro integrantes (**H2**, @sec-listas-individuales), la línea base inmutable de listas consensuadas en clase (**H3**, @sec-listas-consensuadas), las miniespecificaciones en lenguaje natural (**H4**, @sec-miniespecificaciones) y las listas definitivas refinadas con la justificación técnica de cada modificación y sus miniespecificaciones nuevas o actualizadas (**H5**, @sec-listas-refinadas). Asimismo, se documentan la metodología real de trabajo del equipo (@sec-planificacion-practica), la planificación formal de la práctica en **ProjectLibre** (@sec-planificacion-projectlibre, adjunta en `Grupo_L_Planificacion_Practica_3.pod`) y la transcripción íntegra de la entrevista (@sec-anexo-entrevista-completa).

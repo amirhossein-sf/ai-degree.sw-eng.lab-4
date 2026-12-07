@@ -59,4 +59,4 @@
 - Índice de error medio de los modelos ≤ 1,5–2 %.
 - Desbalance ≤ 50 Hz.
 - Diseño de modo público fluido, rápido y *responsive*, con interfaz amigable.
-- Cada cuánto hay que refrescar los datos en el panel de control
+- ¿Cada cuánto hay que refrescar los datos en el panel de control?
