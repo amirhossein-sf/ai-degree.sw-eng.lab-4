@@ -3,13 +3,23 @@
 ::: {.content-visible when-format="html"}
 ::: {.callout-note}
 ## Alcance, DoD y Criterios QA — WBS 1.5.2
-- **`01_GuiónPractica_TFEA_2026_2027.pdf`:** Miniespecificación clara en lenguaje natural para **100 % de las operaciones** de `@sec-h3-operaciones` (qué objetos manipula/produce, quién la activa y qué objetivo cumple).
+- **`01_GuiónPractica_TFEA_2026_2027.pdf`:** Miniespecificación clara en lenguaje natural para **100 % de las operaciones** de @sec-h3-operaciones (qué objetos manipula/produce, quién la activa y qué objetivo cumple).
 - **`02_AnexoPracticaAnalisisRequisitos.pdf`:** Alinear cada proceso con la operativa real de REE: estimación de demanda (combinando modelos + demanda programada OMIE + demanda real en subestaciones), optimización y carga a inferencia, previsión renovable y alertas **CECRE→CECOEL** (`50 Hz`), ETL automatizado, entrenamiento/validación en Modo Privado, visualización y consultas analíticas en Modo Público, control de accesos y copias de seguridad.
 :::
 :::
 
 | ID | Operación | Miniespecificación |
 | :--- | :--- | :--- |
-| `OPE-01` | `[Nombre idéntico a H3]` | `[Descripción clara en lenguaje natural del proceso/función, entradas, salidas y actores/subsistemas implicados.]` |
+| `OPE-01` | Previsión de demanda | Que los modelos predictivos y el optimizador estimen la demanda eléctrica combinando predicciones, demanda programada y telemedida real para generar la demanda prevista y mantener el equilibrio con la generación y la frecuencia en los `50 Hz`. |
+| `OPE-02` | Visualización de datos | Mostrar información de las predicciones, telemetría y métricas en las pantallas correspondientes del sistema (en modo público o privado, según corresponda) para apoyar la operación de los operadores o la consulta externa, sin añadir complejidad innecesaria en sala de control. |
+| `OPE-03` | Previsión de generación de renovables | Que los modelos predictivos anticipen a corto plazo la producción eólica y solar a partir de datos meteorológicos e históricos dentro del CECRE para gestionar la variabilidad del sistema. |
+| `OPE-04` | Envío de alertas | El sistema (en CECRE) envía avisos de bajadas en la generación de energías renovables a CECOEL a través de un bus interno para activar medidas de compensación en la red. |
+| `OPE-05` | Entrenar modelos | Que los operadores autorizados (ingenieros) entrenen y reentrenen los modelos predictivos a partir de datos históricos y configuraciones en el entorno privado sobre la infraestructura interna de REE (nube privada) *(a revisar en **H5** por la discrepancia con la mención a Google Cloud en los objetos de H3)*. |
+| `OPE-06` | Validar modelos | Que el personal autorizado compruebe el rendimiento de los modelos entrenados con datos de validación antes de pasarlos a producción, generando métricas y exigiendo que el error medio de estimación de demanda se mantenga por debajo del `1,5 %–2 %`. |
+| `OPE-07` | Visualización de la demanda | Mostrar de forma interactiva en el modo público las curvas de demanda real, programada y prevista a partir de los datos del sistema para facilitar su consulta sin comprometer los sistemas internos. |
+| `OPE-08` | Preprocesamiento de datos | Que el sistema (módulo de preprocesamiento) limpie, transforme y prepare automáticamente los datos de telemetría, históricos, mercado y meteorología para generar datos listos que alimenten los modelos y el análisis. |
+| `OPE-09` | Hacer consultas analíticas | Permitir a los usuarios filtrar y consultar información histórica en el modo público para obtener los datos o resultados solicitados. |
+| `OPE-10` | Habilitar accesos | Que los administradores gestionen usuarios, credenciales y permisos según el rol dentro del modo privado (operadores de sala, ingenieros especialistas y administradores de sistemas) para dar o denegar acceso y garantizar la seguridad. |
+| `OPE-11` | Copias de seguridad | Hacer copias de seguridad periódicas de los datos preparados, modelos y registros del sistema (gestionadas por administradores e infraestructura) para poder recuperarlo ante cualquier fallo que interrumpa el funcionamiento. |
 
 : Miniespecificaciones de operaciones (base consensuada) {#tbl-h4-operaciones tbl-colwidths="[12,24,64]"}
