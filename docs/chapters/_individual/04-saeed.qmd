@@ -2,10 +2,9 @@
 
 ::: {.content-visible when-format="html"}
 ::: {.callout-note}
-## Alcance, DoD y Criterios QA — WBS 1.5.4
+## Alcance, DoD y Criterios QA — WBS 1.2.4
 - Editar únicamente este fichero (`docs/chapters/_individual/04-saeed.qmd`).
 - Incluir evidencias claras (IDs/capturas de tareas en Taiga y commits/PRs en GitHub).
-- Si asumes el rol de **Scrum Master**, completar el subapartado específico al final; en caso contrario, eliminarlo.
 :::
 :::
 
@@ -15,7 +14,7 @@
 
 ### Aspectos del Desarrollo Abordados
 
-`[Explicar los módulos o aspectos en los que se centró tu aportación.]`
+`[Explicar los módulos o aspectos de Frontend en los que se centró tu aportación.]`
 
 ### Aprendizajes Obtenidos
 
@@ -24,7 +23,3 @@
 ### Gestión del Repositorio Git Individual
 
 `[Explicar cómo gestionaste ramas locales, commits, sincronización con main y resolución de conflictos.]`
-
-### Desempeño del Rol de Scrum Master *(completar únicamente si corresponde)*
-
-`[Describir desempeño del rol SM, impedimentos detectados, soluciones aplicadas y aprendizajes; eliminar esta subsección si no eres SM.]`

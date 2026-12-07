@@ -5,7 +5,6 @@ lang: es
 
 
 Roles para la práctica
-Requisitos do completado
 
 Los roles para la práctica son:
 

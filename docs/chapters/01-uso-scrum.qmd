@@ -1,23 +1,38 @@
-# Uso de Scrum {#sec-uso-scrum}
+# Aplicación de la Metodología Scrum {#sec-uso-scrum}
 
 ::: {.content-visible when-format="html"}
 ::: {.callout-important}
-## Alcance, DoD y Criterios QA — WBS 1.2.3 (Entregable §1)
+## Alcance, DoD y Criterios QA — WBS 1.2.1 (Entregable §1)
+- **Capítulo troncal y continuo:** Es uno de los capítulos clave de la memoria y recibirá aportaciones de varios integrantes a lo largo de toda la práctica.
 - **`01_GuiónPractica_Scrum_2026_2027.pdf`:** Debe incluir obligatoriamente:
-  1. Descripción de los **roles** de cada miembro del grupo (PO = profesor, 1 SM, Dev Team).
-  2. Explicación de cómo se aplicaron los **eventos de Scrum** (`H1`–`H5`: Backlog, Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective), incluyendo un **calendario de eventos**.
+  1. Descripción de los **roles Scrum** de cada miembro (PO = profesor, 1 SM, Equipo de Desarrollo).
+  2. Explicación de cómo se aplicaron los **eventos de Scrum** (`H1`–`H5`: Product Backlog, Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective), incluyendo un **calendario de eventos**.
   3. **Ejemplos de problemas encontrados** y cómo se resolvieron.
   4. **Listado de los artefactos de Scrum** generados (Product Backlog, Sprint Backlog, Incremento, DoD, Burndown) con evidencias/capturas de Taiga.
 :::
 :::
 
+## Alcance Scrum y Fuente de Verdad en Taiga
+
+Todo el ciclo de desarrollo ágil del producto software solicitado por el *Product Owner* (`US #1`–`#7`) —incluyendo la configuración inicial del repositorio, la investigación y refinamiento de historias, la implementación del código (`src/`), las pruebas (`tests/`) y la documentación técnica orientada a la operación y mantenimiento (`README.md`, `US #7`)— tiene a **Taiga** como fuente única de verdad (*Product Backlog*, *Sprint Backlog*, tablero de tareas y gráfico *Burndown*). La gestión paralela de esta memoria académica se mantiene separada en GitHub Issues (@sec-alcance-documental).
+
 ## Roles del Equipo Scrum
 
-`[Describir el reparto de roles Scrum del Grupo L (remitiendo a @tbl-equipo-trabajo para evitar redundancia) y la interacción con el Product Owner.]`
+| Integrante | Rol Scrum y Especialidad Técnica |
+| :--- | :--- |
+| **Álvaro Vázquez Álvarez** | Product Owner (PO) |
+| **Amirhossein Saeidifar** | Scrum Master (SM) · Backend |
+| **Miguel Rodríguez Couso** | Equipo de Desarrollo · Diseño |
+| **Nicolás Pintos González** | Equipo de Desarrollo · UX |
+| **Saeed O. S. Rusrus** | Equipo de Desarrollo · Frontend |
+
+: Roles del equipo Scrum del Grupo L {#tbl-roles-scrum tbl-colwidths="[40,60]"}
+
+`[Describir la dinámica de responsabilidades de cada rol Scrum y la interacción con el Product Owner durante el desarrollo.]`
 
 ## Eventos de Scrum y Calendario
 
-`[Explicar cómo se ejecutaron el refinamiento/estimación del Product Backlog (H1), Sprint Planning (H2), Daily Scrums (H3), Sprint Review (H4) y Sprint Retrospective (H5).]`
+`[Explicar cómo se ejecutaron la comprensión y estimación del Product Backlog (H1), Sprint Planning (H2), Daily Scrums (H3), Sprint Review (H4) y Sprint Retrospective (H5).]`
 
 | Fecha | Evento Scrum | Participantes | Resultado / Evidencia |
 | :--- | :--- | :--- | :--- |
@@ -31,4 +46,4 @@
 
 ## Artefactos de Scrum Generados
 
-`[Listar los artefactos generados en Taiga y GitHub (Product Backlog, Sprint Backlog, Definition of Done, Incremento, Burndown chart) acompañados de capturas de evidencia.]`
+`[Listar los artefactos generados en Taiga (Product Backlog, Sprint Backlog, Definition of Done, Incremento, Burndown chart) acompañados de capturas de evidencia.]`

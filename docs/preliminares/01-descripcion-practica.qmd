@@ -1,17 +1,21 @@
-# Descripción de la Práctica y Visión del Producto {#sec-descripcion-practica}
+# Descripción de la Práctica {#sec-descripcion-practica}
 
 ::: {.content-visible when-format="html"}
 ::: {.callout-important}
 ## Alcance, DoD y Criterios QA — WBS 1.1.2
-- **`01_GuiónPractica_Scrum_2026_2027.pdf`:** Contextualizar el desarrollo ágil con Scrum (equipo de 4 desarrolladores + 1 SM + docente como PO; obligatorio Taiga, Git y GitHub; hitos **H1–H5**; entrega **22/12/2026 23:59**).
-- **`02_AnexoVisionProducto.pdf`:** Resumir la visión del producto REE / MLSoft y el alcance del **producto inicial** (app Python con GUI para crear/visualizar modelos de series temporales desde `.csv`, métrica de modelo optimizado, guardar, cargar y reentrenar con nuevos datos).
+- **`01_GuiónPractica_Scrum_2026_2027.pdf`:** Encuadrar el aspecto teórico y los objetivos académicos del desarrollo ágil con Scrum (sin duplicar la visión de producto ni la ejecución Scrum detallada en @sec-uso-scrum).
+:::
+
+::: {.callout-warning}
+## Recordatorio de revisión (Dirección)
+- **Alcance del Producto Inicial y Hitos (`H1`–`H5`):** Posible revisión para modificarlo o moverlo a una sección más adecuada.
 :::
 :::
 
-## Contexto Académico y Visión del Producto
+## Contexto y Objetivos Teóricos de la Práctica
 
-`[Resumir brevemente la continuidad con el caso MLSoft–REE (@cv-vision-ree-2026) y los objetivos de aprendizaje de la Práctica 4 (@cv-guion-scrum-2026).]`
+`[Resumir el marco teórico y los objetivos académicos de la Práctica 4 (@cv-guion-scrum-2026): aplicación de roles, eventos y artefactos de Scrum, gestión iterativa de valor y alcance, entrega incremental con Definition of Done e ingeniería colaborativa.]`
 
 ## Alcance del Producto Inicial y Hitos (`H1`–`H5`)
 
-`[Resumir las capacidades del producto inicial solicitado y enlazar los capítulos de la memoria: @sec-uso-scrum, @sec-gestion-git-github, @sec-explicacion-software y @sec-trabajo-individual.]`
+`[Resumir brevemente el alcance del producto inicial solicitado (@cv-vision-ree-2026) y los hitos oficiales H1–H5, enlazando los capítulos de desarrollo: @sec-uso-scrum, @sec-gestion-git-github, @sec-explicacion-software y @sec-trabajo-individual.]`

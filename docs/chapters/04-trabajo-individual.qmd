@@ -2,7 +2,7 @@
 
 ::: {.content-visible when-format="html"}
 ::: {.callout-important}
-## Alcance, DoD y Criterios QA — WBS 1.5 (Entregable §4)
+## Alcance, DoD y Criterios QA — WBS 1.2.4 (Entregable §4)
 - **`01_GuiónPractica_Scrum_2026_2027.pdf`:** Cada miembro redacta su propio fichero en `docs/chapters/_individual/` cubriendo:
   1. Listado de **tareas realizadas** (con capturas de Taiga).
   2. **Aspectos del desarrollo** en los que se centró (interfaz, ficheros, modelos, etc.).

@@ -1,14 +1,14 @@
-name: "Project Task"
-description: "Structured task definition with explicit scope, target files, and Definition of Done."
-title: "[Task] Short actionable title"
-labels: ["task"]
+name: "Documentation / Management Task"
+description: "Structured task for academic documentation (docs/) or global project management (Scrum software tasks live in Taiga)."
+title: "[WBS X.Y.Z] Short actionable title"
+labels: ["wbs-task"]
 body:
   - type: textarea
     id: objective
     attributes:
       label: "Objective"
-      description: "Clear description of what this task must produce."
-      placeholder: "Describe the deliverable, section, analysis, or fix required..."
+      description: "Clear description of the documentation deliverable or management task."
+      placeholder: "Describe the section, revision, or deliverable required..."
     validations:
       required: true
 
@@ -16,9 +16,9 @@ body:
     id: inputs
     attributes:
       label: "Reference Inputs"
-      description: "Relevant files, specifications, or prior issues to consult first."
+      description: "Relevant files or specifications to consult first."
       placeholder: |
-        - docs/_project-context.yml
+        - docs/references/es/01-guion-practica.qmd
         - docs/<relevant-file.qmd>
     validations:
       required: false
@@ -27,8 +27,8 @@ body:
     id: output-files
     attributes:
       label: "Target File(s)"
-      description: "File(s) expected to be created or modified in the Pull Request."
-      placeholder: "docs/preliminares/01-descripcion-practica.qmd or src/<module>.py"
+      description: "Exact file(s) expected to be created or modified in the Pull Request."
+      placeholder: "docs/preliminares/01-descripcion-practica.qmd"
     validations:
       required: true
 
@@ -38,9 +38,9 @@ body:
       label: "Definition of Done (DoD)"
       description: "Verifiable criteria required before merging the Pull Request."
       value: |
-        - [ ] Matches the stated objective and target file scope.
-        - [ ] Code (`src/` / `tests/`): runs cleanly and follows team style conventions (if applicable).
-        - [ ] Docs (`docs/`): cross-references (`@sec-`, `@tbl-`, `@fig-`) resolve and `quarto render docs --to typst` succeeds cleanly (if applicable).
-        - [ ] No generated build artifacts (`_book/`, `.quarto/`, `*.pdf`, `*.html`, `__pycache__/`) or secrets committed.
+        - [ ] Edits strictly within the assigned target file(s) and keeps HTML-only QA panels intact.
+        - [ ] Cross-references (`@sec-`, `@tbl-`, `@fig-`) and citations resolve cleanly.
+        - [ ] `quarto render docs --to typst` succeeds with zero errors (when Quarto is installed).
+        - [ ] No generated build artifacts (`_book/`, `.quarto/`, `*.pdf`, `*.html`) or local secrets committed.
     validations:
       required: true

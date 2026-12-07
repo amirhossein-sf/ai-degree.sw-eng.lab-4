@@ -2,7 +2,7 @@
 
 ::: {.content-visible when-format="html"}
 ::: {.callout-note}
-## Alcance, DoD y Criterios QA — WBS 1.6.1
+## Alcance, DoD y Criterios QA — WBS 1.3.1
 - Listar la memoria PDF, el enlace al repositorio GitHub (código + `README.md`) y el proyecto en Taiga con las versiones de herramientas usadas.
 :::
 :::
@@ -10,7 +10,7 @@
 | Artefacto | Ubicación / Fichero | Descripción |
 | :--- | :--- | :--- |
 | Memoria técnica | `Grupo_L_Memoria_Practica_4_V1.0.pdf` | Memoria entregada en Aula Virtual (compilada con Quarto + Typst). |
-| Código fuente y documentación | `[URL repositorio GitHub]` | Incremento Python + GUI y `README.md` (instalación y manual de usuario). |
+| Código fuente y documentación | <https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4> | Incremento Python + GUI y `README.md` (instalación y manual de usuario). |
 | Tablero Scrum | `[URL proyecto Taiga]` | Product Backlog, Sprint Backlog, Taskboard y Burndown. |
 
 : Relación de artefactos entregados {#tbl-relacion-documentos tbl-colwidths="[24,32,44]"}

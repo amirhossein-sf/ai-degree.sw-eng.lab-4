@@ -1,0 +1,74 @@
+---
+title: "Product Backlog Inicial en Taiga (ES)"
+lang: es
+---
+
+> **Solo vista HTML** — Extracción de referencia del *Product Backlog* inicial publicado por el *Product Owner* en Taiga (`US #1`–`#7`). Excluido del PDF (`Typst`).
+
+## US #1 — Repositorio del proyecto
+
+Como desarrollador, quiero crear un repositorio de grupo en GitHub con la estructura base del proyecto, para que todos los integrantes del equipo puedan colaborar correctamente en el desarrollo y en la documentación del proyecto.
+
+### Criterios de Aceptación
+
+- **Creación del Repositorio de Grupo:**
+  - Cada grupo debe crear un único repositorio en GitHub para su proyecto.
+  - El repositorio debe configurarse con acceso para todos los miembros del grupo.
+  - Cada desarrollador debe clonar el repositorio en su máquina local y trabajar desde él.
+- **Estructura Básica del Proyecto:** El repositorio debe incluir una estructura mínima que contenga:
+  - Carpeta `src/` para el código fuente.
+  - Carpeta `tests/` para las pruebas del proyecto.
+  - Carpeta `docs/` para la documentación del proyecto.
+  - Carpeta `.github/workflows/` para los flujos de trabajo de GitHub Actions.
+  - Archivo `.gitignore` adecuado para proyectos en Python.
+- **README Inicial:** Se debe incluir un archivo `README.md` con una breve descripción del propósito del proyecto, que se irá ampliando progresivamente a lo largo del desarrollo.
+- **Colaboración y Flujo de Trabajo:** Los desarrolladores deben aprender a trabajar con ramas y Pull Requests para colaborar en el mismo repositorio.
+
+### Definición de Terminado (DoD)
+
+- El grupo ha creado un repositorio en GitHub correctamente configurado.
+- Todos los desarrolladores del grupo han clonado el repositorio en su máquina local y han comprobado que pueden trabajar con él.
+- El repositorio contiene:
+  - Carpeta `src/`
+  - Carpeta `tests/`
+  - Carpeta `docs/`
+  - Carpeta `.github/workflows/`
+  - Archivo `.gitignore` para Python
+  - Archivo `README.md` inicial
+- Los desarrolladores han practicado el uso de ramas, commits y pull requests para colaborar de forma organizada.
+
+---
+
+## US #2 — Subsistema de previsión de demanda
+
+Como operador de CECOEL, quiero disponer de un subsistema de previsión de demanda a corto y medio plazo con múltiples modelos predictivos, para estimar el consumo eléctrico con alta precisión.
+
+---
+
+## US #3 — Cargador de modelos predictivos
+
+Como operador autorizado, quiero enviar y cargar directamente el modelo optimizado/validado en el entorno de explotación (inferencia) desde la aplicación, para operar de forma «llave en mano» sin depender de terceros.
+
+---
+
+## US #4 — Visualizador de modelos predictivos
+
+Como operador autorizado, quiero seleccionar un modelo predictivo en el modo privado, entrenarlo y validarlo sobre un dataset actualizado, para adaptar las predicciones a corto y medio plazo.
+
+---
+
+## US #5 — Visualizador de demanda
+
+Como operador de CECOEL, quiero contrastar en tiempo real la demanda real instantánea, la demanda programada y la demanda prevista, para detectar desvíos y apoyar el equilibrio generación-demanda.
+
+---
+
+## US #6 — Optimizador de modelos predictivos
+
+Como operador de CECOEL, quiero un optimizador que seleccione la configuración más adecuada entre los modelos predictivos en función de los datos actualizados, para poner en producción la mejor predicción en cada momento.
+
+---
+
+## US #7 — Documentación técnica
+
+Como operador de REE, quiero contar con documentación técnica para operar y mantener el sistema de forma autónoma al finalizar los 10 meses.

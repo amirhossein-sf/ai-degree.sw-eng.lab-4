@@ -17,14 +17,14 @@ html-banner:
     - label: "Autoría"
       value: "Amirhossein Saeidifar, Miguel Rodríguez Couso, Nicolás Pintos González, Saeed O. S. Rusrus"
   items:
-    - "Alcance Scrum (Taiga): US #1–#7, código en src/, tests/ y documentación técnica de usuario en README.md."
-    - "Alcance Memoria Académica (GitHub Issues / WBS): capítulos de la memoria PDF en docs/ (sin duplicar tarjetas de Taiga)."
-    - "Trabajar siempre en ramas dedicadas y abrir Pull Requests hacia main (citando Taiga US#N y/o Closes #issue)."
+    - "Taiga = Scrum del producto (US #1–#7, src/, tests/, README.md)."
+    - "GitHub Issues = entregables documentales (docs/) y gestión global únicamente (sin mezclar con Scrum)."
+    - "Pull Requests hacia main para código (src/, tests/) y documentación (docs/)."
     - "Sin plan de pruebas ni flujos CI/CD en la memoria (excluidos por enunciado)."
   links:
-    - label: "Metodología y WBS"
-      href: "preliminares/03-metodologia-y-wbs.html"
-    - label: "Uso de Scrum"
+    - label: "Equipo y Metodología"
+      href: "preliminares/02-equipo-trabajo.html"
+    - label: "Metodología Scrum"
       href: "chapters/01-uso-scrum.html"
 
 html-footer:

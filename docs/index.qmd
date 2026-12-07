@@ -1,10 +1,64 @@
+::: {.content-visible when-format="html"}
+```{=html}
+<style>
+  #title-block-header { display: none; }
+  .qk-cover-html {
+    padding: 2.5rem 1.75rem;
+    margin-bottom: 2.25rem;
+    border-radius: 6px;
+    background: #FCFAFF;
+    box-shadow: none;
+  }
+  .qk-cover-html p { margin-bottom: 0; }
+  .qk-cover-html .cover-logo { max-width: 210px; margin: 0 auto 1.5rem auto; }
+  .qk-cover-html .cover-title { font-size: 1.85rem; margin-bottom: 0.45rem; }
+  .qk-cover-html .cover-subtitle { font-size: 1.15rem; margin-bottom: 1.75rem; line-height: 1.5; }
+  .qk-cover-html .cover-meta { font-size: 1rem; line-height: 1.65; margin-bottom: 1.5rem; }
+  .qk-cover-html .cover-contributors { font-size: 0.92rem; line-height: 1.6; padding-top: 1rem; }
+</style>
+```
+
+::: {.qk-cover-html}
+![](assets/images/logo-usc.png){.cover-logo fig-alt="Logo USC"}
+
+::: {.cover-title}
+Desarrollo Ágil con Scrum — Práctica 4
+:::
+
+::: {.cover-subtitle}
+Ingeniería del Software  
+**Grupo L**
+:::
+
+::: {.cover-meta}
+Universidad de Santiago de Compostela  
+Grado en Inteligencia Artificial (2026–2027)
+:::
+
+::: {.cover-contributors}
+Amirhossein Saeidifar  
+Miguel Rodríguez Couso  
+Nicolás Pintos González  
+Saeed O. S. Rusrus
+:::
+:::
+:::
+
 # Datos Generales de la Entrega {.unnumbered}
 
 ::: {.content-visible when-format="html"}
 ::: {.callout-important}
 ## Alcance, DoD y Criterios QA — WBS 1.1.2
-- **`01_GuiónPractica_Scrum_2026_2027.pdf`:** Entrega obligatoria en Aula Virtual antes del **22 de diciembre de 2026 a las 23:59**, indicando en la memoria el **enlace al repositorio de GitHub** con el código del incremento.
+- **`01_GuiónPractica_Scrum_2026_2027.pdf`:** Entrega obligatoria en Aula Virtual antes del **22 de diciembre de 2026 a las 23:59**.
 - **Exclusiones explícitas del enunciado:** No incluir *plan de pruebas y resultados obtenidos* ni *flujos de trabajo CI/CD de GitHub Actions* en la memoria.
+:::
+
+::: {.callout-warning}
+## Recordatorios y decisiones abiertas (Dirección)
+- **Subtítulo (`index.qmd` y `docs/_quarto.yml`):** Revisar redacción final del subtítulo de la práctica.
+- **Control de Versiones (`index.qmd`):** Evaluar si mantener esta tabla o sustituirla por el historial de GitHub.
+- **Cuentas de contacto (`Miembros del Grupo L`):** Completar correo electrónico y LinkedIn/otros perfiles de los integrantes.
+- **Parte I (@sec-descripcion-practica y @sec-equipo-trabajo):** Revisar encuadre del apartado *Alcance del Producto Inicial y Hitos (`H1`–`H5`)* y confirmar títulos finales de roles de gestión/documentación.
 :::
 :::
 
@@ -15,12 +69,12 @@
 | **UNIVERSIDAD** | Universidad de Santiago de Compostela |
 | **TITULACIÓN** | Grado en Inteligencia Artificial |
 | **MATERIA** | Ingeniería del Software |
-| **PROFESOR (PRODUCT OWNER)** | Álvaro Vázquez Álvarez |
+| **PROFESOR** | Álvaro Vázquez Álvarez |
 | **CURSO ACADÉMICO** | `2026–2027` |
 | **TÍTULO DE LA PRÁCTICA** | Desarrollo Ágil con Scrum (Práctica 4) |
 | **SUBTÍTULO** | Aplicación Python + GUI de Predicción de Series Temporales (REE / MLSoft) |
 | **GRUPO** | Grupo L |
-| **REPOSITORIO GITHUB** | `[Enlace al repositorio GitHub del Grupo L]` |
+| **REPOSITORIO GITHUB** | <https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4> |
 | **FECHA DE ENTREGA** | `2026-12-22` |
 | **VERSIÓN DEL DOCUMENTO** | `v1.0` |
 | **FICHERO ENTREGABLE** | `Grupo_L_Memoria_Practica_4_V1.0.pdf` |
@@ -29,21 +83,22 @@
 
 ## Miembros del Grupo L {.unnumbered}
 
-| Integrante | Rol Scrum en la Práctica |
-| :--- | :--- |
-| **Álvaro Vázquez Álvarez** | Product Owner (PO) *(docente — no desarrollador)* |
-| **Amirhossein Saeidifar** | `[Por confirmar: Dev Team / Scrum Master]` |
-| **Miguel Rodríguez Couso** | `[Por confirmar: Dev Team / Scrum Master]` |
-| **Nicolás Pintos González** | `[Por confirmar: Dev Team / Scrum Master]` |
-| **Saeed O. S. Rusrus** | `[Por confirmar: Dev Team / Scrum Master]` |
+Véase la organización y roles del proyecto en @sec-equipo-trabajo y la composición del equipo Scrum en @sec-uso-scrum.
 
-: Miembros y roles {.unnumbered tbl-colwidths="[40,60]"}
+| Integrante | Correo electrónico | GitHub | LinkedIn / Otros |
+| :--- | :--- | :--- | :--- |
+| **Amirhossein Saeidifar** | `[Pendiente]` | `amirhossein-sf` | `[Pendiente]` |
+| **Miguel Rodríguez Couso** | `[Pendiente]` | `miguel-rodriguez0` | `[Pendiente]` |
+| **Nicolás Pintos González** | `[Pendiente]` | `n-pintos` | `[Pendiente]` |
+| **Saeed O. S. Rusrus** | `[Pendiente]` | `saeedrasras` | `[Pendiente]` |
+
+: Miembros del grupo y cuentas de contacto {.unnumbered tbl-colwidths="[28,26,22,24]"}
 
 ## Control de Versiones {.unnumbered}
 
 | Versión | Fecha | Descripción del Cambio |
 | :--- | :--- | :--- |
-| `0.1` | `2026-12-05` | Esqueleto modular inicial (`projects-kit@v0.1.0` + `quarto-kit@v0.1.1`) y WBS de alcance. |
+| `0.1` | `2026-12-05` | Estructura base modular de la memoria y reparto inicial del Grupo L. |
 | `1.0` | `2026-12-22` | Revisión final de calidad, evidencias completas y cierre para entrega. |
 
 : Historial de versiones {.unnumbered tbl-colwidths="[12,18,70]"}

@@ -18,7 +18,6 @@ book:
       chapters:
         - preliminares/01-descripcion-practica.qmd
         - preliminares/02-equipo-trabajo.qmd
-        - preliminares/03-metodologia-y-wbs.qmd
     - part: "Memoria técnica del desarrollo ágil (Scrum)"
       chapters:
         - chapters/01-uso-scrum.qmd
@@ -35,4 +34,5 @@ book:
         - references/es/02-anexo-vision.qmd
         - references/es/03-manual-taiga.qmd
         - references/es/04-roles.qmd
+        - references/es/05-product-backlog.qmd
         - references/toolbox.qmd

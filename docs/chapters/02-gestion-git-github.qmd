@@ -1,8 +1,9 @@
-# Gestión del Repositorio y del Código (Git y GitHub) {#sec-gestion-git-github}
+# Control de Versiones y Flujo de Desarrollo (Git y GitHub) {#sec-gestion-git-github}
 
 ::: {.content-visible when-format="html"}
 ::: {.callout-important}
-## Alcance, DoD y Criterios QA — WBS 1.4.1 (Entregable §2)
+## Alcance, DoD y Criterios QA — WBS 1.2.2 (Entregable §2)
+- **Alcance exclusivo de código:** Este capítulo cubre únicamente la gestión del repositorio y del código fuente del software (la organización documental de la memoria se trata en @sec-alcance-documental; no duplicar aquí).
 - **`01_GuiónPractica_Scrum_2026_2027.pdf`:** Debe incluir obligatoriamente:
   1. **Enlace al repositorio de GitHub** del grupo.
   2. **Flujo de trabajo con ramas** y cómo se gestionaron los *merges* / *Pull Requests* para integrar el código de cada miembro.
@@ -13,12 +14,12 @@
 
 ## Enlace al Repositorio de GitHub
 
-- **Repositorio oficial del Grupo L:** `[Insertar URL del repositorio GitHub]`
+- **Repositorio oficial del Grupo L:** <https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4>
 
-## Flujo de Trabajo con Ramas e Integración (*Merges* / PRs)
+## Flujo de Trabajo con Ramas e Integración de Código (*Merges* / PRs)
 
-`[Documentar la estrategia de ramas y revisión mediante Pull Requests acordada por el equipo, con capturas/evidencias de integración.]`
+`[Documentar la estrategia de ramas, integración del código fuente en src/ y tests/ mediante Pull Requests, enlace con las Historias de Usuario de Taiga y evidencias reales del repositorio.]`
 
 ## Política de Nombrado de *Commits*
 
-`[Documentar la convención de commits acordada (p. ej., Conventional Commits: feat:, fix:, docs:, refactor:, chore:) y ejemplos reales del repositorio.]`
+`[Documentar la convención de commits acordada (p. ej., Conventional Commits: feat:, fix:, refactor:, test:, chore:) y ejemplos reales de commits de código del repositorio.]`
