@@ -10,10 +10,47 @@
 
 | ID (H3 → H5) | Tipo de Cambio | Elemento Afectado | Justificación Técnica |
 | :--- | :--- | :--- | :--- |
-| `[ID]` | `[Alta / Modificación / Reclasificación / Agrupación / Baja]` | `[Nombre]` | `[Razón concreta derivada de la discusión de H4, el anexo o la entrevista.]` |
+| `OBJ-01 → OBJ-01` | `Modificado` | Curvas de demanda (real, programada `OMIE` y prevista) | Se amplía el alcance de las curvas para integrar demanda real de subestaciones, programación del mercado eléctrico (`OMIE`) y previsión del sistema, alineándolo con el control de frecuencia (`50 Hz`) y el contexto REE. |
+| `OBJ-02 → OBJ-02` | `Modificado` | Almacén histórico y corporativo de datos (`Data Warehouse` de REE) | Se concreta el almacén corporativo histórico de REE frente a la captura de alta frecuencia, separando responsabilidades respecto a la base de datos de series temporales. |
+| `OBJ-06 → OBJ-06` | `Modificado` | Sensores de telemetría (`SCADA/EMS` y CCG cada `12 s`) | Se especifica el origen real de telemedida (`SCADA/EMS` y Centros de Control de Generación) y se corrige la cadencia a `12 s` conforme al anexo y la entrevista. |
+| `OBJ-07 → OBJ-07` | `Modificado` | Interfaz web pública | Se acota el enfoque a la consulta pública y exportación de datos sin exponer redes ni sistemas internos de REE. |
+| `OBJ-09 → OBJ-09` | `Modificado` | Copias de seguridad (datos, modelos y registros) | Se precisa qué activos se respaldan periódicamente para asegurar continuidad operativa y recuperabilidad del sistema. |
+| `OBJ-10 → OBJ-10` | `Modificado` | Infraestructura híbrida y servidores internos de REE | Se resuelve la contradicción con la mención a Google Cloud priorizando la arquitectura híbrida y los servidores internos exigidos por la seguridad de REE. |
+| `OBJ-13 → OBJ-13` | `Modificado` | Interfaz gráfica privada (modo privado) | Se delimita el entorno de trabajo interno para operación y gestión de modelos por personal autorizado. |
+| `OBJ-15 → OBJ-15` | `Modificado` | Alertas `CECRE→CECOEL` de generación síncrona (`50 Hz` y `N-1`) | Se aclara el sentido del flujo (`CECRE→CECOEL`) y su vinculación con la estabilidad de frecuencia (`50 Hz`), el criterio `N-1` y el respaldo síncrono. |
+| `— → OBJ-17` | `Añadido` | Datos de mercado `OMIE` (demanda programada) | Se incorpora como objeto explícito porque la demanda programada de `OMIE` forma parte de los datos de entrada relevantes en el escenario REE. |
+| `— → OBJ-18` | `Añadido` | Base de datos de series temporales (`12 s`) | Se añade para separar la ingesta y consulta de series temporales de alta cadencia (`12 s`) frente al almacén histórico corporativo. |
+| `— → OBJ-19` | `Añadido` | Bus de comunicación interno `CECOEL–CECRE` | Se incorpora el canal interno de intercambio entre centros de control detectado en el análisis del sistema y la entrevista. |
+| `— → OBJ-20` | `Añadido` | Registro de auditoría | Se añade para garantizar trazabilidad de acciones críticas, cambios de configuración y promoción de modelos. |
+| `— → OBJ-21` | `Añadido` | Archivos exportados (`CSV/JSON`) | Se incorpora como artefacto de salida resultante de las consultas y descargas permitidas en la plataforma. |
+| `OPE-01 → OPE-01` | `Modificado` | Previsión de demanda (`OMIE`, telemedida real y modelos para `50 Hz`) | Se integra la demanda programada `OMIE`, la telemedida real y los modelos predictivos orientados al mantenimiento de los `50 Hz`. |
+| `OPE-04 → OPE-04` | `Modificado` | Envío de alertas `CECRE→CECOEL` por bus interno | Se define el envío de alertas tempranas por el bus interno `CECRE→CECOEL` para activar generación síncrona de respaldo con oportunidad ante desviaciones o contingencias. |
+| `OPE-05 → OPE-05` | `Modificado` | Entrenar y reentrenar modelos en modo privado | Se ajusta la operación al flujo supervisado desde el modo privado, sustituyendo la idea de un reentrenamiento automático diario fijo. |
+| `OPE-07 → OPE-07` | `Modificado` | Visualización interactiva de la demanda en modo público | Se concreta la consulta visual abierta manteniendo el aislamiento frente a los entornos privados y críticos. |
+| `OPE-08 → OPE-08` | `Modificado` | Preprocesamiento automático (`ETL`) de datos | Se explicita el tratamiento automatizado (`ETL`) de las fuentes de datos hacia el almacenamiento analítico y de series temporales. |
+| `OPE-09 → OPE-09` | `Modificado` | Consultas analíticas y exportación de datos (`CSV/JSON`) | Se incorpora la capacidad de consultar y extraer resultados en formatos estándar (`CSV/JSON`). |
+| `— → OPE-12` | `Añadido` | Promoción y carga operativa de modelos a inferencia | Se añade la operación de pasar modelos validados a producción/inferencia de forma controlada y trazable. |
+| `RES-04 → RES-04` | `Modificado` | Política conservadora en seguridad (`50 Hz`, `N-1`) | Se detallan los criterios técnicos de seguridad eléctrica del sistema (`50 Hz`, `N-1`) tratados en el refinamiento. |
+| `RES-06 → RES-06` | `Modificado` | Cumplimiento de umbrales de calidad y trazabilidad | Se refuerza el requisito de calidad de datos y trazabilidad de procesos y resultados en el entorno operativo. |
+| `RES-07 → RES-07` | `Modificado` | Integración no invasiva con infraestructuras existentes de REE | Se enfatiza que la solución debe acoplarse sin alterar ni comprometer las infraestructuras ya desplegadas en REE. |
+| `RES-09 → RES-08` | `Modificado` | Arquitectura híbrida y seguridad crítica (resolución frente a Google Cloud) | Se resuelve la contradicción entre el anexo y la entrevista estableciendo una arquitectura híbrida y segmentada que respeta la seguridad de infraestructuras críticas de REE. |
+| `— → RES-09` | `Añadido` | Entrega como producto «llave en mano» | Se incorpora el requisito de entregar el sistema listo para operar con autonomía por parte de REE. |
+| `— → RES-10` | `Añadido` | Usabilidad sin programación en modo privado | Se añade porque los ingenieros eléctricos y usuarios del modo privado deben operar la herramienta sin escribir código. |
+| `— → RES-11` | `Añadido` | Aislamiento estricto entre modo público, privado y red crítica | Se incorpora como medida de seguridad para separar la exposición pública, el entorno privado y la red operativa crítica. |
+| `— → RES-12` | `Añadido` | Limitaciones de recursos y entorno de MLSoft (equipo reducido, TI nueva, retención, UE, INDRA) | Se recogen las condicionantes internas y de contexto de MLSoft identificadas en el análisis y la entrevista. |
+| `REN-01 → REN-01` | `Modificado` | Frecuencia de telemetría (`SCADA/EMS` y CCG) cada `12 s` | Se corrige la discrepancia (`10/15 s` en consenso frente a `12 s` en anexo y entrevista) fijando el ciclo de recogida en `12 s`. |
+| `REN-02 → REN-02` | `Modificado` | Actualización visual en pantallas cada `30 s` máximo | Se precisa el límite máximo de refresco visual en pantalla para mantener la información actualizada sin saturar el sistema. |
+| `REN-03 → REN-03` | `Modificado` | Reentrenamiento de modelos bajo demanda en modo privado | Se corrige el criterio de consenso (reentreno diario) para reflejar el reentrenamiento bajo demanda en modo privado con validación previa. |
+| `RES-10 → REN-04` | `Reclasificado` | Error medio de estimación de demanda `< 1,5 %–2 %` | Se reclasifica desde *Restricciones* a *Criterios de Rendimiento* por tratarse de una métrica de precisión predictiva y no de una restricción. |
+| `RES-08 → REN-05` | `Reclasificado` | Disponibilidad ininterrumpida `24/7` del sistema | Se reclasifica a *Criterios de Rendimiento* como objetivo operativo continuo y se corrige la errata de consenso «interrumpida» por «ininterrumpida». |
+| `— → REN-06` | `Añadido` | Antelación y latencia de alertas `CECRE→CECOEL` y respuesta ante picos de tráfico | Se añade para recoger criterios medibles de oportunidad/latencia en alertas síncronas y comportamiento bajo picos de carga. |
+| `— → REN-07` | `Añadido` | Tiempo de recuperación ante fallos | Se añade para fijar un criterio medible de recuperación operativa tras incidencias o caídas. |
 
 : Registro justificado de modificaciones sobre las listas consensuadas {#tbl-h5-justificacion tbl-colwidths="[14,16,24,46]"}
 
 ### Aspectos No Abordables en la Reunión TFEA {#sec-h5-no-abordables}
 
-`[Listar en 3–4 viñetas los aspectos técnicos, contractuales o de diseño que quedan fuera del alcance de esta reunión TFEA y se difieren a fases posteriores (p. ej., dimensionamiento exacto de servidores/GPU a aprovisionar por Sistemas de REE, selección final de hiperparámetros de modelos IA y redacción jurídica detallada del NDA).]`
+- **Dimensionamiento de hardware y aprovisionamiento:** calcular los requisitos concretos de capacidad (CPU, GPU o contenedores) para que el departamento de Sistemas de REE provisione las máquinas o nodos internos corresponde a la fase de diseño técnico e infraestructura.
+- **Esquemas físicos, diccionarios y credenciales:** la entrega del detalle físico de las bases de datos y los accesos a entornos de desarrollo queda pendiente para el departamento de Sistemas tras la apertura técnica del proyecto.
+- **Elección y ajuste fino de modelos:** decidir qué arquitecturas de algoritmos concretas se emplearán, qué ventana histórica resulta más adecuada o cómo ajustar los modelos se abordará en la fase de modelado y experimentación.
+- **Aspectos formales y contractuales:** los términos formales del encargo y las condiciones contractuales se tratan fuera de esta reunión de requisitos con las áreas correspondientes.
