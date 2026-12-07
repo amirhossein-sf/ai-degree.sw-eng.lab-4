@@ -3,7 +3,7 @@
 ::: {.content-visible when-format="html"}
 ::: {.callout-note}
 ## Alcance, DoD y Criterios QA — WBS 1.5.4
-- **`01_GuiónPractica_TFEA_2026_2027.pdf`:** Miniespecificación completa y medible (velocidad, precisión, frecuencia, disponibilidad) para **100 % de los criterios** de `@sec-h3-rendimiento`, sin dejar elementos vacíos ni signos de interrogación pendientes.
+- **`01_GuiónPractica_TFEA_2026_2027.pdf`:** Miniespecificación completa y medible (velocidad, precisión, frecuencia, disponibilidad) para **100 % de los criterios** de @sec-h3-rendimiento, sin dejar elementos vacíos ni signos de interrogación pendientes.
 - **`02_AnexoPracticaAnalisisRequisitos.pdf`:** Contrastar todas las magnitudes con el anexo y entrevista: error medio de demanda **`< 1,5 %–2 %`**, telemetría renovable/SCADA cada **`12 s`**, garantía de suministro **`24/7`**, estabilidad de frecuencia **`50 Hz`**, reentrenamiento periódico/bajo demanda y tiempos de respuesta en Modo Público sin degradar la operación interna de **CECOEL/CECRE**. Documentar discrepancias para resolverlas en **H5**.
 :::
 :::
@@ -16,8 +16,10 @@
 
 : Miniespecificaciones de criterios de rendimiento (base consensuada) {#tbl-h4-rendimiento tbl-colwidths="[12,24,64]"}
 
+::: {.content-visible when-format="html"}
 ::: {.callout-warning}
 ## Discrepancias detectadas para resolver en H5
 - **`REN-01` — Frecuencia de telemetría:** la lista consensuada indica `10/15 s`, mientras que el anexo y la entrevista con el cliente establecen que la telemedida llega cada `12 s`. Se mantiene aquí el valor consensuado y se corregirá en @sec-listas-refinadas.
 - **`REN-03` — Reentrenamiento:** la lista consensuada fija un reentreno diario, pero la entrevista describe un reentrenamiento lanzado por los ingenieros autorizados desde el Modo Privado (bajo demanda), con validación previa. Se revisará en @sec-listas-refinadas.
+:::
 :::
