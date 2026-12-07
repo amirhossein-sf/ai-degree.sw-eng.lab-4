@@ -24,7 +24,7 @@
 | `— → OBJ-20` | `Añadido` | Registro de auditoría | Se añade para garantizar trazabilidad de acciones críticas, cambios de configuración y promoción de modelos. |
 | `— → OBJ-21` | `Añadido` | Archivos exportados (`CSV/JSON`) | Se incorpora como artefacto de salida resultante de las consultas y descargas permitidas en la plataforma. |
 | `OPE-01 → OPE-01` | `Modificado` | Previsión de demanda (`OMIE`, telemedida real y modelos para `50 Hz`) | Se integra la demanda programada `OMIE`, la telemedida real y los modelos predictivos orientados al mantenimiento de los `50 Hz`. |
-| `OPE-04 → OPE-04` | `Modificado` | Envío de alertas `CECRE→CECOEL` por bus interno | Se define el envío de alertas de forma síncrona a través del bus interno `CECRE→CECOEL` para actuar con oportunidad ante desviaciones o contingencias. |
+| `OPE-04 → OPE-04` | `Modificado` | Envío de alertas `CECRE→CECOEL` por bus interno | Se define el envío de alertas tempranas por el bus interno `CECRE→CECOEL` para activar generación síncrona de respaldo con oportunidad ante desviaciones o contingencias. |
 | `OPE-05 → OPE-05` | `Modificado` | Entrenar y reentrenar modelos en modo privado | Se ajusta la operación al flujo supervisado desde el modo privado, sustituyendo la idea de un reentrenamiento automático diario fijo. |
 | `OPE-07 → OPE-07` | `Modificado` | Visualización interactiva de la demanda en modo público | Se concreta la consulta visual abierta manteniendo el aislamiento frente a los entornos privados y críticos. |
 | `OPE-08 → OPE-08` | `Modificado` | Preprocesamiento automático (`ETL`) de datos | Se explicita el tratamiento automatizado (`ETL`) de las fuentes de datos hacia el almacenamiento analítico y de series temporales. |
@@ -42,7 +42,7 @@
 | `REN-02 → REN-02` | `Modificado` | Actualización visual en pantallas cada `30 s` máximo | Se precisa el límite máximo de refresco visual en pantalla para mantener la información actualizada sin saturar el sistema. |
 | `REN-03 → REN-03` | `Modificado` | Reentrenamiento de modelos bajo demanda en modo privado | Se corrige el criterio de consenso (reentreno diario) para reflejar el reentrenamiento bajo demanda en modo privado con validación previa. |
 | `RES-10 → REN-04` | `Reclasificado` | Error medio de estimación de demanda `< 1,5 %–2 %` | Se reclasifica desde *Restricciones* a *Criterios de Rendimiento* por tratarse de una métrica de precisión predictiva y no de una restricción. |
-| `RES-08 → REN-05` | `Reclasificado` | Disponibilidad ininterrumpida `24/7` del sistema | Se reclasifica a *Criterios de Rendimiento* como objetivo operativo continuo. |
+| `RES-08 → REN-05` | `Reclasificado` | Disponibilidad ininterrumpida `24/7` del sistema | Se reclasifica a *Criterios de Rendimiento* como objetivo operativo continuo y se corrige la errata de consenso «interrumpida» por «ininterrumpida». |
 | `— → REN-06` | `Añadido` | Antelación y latencia de alertas `CECRE→CECOEL` y respuesta ante picos de tráfico | Se añade para recoger criterios medibles de oportunidad/latencia en alertas síncronas y comportamiento bajo picos de carga. |
 | `— → REN-07` | `Añadido` | Tiempo de recuperación ante fallos | Se añade para fijar un criterio medible de recuperación operativa tras incidencias o caídas. |
 
