@@ -10,16 +10,20 @@
 
 ### Tareas Realizadas (Taiga)
 
-`[Listar tareas realizadas con ID de Historia de Usuario / Tarea en Taiga y capturas de soporte.]`
+- El `2026-12-07` llevé a cabo una selección y adición de preguntas tras una propuesta de cuestiones por parte del Scrum Master orientadas a concretar la **US #2** (*Subsistema de previsión de demanda*), antes de iniciar el desarrollo.
+- En la madrugada del `2026-12-08` (02:12), el Product Owner añadió descripciones y criterios en las historias de usuario de Taiga, por lo que el equipo pausó el envío de preguntas y mantuvo el bloqueo en `src/` hasta la sesión de revisión en el marco de la **Task #15** de Taiga.
+- El 2026-12-08 revisé las nuevas especificaciones del Product Owner en Taiga y, apoyándome en el esquema de preguntas preparado por Nicolás, analicé qué puntos quedaban cubiertos y valoré si procedía reformular o no las dudas pendientes de cara a la reunión con el equipo.
 
 ### Aspectos del Desarrollo Abordados
 
-`[Explicar los módulos o aspectos de Diseño en los que se centró tu aportación.]`
+- Análisis de requisitos, criterios de aceptación y posibles ambigüedades de la **US #2** en relación con el resto de historias del backlog.
 
 ### Aprendizajes Obtenidos
 
-`[Resumir lo aprendido durante el Sprint.]`
+- Revisar las actualizaciones del Product Owner en Taiga antes de enviar preguntas evita consultar puntos ya especificados y ayuda a centrar el triaje en las dudas abiertas.
+- Mantener la separación entre seguimiento Scrum en Taiga, documentación en `docs/` y reglas del repositorio ayuda a avanzar con orden sin mezclar tareas.
 
 ### Gestión del Repositorio Git Individual
 
-`[Explicar cómo gestionaste ramas locales, commits, sincronización con main y resolución de conflictos.]`
+- El `2026-12-08` inicié el trabajo de documentación en la rama `docs/issue-12-trabajo-individual-miguel` modificando únicamente `docs/chapters/_individual/02-miguel.qmd`, sin hacer *push* directo a `main`.
+- Integración mediante *Pull Request* siguiendo la plantilla del repositorio, vinculando este avance parcial a la *issue* `#12` (sin cerrarla todavía, ya que el documento seguirá ampliándose).
