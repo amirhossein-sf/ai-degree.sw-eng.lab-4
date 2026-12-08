@@ -8,8 +8,6 @@
 :::
 :::
 
-**Enlace de la sesión original (Gemini):** <https://gemini.google.com/app/88e4cc78ec414948>
-
 A continuación se recoge, de forma literal y en orden cronológico, la conversación completa mantenida por el equipo de análisis de **MLSoft** con el representante de **Red Eléctrica de España (REE)** simulado por un agente de IA. La versión curada de las preguntas clave se encuentra en @sec-h1-entrevista.
 
 ## Turno 1 {.unnumbered}

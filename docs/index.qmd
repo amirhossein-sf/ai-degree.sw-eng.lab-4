@@ -13,13 +13,13 @@ Análisis de Requisitos — TFEA (Práctica 3)
 :::
 
 ::: {.cover-subtitle}
-Sistema de Predicción de Demanda Eléctrica y Generación Renovable (REE)
+Ingeniería del Software\
+**Grupo L**
 :::
 
 ::: {.cover-institution}
 Universidad de Santiago de Compostela  
-Grado en Inteligencia Artificial (2026–2027)  
-**Grupo L**
+Grado en Inteligencia Artificial (2026–2027)
 :::
 
 ::: {.cover-authors}
@@ -38,6 +38,7 @@ Saeed O. S. Rusrus
 ## Pendientes y decisiones abiertas (Dirección)
 - **Replanificación de ProjectLibre (@sec-planificacion-projectlibre):** Resolver inconsistencias de cronología (fase previa en OneDrive, ancla confirmada de la 1.ª parte de la reunión TFEA presencial en clase el `25/11/2026` `17:30–20:00`, frente a migración a GitHub el `03/12/2026`), disponibilidad/horas (`100 %` / `304 h` con Práctica 4 en paralelo) y dependencias, y rehacer la carga nativa (faltan `.pod`, `.xml` y Gantt válido; PR `#36` retenida). *(Ya ubicado como Capítulo 4 dentro de la Parte I.)*
 - **Control de Versiones (`index.qmd`):** Decidir si mantener la tabla de Control de Versiones o eliminarla al emplear Git.
+- **Cuentas y contacto de miembros (`index.qmd`):** Completar correo electrónico, GitHub, LinkedIn y otros perfiles de los integrantes en *Miembros del Grupo L*.
 - **Objetivo general (@sec-descripcion-practica):** Evaluar posible ampliación del apartado *Objetivo general*.
 - **Dinámica de Trabajo y Flujo Documental (@sec-dinamica-trabajo):** Evaluar posible ampliación del apartado *Dinámica de Trabajo y Flujo Documental*.
 - **Roles y encuadre Parte I / Parte II (@sec-equipo-trabajo y @sec-roles-simulados):** Afinar de forma concisa y coherente la relación entre integrantes y roles del proyecto, y confirmar los títulos finales de roles.
@@ -71,12 +72,16 @@ Saeed O. S. Rusrus
 
 ### Miembros del Grupo L {.unnumbered}
 
-- Amirhossein Saeidifar
-- Miguel Rodríguez Couso
-- Nicolás Pintos González
-- Saeed O. S. Rusrus
+@sec-equipo-trabajo
 
-Para el detalle de roles y responsabilidades del equipo, véase @sec-equipo-trabajo.
+| Integrante | Correo electrónico | GitHub | LinkedIn / Otros |
+| :--- | :--- | :--- | :--- |
+| **Amirhossein Saeidifar** | `[Pendiente]` | `[Pendiente]` | `[Pendiente]` |
+| **Miguel Rodríguez Couso** | `[Pendiente]` | `[Pendiente]` | `[Pendiente]` |
+| **Nicolás Pintos González** | `[Pendiente]` | `[Pendiente]` | `[Pendiente]` |
+| **Saeed O. S. Rusrus** | `[Pendiente]` | `[Pendiente]` | `[Pendiente]` |
+
+: Miembros del grupo y cuentas de contacto {.unnumbered tbl-colwidths="[28,26,22,24]"}
 
 ---
 
