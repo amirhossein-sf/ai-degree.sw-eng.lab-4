@@ -11,8 +11,10 @@ lang: es
 
 book:
   title: "Análisis de Requisitos — TFEA (Práctica 3)"
-  subtitle: "Sistema de Predicción de Demanda Eléctrica y Generación Renovable (REE)"
-  author: "\u200B"
+  subtitle: |
+    Ingeniería del Software\
+    **Grupo L**
+  author: ""
   date: "2026-12-07"
   output-file: "Grupo_L_Memoria_Practica_3_V1.0"
   chapters:
@@ -65,8 +67,7 @@ format:
               align(center, text(size: 12.5pt, fill: rgb("#102A43"))[
                 #set par(leading: 0.75em)
                 #strong[Universidad de Santiago de Compostela] \
-                Grado en Inteligencia Artificial (2026–2027) \
-                #strong[Grupo L]
+                Grado en Inteligencia Artificial (2026–2027)
               ]),
             )
             place(
