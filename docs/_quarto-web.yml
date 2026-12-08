@@ -8,8 +8,12 @@ project:
     - "preliminares/*.qmd"
     - "chapters/*.qmd"
     - "appendices/*.qmd"
-    - "references/*.qmd"
-    - "references/es/*.qmd"
+    - "scrum/index.qmd"
+    - "scrum/2026-12-07-02-session-output.qmd"
+    - "scrum/2026-12-08-01-session-brief.qmd"
+    - "avisos/index.qmd"
+    - "references/index.qmd"
+    - "references/es/05-product-backlog.qmd"
 
 book:
   chapters:
@@ -24,15 +28,15 @@ book:
         - chapters/02-gestion-git-github.qmd
         - chapters/03-explicacion-software.qmd
         - chapters/04-trabajo-individual.qmd
-    - part: "Referencias de la Práctica y Toolbox (Solo HTML)"
+    - part: "Archivo Scrum (Solo HTML)"
       chapters:
-        - references/rules-and-tasks.qmd
-        - references/01-practice-guide.qmd
-        - references/02-product-vision.qmd
-        - references/03-taiga-manual.qmd
-        - references/es/01-guion-practica.qmd
-        - references/es/02-anexo-vision.qmd
-        - references/es/03-manual-taiga.qmd
-        - references/es/04-roles.qmd
         - references/es/05-product-backlog.qmd
-        - references/toolbox.qmd
+        - scrum/index.qmd
+        - scrum/2026-12-07-02-session-output.qmd
+        - scrum/2026-12-08-01-session-brief.qmd
+    - part: "Referencias de la Práctica (Solo HTML)"
+      chapters:
+        - references/index.qmd
+    - part: "Avisos (Solo HTML)"
+      chapters:
+        - avisos/index.qmd

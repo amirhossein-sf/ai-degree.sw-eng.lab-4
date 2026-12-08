@@ -10,6 +10,28 @@
   3. **Ejemplos de problemas encontrados** y cómo se resolvieron.
   4. **Listado de los artefactos de Scrum** generados (Product Backlog, Sprint Backlog, Incremento, DoD, Burndown) con evidencias/capturas de Taiga.
 :::
+
+::: {.callout-warning}
+## Recordatorio de sincronización
+- **Calendario de eventos:** Sincronizar la tabla de la Wiki de Taiga (*Eventos Scrum / Daily Scrums*) en @tbl-calendario-scrum al consolidar el capítulo.
+:::
+
+::: {.callout-note}
+## Línea base continua de Taiga (`2026-12-08`)
+- **`US #1` — Repositorio del proyecto:** `DONE`.
+- **`US #2` — Subsistema de previsión de demanda:** `IN PROGRESS`; tareas verificadas `#15`–`#16` en curso, `#17`–`#18` pendientes y `#19` en curso.
+- Esta línea base es acumulativa: actualizarla cada vez que cambien títulos, descripciones, estados, criterios o DoD en Taiga.
+:::
+
+::: {.callout-note}
+## Invariantes ratificados de la Sesión 1 (`2026-12-07`)
+- Las ramas de código usan `<tipo>/us<N>-t<tarea>-<nombre-corto>`; las ramas de memoria usan `docs/issue-<N>-<nombre-corto>`.
+- Convención de cambios: `feat`, `fix`, `refactor`, `test`, `docs` y `chore`, mediante rama + Pull Request; no se integra directamente en `main`.
+- El código Python usa PEP 8, *type hints*, nombres `snake_case.py`, entorno `.venv/`, dependencias declaradas y pruebas paralelas en `tests/`.
+- La interfaz, el formato exacto del CSV, las familias concretas de modelos y las decisiones que dependen del PO quedan pendientes hasta recibir su resolución; no se inicia producción en `src/` antes de esa resolución.
+- Todo artefacto de Scrum se archiva en vista HTML bajo `docs/scrum/`; los PDFs independientes se mantienen únicamente en `docs/scrum/pdfs/`.
+- Las evidencias operativas se registran en Taiga Wiki → `Daily Scrums` y se capturan sin duplicar su detalle en la memoria académica.
+:::
 :::
 
 ## Alcance Scrum y Fuente de Verdad en Taiga

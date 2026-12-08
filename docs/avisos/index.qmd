@@ -1,0 +1,13 @@
+# Avisos Internos {#sec-avisos-internos}
+
+::: {.content-visible when-format="html"}
+::: {.callout-important}
+## Avisos solo HTML
+Esta página contiene enlaces a comunicaciones internas y reglas oficiales. No modifica el índice principal de la memoria ni se incluye en el PDF Typst.
+:::
+:::
+
+## Documentos internos
+
+- [Guía de Arranque y Separación de Herramientas](../references/rules-and-tasks.html)
+- [Roles Oficiales de la Práctica](../references/es/04-roles.html)

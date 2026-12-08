@@ -1,0 +1,36 @@
+---
+title: "Listado Consolidado de Preguntas para el PO — US #2"
+subtitle: "Grupo L · Task #15 · Sprint Práctica 4"
+author: "Grupo L (compilado por Amirhossein Saeidifar, Scrum Master)"
+date: "2026-12-07"
+lang: es
+format:
+  typst:
+    papersize: a4
+---
+
+> **Estado del artefacto: RATIFICADO.** El listado consolidado corresponde a la salida acordada por el equipo en la Sesión 1. Las respuestas del PO no forman parte de este artefacto.
+
+## Preguntas consolidadas
+
+1. **Alcance del primer Sprint (`US #2`)**: ¿El Sprint 1 debe cubrir únicamente carga de CSV, entrenamiento y predicción con varios modelos a corto y medio plazo y cálculo de métricas, dejando guardado/carga de modelos para `US #3`, gráficas y modo privado para `US #4`–`US #5`, y optimización para `US #6`?
+
+2. **Dataset, CSV y datos inexistentes**: ¿Facilitarás un CSV de demanda eléctrica o usaremos un dataset público de REE o sintético? ¿Qué columnas, formato de fecha/hora, separadores y resolución temporal debemos aceptar (10 minutos, horario o diario), y cómo debe comportarse el sistema ante huecos o fechas faltantes?
+
+3. **Horizontes de previsión**: ¿Qué horizontes concretos definen corto plazo (por ejemplo, próximas 24 horas) y medio plazo (por ejemplo, próximos 7 días), y debe poder elegirlos el usuario?
+
+4. **Modelos predictivos y comparativa**: ¿Cuántos modelos mínimos esperas (por ejemplo, 2 o 3 distintos, como baseline, regresión lineal, suavizado o Random Forest), y hay alguno obligatorio? ¿Se deben mostrar por separado la predicción y el error de cada modelo para compararlos, o solo el mejor?
+
+5. **Precisión y métricas**: ¿Son suficientes MAPE, MAE y RMSE sobre una partición temporal de validación? ¿El margen de error del `1,5 %–2 %` indicado en la Visión es un requisito estricto para aceptar la `US #2` o una referencia orientativa según el dataset?
+
+6. **Interfaz del Sprint**: ¿Es necesaria una pantalla gráfica mínima para la revisión de este Sprint o basta una ejecución por consola o script hasta `US #4`–`US #5`? Si se requiere interfaz futura, ¿prefieres una aplicación web local en Python (por ejemplo, Streamlit) o una GUI de escritorio (por ejemplo, Tkinter/PySide6)?
+
+7. **Exclusiones del Sprint**: ¿Confirmas que quedan fuera de este Sprint el despliegue en nube, la telemetría o API en tiempo real de REE, la predicción renovable, las alertas de generación síncrona y la separación público/privado?
+
+8. **Cierre de criterios y revisión**: Con las respuestas anteriores, ¿podemos cerrar los criterios de aceptación y la DoD de la `US #2` antes de implementar? ¿Cómo prefieres realizar la Sprint Review (demo presencial en clase, repositorio o vídeo), y la configuración actual del repositorio valida el cierre de `US #1`?
+
+## Origen y alcance
+
+- Este listado consolida las aportaciones individuales recogidas en la Sesión 1.
+- Las preguntas se han depurado para eliminar duplicados y cuestiones pertenecientes a sprints posteriores.
+- Las respuestas del PO, los criterios confirmados y la DoD final deben registrarse posteriormente en Taiga y no deben añadirse retroactivamente a este artefacto sin ratificación.

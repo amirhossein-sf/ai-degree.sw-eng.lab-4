@@ -1,0 +1,101 @@
+---
+title: "Guía de Alineación del Equipo — Sprint Práctica 4"
+subtitle: "Grupo L · Propuestas de acuerdos, siguientes pasos (#15–#18) y preguntas para el PO"
+author: "Amirhossein Saeidifar"
+date: "2026-12-07"
+lang: es
+---
+
+> **Estado del artefacto: RATIFICADO.** Esta guía contiene las propuestas que quedaron confirmadas por el equipo en la Sesión 1. Los apartados posteriores que indiquen contacto con el PO o calendario de sesión siguen pendientes de decisión.
+
+**Dónde estamos en Taiga (`Sprint: Práctica 4`, `02–12 dic 2026`):** `18 pts` totales · `4 pts` completados (`US #1` terminada) · `US #2` (`14 pts`, `IN PROGRESS`) con `#15`–`#18` en `NEW`. Las notas de las sesiones se están recogiendo en **Taiga Wiki → `Daily Scrums`**.
+
+La idea de la sesión de hoy es salir con dos cosas encarriladas entre todos:
+
+1. **Acordar unas reglas base compartidas** (lo de abajo son propuestas iniciales para revisar y ajustar juntos) para que el código, las ramas de Git, Taiga y las notas encajen sin pisarnos.
+2. **Definir el primer plan de movimiento** alrededor de `#15`–`#18`, dejando pendiente cualquier decisión sobre canal, fecha y responsables del contacto con el PO.
+
+---
+
+## 1. Propuestas de reglas compartidas para acordar hoy
+
+*Todo lo siguiente son sugerencias iniciales para debatir en grupo, cambiar lo que haga falta y dejarlo acordado antes de empezar a programar.*
+
+### Convenciones de nombrado (ramas, ficheros, IDs y evidencias)
+
+- **Ramas de código:** `<tipo>/us<N>-t<tarea>-<nombre-corto>` (por ejemplo, `feat/us<N>-t<tarea>-csv-loader`, `fix/us<N>-t<tarea>-date-parse`, `docs/us<N>-readme`).
+- **Ramas de la memoria (`docs/`):** `docs/issue-<N>-<nombre-corto>`, tocando **únicamente** los ficheros asignados a esa *issue*.
+- **Ficheros Python (`src/`, `tests/`):** en minúsculas con `snake_case.py` (sin espacios ni tildes). Las pruebas replican los módulos como `tests/test_<modulo>.py`.
+- **Capturas y diagramas (`docs/assets/screenshots/`, `docs/assets/diagrams/`):** minúsculas con guiones y prefijo claro — `taiga-<hito>-<desc>.png`, `app-us<N>-<pantalla>.png`, `arch-<nombre>.svg`.
+- **Referencias cruzadas:** Citar `US #<N> / Task #<M>` en commits/PRs de código y `Closes #<issue>` en PRs de `docs/`. Dejar intactos los anclajes de Quarto (`#sec-*`, `#tbl-*`, `#fig-*`) y los bloques QA solo HTML (`::: {.content-visible when-format="html"}`).
+
+### Conventional Commits y flujo de Pull Requests
+
+- **Nunca hacer push directo a `main`** — la protección del repositorio revierte automáticamente los pushes directos. Todos los cambios entran mediante una rama y una *Pull Request* usando `.github/pull_request_template.md`.
+- **Formato de commits:** `<tipo>(<alcance>): <resumen breve en imperativo>` usando `feat`, `fix`, `refactor`, `test`, `docs` o `chore`.
+- **PRs pequeñas y enfocadas:** Una tarea por PR, limitada a sus ficheros objetivo y sin subir artefactos generados ni ficheros locales (`_book/`, `.quarto/`, `__pycache__/`, `*.pdf`, `*.html`, `_handoff/`, `*.local.md`).
+- **Revisiones:** Cada PR lleva un comentario corto y factual con `@`-mención antes de hacer *merge* a `main`.
+
+### Estilo de código Python y estructura mínima de módulos
+
+- **Estilo:** Seguir **PEP 8** (4 espacios de sangría, funciones/variables en `snake_case`, clases en `PascalCase`, constantes en `UPPER_SNAKE_CASE`, *type hints* en funciones públicas y *docstrings* breves).
+- **Entorno reproducible:** Usar la misma versión de Python, trabajar dentro del `.venv/` local y declarar cada paquete en `requirements.txt` (o `pyproject.toml`).
+- **Estructura sencilla y sin conflictos bajo `src/`:**
+  - `src/data/` — carga de CSV, parseo de fechas y validación de entrada
+  - `src/models/` — interfaz común de modelos (`base.py`) + un fichero por modelo predictivo
+  - `src/evaluation/` — división cronológica entrenamiento/validación y comparativa de métricas de error
+  - `src/ui/` — punto de entrada ejecutable / interfaz mínima *(forma concreta tras la respuesta del PO)*
+  - `tests/` — comprobaciones básicas de sanidad replicando `src/`
+  - `data/sample/` — CSV(s) de ejemplo pequeños y limpios para pruebas y demos
+- **Aparcado hasta que responda el PO:** Columnas exactas del CSV, modelos concretos y librería de GUI quedan abiertos hasta recibir confirmación del PO.
+
+### Reglas de verificación para código generado con IA
+
+Usar IA para ayudarnos a programar está totalmente bien; copiar y pegar a ciegas, no. Antes de abrir una PR, conviene comprobar estas cuatro cosas:
+
+1. **Ejecutarlo tú mismo** dentro de `.venv/` y verificar que funciona sin errores ni rutas personales fijas (`/home/...`, `C:\...`).
+2. **Leer todo el diff** para poder explicar qué hace tu código en la demo con el PO y en tu apartado individual de la memoria.
+3. **Limpiar imports y restos** — todas las librerías importadas deben figurar en `requirements.txt`, sin código muerto ni *placeholders*.
+4. **Verificar el contrato** — comprobar que las entradas/salidas cumplen lo acordado para el módulo y que pasan sus comprobaciones básicas en `tests/`.
+
+### Registro continuo de evidencias
+
+- Registrar cada *Daily Scrum* y sesión de alineación en **Taiga Wiki → `Daily Scrums`** y mantenerlo listo para sincronizar con `docs/`.
+- Sacar capturas de Taiga en cada hito sobre la marcha (*Backlog*, inicio del Sprint, tablero y bloqueos a mitad del Sprint, *Burndown* final), ya que luego no se puede reconstruir el estado pasado.
+- Ir apuntando tus propios IDs de tareas en Taiga, enlaces a PRs y aprendizajes mientras trabajas para que el apartado individual resulte sencillo al final.
+
+### Definición de Terminado (DoD) base
+
+- **Para una tarea de código:** Cumple el contrato acordado · sigue PEP 8 · el código generado con IA se ha ejecutado y verificado localmente por su autor · pasan las comprobaciones básicas · la PR usa la plantilla con `US #<N> / Task #<M>`, está revisada e integrada en `main` · tarjeta de Taiga movida a `CLOSED`.
+- **Para una historia / incremento (`US #<N>`):** Todas las tareas de la historia cerradas · un clon limpio de `main` se instala y ejecuta sin errores · todos los criterios de aceptación confirmados por el PO verificados de principio a fin · capturas de evidencia guardadas en `docs/assets/screenshots/`.
+
+---
+
+## 2. Primer plan de movimiento (`#15`–`#18` y contacto con el PO)
+
+**No** empezamos a escribir ni generar código en `src/` hasta que el PO aclare la `US #2`, para evitar trabajo descartable.
+
+1. **Ahora mismo — `#15` (*Análisis de ambigüedades de la historia y preparación de preguntas para el PO*):**
+   - Revisar la lista de preguntas que se utilizará para la consulta al PO.
+   - Definir posteriormente el canal, momento y responsables del contacto con el PO.
+   - Actualizar `#15` en Taiga según el estado real acordado por el equipo.
+2. **En cuanto responda el PO:**
+   - **`#16` (*Definición de criterios de aceptación y DoD de la US#2*):** Combinar nuestra DoD base con las respuestas del PO para cerrar los criterios de aceptación concretos de la `US #2` en Taiga.
+   - **`#17` (*Estimación de la historia y definición del objetivo del Sprint*):** Revisar si los `14 pts` siguen encajando con el alcance aclarado de la `US #2` (ajustando o sacando al *Backlog* lo que quede fuera) y redactar el Objetivo del Sprint en Taiga.
+   - **`#18` (*Desglose de la historia en el Sprint Backlog e inicio del Sprint*):** Cerrar las decisiones técnicas concretas (formato CSV, modelos, librería GUI), dividir la `US #2` en tareas pequeñas sin solapamiento en el *Taskboard* de Taiga y empezar a construir.
+
+---
+
+## 3. Propuestas de preguntas para el PO (`Q1`–`Q9`)
+
+*Estas preguntas son sugerencias iniciales para revisar entre todos antes de contactar con el PO. Cada una plantea una opción por defecto práctica para que el PO pueda confirmarla o ajustarla rápido:*
+
+1. **Q1 — Frontera de alcance de la `US #2`:** ¿El Sprint 1 (`US #2`) debe cubrir **carga de CSV + entrenamiento/predicción con ≥2 modelos a corto y medio plazo + métricas de precisión**, dejando el guardado/carga de modelos para la `US #3`, las gráficas interactivas/modo privado para `US #4`–`#5` y el optimizador para la `US #6`?
+2. **Q2 — Dataset y formato CSV:** ¿Nos facilitarás un archivo CSV de demanda eléctrica o usamos un dataset público de REE / sintético? ¿Qué columnas, formato de fecha/hora, frecuencia de muestreo y separador debemos soportar?
+3. **Q3 — Horizontes de predicción:** ¿Qué horizontes concretos definen **corto plazo** (propuesta: próximas 24 horas / 1 día) y **medio plazo** (propuesta: próximos 7 días), y debe poder elegirlos el usuario?
+4. **Q4 — Modelos predictivos:** ¿Cuántos modelos cumplen «múltiples modelos predictivos» (propuesta: 2–3 modelos distintos, p. ej., *baseline* estacional ingenuo + Regresión Lineal/Ridge + Random Forest o Suavizado Exponencial), y hay algún modelo obligatorio?
+5. **Q5 — Métrica de precisión y umbral:** ¿Qué métrica(s) debemos calcular (propuesta: MAPE + MAE + RMSE sobre partición cronológica entrenamiento/validación)? ¿El error del `1,5 %–2 %` de la Visión es un umbral estricto de aceptación para la `US #2` o una referencia orientativa según el dataset?
+6. **Q6 — GUI en el Sprint 1 y tecnología:** ¿Esperas una pantalla GUI mínima para enseñar la `US #2` en la *Sprint Review* del Sprint 1, o sirve una ejecución por CLI/script hasta `US #4`–`#5`? Para la GUI general, ¿es válida una interfaz web local en Python (p. ej., Streamlit) o hace falta GUI de escritorio (p. ej., Tkinter / PySide6)?
+7. **Q7 — Confirmación de exclusiones:** ¿Confirmas que el despliegue en la nube, la telemetría/API en tiempo real de REE, la predicción renovable, las alertas de generación síncrona y el acceso público/privado quedan **fuera de alcance** en este sprint?
+8. **Q8 — Criterios de aceptación, DoD y formato de Review:** Una vez confirmes `Q1`–`Q7`, ¿podemos cerrar los criterios de aceptación resultantes y nuestra DoD base en Taiga antes de implementar? ¿Cómo haremos la *Sprint Review* (demo en directo en clase o revisión por repositorio/vídeo)?
+9. **Q9 — Visto bueno a la `US #1`:** ¿La configuración actual de nuestro repositorio de GitHub cumple con la `US #1` para mantenerla aceptada y cerrada?

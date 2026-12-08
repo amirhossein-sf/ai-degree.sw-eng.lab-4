@@ -1,0 +1,55 @@
+---
+title: "Plan de Sesión 2 — Espera de Resolución del PO y Primer Paso de Diseño/Planificación"
+subtitle: "Grupo L · Sprint Práctica 4 · 2026-12-08"
+author: "Amirhossein Saeidifar (Scrum Master)"
+date: "2026-12-08"
+lang: es
+---
+
+> **Estado del artefacto: TEMPORAL / RETIRADO DEL ÍNDICE.** Este borrador no fija todavía una reunión ni una fecha; conservarlo solo para una futura convocatoria.
+
+> **Solo vista HTML** — Artefacto Scrum archivado en `docs/scrum/`. Excluido del PDF (`Typst`).
+
+## Contexto y Restricción Activa
+
+- **Estado previo:** En la Sesión 1 (`2026-12-07`, `16:30–17:30`) se cerraron los estándares del equipo y se consolidó la consulta `Q1`–`Q11` para el PO (`Task #15`).
+- **Invariante vigente:** No se escribe código de producción en `src/` hasta recibir la resolución del PO sobre `US #2`, para evitar trabajo descartable.
+- **Restricción de calendario:** El Sprint `Práctica 4` figura en Taiga hasta `2026-12-12`, la siguiente clase presencial con el PO es el miércoles `2026-12-09` y el cierre objetivo de la Práctica 3 también es `2026-12-09` (mantener sesión acotada a `45–60 min`).
+
+## Objetivos de la Sesión
+
+1. Verificar si ha llegado la respuesta del PO a `Q1`–`Q11` y registrar su estado en Taiga (`#15`).
+2. Ejecutar el **primer paso de diseño y planificación** de `US #2`, de forma definitiva si el PO ya respondió o en borrador desacoplado (independiente de decisiones del PO) si seguimos esperando respuesta.
+
+---
+
+## Agenda Propuesta (`45–60 min`)
+
+### 1. Daily Scrum breve (`5 min`)
+- Confirmar envío del correo al PO y si existe respuesta.
+- Revisar disponibilidad real del equipo entre `2026-12-08` y `2026-12-12` (teniendo en cuenta el solape con `lab-3`).
+
+### 2. Escenario A — Si el PO ya ha respondido (`35–45 min`)
+1. **Cerrar `#15` en Taiga** y archivar las respuestas del PO en `docs/scrum/2026-12-08-02-resolucion-po.qmd`.
+2. **Ejecutar `#16` (*Criterios de aceptación y DoD de `US #2`*):** Combinar la DoD base aprobada ayer con las respuestas del PO y dejar cerrados los criterios de aceptación de `US #2` en Taiga.
+3. **Ejecutar `#17` (*Estimación y Objetivo del Sprint*):** Revisar si `14 pts` y la fecha límite del Sprint (`2026-12-12`) son realistas con el alcance confirmado (o qué recortar/mover al *Backlog*) y redactar el *Sprint Goal* en Taiga.
+4. **Iniciar `#18` (Paso 1 de diseño y desglose):**
+   - Fijar arquitectura mínima y contratos de interfaz entre `src/data/`, `src/models/base.py`, `src/evaluation/` y `src/ui/`.
+   - Fijar formato de CSV, los 2–3 modelos concretos, las métricas acordadas y si el punto de entrada del Sprint 1 es CLI o GUI mínima.
+   - Definir la lista inicial de tareas técnicas pequeñas y aisladas por fichero (sin solapamientos) para pasarlas al *Taskboard* de Taiga.
+
+### 3. Escenario B — Si el PO aún NO ha respondido (`35–45 min`)
+1. **Mantener `#15` en `IN PROGRESS` (bloqueada por espera al PO):** Documentar explícitamente el bloqueo en Taiga como evidencia real de gestión de impedimentos.
+2. **Ejecutar el Paso 1 de diseño/planificación independiente del PO (sin escribir código en `src/`):**
+   - **Contratos de módulos en borrador:** Acordar las firmas lógicas mínimas entre módulos para que cualquier decisión del PO encaje sin reescribir la arquitectura:
+     - `src/data/` → carga y validación a una tabla/serie temporal estándar (`timestamp`, `value`, más columnas opcionales) con estrategia configurable para huecos.
+     - `src/models/base.py` → interfaz común (`fit`, `predict(horizon)`, metadatos/resumen) para enchufar 2–3 modelos independientes sin conflictos.
+     - `src/evaluation/` → partición cronológica train/val + cálculo desacoplado de métricas (`MAE`, `RMSE`, `MAPE`) y comparativa entre modelos.
+     - `src/ui/` → capa fina desacoplada del núcleo, adaptable tanto a CLI como a GUI (Streamlit o Tkinter/PySide6) según responda `Q8`.
+   - **Borrador de `#16` y `#17` con huecos marcados:** Dejar redactado el esqueleto de criterios de aceptación y *Sprint Goal* marcando `[Pendiente PO: Qx]`, de modo que puedan cerrarse en 15 minutos en cuanto responda.
+   - **Datos de prueba candidatos:** Identificar 1–2 fuentes públicas de demanda eléctrica (p. ej. REE/ESIOS) o esquema sintético de respaldo para tener un `data/sample/` listo en minutos tras `Q3`.
+   - **Preparación de la clase del miércoles `2026-12-09`:** Acordar los 3 puntos críticos a resolver en persona en los primeros 5 minutos con el PO si no ha respondido antes por correo (`Q1/Q3/Q5/Q8` + viabilidad de fecha del Sprint `2026-12-12`).
+
+### 4. Cierre y registro ligero (`5 min`)
+- Actualizar **Taiga Wiki → `Daily Scrums`** (máximo 3 viñetas) y añadir 1 fila en [el calendario de sesiones](00-calendario-daily-scrums.qmd).
+- Guardar captura del tablero de Taiga si cambiaron estados de tareas.

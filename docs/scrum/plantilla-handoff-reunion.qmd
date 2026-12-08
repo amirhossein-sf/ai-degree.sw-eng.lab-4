@@ -1,0 +1,65 @@
+---
+title: "Plantilla de Handoff de Reunión — Scrum"
+subtitle: "Grupo L · Completar y imprimir al cierre de cada reunión"
+lang: es
+---
+
+> **Solo vista HTML** — Plantilla operativa reutilizable. Excluir del PDF de entrega.
+
+::: {style="border: 2px solid #2f5597; padding: 1.2rem; margin: 1rem 0;"}
+## Datos básicos
+
+| Campo | Valor |
+| :--- | :--- |
+| Fecha y hora | `[Pendiente]` |
+| Modalidad | `[Presencial / remota]` |
+| Tipo de reunión | `[Daily / planificación / revisión / retrospectiva / otra]` |
+| Asistentes | `[Listar asistentes reales]` |
+| Facilitador | `[Nombre]` |
+| Preparado por | `[Nombre y fecha]` |
+:::
+
+::: {style="border: 2px solid #70ad47; padding: 1.2rem; margin: 1rem 0;"}
+## Objetivos acordados
+
+- `[Objetivo 1]`
+- `[Objetivo 2]`
+- `[Objetivo 3]`
+:::
+
+::: {style="border: 2px solid #7030a0; padding: 1.2rem; margin: 1rem 0;"}
+## Decisiones ratificadas
+
+| ID | Decisión | Motivo / alcance | Responsable | Evidencia |
+| :--- | :--- | :--- | :--- | :--- |
+| `DEC-01` | `[Pendiente]` | `[Pendiente]` | `[Pendiente]` | `[Pendiente]` |
+
+: Handoff — decisiones ratificadas {#tbl-handoff-decisiones}
+:::
+
+::: {style="border: 2px solid #ed7d31; padding: 1.2rem; margin: 1rem 0;"}
+## Impedimentos, riesgos y puntos pendientes
+
+| ID | Elemento | Estado | Impacto | Dueño | Próxima revisión |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `PEN-01` | `[Pendiente]` | `[Abierto / bloqueado / decidido]` | `[Bajo / medio / alto]` | `[Pendiente]` | `[Pendiente]` |
+
+: Handoff — impedimentos y puntos pendientes {#tbl-handoff-pendientes}
+:::
+
+::: {style="border: 2px solid #5b9bd5; padding: 1.2rem; margin: 1rem 0;"}
+## Acciones y handoff
+
+| Acción | Responsable | Fecha límite | Dependencia | Evidencia esperada | Estado |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `[Acción concreta]` | `[Pendiente]` | `[Pendiente]` | `[Pendiente]` | `[Pendiente]` | `[Pendiente]` |
+
+: Handoff — acciones {#tbl-handoff-actions}
+:::
+
+## Registro de evidencia
+
+- **Taiga:** `[Enlace o captura pendiente]`
+- **GitHub:** `[Enlace o PR pendiente]`
+- **Artefactos generados:** `[Pendiente]`
+- **Próxima reunión:** `[No decidida hasta que exista una necesidad concreta]`

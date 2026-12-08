@@ -1,0 +1,32 @@
+---
+title: "Brief de Sesión — Revisión de criterios del PO en Taiga (US #2)"
+subtitle: "Grupo L · 2026-12-08 · Hora y modalidad por confirmar"
+date: "2026-12-08"
+lang: es
+---
+
+::: {.content-visible when-format="html"}
+
+## Contexto
+
+El PO actualizó las descripciones en Taiga (`2026-12-08 02:12`). El correo con `Q1–Q8` queda en pausa para evitar preguntar lo que ya esté especificado.
+
+- **Fecha y hora:** `2026-12-08` (hora exacta por confirmar)
+- **Modalidad:** Por confirmar
+- **Entrada:** [Preguntas consolidadas para el PO](2026-12-07-03-preguntas-po.qmd) y descripciones actualizadas de `US #2` en Taiga.
+
+## Agenda rápida (time-box: 30–45 min)
+
+1. **Lectura de cambios en Taiga (10 min):** Revisar las descripciones añadidas por el PO en `US #2` y el resto del backlog relevante.
+2. **Triaje de incertidumbre sobre `Q1–Q8` (15 min):** Clasificar cada punto del listado consolidado en:
+   - *Resuelto* por la descripción del PO.
+   - *Asumible por defecto* sin frenar el sprint.
+   - *Bloqueante real* (solo si queda alguno, enviar un correo mínimo únicamente con esas dudas; si no, cerrar `Task #15` sin correo).
+3. **Desbloqueo de ejecución `#16`–`#18` (15 min):** Ajustar criterios de aceptación de `US #2` (`#16`), validar la estimación de `14 pts` (`#17`) y repartir tareas iniciales en `src/` (`#18`), una vez validado en grupo el alcance y registradas las decisiones aplicables.
+
+## Salida esperada
+
+- Decisión explícita: *enviar correo mínimo* vs. *no contactar al PO y arrancar `src/`*, solo si el triaje confirma que el alcance está suficientemente definido.
+- `Task #15` actualizada en Taiga y reparto inicial listo para empezar a implementar cuando se haya validado el alcance de `US #2`.
+
+:::
