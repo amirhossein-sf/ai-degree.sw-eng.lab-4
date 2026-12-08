@@ -9,6 +9,14 @@
 :::
 :::
 
+::: {.content-visible when-format="html"}
+::: {.callout-warning}
+## Recordatorio de redacción
+- Rellenar esta plantilla individual con el progreso real y la evidencia correspondiente.
+- Revisar cada día si queda algún apartado pendiente y actualizarlo; los apartados pendientes se completarán mañana (9 de diciembre de 2026).
+:::
+:::
+
 ### Tareas Realizadas (Taiga)
 
 `[Listar tareas realizadas con ID de Historia de Usuario / Tarea en Taiga y capturas de soporte.]`
