@@ -1,0 +1,181 @@
+# Planificación de la Práctica (ProjectLibre) {#sec-planificacion-projectlibre}
+
+::: {.content-visible when-format="html"}
+::: {.callout-important}
+## Alcance, DoD y Criterios QA — Planificación del Proyecto
+- **Entregable obligatorio:** Planificación del proyecto de **4 integrantes** en **ProjectLibre** (`Grupo_L_Planificacion_Practica_3.pod`) cubriendo todos los hitos **H1–H5** hasta la entrega final.
+- **Separación de alcance:** Este capítulo recoge el diseño de la simulación del proyecto, el desarrollo temporal de las sesiones, el calendario base, la asignación de recursos y el cronograma completo (`UID 1–33`), manteniendo las decisiones internas de gestión documental en @sec-planificacion-practica.
+:::
+:::
+
+## Diseño de la Simulación y Dinámica de Sesiones {#sec-diseno-simulacion}
+
+Para modelar de forma realista la ejecución de la fase de **Ingeniería de Requisitos mediante TFEA** del sistema predictivo de **Red Eléctrica de España (REE)**, la planificación en ProjectLibre representa el trabajo del equipo técnico de **MLSoft** (integrado por los cuatro analistas del **Grupo L**) desde el arranque del encargo el **`18/11/2026`** hasta la entrega del paquete final de especificación el **`09/12/2026`**.
+
+El diseño del cronograma combina bloques individuales y por parejas de análisis, estudio de campo y redacción técnica con hitos de sincronización colectiva y tres sesiones presenciales:
+
+1. **Sesión inicial y entrevista con el cliente (`18/11/2026`, `17:30–20:00` — `UID 8`):** Tras el análisis preliminar del encargo y el arranque de la planificación (`UID 3`), dos analistas celebraron la entrevista inicial con el representante de **REE** en una sesión acotada de `2,5 h` con inicio fijo (`MSO`), registrando la transcripción íntegra que sirve de base para redactar la Solicitud del Proyecto (`H1`, Capítulo 5).
+2. **Taller conjunto TFEA (`25/11/2026`, `17:30–20:00` — `UID 16`):** Una vez elaboradas las listas individuales (`H2`, Capítulo 6), los cuatro analistas participaron al `100 %` de dedicación en la sesión conjunta de puesta en común con horario fijo (`MSO`):
+
+   > La primera parte de la reunión TFEA se celebró de forma presencial en el aula de prácticas el `25/11/2026` (`17:30–20:00`) con la participación conjunta de todos los grupos de la clase y el profesor de la materia actuando como moderador, tomando como documentación inicial distribuida la Solicitud del Proyecto (`H1`, Capítulo 5) y las listas individuales previas (`H2`, Capítulo 6).
+   >
+   > Antes de iniciar la tormenta de ideas, los participantes discutieron y aceptaron la necesidad y justificación del producto: ante el crecimiento de la generación renovable asíncrona y la limitada capacidad de almacenamiento eléctrico, Red Eléctrica de España (REE) necesita un sistema predictivo basado en IA que mejore la precisión de la demanda en CECOEL (`< 1,5 %–2 %`) y proporcione alertas tempranas en CECRE para preservar la estabilidad a `50 Hz`, justificando el desarrollo de la solución propuesta.
+   >
+   > Tras dicha aceptación, se realizó la puesta en común mediante *brainstorming* sin discutir ni depurar prematuramente los elementos, obteniéndose la línea base congelada de las cuatro listas consensuadas recogidas en el Capítulo 7. Cada elemento recibe un identificador único estable (`OBJ-01`–`OBJ-16`, `OPE-01`–`OPE-11`, `RES-01`–`RES-10` y `REN-01`–`REN-03`) y se conserva fielmente tal como se acordó en clase —manteniendo intactas posibles imprecisiones, erratas de consenso o clasificaciones preliminares— como entrada directa de Capítulo 8 (`H4`) y referencia inmutable frente a Capítulo 9 (`H5`).
+
+3. **Sesión de revisión y seguimiento (`03/12/2026`, `16:00–17:00` — integrada en `UID 5`):** Marca el inicio del tramo intensivo de dirección, control de alcance y consolidación de la línea base (`H3`), las miniespecificaciones (`H4`) y el refinamiento final (`H5`).
+
+### Coordinación Rápida entre Sesiones
+
+Además de las sesiones formales con horario cerrado, el equipo mantuvo reuniones breves de alineación (`UID 17` el `26/11/2026` tras el taller TFEA y `UID 27` el `07/12/2026` antes del refinamiento final) apoyadas en coordinación asíncrona por mensajería instantánea para repartir borradores y resolver discrepancias sin detener el trabajo paralelo:
+
+> **Canal de coordinación del equipo (extracto representativo):**  
+> — *Analista 2 (`25/11`, `20:15`):* Subido el borrador combinado de objetos y operaciones tras la sesión; mañana a las `09:00` revisamos juntos los duplicados antes de repartir miniespecificaciones.  
+> — *Analista 3 (`25/11`, `20:22`):* Revisado. Dejo anotadas las discrepancias entre la cadencia de telemetría (`12 s`) y la propuesta de nube externa para dejarlas marcadas en `H4` y resolverlas en `H5`.  
+> — *Dirección (`25/11`, `20:30`):* Confirmado: mañana de `09:00` a `10:00` cerramos criterios de depuración (`UID 17`) y arrancamos la redacción preliminar.
+
+## Calendario Base, Reglas de Modelado y Recursos {#sec-calendario-recursos}
+
+El fichero nativo `Grupo_L_Planificacion_Practica_3.pod` (junto con su exportación de auditoría `Grupo_L_Planificacion_Practica_3.xml`, generados en **ProjectLibre `1.9.x`**) aplica un único calendario compartido por los cuatro recursos (`Calendario Base Grupo L`), evitando calendarios individuales dispares:
+
+- **Jornada ordinaria:** De lunes a viernes de **`09:00` a `13:00` (`4,0 h/día`)**, respetando la franja lectiva vespertina (`15:00–20:00`), y sábados y domingos de **`09:00` a `13:00` y de `16:00` a `18:00` (`6,0 h/día`)**.
+- **Excepciones del calendario (@tbl-calendario-excepciones):** Se configuran únicamente tres días no laborables aislados comunes a todo el equipo y dos ampliaciones puntuales de franja vespertina (`17:30–20:00`, `2,5 h`) en los miércoles de sesión presencial. Ningún día de sesión presencial se marca como no laborable; los posibles solapes horarios se resuelven mediante dependencias Fin-a-Comienzo (`FS`) entre las tareas matinales (`09:00–13:00`) y las sesiones de tarde (`17:30–20:00`).
+
+| Fecha | Día | Configuración en `Calendario Base Grupo L` | Justificación en el Cronograma |
+| :--- | :--- | :--- | :--- |
+| `18/11/2026` | Miércoles | Mañana `09:00–13:00` + Tarde `17:30–20:00` (`6,5 h`) | Habilita la sesión de entrevista preliminar (`UID 8`, `MSO 17:30`) sin solapar con la planificación matinal (`UID 3`). |
+| `21/11/2026` | Sábado | Día no laborable (`0,0 h`) | Pausa de descanso tras completar el estudio de campo y la transcripción inicial. |
+| `25/11/2026` | Miércoles | Mañana `09:00–13:00` + Tarde `17:30–20:00` (`6,5 h`) | Habilita el taller conjunto TFEA (`UID 16`, `MSO 17:30`) al `100 %` para los cuatro analistas tras cerrar las listas individuales (`UID 12`). |
+| `28/11/2026` | Sábado | Día no laborable (`0,0 h`) | Pausa intermedia durante el desarrollo preliminar de miniespecificaciones. |
+| `02/12/2026` | Miércoles | Día no laborable (`0,0 h`) | Jornada reservada al cierre y entrega de hitos paralelos previos al tramo final. |
+
+: Excepciones del calendario compartido en ProjectLibre {#tbl-calendario-excepciones tbl-colwidths="[14,13,33,40]"}
+
+### Criterios de Tipos de Tarea, Restricciones y Asignación
+
+1. **Tipos de tarea:** Se emplea **`Trabajo fijo`** (*Fixed Work*) en las actividades de estudio técnico, análisis y redacción documental (`UIDs 3, 6, 9, 12, 13, 18, 21, 22, 23`) para preservar el esfuerzo estimado de ingeniería, y **`Duración fija`** (*Fixed Duration*) en las sesiones presenciales con horario cerrado, reuniones breves de alineación, seguimiento continuo y auditorías acotadas (`UIDs 4, 5, 8, 16, 17, 24, 27, 28, 29, 31, 32`).
+2. **Restricciones mínimas:** Únicamente las dos sesiones presenciales convocadas con hora cerrada utilizan **`Debe empezar el` (`MSO`)** (`18/11/2026 17:30` y `25/11/2026 17:30`). Todas las demás tareas e hitos operan en modo **`Lo antes posible` (`ASAP`)** encadenadas por dependencias lógicas.
+3. **Unidades estándar sin sobreasignaciones:** Todas las asignaciones utilizan exclusivamente porcentajes estándar de **`25 %`**, **`50 %`** o **`100 %`** sobre la jornada del calendario base, logrando **`0` sobreasignaciones** en todo el proyecto (@tbl-recursos-projectlibre).
+
+## Roles simulados {#sec-roles-simulados}
+
+| ID | Recurso en ProjectLibre | Calendario | Capacidad Máx. | Trabajo Acumulado | % del Esfuerzo | Distribución Principal en el Cronograma |
+| :--- | :--- | :--- | :---: | :---: | :---: | :--- |
+| **`R1`** | Amirhossein Saeidifar | `Calendario Base Grupo L` | `100 %` | `50,4 h` | `32,4 %` | Planificación inicial (`UID 3`), seguimiento continuo (`UIDs 4–5`), consolidación `H2/H3` y revisiones `H4/H5`. |
+| **`R2`** | Miguel Rodríguez Couso | `Calendario Base Grupo L` | `100 %` | `38,3 h` | `24,6 %` | Estudio de campo (`UID 6`), entrevista y Solicitud `H1` (`UIDs 8–9`), taller `TFEA`, objetos/operaciones `H4` y refinamiento `H5`. |
+| **`R3`** | Nicolás Pintos González | `Calendario Base Grupo L` | `100 %` | `42,7 h` | `27,5 %` | Estudio de campo (`UID 6`), entrevista y Solicitud `H1` (`UIDs 8–9`), consenso `H3`, miniespecificaciones `H4/H5` y auditoría final. |
+| **`R4`** | Saeed O. S. Rusrus | `Calendario Base Grupo L` | `100 %` | `24,0 h` | `15,5 %` | Listas individuales `H2` (`UIDs 12–13`), taller `TFEA` (`UIDs 16–17`), restricciones/rendimiento `H4` (`UID 23`) y cierre `H5`. |
+| — | **Total del Equipo** | — | — | **`155,4 h`** | **`100,0 %`** | **`0` sobreasignaciones activas en todo el horizonte.** |
+
+: Asignación de recursos y carga de trabajo en ProjectLibre {#tbl-recursos-projectlibre tbl-colwidths="[7,23,20,11,12,11,16]"}
+
+## Síntesis Ejecutiva y Desglose por Fases {#sec-sintesis-fases}
+
+La @tbl-resumen-projectlibre recoge los indicadores globales del proyecto y la @tbl-fases-projectlibre sintetiza las siete agrupaciones de Nivel 2 (`1.1`–`1.7`) que articulan el trabajo desde la apertura hasta la entrega al cliente.
+
+| Indicador de Planificación | Valor en ProjectLibre |
+| :--- | :--- |
+| **Nombre del Proyecto** | `Ingeniería de Requisitos TFEA — Sistema Predictivo REE` |
+| **Ventana Temporal** | `18/11/2026 09:00` → `09/12/2026 09:00` |
+| **Duración Total** | `19 jornadas laborables` (`155,4 h` de trabajo humano acumulado) |
+| **Estructura del Cronograma** | `33` filas (`8` tareas resumen, `19` tareas ejecutables, `6` hitos de control) |
+| **Herramienta y Artefactos** | ProjectLibre `1.9.x` (`Grupo_L_Planificacion_Practica_3.pod` y `.xml`) |
+| **Sobreasignaciones Activas** | **`0`** |
+
+: Resumen ejecutivo del cronograma en ProjectLibre {#tbl-resumen-projectlibre tbl-colwidths="[36,64]"}
+
+| EDT | Bloque / Fase (Nivel 2) | Inicio | Fin | Dur. | Trabajo | Hito de Cierre |
+| :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| `1.1` | Planificación, Gobierno y Estudio de Campo del Dominio Eléctrico | `18/11/2026 09:00` | `08/12/2026 13:00` | `18 d` | `41,6 h` | Gobierno continuo de fase |
+| `1.2` | Reuniones Preliminares y Solicitud del Proyecto (`H1`) | `18/11/2026 17:30` | `23/11/2026 13:00` | `5 d` | `23,0 h` | **`H1`** (`23/11/2026 13:00`) |
+| `1.3` | Creación y Consolidación de Listas Individuales TFEA (`H2`) | `24/11/2026 09:00` | `04/12/2026 13:00` | `9 d` | `30,8 h` | **`H2`** (`04/12/2026 13:00`) |
+| `1.4` | Taller Conjunto TFEA y Línea Base Consensuada (`H3`) | `25/11/2026 17:30` | `05/12/2026 18:00` | `9 d` | `24,0 h` | **`H3`** (`05/12/2026 18:00`) |
+| `1.5` | Desarrollo de Miniespecificaciones de la Línea Base (`H4`) | `26/11/2026 10:00` | `07/12/2026 10:00` | `9 d` | `21,5 h` | **`H4`** (`07/12/2026 10:00`) |
+| `1.6` | Puesta en Común, Refinamiento de Listas y Criterios de Validación (`H5`) | `07/12/2026 10:00` | `08/12/2026 11:00` | `2 d` | `8,5 h` | Alimenta cierre `H5` (`1.7`) |
+| `1.7` | Redacción del Borrador de Especificaciones y Entrega al Cliente (`H5`) | `07/12/2026 11:00` | `09/12/2026 09:00` | `3 d` | `6,0 h` | **`H5` y Entrega** (`09/12/2026 09:00`) |
+| **`1.0`** | **Ingeniería de Requisitos TFEA — Sistema Predictivo REE** | **`18/11/2026 09:00`** | **`09/12/2026 09:00`** | **`19 d`** | **`155,4 h`** | **Entrega Oficial (`ERS v1.0`)** |
+
+: Desglose por fases del proyecto en ProjectLibre {#tbl-fases-projectlibre tbl-colwidths="[7,33,15,15,7,9,14]"}
+
+## Especificación Canónica de Tareas, Dependencias y Asignaciones {#sec-cronograma-projectlibre}
+
+La @tbl-cronograma-projectlibre detalla las **`33` filas** (`UID 1–33`) configuradas en ProjectLibre, incluyendo tipo de tarea, restricción, duración, fechas de inicio y fin, predecesoras, asignación de recursos y entregable asociado dentro del escenario **MLSoft–REE**.
+
+```{=typst}
+#set page(flipped: true, margin: (top: 1.6cm, bottom: 1.6cm, left: 1.2cm, right: 1.2cm))
+#set table(inset: (x: 3.2pt, y: 2.6pt))
+```
+
+| UID | EDT | Actividad / Hito | Tipo | Restricción | Duración | Inicio | Fin | Pred. | Recursos (Unidades) | Trabajo | Entregable Asociado (MLSoft–REE) |
+| ---: | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | 1.0 | Ingeniería de Requisitos TFEA — Sistema Predictivo REE | Resumen | ASAP | 19 d | 18/11 09:00 | 09/12 09:00 | — | — | 155,4 h | Especificación de Requisitos Software (ERS v1.0) |
+| 2 | 1.1 | Planificación, Gobierno y Estudio de Campo del Dominio Eléctrico | Resumen | ASAP | 18 d | 18/11 09:00 | 08/12 13:00 | — | — | 41,6 h | Plan de Fase, Arquitectura Documental y Control |
+| 3 | 1.1.1 | Planificación inicial de la fase de requisitos y definición de la EDT | Trabajo fijo | ASAP | 2 d | 18/11 09:00 | 19/11 13:00 | — | R1 [100%] | 8,0 h | Plan de Ingeniería de Requisitos y EDT de Fase |
+| 4 | 1.1.2 | Seguimiento y control inicial de la fase TFEA | Duración fija | ASAP | 9 d | 20/11 09:00 | 01/12 13:00 | 3 | R1 [25%] | 11,6 h | Actas de Seguimiento Inicial de Fase |
+| 5 | 1.1.3 | Dirección intensiva, arquitectura documental y control de integración | Duración fija | ASAP | 6 d | 03/12 09:00 | 08/12 13:00 | 4 | R1 [50%] | 14,0 h | Registro de Control de Alcance, Versiones y Calidad |
+| 6 | 1.1.4 | Estudio de campo técnico del sistema eléctrico (CECOEL, CECRE y 50 Hz) | Trabajo fijo | ASAP | 2 d | 18/11 09:00 | 19/11 13:00 | — | R2 [50%], R3 [50%] | 8,0 h | Nota Técnica de Contexto Operativo (CECOEL/CECRE) |
+| 7 | 1.2 | Reuniones Preliminares y Solicitud del Proyecto (H1) | Resumen | ASAP | 5 d | 18/11 17:30 | 23/11 13:00 | — | — | 23,0 h | Solicitud del Proyecto y Entrevista (H1) |
+| 8 | 1.2.1 | Sesión de entrevista preliminar con el representante de REE | Duración fija | MSO | 2,5 h | 18/11 17:30 | 18/11 20:00 | — | R2 [100%], R3 [100%] | 5,0 h | Transcripción Íntegra de Entrevista con Cliente (REE) |
+| 9 | 1.2.2 | Depuración de la entrevista y redacción de la Solicitud del Proyecto (H1) | Trabajo fijo | ASAP | 4 d | 19/11 09:00 | 23/11 13:00 | 8 | R2 [50%], R3 [50%] | 18,0 h | Documento de Solicitud del Proyecto y Entrevista Curada |
+| 10 | 1.2.3 | H1 — Solicitud del Proyecto aprobada | Hito | ASAP | 0 d | 23/11 13:00 | 23/11 13:00 | 9 | — | 0,0 h | Línea Base Inicial (H1) Aprobada |
+| 11 | 1.3 | Creación y Consolidación de Listas Individuales TFEA (H2) | Resumen | ASAP | 9 d | 24/11 09:00 | 04/12 13:00 | — | — | 30,8 h | Catálogo de Listas Individuales TFEA (H2) |
+| 12 | 1.3.1 | Elaboración de listas individuales (objetos, operaciones, restricciones y rendimiento) | Trabajo fijo | ASAP | 2 d | 24/11 09:00 | 25/11 13:00 | 10 | R1 [25%], R2 [50%], R3 [50%], R4 [25%] | 12,0 h | Borradores Individuales de Requisitos por Analista |
+| 13 | 1.3.2 | Revisión, normalización y consolidación de las listas individuales (H2) | Trabajo fijo | ASAP | 7 d | 26/11 10:00 | 04/12 13:00 | 17 | R1 [25%], R4 [50%] | 18,8 h | Compendio Consolidado de Listas Individuales (H2) |
+| 14 | 1.3.3 | H2 — Listas individuales TFEA consolidadas | Hito | ASAP | 0 d | 04/12 13:00 | 04/12 13:00 | 13 | — | 0,0 h | Paquete de Listas Individuales (H2) Cerrado |
+| 15 | 1.4 | Taller Conjunto TFEA y Línea Base Consensuada (H3) | Resumen | ASAP | 9 d | 25/11 17:30 | 05/12 18:00 | — | — | 24,0 h | Listas Consensuadas Globales Congeladas (H3) |
+| 16 | 1.4.1 | Reunión conjunta TFEA: aceptación de la propuesta y listas combinadas | Duración fija | MSO | 2,5 h | 25/11 17:30 | 25/11 20:00 | 12 | R1 [100%], R2 [100%], R3 [100%], R4 [100%] | 10,0 h | Acta de Sesión Conjunta TFEA y Listas Combinadas |
+| 17 | 1.4.2 | Sesión breve de puesta en común y resolución de discrepancias combinadas | Duración fija | ASAP | 1,0 h | 26/11 09:00 | 26/11 10:00 | 16 | R1 [50%], R2 [100%], R3 [100%], R4 [100%] | 3,5 h | Acuerdo de Depuración y Criterios de Consenso |
+| 18 | 1.4.3 | Depuración de redundancias y generación de la lista consensuada global (H3) | Trabajo fijo | ASAP | 3 d | 03/12 09:00 | 05/12 18:00 | 5 | R1 [25%], R3 [50%] | 10,5 h | Catálogo de Listas Consensuadas Globales (H3) |
+| 19 | 1.4.4 | H3 — Lista consensuada global congelada como línea base | Hito | ASAP | 0 d | 05/12 18:00 | 05/12 18:00 | 18 | — | 0,0 h | Línea Base Congelada de Requisitos (H3) |
+| 20 | 1.5 | Desarrollo de Miniespecificaciones de la Línea Base (H4) | Resumen | ASAP | 9 d | 26/11 10:00 | 07/12 10:00 | — | — | 21,5 h | Catálogo de Miniespecificaciones (H4) |
+| 21 | 1.5.1 | Redacción preliminar de miniespecificaciones a partir de las listas combinadas | Trabajo fijo | ASAP | 5 d | 26/11 10:00 | 01/12 13:00 | 17 | R2 [25%], R3 [25%] | 8,5 h | Borrador Inicial de Miniespecificaciones de Sistema |
+| 22 | 1.5.2 | Especificación detallada de objetos y operaciones del sistema | Trabajo fijo | ASAP | 1 d | 06/12 09:00 | 06/12 18:00 | 19, 21 | R2 [100%] | 6,0 h | Miniespecificaciones Detalladas de Objetos y Operaciones |
+| 23 | 1.5.3 | Especificación detallada de restricciones y criterios de rendimiento | Trabajo fijo | ASAP | 1 d | 06/12 09:00 | 06/12 18:00 | 19, 21 | R3 [50%], R4 [50%] | 6,0 h | Miniespecificaciones de Restricciones y Rendimiento (SLA) |
+| 24 | 1.5.4 | Revisión técnica cruzada y validación de consistencia de miniespecificaciones (H4) | Duración fija | ASAP | 1,0 h | 07/12 09:00 | 07/12 10:00 | 22, 23 | R1 [50%], R3 [50%] | 1,0 h | Informe Interno de Consistencia de Miniespecificaciones |
+| 25 | 1.5.5 | H4 — Miniespecificaciones de la línea base completadas | Hito | ASAP | 0 d | 07/12 10:00 | 07/12 10:00 | 24 | — | 0,0 h | Catálogo Completo de Miniespecificaciones (H4) |
+| 26 | 1.6 | Puesta en Común, Refinamiento de Listas y Criterios de Validación (H5) | Resumen | ASAP | 2 d | 07/12 10:00 | 08/12 11:00 | — | — | 8,5 h | Listas Refinadas, Justificación y Validación |
+| 27 | 1.6.1 | Sesión breve de preparación y criterios de refinamiento de listas | Duración fija | ASAP | 1,0 h | 07/12 10:00 | 07/12 11:00 | 25 | R1 [50%], R2 [100%], R3 [100%], R4 [100%] | 3,5 h | Guía de Criterios de Refinamiento y Detección de Lagunas |
+| 28 | 1.6.2 | Puesta en común de miniespecificaciones, refinamiento y justificación de cambios | Duración fija | ASAP | 2,0 h | 07/12 11:00 | 07/12 13:00 | 27 | R2 [100%], R4 [50%] | 3,0 h | Listas Refinadas (H5) y Matriz de Justificación sobre H3 |
+| 29 | 1.6.3 | Análisis posterior a la sesión de refinamiento y definición de criterios de validación | Duración fija | ASAP | 2,0 h | 08/12 09:00 | 08/12 11:00 | 28 | R2 [50%], R3 [50%] | 2,0 h | Síntesis Post-Sesión y Plan de Criterios de Validación |
+| 30 | 1.7 | Redacción del Borrador de Especificaciones y Entrega al Cliente (H5) | Resumen | ASAP | 3 d | 07/12 11:00 | 09/12 09:00 | — | — | 6,0 h | Paquete Final ERS v1.0 Entregado al Cliente (REE) |
+| 31 | 1.7.1 | Redacción de miniespecificaciones nuevas y actualizadas tras el refinamiento | Duración fija | ASAP | 2,0 h | 07/12 11:00 | 07/12 13:00 | 27 | R3 [100%] | 2,0 h | Catálogo de Miniespecificaciones Nuevas y Actualizadas (H5) |
+| 32 | 1.7.2 | Auditoría final de trazabilidad, control de calidad y consolidación de la Especificación | Duración fija | ASAP | 2,0 h | 08/12 11:00 | 08/12 13:00 | 29, 31 | R1 [50%], R2 [50%], R3 [50%], R4 [50%] | 4,0 h | Matriz de Trazabilidad (H1–H5) y ERS v1.0 Validada |
+| 33 | 1.7.3 | Entrega — Paquete final de Especificación de Requisitos entregado al cliente (REE) | Hito | ASAP | 0 d | 09/12 09:00 | 09/12 09:00 | 32 | — | 0,0 h | Entrega Oficial del Paquete ERS v1.0 a REE |
+
+: Especificación canónica de tareas, dependencias y asignaciones en ProjectLibre {#tbl-cronograma-projectlibre tbl-colwidths="[4,6,26,9,10,5,8,8,6,14,5,19]"}
+
+```{=typst}
+#set page(flipped: false, margin: (top: 2.3cm, bottom: 2.2cm, left: 2.0cm, right: 2.0cm))
+```
+
+## Análisis de la Ruta Crítica {#sec-ruta-critica}
+
+La ruta crítica del proyecto recorre la secuencia de tareas sin holgura que determina la fecha de entrega del `09/12/2026`:
+
+$$
+	ext{UID } 8 
+ightarrow 	ext{UID } 9 
+ightarrow 	ext{UID } 10	ext{ (H1)} 
+ightarrow 	ext{UID } 12 
+ightarrow 	ext{UID } 16 
+ightarrow 	ext{UID } 17 
+ightarrow 	ext{UID } 21 
+ightarrow 	ext{UID } 22/23 
+ightarrow 	ext{UID } 24 
+ightarrow 	ext{UID } 25	ext{ (H4)} 
+ightarrow 	ext{UID } 27 
+ightarrow 	ext{UID } 28 
+ightarrow 	ext{UID } 29 
+ightarrow 	ext{UID } 32 
+ightarrow 	ext{UID } 33	ext{ (Entrega)}
+$$
+
+## Evidencias y Diagrama de Gantt {#sec-gantt-projectlibre}
+
+Una vez completada la carga en ProjectLibre (`Grupo_L_Planificacion_Practica_3.pod`), se incorporarán las vistas exportadas del cronograma completo y del uso de recursos.
+
+::: {.callout-note}
+## Evidencias Exportadas de ProjectLibre
+- Diagrama de Gantt completo: exportación prevista desde ProjectLibre para mostrar la escala temporal del `18/11/2026` al `09/12/2026`, los hitos `H1–H5` y la ruta crítica.
+- Informe de uso y carga de recursos: exportación desde la vista Recursos / Uso de Recursos, verificando las `155,4 h` acumuladas y las `0` sobreasignaciones.
+:::
