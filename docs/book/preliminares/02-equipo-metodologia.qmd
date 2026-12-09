@@ -53,6 +53,12 @@ Para coordinar el trabajo en paralelo de los cuatro integrantes sin colisiones s
 
 ![Estructura de desglose de trabajo interna (WBS) del Grupo L para la Práctica 3.](../../shared/assets/diagrams/wbs.svg){#fig-wbs-interno width=100%}
 
+::: {.content-visible when-format="html"}
+::: {.callout-note}
+**Recordatorio:** incluir el archivo fuente PlantUML de la WBS (`docs/shared/assets/diagrams/wbs.puml`).
+:::
+:::
+
 | Bloque WBS                                      | Tareas (`Issues`) | Módulos y Artefactos Asociados                                                                                              |
 |:----------------------------------------------- |:----------------- |:--------------------------------------------------------------------------------------------------------------------------- |
 | **1.1 Gestión, Preliminares y Planificación**   | `#1`–`#4`         | `docs/index.qmd`, `docs/book/preliminares/*`, `docs/book/chapters/00-planificacion-projectlibre.qmd`, `projectlibre/*` |
