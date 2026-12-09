@@ -8,13 +8,9 @@
 - Enlazar a la transcripción íntegra en @sec-anexo-entrevista-completa y usar etiquetas formales de diálogo.
 :::
 
-::: {.callout-warning}
-## Revisión pendiente (Dirección)
-- **Fecha y contexto de la entrevista:** Indicar cuándo tuvo lugar la entrevista (realizada en sesión presencial de clase) una vez definida y alineada la planificación/cronograma multi-proyecto.
-:::
 ::::
 
-A continuación se recoge la versión curada de las **nueve preguntas y respuestas clave** de la entrevista mantenida por el equipo de análisis de **MLSoft** con el representante simulado de **Red Eléctrica de España (REE)**. En esta selección se consolidan los requisitos operativos, funcionales, de datos, de seguridad y de políticas corporativas que fundamentan la *Solicitud del Proyecto* y sirven de punto de partida para las listas TFEA (@sec-listas-individuales). La transcripción íntegra y literal de la sesión completa puede consultarse en @sec-anexo-entrevista-completa.
+La entrevista con el representante simulado de **Red Eléctrica de España (REE)** se realizó presencialmente en clase el **`18/11/2026`**. A continuación se recoge la versión curada de las **nueve preguntas y respuestas clave** mantenida por el equipo de análisis de **MLSoft**. En esta selección se consolidan los requisitos operativos, funcionales, de datos, de seguridad y de políticas corporativas que fundamentan la *Solicitud del Proyecto* y sirven de punto de partida para las listas TFEA (@sec-listas-individuales). La transcripción íntegra y literal de la sesión completa puede consultarse en @sec-anexo-entrevista-completa.
 
 ### 1. Presentación y encuadre del encargo {.unnumbered}
 

@@ -23,7 +23,7 @@ Referencia interna de ejecución y trazabilidad para el Grupo L y agentes de apo
 ::: {.callout-important}
 ## Reglas de Trazabilidad, IDs y Aislamiento de Ficheros
 - **IDs estables TFEA:** `OBJ-01..N` (Objetos), `OPE-01..N` (Operaciones), `RES-01..N` (Restricciones), `REN-01..N` (Criterios de Rendimiento).
-- **Línea base H3 congelada:** `docs/chapters/03-listas-consensuadas.qmd` no se edita; cualquier corrección, añadido o reclasificación se documenta y justifica en **H5**.
+- **Línea base H3 congelada:** `docs/book/chapters/03-listas-consensuadas.qmd` no se edita; cualquier corrección, añadido o reclasificación se documenta y justifica en **H5**.
 - **Aislamiento de ficheros y PRs:** Editar únicamente el fichero asignado en la Issue (véase el mapa WBS en `@sec-wbs-interno` y el flujo Git en `README.md`). Usar prefijos de *Conventional Commits* (`docs:`, `fix:`, `chore:`, `feat:`, `refactor:`).
 :::
 

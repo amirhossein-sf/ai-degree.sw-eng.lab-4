@@ -1,0 +1,60 @@
+@startwbs
+<style>
+wbsDiagram {
+  BackgroundColor #FFFFFF
+  LineColor #2B5B84
+  LineThickness 1.5
+  RoundCorner 4
+  Padding 8
+  Margin 10
+  FontName SansSerif
+  FontSize 11
+  MaximumWidth 240
+  :depth(0) {
+    BackgroundColor #1B365D
+    FontColor #FFFFFF
+    FontStyle bold
+    FontSize 13
+  }
+  :depth(1) {
+    BackgroundColor #2B5B84
+    FontColor #FFFFFF
+    FontStyle bold
+  }
+  :depth(2) {
+    BackgroundColor #EBF2F7
+    FontColor #102A43
+  }
+}
+</style>
+
+* 1.0 Práctica 3 — Análisis de Requisitos (TFEA · REE)
+** 1.1 Gestión, Preliminares y Planificación
+*** 1.1.1 Gobernanza, WBS y Metodología\n(docs/book/preliminares/03-planificacion-practica.qmd · docs/web-only/references/ · GitHub)
+*** 1.1.2 Portada, Control y Preliminares\n(docs/index.qmd · docs/book/preliminares/01–02.qmd)
+*** 1.1.3a Especificación Canónica del Cronograma\n(docs/book/chapters/00-planificacion-projectlibre.qmd)
+*** 1.1.3b Carga en ProjectLibre y Exportables\n(projectlibre/native/ · projectlibre/exports/ · Gantt)
+** 1.2 H1 — Solicitud de Proyecto\n(docs/book/chapters/01-solicitud-proyecto.qmd)
+*** 1.2.1 Descripción Breve y Objetivos Generales\n(docs/book/chapters/_includes/h1/01-descripcion-objetivos.qmd)
+*** 1.2.2 Resumen Curado de Entrevista\n(docs/book/chapters/_includes/h1/02-entrevista-resumen.qmd)
+** 1.3 H2 — Listas TFEA Individuales\n(docs/book/chapters/02-listas-individuales.qmd)
+*** 1.3.1 Lista Individual — Amirhossein\n(docs/book/chapters/_includes/h2/01-amirhossein.qmd)
+*** 1.3.2 Lista Individual — Miguel\n(docs/book/chapters/_includes/h2/02-miguel.qmd)
+*** 1.3.3 Lista Individual — Nicolás\n(docs/book/chapters/_includes/h2/03-nicolas.qmd)
+*** 1.3.4 Lista Individual — Saeed\n(docs/book/chapters/_includes/h2/04-saeed.qmd)
+** 1.4 H3 — Listas TFEA Consensuadas (Línea Base)\n(docs/book/chapters/03-listas-consensuadas.qmd)
+** 1.5 H4 — Miniespecificaciones (Base Consensuada)\n(docs/book/chapters/04-miniespecificaciones.qmd)
+*** 1.5.1 Miniespecificaciones de Objetos\n(docs/book/chapters/_includes/h4/01-objetos.qmd)
+*** 1.5.2 Miniespecificaciones de Operaciones\n(docs/book/chapters/_includes/h4/02-operaciones.qmd)
+*** 1.5.3 Miniespecificaciones de Restricciones\n(docs/book/chapters/_includes/h4/03-restricciones.qmd)
+*** 1.5.4 Miniespecificaciones de Rendimiento\n(docs/book/chapters/_includes/h4/04-rendimiento.qmd)
+** 1.6 H5 — Listas Refinadas y Justificación\n(docs/book/chapters/05-listas-refinadas.qmd)
+*** 1.6.1 Listas TFEA Refinadas (Definitivas)\n(docs/book/chapters/_includes/h5/01-listas-refinadas.qmd)
+*** 1.6.2 Justificación de Modificaciones sobre H3\n(docs/book/chapters/_includes/h5/02-justificacion-cambios.qmd)
+*** 1.6.3 Miniespecificaciones Nuevas y Actualizadas\n(docs/book/chapters/_includes/h5/03-miniespecificaciones-delta.qmd)
+** 1.7 Anexos, QA y Paquete de Entrega Final
+*** 1.7.1 Anexo — Transcripción Íntegra de Entrevista\n(docs/book/appendices/01-entrevista-completa.qmd)
+*** 1.7.2 Anexos Finales — Bibliografía y Documentos\n(docs/book/appendices/02–03.qmd · docs/shared/bibliography/references.bib)
+*** 1.7.3 Auditoría de Calidad y Trazabilidad (QA)\n(Revisión integral H1–H5 y plantilla)
+*** 1.7.4 Compilación, Empaquetado y Entrega\n(pack_deliverables.sh · Grupo_L_Practica_3.zip)
+@endwbs

@@ -38,6 +38,8 @@
 
 ### Operaciones Refinadas
 
+Para delimitar el alcance, `OPE-02` comprende la visualización operativa general de telemetría, métricas y estado del sistema para operadores autorizados. `OPE-07` se limita a la visualización interactiva de las curvas de demanda en el modo público.
+
 | ID | Elemento Refinado | Estado respecto a H3 |
 | :--- | :--- | :--- |
 | `OPE-01` | Previsión de demanda (`OMIE`, telemedida real y modelos para `50 Hz`) | `Modificado` |

@@ -17,8 +17,8 @@
 :::
 :::
 
-{{< include _h5/01-listas-refinadas.qmd >}}
+{{< include _includes/h5/01-listas-refinadas.qmd >}}
 
-{{< include _h5/02-justificacion-cambios.qmd >}}
+{{< include _includes/h5/02-justificacion-cambios.qmd >}}
 
-{{< include _h5/03-miniespecificaciones-delta.qmd >}}
+{{< include _includes/h5/03-miniespecificaciones-delta.qmd >}}

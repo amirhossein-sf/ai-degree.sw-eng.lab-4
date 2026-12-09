@@ -3,9 +3,9 @@ project:
   output-dir: ../_book
   render:
     - "index.qmd"
-    - "preliminares/*.qmd"
-    - "chapters/*.qmd"
-    - "appendices/*.qmd"
+    - "book/preliminares/*.qmd"
+    - "book/chapters/*.qmd"
+    - "book/appendices/*.qmd"
 
 lang: es
 
@@ -14,41 +14,42 @@ book:
   subtitle: |
     Ingeniería del Software\
     **Grupo L**
-  author: ""
+  author: "Amirhossein Saeidifar; Miguel Rodríguez Couso; Nicolás Pintos González; Saeed O. S. Rusrus"
   date: "2026-12-07"
   output-file: "Grupo_L_Memoria_Practica_3_V1.0"
   chapters:
     - index.qmd
     - part: "Información sobre la práctica a realizar"
       chapters:
-        - preliminares/01-descripcion-practica.qmd
-        - preliminares/02-equipo-trabajo.qmd
-        - preliminares/03-planificacion-practica.qmd
-        - chapters/00-planificacion-projectlibre.qmd
+        - book/preliminares/01-descripcion-practica.qmd
+        - book/preliminares/02-equipo-trabajo.qmd
+        - book/preliminares/03-planificacion-practica.qmd
+        - book/chapters/00-planificacion-projectlibre.qmd
     - part: "Desarrollo de la práctica"
       chapters:
-        - chapters/01-solicitud-proyecto.qmd
-        - chapters/02-listas-individuales.qmd
-        - chapters/03-listas-consensuadas.qmd
-        - chapters/04-miniespecificaciones.qmd
-        - chapters/05-listas-refinadas.qmd
+        - book/chapters/01-solicitud-proyecto.qmd
+        - book/chapters/02-listas-individuales.qmd
+        - book/chapters/03-listas-consensuadas.qmd
+        - book/chapters/04-miniespecificaciones.qmd
+        - book/chapters/05-listas-refinadas.qmd
   appendices:
-    - appendices/01-entrevista-completa.qmd
-    - appendices/02-bibliografia.qmd
-    - appendices/03-relacion-documentos.qmd
+    - book/appendices/01-entrevista-completa.qmd
+    - book/appendices/02-bibliografia.qmd
+    - book/appendices/03-relacion-documentos.qmd
 
-bibliography: references.bib
+bibliography: shared/bibliography/references.bib
 
 format:
   html:
     theme: cosmo
-    css: assets/styles.css
+    css: shared/assets/styles.css
     toc: true
     toc-depth: 3
     number-sections: true
     code-copy: true
     embed-resources: false
   typst:
+    citeproc: true
     papersize: a4
     toc: true
     toc-depth: 3
@@ -60,7 +61,7 @@ format:
         #show pagebreak.where(to: "even"): pagebreak(weak: true)
         #set page(background: context {
           if counter(page).get().first() == 1 {
-            place(top + center, dy: 2.5cm, image("assets/images/logo-usc.png", width: 5.8cm))
+            place(top + center, dy: 2.5cm, image("shared/assets/images/logo-usc.png", width: 5.8cm))
             place(
               top + center,
               dy: 20.0cm,
@@ -84,6 +85,6 @@ format:
           }
         })
     include-before-body:
-      - templates/typst/page-setup.typ
+      - shared/templates/typst/page-setup.typ
     crossref:
       chapters: true

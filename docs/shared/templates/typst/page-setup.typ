@@ -3,9 +3,9 @@
 
 // Metadatos del encabezado institucional (actualizar en cada nueva práctica)
 #let doc-practice = "Análisis de Requisitos — TFEA (Práctica 3)"
-#let doc-course   = "ENSO GrIA"
+#let doc-course   = "Ingeniería del Software"
 #let doc-filename = "Grupo_L_Memoria_Practica_3_V1.0.pdf"
-#let doc-date     = "2026-12-07"
+#let doc-date     = "2026-12-09"
 
 #set page(
   paper: "a4",

@@ -1,0 +1,21 @@
+# Relación de documentos asociados {#sec-anexo-relacion-documentos}
+
+::: {.content-visible when-format="html"}
+::: {.callout-important}
+## Alcance, DoD y Criterios QA — WBS 1.7.2
+- **`Plantilla_practicas.docx` & `01_GuiónPractica_TFEA_2026_2027.pdf`:** *Estructura de la práctica* — último anexo obligatorio inventariando todos los ficheros entregados en el paquete final (`Grupo_L_Memoria_Practica_3_V1.0.pdf` y `Grupo_L_Planificacion_Practica_3.pod`) con nombres normalizados (`Upper_Snake`, ASCII), software de visualización (con versión) y descripción exacta.
+:::
+:::
+
+## Inventario de Entregables del Paquete Final
+
+El paquete final previsto es `Grupo_L_Practica_3.zip`, generado con `pack_deliverables.sh`. La @tbl-relacion-documentos distingue los ficheros que forman parte del paquete de los artefactos de ProjectLibre pendientes de completar en la **Issue #4**:
+
+| Nombre del documento | Software de visualización (versión) | Descripción del documento |
+| :--- | :--- | :--- |
+| `Grupo_L_Practica_3.zip` | `zip` 3.0 (Info-ZIP) | Paquete plano de entrega previsto, generado por `pack_deliverables.sh` cuando estén disponibles y verificados los dos ficheros que lo componen. |
+| `Grupo_L_Memoria_Practica_3_V1.0.pdf` | Quarto 1.11.9 y Typst 0.15.1; visor PDF compatible | Memoria técnica final (`v1.0`) con los hitos H1–H5, planificación y anexos de la Práctica 3 (TFEA). |
+| `Grupo_L_Planificacion_Practica_3.pod` | ProjectLibre (versión pendiente de confirmar en la Issue #4) | Fichero nativo de planificación que debe generarse y verificarse en la Issue #4; el ZIP se completará cuando esté disponible. |
+| `Grupo_L_Planificacion_Practica_3.xml` | MS Project XML; exportación pendiente de la Issue #4 | Exportación de texto para auditoría del cronograma, no incluida en el paquete ZIP final. |
+
+: Documentos asociados a la entrega {#tbl-relacion-documentos tbl-colwidths="[36,24,40]"}

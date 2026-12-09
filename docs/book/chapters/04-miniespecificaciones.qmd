@@ -12,10 +12,10 @@
 :::
 :::
 
-{{< include _h4/01-objetos.qmd >}}
+{{< include _includes/h4/01-objetos.qmd >}}
 
-{{< include _h4/02-operaciones.qmd >}}
+{{< include _includes/h4/02-operaciones.qmd >}}
 
-{{< include _h4/03-restricciones.qmd >}}
+{{< include _includes/h4/03-restricciones.qmd >}}
 
-{{< include _h4/04-rendimiento.qmd >}}
+{{< include _includes/h4/04-rendimiento.qmd >}}

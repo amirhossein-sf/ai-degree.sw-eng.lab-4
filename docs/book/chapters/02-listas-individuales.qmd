@@ -16,10 +16,10 @@
 :::
 :::
 
-{{< include _h2/01-amirhossein.qmd >}}
+{{< include _includes/h2/01-amirhossein.qmd >}}
 
-{{< include _h2/02-miguel.qmd >}}
+{{< include _includes/h2/02-miguel.qmd >}}
 
-{{< include _h2/03-nicolas.qmd >}}
+{{< include _includes/h2/03-nicolas.qmd >}}
 
-{{< include _h2/04-saeed.qmd >}}
+{{< include _includes/h2/04-saeed.qmd >}}

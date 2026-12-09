@@ -12,6 +12,6 @@
 :::
 :::
 
-{{< include _h1/01-descripcion-objetivos.qmd >}}
+{{< include _includes/h1/01-descripcion-objetivos.qmd >}}
 
-{{< include _h1/02-entrevista-resumen.qmd >}}
+{{< include _includes/h1/02-entrevista-resumen.qmd >}}
