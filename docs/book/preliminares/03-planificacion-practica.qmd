@@ -1,0 +1,56 @@
+# Metodología y gestión del proyecto {#sec-planificacion-practica}
+
+::: {.content-visible when-format="html"}
+::: {.callout-important}
+## Alcance, DoD y Criterios QA — Dirección (actualización continua hasta entrega)
+- **Metodología y Lecciones Aprendidas (protocolo permanente del Grupo L):** Mantenido por el **Director del Proyecto** a lo largo de toda la práctica hasta el cierre, documentando el proceso real de trabajo.
+- **Nota de separación:** La planificación formal de la práctica en ProjectLibre (cronograma y diagrama de Gantt) se desarrolla en @sec-planificacion-projectlibre.
+:::
+:::
+
+## Metodología de Trabajo, Evolución del Proceso y Lecciones Aprendidas {#sec-metodologia-evolucion}
+
+Como protocolo permanente del Grupo L a partir de esta entrega, cada práctica documenta de forma explícita la **metodología real aplicada por el equipo** y las **lecciones aprendidas** respecto a la práctica anterior, manteniendo una mejora continua de los procesos.
+
+### Línea Base Previa y Evolución desde la Práctica 2
+
+En la fase inicial de gestión (Práctica 2), al asumir el rol de dirección y coordinación del equipo sin experiencia previa y sin herramientas adecuadas de control, el proceso sufrió pérdidas de tiempo, falta de trazabilidad y retrabajo. A raíz de esas lecciones aprendidas se introdujeron protocolos formales de organización, control documental y revisión que se han consolidado y ampliado en esta Práctica 3, tomando la Práctica 2 como línea base para evidenciar la evolución real del equipo en cada fase.
+
+### Fase Previa a GitHub (Historial Inicial de la Práctica 3)
+
+Antes de la transición a GitHub, el equipo analizó el enunciado y el escenario, realizó la entrevista presencial con el representante de REE el `18/11/2026` y preparó borradores iniciales. La primera parte de la reunión TFEA tuvo lugar en clase el `25/11/2026`, de `17:30` a `20:00`, y culminó con la puesta en común y la generación de las listas consensuadas (@sec-diseno-simulacion y @sec-h3-contexto).
+
+### Transición a GitHub, Revisión Docente y Redefinición de Roles (`03/12/2026`)
+
+* **Migración a GitHub y estructuración del repositorio:** A partir de la descripción de la práctica y de la base teórica de la asignatura, se diseñó una estructura interna de desglose de trabajo (**WBS**, recogida en @sec-wbs-interno y fuente `docs/shared/assets/diagrams/wbs.puml`) que cubriese el alcance completo. Con esa base se dividieron adecuadamente los módulos **Quarto (`.qmd`)**, generando primero todo el alcance como secciones plantilla aisladas para evitar conflictos entre integrantes. Además, se extrajeron de la documentación oficial los **criterios de evaluación, alcance y DoD** y se colocaron de forma visible en la cabecera de cada módulo (vista HTML de trabajo). Sobre esa estructura se crearon las tareas (**GitHub Issues**, `#1`–`#22`) con dependencias, criterios de aceptación (*Definition of Done*), ramas aisladas por tarea y revisión obligatoria mediante **Pull Requests** antes de integrar cambios en `main`.
+* **Sesión de evaluación con el profesor (`16:00–17:00`):** Se revisaron los procesos iniciales del grupo y la evolución desde la primera etapa de dirección. A partir de las indicaciones del docente sobre el sentido de las prácticas de Ingeniería del Software, se identificó la necesidad de detallar de forma completa el proceso real seguido por el equipo en esta memoria y no limitarse únicamente al resultado final.
+* **Redefinición de roles:** Los roles del equipo se han redefinido para esta práctica (@sec-equipo-trabajo). En concreto, el **Director del Proyecto** asume un papel centrado en la dirección, la gestión, el control del alcance y la responsabilidad de calidad durante toda la Práctica 3, revisando y aprobando cada entrega parcial antes de su integración.
+
+## Estructura de Desglose de Trabajo Interna (WBS) y Reparto de Módulos {#sec-wbs-interno}
+
+Para coordinar el trabajo paralelo sin conflictos de edición, el alcance completo se descompuso en `22` paquetes de trabajo aislados (`#1`–`#22`), mapeados 1 a 1 con ficheros `.qmd` independientes (véase la @fig-wbs-interno y la @tbl-wbs-modulos). Dado que esta WBS interna queda fuera del alcance evaluable de la entrega y se emplea únicamente para organización interna del equipo, no aplica todas las restricciones y buenas prácticas formales vistas en clase; su descomposición se ha diseñado de forma lo más ágil posible para facilitar la definición y gestión de las tareas (*Issues*).
+
+![Estructura de desglose de trabajo interna (WBS) del Grupo L para la Práctica 3.](../../shared/assets/diagrams/wbs.svg){#fig-wbs-interno width=100%}
+
+| Bloque WBS | Issues | Módulos / Artefactos Asociados |
+| :--- | :--- | :--- |
+| **1.1 Gestión, Preliminares y Planificación** | `#1`–`#4` | `docs/book/index.qmd`, `docs/book/preliminares/*`, `docs/book/chapters/00-planificacion-projectlibre.qmd`, `projectlibre/*` |
+| **1.2 H1 — Solicitud de Proyecto** | `#5`, `#6` | `docs/book/chapters/01-solicitud-proyecto.qmd` + `_includes/h1/*` |
+| **1.3 H2 — Listas TFEA Individuales** | `#7`–`#10` | `docs/book/chapters/02-listas-individuales.qmd` + `_includes/h2/*` |
+| **1.4 H3 — Listas Consensuadas (Congelada)** | `#11` | `docs/book/chapters/03-listas-consensuadas.qmd` |
+| **1.5 H4 — Miniespecificaciones** | `#12`–`#15` | `docs/book/chapters/04-miniespecificaciones.qmd` + `_includes/h4/*` |
+| **1.6 H5 — Listas Refinadas y Justificaciones** | `#16`–`#18` | `docs/book/chapters/05-listas-refinadas.qmd` + `_includes/h5/*` |
+| **1.7 Anexos, QA y Entrega Final** | `#19`–`#22` | `docs/book/appendices/*`, `docs/shared/bibliography/references.bib`, `pack_deliverables.sh` |
+
+: Resumen de paquetes de trabajo internos (WBS) y aislamiento modular {#tbl-wbs-modulos tbl-colwidths="[30,12,16,42]"}
+
+## Evidencias Visuales del Proceso (Capturas de Ejemplo)
+
+`[Insertar las siguientes capturas de soporte visual del proceso de gestión una vez capturadas/exportadas:]`
+
+* **Ejemplo de cabecera HTML con alcance, DoD y criterios QA:** `[Guardar captura en docs/shared/assets/screenshots/ejemplo-criterios-modulo.png mostrando el bloque de criterios extraídos de los documentos oficiales al inicio de un módulo .qmd.]`
+* **Ejemplo de gestión en GitHub (Issues, hitos y Pull Request):** `[Guardar capturas en docs/shared/assets/screenshots/ejemplo-github-issues.png y docs/shared/assets/screenshots/ejemplo-github-pr.png mostrando el reparto de tareas, dependencias y revisión previa a main.]`
+
+## Resumen del Historial de Actividad en GitHub
+
+`[Incluir al cierre de la práctica un resumen verificable del historial en GitHub: Issues completados, Pull Requests revisados/fusionados, fechas clave y principales commits como evidencia del proceso seguido.]`

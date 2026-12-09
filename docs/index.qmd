@@ -6,7 +6,7 @@
 ```
 
 ::: {.book-cover-html}
-![](assets/images/logo-usc.png){.cover-logo fig-alt="Logo USC"}
+![](shared/assets/images/logo-usc.png){.cover-logo fig-alt="Logo USC"}
 
 ::: {.cover-title}
 Análisis de Requisitos — TFEA (Práctica 3)
@@ -37,8 +37,7 @@ Saeed O. S. Rusrus
 ::: {.callout-warning}
 ## Pendientes y decisiones abiertas (Dirección)
 - **Replanificación de ProjectLibre (@sec-planificacion-projectlibre):** Resolver inconsistencias de cronología (fase previa en OneDrive, ancla confirmada de la 1.ª parte de la reunión TFEA presencial en clase el `25/11/2026` `17:30–20:00`, frente a migración a GitHub el `03/12/2026`), disponibilidad/horas (`100 %` / `304 h` con Práctica 4 en paralelo) y dependencias, y rehacer la carga nativa (faltan `.pod`, `.xml` y Gantt válido; PR `#36` retenida). *(Ya ubicado como Capítulo 4 dentro de la Parte I.)*
-- **Control de Versiones (`index.qmd`):** Decidir si mantener la tabla de Control de Versiones o eliminarla al emplear Git.
-- **Cuentas y contacto de miembros (`index.qmd`):** Completar correo electrónico, GitHub, LinkedIn y otros perfiles de los integrantes en *Miembros del Grupo L*.
+- **Cuentas y contacto de miembros (`index.qmd`):** Pendiente recibir y verificar los correos electrónicos y enlaces públicos de GitHub, LinkedIn u otros perfiles de los cuatro integrantes antes de completar la tabla *Miembros del Grupo L*.
 - **Objetivo general (@sec-descripcion-practica):** Evaluar posible ampliación del apartado *Objetivo general*.
 - **Dinámica de Trabajo y Flujo Documental (@sec-dinamica-trabajo):** Evaluar posible ampliación del apartado *Dinámica de Trabajo y Flujo Documental*.
 - **Roles y encuadre Parte I / Parte II (@sec-equipo-trabajo y @sec-roles-simulados):** Afinar de forma concisa y coherente la relación entre integrantes y roles del proyecto, y confirmar los títulos finales de roles.
@@ -47,7 +46,6 @@ Saeed O. S. Rusrus
 - **Fecha/contexto de la entrevista (@sec-h1-entrevista):** Indicar cuándo tuvo lugar la entrevista (sesión presencial en clase), alineando fecha y detalles al cerrar la planificación/cronogramas.
 - **Equipo TFEA (@sec-h3-equipo-tfea):** Completar la sección vacía del *Equipo TFEA* en H3 aplicando los roles ficticios del escenario (cliente REE, equipo MLSoft y moderador).
 - **Lista individual pendiente (no bloqueante):** Completar H2 de Amirhossein (`#7`, @sec-h2-amirhossein).
-- **Bibliografía y enlaces HTML:** Poblar `docs/references.bib` y añadir citas para @sec-anexo-bibliografia (actualmente sin referencias citadas), y corregir referencias cruzadas entre comillas invertidas en cabeceras HTML de H1–H5 y anexos.
 - **PRs abiertas y cierre (Fase 2, tras sellar `main`):** Revisar y procesar PRs `#31`–`#36` (restaurar filtro HTML-only en `#31`, verificar `RES-03` en `#32`, revisar `#33`–`#35`, rehacer `#36`), completar H5 (`#16`–`#18`), anexos finales (`#20`) y QA/empaquetado (`#21`–`#22`).
 :::
 :::
@@ -89,10 +87,10 @@ Saeed O. S. Rusrus
 
 | Rol de Revisión | Nombre | Firma | Fecha |
 | :--- | :--- | :---: | :--- |
-| **PREPARADO POR** | Miguel Rodríguez Couso | ![](assets/images/signatures/firma-miguel.png){height=1.05cm} | `2026-12-06` |
-| **REVISADO POR** | Nicolás Pintos González | ![](assets/images/signatures/firma-nicolas.png){height=1.05cm} | `2026-12-07` |
-| **REVISADO POR** | Saeed O. S. Rusrus | ![](assets/images/signatures/firma-saeed.png){height=1.05cm} | `2026-12-07` |
-| **ACEPTADO POR** | Amirhossein Saeidifar | ![](assets/images/signatures/firma-amirhossein.png){height=1.05cm} | `2026-12-07` |
+| **PREPARADO POR** | Miguel Rodríguez Couso | ![](shared/assets/images/signatures/firma-miguel.png){height=1.05cm} | `2026-12-06` |
+| **REVISADO POR** | Nicolás Pintos González | ![](shared/assets/images/signatures/firma-nicolas.png){height=1.05cm} | `2026-12-07` |
+| **REVISADO POR** | Saeed O. S. Rusrus | ![](shared/assets/images/signatures/firma-saeed.png){height=1.05cm} | `2026-12-07` |
+| **ACEPTADO POR** | Amirhossein Saeidifar | ![](shared/assets/images/signatures/firma-amirhossein.png){height=1.05cm} | `2026-12-07` |
 
 : Aprobación y firmas {.unnumbered tbl-colwidths="[22,34,28,16]"}
 
@@ -104,6 +102,6 @@ Saeed O. S. Rusrus
 | :--- | :--- | :--- |
 | `0.1` | `2026-12-03` | Estructura base de la memoria y reparto de módulos del Grupo L. |
 | `0.2` | `2026-12-06` | Borrador técnico completo de los hitos H1–H5 y planificación. |
-| `1.0` | `2026-12-07` | Revisión de calidad, validación final y cierre para entrega. |
+| `1.0` | `2026-12-09` | Actualización de metadatos, bibliografía y validación de la memoria. |
 
 : Historial de versiones {.unnumbered tbl-colwidths="[10,16,74]"}

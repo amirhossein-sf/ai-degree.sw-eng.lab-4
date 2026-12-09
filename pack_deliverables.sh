@@ -6,7 +6,7 @@ ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 PDF_SRC="${ROOT_DIR}/_book/Grupo_L_Memoria_Practica_3_V1.0.pdf"
 PDF_NAME="Grupo_L_Memoria_Practica_3_V1.0.pdf"
-POD_SRC="${ROOT_DIR}/projectlibre/Grupo_L_Planificacion_Practica_3.pod"
+POD_SRC="${ROOT_DIR}/projectlibre/native/Grupo_L_Planificacion_Practica_3.pod"
 POD_NAME="Grupo_L_Planificacion_Practica_3.pod"
 ZIP_OUT="${ROOT_DIR}/Grupo_L_Practica_3.zip"
 

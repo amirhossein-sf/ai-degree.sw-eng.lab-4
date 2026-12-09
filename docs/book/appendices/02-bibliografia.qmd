@@ -1,0 +1,27 @@
+# Bibliografía y material utilizado {#sec-anexo-bibliografia}
+
+::: {.content-visible when-format="html"}
+::: {.callout-important}
+## Alcance, DoD y Criterios QA — WBS 1.7.2
+- **`Plantilla_practicas.docx` & `01_GuiónPractica_TFEA_2026_2027.pdf`:** *Estructura de la práctica* — penúltimo anexo obligatorio recogiendo toda la documentación docente oficial (`01_GuiónPractica_TFEA_2026_2027.pdf`, `02_AnexoPracticaAnalisisRequisitos.pdf`, `03_EntrevistaEjemplo.pdf`, `04_TeoriaTFEA.pdf`, `Plantilla_practicas.docx`), fuentes web del anexo (`ree.es`, `cye-energia.com`) y herramientas utilizadas (*ProjectLibre*, Agente IA cliente simulado, Quarto/Typst, GitHub).
+:::
+:::
+
+## Referencias citadas
+
+La metodología de captura de requisitos se fundamenta en la guía de la práctica y la presentación de TFEA/FAST [@cv-guion-tfea-2026; @cv-teoria-tfea-2026]. Como referencias complementarias para la ingeniería de requisitos se incluyen IEEE 830-1998, de carácter histórico, e ISO/IEC/IEEE 29148:2018 [@ieee8301998; @iso29148-2018]. Para el contexto del sistema eléctrico se consultó ESIOS de Red Eléctrica [@esios-ree]. La planificación del trabajo se elaboró con ProjectLibre [@projectlibre].
+
+::: {#refs}
+:::
+
+## Material complementario y herramientas empleadas
+
+| Categoría | Recurso / Herramienta | Propósito en la Práctica |
+| :--- | :--- | :--- |
+| **Documentación docente** | Materiales oficiales de *Ingeniería del Software* (GrIA, `2026–2027`) | Guión TFEA, anexo REE, entrevista ejemplo, teoría y plantilla. |
+| **Cliente simulado** | Agente de IA (cliente simulado REE) | Obtención de requisitos mediante entrevista en H1. |
+| **Planificación** | **ProjectLibre** | Calendarización de tareas, hitos y recursos de la práctica. |
+| **Edición técnica** | **Quarto** y motor tipográfico **Typst** | Compilación de la memoria en `PDF` (A4) y `HTML`. |
+| **Control de versiones** | **Git** / **GitHub** | Gestión colaborativa por tareas y revisión mediante Pull Requests. |
+
+: Material complementario y herramientas {#tbl-herramientas-material tbl-colwidths="[22,32,46]"}

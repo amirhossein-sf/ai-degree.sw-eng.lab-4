@@ -33,3 +33,5 @@ _site/
 *_files/
 site_libs/
 search.json
+
+**/*.quarto_ipynb

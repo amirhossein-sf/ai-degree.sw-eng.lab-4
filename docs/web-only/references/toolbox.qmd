@@ -1,0 +1,42 @@
+---
+title: "Toolbox — Enlaces Externos"
+lang: es
+---
+
+:::: {.content-visible when-format="html"}
+
+::: {.callout-note}
+## Vista HTML de Trabajo (Excluida del Entregable PDF)
+Esta página pertenece únicamente a la vista HTML de trabajo (`quarto render docs --profile web --to html`, salida en `_site/`) y queda completamente excluida de los entregables Typst PDF (`_book/`).
+:::
+
+::: {.callout-tip}
+## Convención para Notas de Trabajo HTML-Only
+Envuelve cualquier guía, criterio o nota no entregable dentro de archivos `.qmd` con `:::: {.content-visible when-format="html"}` y usa cajas semánticas de Quarto (`.callout-note` para información, `.callout-tip` para orientación, `.callout-warning` o `.callout-caution` para advertencias y `.callout-important` para reglas críticas) para mantener colores semánticos diferenciados en HTML sin filtración al PDF.
+:::
+
+## Documentación y Compilación
+
+| Herramienta | Propósito | Enlace |
+| :--- | :--- | :--- |
+| Quarto Guide | Autoría de libros, referencias cruzadas (`@sec-`, `@tbl-`, `@fig-`) e inclusiones (`{{< include >}}`) | [quarto.org/docs/guide](https://quarto.org/docs/guide/) |
+| Quarto Project Profiles | Separación entre perfil web de trabajo (`_quarto-web.yml`) y entregables PDF | [quarto.org/docs/projects/profiles.html](https://quarto.org/docs/projects/profiles.html) |
+| Quarto Conditional Content | Bloques exclusivos de vista HTML (`content-visible when-format="html"`) | [quarto.org/docs/authoring/conditional.html](https://quarto.org/docs/authoring/conditional.html) |
+| Typst Documentation | Maquetación, encabezados, tablas y exportación de entregables PDF | [typst.app/docs](https://typst.app/docs/) |
+
+## Control de Versiones y Colaboración
+
+| Herramienta | Propósito | Enlace |
+| :--- | :--- | :--- |
+| Git Documentation | Ramas, sincronización (`pull --rebase`) y resolución de conflictos | [git-scm.com/doc](https://git-scm.com/doc) |
+| GitHub Pull Requests & Issues | Creación de ramas desde Issues, vinculación (`Closes #N`) y revisión por PR | [docs.github.com/en/pull-requests](https://docs.github.com/en/pull-requests) |
+| Conventional Commits | Prefijos normalizados (`feat:`, `fix:`, `docs:`, `chore:`, `refactor:`) | [conventionalcommits.org](https://www.conventionalcommits.org/) |
+
+## Diagramas y Planificación
+
+| Herramienta | Propósito | Enlace |
+| :--- | :--- | :--- |
+| PlantUML WBS Diagrams | Sintaxis y exportación SVG/PNG para `docs/shared/assets/diagrams/wbs.puml` | [plantuml.com/wbs-diagram](https://plantuml.com/wbs-diagram) |
+| ProjectLibre Community | Modelado de cronogramas (`.pod`) y exportación MSPDI XML (`.xml`) solo para auditoría | [projectlibre.com](https://www.projectlibre.com/) |
+
+::::

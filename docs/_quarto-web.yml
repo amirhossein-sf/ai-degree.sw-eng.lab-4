@@ -7,39 +7,39 @@ project:
   output-dir: ../_site
   render:
     - "index.qmd"
-    - "preliminares/*.qmd"
-    - "chapters/*.qmd"
-    - "appendices/*.qmd"
-    - "references/*.qmd"
-    - "references/es/*.qmd"
+    - "book/preliminares/*.qmd"
+    - "book/chapters/*.qmd"
+    - "book/appendices/*.qmd"
+    - "web-only/references/*.qmd"
+    - "web-only/references/es/*.qmd"
 
 bibliography:
-  - references.bib
-  - references/course-references.bib
+  - shared/bibliography/references.bib
+  - shared/bibliography/course-references.bib
 
 book:
   chapters:
     - index.qmd
     - part: "Información sobre la práctica a realizar"
       chapters:
-        - preliminares/01-descripcion-practica.qmd
-        - preliminares/02-equipo-trabajo.qmd
-        - preliminares/03-planificacion-practica.qmd
-        - chapters/00-planificacion-projectlibre.qmd
+        - book/preliminares/01-descripcion-practica.qmd
+        - book/preliminares/02-equipo-trabajo.qmd
+        - book/preliminares/03-planificacion-practica.qmd
+        - book/chapters/00-planificacion-projectlibre.qmd
     - part: "Desarrollo de la práctica"
       chapters:
-        - chapters/01-solicitud-proyecto.qmd
-        - chapters/02-listas-individuales.qmd
-        - chapters/03-listas-consensuadas.qmd
-        - chapters/04-miniespecificaciones.qmd
-        - chapters/05-listas-refinadas.qmd
+        - book/chapters/01-solicitud-proyecto.qmd
+        - book/chapters/02-listas-individuales.qmd
+        - book/chapters/03-listas-consensuadas.qmd
+        - book/chapters/04-miniespecificaciones.qmd
+        - book/chapters/05-listas-refinadas.qmd
     - part: "Referencias de la Práctica y Toolbox (Solo HTML)"
       chapters:
-        - references/rules-and-tasks.qmd
-        - references/01-practice-guide.qmd
-        - references/02-descriptive-annex.qmd
-        - references/03-fast-theory.qmd
-        - references/es/01-guion-practica.qmd
-        - references/es/02-anexo-descriptivo.qmd
-        - references/es/03-teoria-tfea.qmd
-        - references/toolbox.qmd
+        - web-only/references/rules-and-tasks.qmd
+        - web-only/references/01-practice-guide.qmd
+        - web-only/references/02-descriptive-annex.qmd
+        - web-only/references/03-fast-theory.qmd
+        - web-only/references/es/01-guion-practica.qmd
+        - web-only/references/es/02-anexo-descriptivo.qmd
+        - web-only/references/es/03-teoria-tfea.qmd
+        - web-only/references/toolbox.qmd
