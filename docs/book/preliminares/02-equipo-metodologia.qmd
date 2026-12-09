@@ -27,7 +27,7 @@ Durante las dos primeras semanas, en paralelo al cierre de la Práctica 2, el eq
 
 - **Arranque y entrevista preliminar (`18/11/2026`):** Análisis inicial del encargo de Red Eléctrica de España (REE) y celebración de la entrevista presencial con el cliente simulado, registrando la transcripción completa (`Apéndice A`).
 - **Síntesis y Solicitud del Proyecto (`23/11/2026` – `24/11/2026`):** Depuración de las preguntas y respuestas de la entrevista y redacción del primer borrador de la Solicitud del Proyecto (`H1`).
-- **Listas individuales y sesión conjunta TFEA (`25/11/2026`):** Elaboración de las propuestas individuales (`H2`) y celebración en el aula (`17:30–20:00`) de la sesión conjunta de puesta en común para construir las listas consensuadas (`H3`, véase @sec-diseno-simulacion).
+- **Listas individuales y sesión conjunta TFEA:** Elaboración de las propuestas individuales (`H2`) y puesta en común para construir las listas consensuadas (`H3`); la dinámica y el horario de la sesión se documentan en @sec-diseno-simulacion.
 - **Consolidación preliminar (`01/12/2026`):** Unificación de los borradores de listas individuales y redacción de una primera versión de las miniespecificaciones (`H4`) previa a la reorganización del flujo documental.
 
 ### Transición a GitHub, Revisión Docente y Consolidación de Roles (`03/12/2026`)

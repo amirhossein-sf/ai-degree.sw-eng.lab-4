@@ -7,6 +7,12 @@
 :::
 :::
 
+::: {.content-visible when-format="html"}
+::: {.callout-warning}
+Revisión pendiente: completar los datos editoriales de `Docs Like Code` (falta editorial) y considerar su mención junto con `Pro Git` en el resumen de fuentes, ya que ambos se citan en la metodología. Confirmar también la versión exacta de ProjectLibre antes de cerrar su referencia.
+:::
+:::
+
 ## Referencias citadas
 
 La metodología de captura de requisitos se fundamenta en la guía de la práctica y la presentación de TFEA/FAST [@cv-guion-tfea-2026; @cv-teoria-tfea-2026]. Como referencias complementarias para la ingeniería de requisitos se incluyen IEEE 830-1998, de carácter histórico, e ISO/IEC/IEEE 29148:2018 [@ieee8301998; @iso29148-2018]. Para el contexto del sistema eléctrico se consultó ESIOS de Red Eléctrica [@esios-ree]. La planificación del trabajo se elaboró con ProjectLibre [@projectlibre].

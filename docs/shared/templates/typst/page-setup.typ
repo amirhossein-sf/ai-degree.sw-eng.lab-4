@@ -7,6 +7,8 @@
 #let doc-filename = "Grupo_L_Memoria_Practica_3_V1.0.pdf"
 #let doc-date     = "2026-12-09"
 
+#set par(leading: 0.70em)
+
 #set page(
   paper: "a4",
   margin: (top: 2.3cm, bottom: 2.2cm, left: 2.0cm, right: 2.0cm),

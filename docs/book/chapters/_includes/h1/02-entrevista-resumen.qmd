@@ -12,13 +12,13 @@
 
 La entrevista con el representante simulado de **Red Eléctrica de España (REE)** se realizó presencialmente en clase el **`18/11/2026`**. A continuación se recoge la versión curada de las **nueve preguntas y respuestas clave** mantenida por el equipo de análisis de **MLSoft**. En esta selección se consolidan los requisitos operativos, funcionales, de datos, de seguridad y de políticas corporativas que fundamentan la *Solicitud del Proyecto* y sirven de punto de partida para las listas TFEA (@sec-listas-individuales). La transcripción íntegra y literal de la sesión completa puede consultarse en @sec-anexo-entrevista-completa.
 
-### 1. Presentación y encuadre del encargo {.unnumbered}
+### 1. Presentación y encuadre del encargo {.unnumbered .unlisted}
 
 **Analista (MLSoft):** Hola, buenos días. Soy el director de proyecto de MLSoft y vengo a mantener nuestra primera reunión para conocer vuestras necesidades sobre el nuevo sistema de predicción para el CECOEL y el CECRE.
 
 **Cliente (REE):** Buenos días. Bienvenido a Red Eléctrica. Como sabes, nuestro trabajo aquí en el entorno del CECOEL y el CECRE es garantizar en todo momento el equilibrio instantáneo entre la generación y la demanda en la red de transporte peninsular y balear. Dado que nuestra capacidad de almacenamiento a gran escala es limitada y el peso de las renovables es cada vez mayor, necesitamos anticiparnos con mucha exactitud para mantener la estabilidad del sistema y la frecuencia en los `50 Hz`. Para lograrlo, necesitamos que desarrolléis una solución basada en inteligencia artificial que cubra dos grandes bloques operativos: por un lado, un módulo de estimación de la demanda eléctrica, y por otro, un módulo de previsión de generación renovable para apoyar las decisiones del CECRE. Nosotros ya disponemos de toda la infraestructura física y de telecomunicaciones desplegada —red de fibra, enlaces SCADA/EMS y telemedida en tiempo real—, así que el encargo se centra puramente en el desarrollo de este software predictivo y su integración operativa. ¿Por dónde te gustaría empezar a detallar los requisitos?
 
-### 2. Objetivos principales del producto {.unnumbered}
+### 2. Objetivos principales del producto {.unnumbered .unlisted}
 
 **Analista (MLSoft):** ¿Cuáles son los objetivos principales que queréis que cumpla el producto?
 
@@ -29,7 +29,7 @@ La entrevista con el representante simulado de **Red Eléctrica de España (REE)
 
 En definitiva, buscamos una herramienta de apoyo a la decisión que nos dé margen de maniobra ante la variabilidad renovable y nos permita mantener el equilibrio instantáneo entre generación y consumo con la máxima precisión. ¿Sobre cuál de estos dos módulos te gustaría profundizar primero?
 
-### 3. Criterios de emisión de alertas de CECRE a CECOEL {.unnumbered}
+### 3. Criterios de emisión de alertas de CECRE a CECOEL {.unnumbered .unlisted}
 
 **Analista (MLSoft):** ¿Bajo qué criterios deberían mandarse las notificaciones de CECRE a CECOEL? Sabemos que debe activarse si disminuyen los niveles de generación de energía renovable, pero ¿podríais profundizar más en esto?
 
@@ -41,7 +41,7 @@ En definitiva, buscamos una herramienta de apoyo a la decisión que nos dé marg
 
 Para cada alerta, el sistema no solo debe notificar el evento, sino indicar la magnitud del desvío previsto en `MW` y la ventana temporal en la que se va a producir, de modo que el operador de CECOEL sepa exactamente cuánta potencia síncrona debe movilizar y con qué urgencia. ¿Necesitáis aclarar algún otro aspecto sobre la integración entre ambos centros o pasamos a detallar los requisitos de los módulos de software?
 
-### 4. Escenarios y modos de uso del sistema {.unnumbered}
+### 4. Escenarios y modos de uso del sistema {.unnumbered .unlisted}
 
 **Analista (MLSoft):** Muy interesante, gracias. ¿Cómo os imagináis trabajando con un software como el que nos estáis pidiendo?
 
@@ -53,7 +53,7 @@ Para cada alerta, el sistema no solo debe notificar el evento, sino indicar la m
 
 ¿Qué detalles técnicos o funcionales de alguno de estos entornos necesitáis que concretemos más?
 
-### 5. Usabilidad y funcionalidades del Modo Público {.unnumbered}
+### 5. Usabilidad y funcionalidades del Modo Público {.unnumbered .unlisted}
 
 **Analista (MLSoft):** ¿Qué características *user-friendly* queréis que tenga el modo público de la aplicación web?
 
@@ -66,7 +66,7 @@ Para cada alerta, el sistema no solo debe notificar el evento, sino indicar la m
 
 Por supuesto, este portal público debe estar completamente aislado a nivel de seguridad de nuestro Modo Privado, mostrando únicamente los resultados de inferencia y el almacén histórico autorizado, sin acceso alguno a la configuración ni al entrenamiento de los modelos. ¿Necesitáis concretar algún aspecto sobre la seguridad, el volumen de usuarios o los detalles del Modo Privado?
 
-### 6. Sensores, telemetría y arquitectura de bases de datos {.unnumbered}
+### 6. Sensores, telemetría y arquitectura de bases de datos {.unnumbered .unlisted}
 
 **Analista (MLSoft):** ¿Qué tipos de datos recogen vuestros sensores y cómo está estructurada vuestra base de datos?
 
@@ -79,7 +79,7 @@ Nuestros sistemas tienen dos capas de almacenamiento:
 
 El sistema debe conectarse mediante conectores SQL estándar de solo lectura hacia este *Data Warehouse* corporativo (y hacia los buses de publicación en tiempo real), sin bloquear ni degradar las tablas operativas. Además, conservamos histórico consolidado de más de `15 años`: los datos de hace `10–15 años` tienen granularidad horaria y corresponden a una topología y mix distintos, mientras que los de los últimos `5–7 años` tienen resolución diezminutal en el *Data Warehouse* y `12 segundos` en series temporales, reflejando mejor la penetración renovable actual.
 
-### 7. Perfiles autorizados y nivel técnico en el Modo Privado {.unnumbered}
+### 7. Perfiles autorizados y nivel técnico en el Modo Privado {.unnumbered .unlisted}
 
 **Analista (MLSoft):** ¿Quiénes deberían estar autorizados para acceder al modo privado y qué conocimientos tienen sobre IA?
 
@@ -91,7 +91,7 @@ El sistema debe conectarse mediante conectores SQL estándar de solo lectura hac
 
 Son ingenieros eléctricos expertos en la red de transporte, pero no científicos de datos ni programadores de *machine learning* a bajo nivel. El Modo Privado debe abstraer la complejidad matemática y de código para guiarles de forma intuitiva al seleccionar algoritmos preconfigurados, lanzar entrenamientos, revisar indicadores de validación y promover el modelo ganador a producción de forma segura.
 
-### 8. Infraestructura de despliegue y arquitectura híbrida en la nube {.unnumbered}
+### 8. Infraestructura de despliegue y arquitectura híbrida en la nube {.unnumbered .unlisted}
 
 **Analista (MLSoft):** ¿Qué tipo de infraestructura de computación en la nube queréis que usemos para este proyecto?
 
@@ -102,7 +102,7 @@ Son ingenieros eléctricos expertos en la red de transporte, pero no científico
 
 En cuanto a los detalles técnicos concretos de servidores, capacidad de cómputo (CPU/GPU para el entrenamiento) o contenedores que necesitéis para vuestros algoritmos de IA, esperamos que seáis vosotros quienes dimensionéis los requisitos mínimos de hardware para que nuestro equipo de Sistemas os aprovisione las máquinas virtuales o nodos correspondientes dentro de nuestra infraestructura interna.
 
-### 9. Políticas corporativas de seguridad, trazabilidad y calidad {.unnumbered}
+### 9. Políticas corporativas de seguridad, trazabilidad y calidad {.unnumbered .unlisted}
 
 **Analista (MLSoft):** ¿Queréis que los modelos sigan alguna política de la empresa a la hora de responder y dar resultados?
 

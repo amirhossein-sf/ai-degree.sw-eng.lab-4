@@ -11,11 +11,16 @@
 
 El paquete final previsto es `Grupo_L_Practica_3.zip`, generado con `pack_deliverables.sh`. La @tbl-relacion-documentos distingue los ficheros que forman parte del paquete de los artefactos de ProjectLibre pendientes de completar en la **Issue #4**:
 
+::: {.content-visible when-format="html"}
+::: {.callout-warning}
+Revisión pendiente: no se encontraron el archivo nativo `.pod` ni el ZIP en el árbol de trabajo. Confirmar la versión de ProjectLibre (este inventario la deja pendiente, mientras el capítulo de planificación indica `1.9.x`) y actualizar el inventario con los artefactos verificados al cerrar la Issue `#4`.
+:::
+:::
+
 | Nombre del documento | Software de visualización (versión) | Descripción del documento |
 | :--- | :--- | :--- |
 | `Grupo_L_Practica_3.zip` | `zip` 3.0 (Info-ZIP) | Paquete plano de entrega previsto, generado por `pack_deliverables.sh` cuando estén disponibles y verificados los dos ficheros que lo componen. |
 | `Grupo_L_Memoria_Practica_3_V1.0.pdf` | Quarto 1.11.9 y Typst 0.15.1; visor PDF compatible | Memoria técnica final (`v1.0`) con los hitos H1–H5, planificación y anexos de la Práctica 3 (TFEA). |
 | `Grupo_L_Planificacion_Practica_3.pod` | ProjectLibre (versión pendiente de confirmar en la Issue #4) | Fichero nativo de planificación que debe generarse y verificarse en la Issue #4; el ZIP se completará cuando esté disponible. |
-| `Grupo_L_Planificacion_Practica_3.xml` | MS Project XML; exportación pendiente de la Issue #4 | Exportación de texto para auditoría del cronograma, no incluida en el paquete ZIP final. |
 
 : Documentos asociados a la entrega {#tbl-relacion-documentos tbl-colwidths="[36,24,40]"}

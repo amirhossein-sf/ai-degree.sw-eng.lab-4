@@ -14,4 +14,4 @@ Closes #<issue_number>
 - [ ] **File isolation:** Only the exact output file(s) assigned in the Issue were modified.
 - [ ] **Cross-references & citations:** All `@sec-*`, `@tbl-*`, `@fig-*`, and `@key` references resolve with zero broken links.
 - [ ] **Clean Quarto render:** `quarto render docs --to typst` compiles without errors or layout overflows.
-- [ ] **Rules & spec compliance:** All requirements in `docs/web-only/references/` and rules in `docs/web-only/references/rules-and-tasks.qmd` are respected.
+- [ ] **Rules & spec compliance:** The assigned Issue, relevant course references in `docs/web-only/references/`, and repository guardrails in `AGENTS.md` are respected.

@@ -37,6 +37,6 @@ Envuelve cualquier guía, criterio o nota no entregable dentro de archivos `.qmd
 | Herramienta | Propósito | Enlace |
 | :--- | :--- | :--- |
 | PlantUML WBS Diagrams | Sintaxis y exportación SVG/PNG para `docs/shared/assets/diagrams/wbs.puml` | [plantuml.com/wbs-diagram](https://plantuml.com/wbs-diagram) |
-| ProjectLibre Community | Modelado de cronogramas (`.pod`) y exportación MSPDI XML (`.xml`) solo para auditoría | [projectlibre.com](https://www.projectlibre.com/) |
+| ProjectLibre Community | Modelado de cronogramas en formato nativo (`.pod`) | [projectlibre.com](https://www.projectlibre.com/) |
 
 ::::

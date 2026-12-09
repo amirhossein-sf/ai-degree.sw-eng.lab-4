@@ -15,11 +15,3 @@
 | `REN-03` | Reentreno de modelos diarios | Los modelos predictivos de demanda deben reentrenarse automáticamente una vez cada `24 h` (en una franja de baja carga, p. ej. `02:00–05:00`) con los datos actualizados del almacén de datos corporativo, y el proceso completo debe terminar en menos de `3 h`. Un modelo reentrenado solo puede promoverse a explotación si su error medio de validación es inferior al `1,5 %–2 %`; si no lo cumple, se mantiene en producción el modelo anterior. |
 
 : Miniespecificaciones de criterios de rendimiento (base consensuada) {#tbl-h4-rendimiento tbl-colwidths="[12,24,64]"}
-
-::: {.content-visible when-format="html"}
-::: {.callout-warning}
-## Discrepancias detectadas para resolver en H5
-- **`REN-01` — Frecuencia de telemetría:** la lista consensuada indica `10/15 s`, mientras que el anexo y la entrevista con el cliente establecen que la telemedida llega cada `12 s`. Se mantiene aquí el valor consensuado y se corregirá en @sec-listas-refinadas.
-- **`REN-03` — Reentrenamiento:** la lista consensuada fija un reentreno diario, pero la entrevista describe un reentrenamiento lanzado por los ingenieros autorizados desde el Modo Privado (bajo demanda), con validación previa. Se revisará en @sec-listas-refinadas.
-:::
-:::

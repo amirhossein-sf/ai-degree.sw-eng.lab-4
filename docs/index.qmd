@@ -31,6 +31,24 @@ Saeed O. S. Rusrus
 :::
 :::
 
+:::: {.content-visible when-format="html"}
+::: {.callout-tip}
+## Tip: Convención para Notas de Trabajo HTML-Only
+Las instrucciones y recordatorios de trabajo deben quedar dentro de bloques `content-visible when-format="html"` para que no formen parte del PDF.
+:::
+
+::: {.callout-warning}
+## Pendientes de revisión del equipo
+- **ProjectLibre (`#4`):** revisar dependencias, ruta crítica, recuento de tareas y evidencias nativas. La Issue está abierta y en curso, asignada a Saeed y Miguel; su responsable previsto es Saeed.
+- **Historial de GitHub:** revisar cifras, oleadas, PRs, atribuciones y estado de Issues antes de cerrar esta sección.
+- **TFEA y seguimiento:** confirmar qué documentación exige identificar al equipo participante y al moderador; verificar las fuentes y evitar repetir el relato de las sesiones.
+- **Aprobación y autoría:** confirmar las fechas de firma con los registros originales; no inferirlas de la fecha de entrega.
+- **Capturas de GitHub:** incorporar `github-issues.png`, `github-prs.png` y `github-actividad.png` en `docs/shared/assets/screenshots/`.
+- **Cierre de la entrega:** decidir los enlaces de perfiles del grupo y completar la revisión final del PDF y del ZIP; siguen abiertas las Issues `#20`–`#22`.
+- **Apéndices:** revisar la fidelidad de la transcripción, los metadatos bibliográficos y el inventario final de entregables.
+:::
+::::
+
 # Datos Generales de la Entrega {.unnumbered}
 
 ## Portada y Control del Documento {.unnumbered}
@@ -45,11 +63,17 @@ Saeed O. S. Rusrus
 | **TÍTULO DE LA PRÁCTICA** | Análisis de Requisitos — TFEA (Práctica 3) |
 | **SUBTÍTULO** | Sistema de Predicción de Demanda Eléctrica y Generación Renovable (REE) |
 | **GRUPO** | Grupo L |
-| **FECHA DE ENTREGA** | `2026-12-09` |
+| **FECHA DE ENTREGA (PLAZO AMPLIADO)** | `2026-12-09` |
 | **VERSIÓN DEL DOCUMENTO** | `v1.0` |
 | **FICHERO ENTREGABLE** | `Grupo_L_Memoria_Practica_3_V1.0.pdf` |
 
 : Datos generales {.unnumbered tbl-colwidths="[30,70]"}
+
+::: {.content-visible when-format="html"}
+::: {.callout-note}
+Completar o confirmar los enlaces de cuentas y perfiles de cada integrante antes del cierre del paquete.
+:::
+:::
 
 ## Miembros del Grupo L {.unnumbered}
 
@@ -64,9 +88,15 @@ Saeed O. S. Rusrus
 
 ---
 
+::: {.content-visible when-format="html"}
+::: {.callout-note}
+Comprobar que las fechas registradas corresponden a las firmas y aprobaciones efectivamente realizadas.
+:::
+:::
+
 ## Aprobación y Autoría {.unnumbered}
 
-| Rol de Revisión | Nombre | Firma | Fecha |
+| Rol de Revisión | Nombre | Firma | Fecha de firma |
 | :--- | :--- | :---: | :--- |
 | **PREPARADO POR** | Miguel Rodríguez Couso | ![](shared/assets/images/signatures/firma-miguel.png){height=1.05cm} | `2026-12-06` |
 | **REVISADO POR** | Nicolás Pintos González | ![](shared/assets/images/signatures/firma-nicolas.png){height=1.05cm} | `2026-12-07` |

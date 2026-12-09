@@ -14,13 +14,13 @@
 
 ## Equipo TFEA {#sec-h3-equipo-tfea}
 
-La reunión TFEA representó el escenario **MLSoft–REE** mediante estos roles ficticios, diferenciados de los integrantes reales del Grupo L:
+::: {.content-visible when-format="html"}
+::: {.callout-note}
+Confirmar en la documentación de la sesión si el entregable requiere detallar al equipo TFEA y al moderador. Mantener los roles reales del Grupo L conforme a @sec-equipo-trabajo y no atribuir roles adicionales sin fuente.
+:::
+:::
 
-| Rol del escenario | Representación | Función en la reunión |
-| :--- | :--- | :--- |
-| Cliente | Representante de **REE** | Expone las necesidades operativas, restricciones y expectativas del cliente. |
-| Equipo técnico | Equipo de **MLSoft** | Formula preguntas, aclara el encargo y concreta las necesidades del producto. |
-| Moderador | Profesor de la materia | Conduce la sesión, facilita el *brainstorming* y evita depurar prematuramente las aportaciones. |
+Los cuatro integrantes del Grupo L participaron como analistas con las responsabilidades funcionales descritas en @sec-equipo-trabajo; el docente moderó la puesta en común. La dinámica y el horario de la sesión se recogen en @sec-diseno-simulacion.
 
 ## Contexto de la Reunión TFEA y Aceptación de la Propuesta {#sec-h3-contexto}
 
