@@ -40,7 +40,6 @@ book:
         - book/chapters/05-listas-refinadas.qmd
     - part: "Referencias de la Práctica y Toolbox (Solo HTML)"
       chapters:
-        - web-only/references/rules-and-tasks.qmd
         - web-only/references/01-practice-guide.qmd
         - web-only/references/02-descriptive-annex.qmd
         - web-only/references/03-fast-theory.qmd

@@ -32,7 +32,7 @@ Follow these 6 steps for every assigned task:
      ```
 3. **Do the work in your assigned file(s):**
    - Check the HTML-only **Alcance, DoD y Criterios QA** box at the top of your `.qmd` file while writing.
-   - Keep formatting clean and follow [`docs/web-only/references/rules-and-tasks.qmd`](docs/web-only/references/rules-and-tasks.qmd).
+   - Keep formatting clean and follow the repository guardrails in [`AGENTS.md`](AGENTS.md) and the assigned Issue's acceptance criteria.
 4. **Commit and push your branch:**
    ```bash
    git add <your-assigned-file>
@@ -58,7 +58,7 @@ Follow these 6 steps for every assigned task:
 | Resource | Path | Purpose |
 | :--- | :--- | :--- |
 | **Methodology & WBS (Part I)** | [`docs/book/preliminares/03-planificacion-practica.qmd`](docs/book/preliminares/03-planificacion-practica.qmd) | Real team methodology, WBS diagram ([`wbs.puml`](docs/shared/assets/diagrams/wbs.puml)) & module ownership |
-| **Rules, Milestones & QA** | [`docs/web-only/references/rules-and-tasks.qmd`](docs/web-only/references/rules-and-tasks.qmd) | `M0`–`M4` milestones, ID rules (`OBJ`/`OPE`/`RES`/`REN`) & Lab 3 traps *(HTML-only)* |
+| **Repository Guardrails** | [`AGENTS.md`](AGENTS.md) | Scope, file isolation, deliverable quality and reproducibility |
 | **Course References (EN/ES)** | [`docs/web-only/references/`](docs/web-only/references/) · [`es/`](docs/web-only/references/es/) | Official Campus Virtual practice guide, REE annex & TFEA theory *(HTML-only)* |
 | **Toolbox (External Links)** | [`docs/web-only/references/toolbox.qmd`](docs/web-only/references/toolbox.qmd) | Official Quarto, Typst, GitHub, PlantUML & ProjectLibre docs *(HTML-only)* |
 | **ProjectLibre Schedule** | [`docs/book/chapters/00-planificacion-projectlibre.qmd`](docs/book/chapters/00-planificacion-projectlibre.qmd) | Canonical schedule specification for the practice `.pod` file |
@@ -80,7 +80,7 @@ Follow these 6 steps for every assigned task:
 │   ├── _quarto-web.yml        # HTML working profile
 │   └── README-layout.md       # Source/build map
 ├── projectlibre/
-│   ├── native/                # ProjectLibre .pod and audit .xml
+│   ├── native/                # Native ProjectLibre .pod files
 │   └── exports/               # Generated schedule exports
 └── pack_deliverables.sh       # Flat ZIP packager for Campus Virtual submission
 ```

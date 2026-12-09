@@ -22,13 +22,3 @@
 | `RES-10` | Errores de modelos predictivos de demanda < 1,5 % del valor real | Impone que el índice de error medio de las predicciones de demanda respecto a la demanda real medida en subestaciones se mantenga por debajo del límite exigido por operación (`< 1,5 %–2 %` según el anexo descriptivo y la entrevista). |
 
 : Miniespecificaciones de restricciones (base consensuada) {#tbl-h4-restricciones tbl-colwidths="[12,24,64]"}
-
-::: {.content-visible when-format="html"}
-::: {.callout-warning}
-## Observaciones para el refinamiento (H5)
-- **Errata de consenso (`RES-08`):** corregir *«Disponibilidad interrumpida»* por *«Disponibilidad ininterrumpida»*.
-- **Contradicción arquitectónica (`RES-09`):** reconciliar la mención inicial a *Google Cloud* con la arquitectura híbrida y segmentada exigida por REE en @sec-h1-entrevista.
-- **Posibles cambios de lista (`RES-08` y `RES-10`):** reclasificar la disponibilidad continua `24/7` y la precisión predictiva (`< 1,5 %–2 %`) dentro de *Criterios de Rendimiento* en @sec-listas-refinadas.
-- **Restricciones relevantes del anexo y entrevista omitidas en H3:** incorporar en H5 la entrega como producto **«llave en mano»** (autonomía total de REE sin dependencia externa), la **usabilidad sin programación** en el Modo Privado para ingenieros eléctricos y las limitaciones de recursos internos de MLSoft (`3` informáticos, `2` especialistas en IA e infraestructura TI nueva sin testear).
-:::
-:::

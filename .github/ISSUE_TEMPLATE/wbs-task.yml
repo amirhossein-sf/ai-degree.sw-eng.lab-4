@@ -41,7 +41,6 @@ body:
       description: "List the exact files or sections the assignee must read before starting."
       placeholder: |
         - docs/book/preliminares/03-planificacion-practica.qmd
-        - docs/web-only/references/rules-and-tasks.qmd
         - docs/web-only/references/01-practice-guide.qmd
         - docs/[related-chapter.qmd]
     validations:
@@ -60,8 +59,8 @@ body:
     id: theory-ref
     attributes:
       label: "Rules / Reference Section"
-      description: "Relevant section in docs/web-only/references/rules-and-tasks.qmd or docs/web-only/references/."
-      placeholder: "docs/web-only/references/rules-and-tasks.qmd — Reglas de Trazabilidad y Calidad"
+      description: "Relevant section in the course references under docs/web-only/references/ or repository guardrails in AGENTS.md."
+      placeholder: "docs/web-only/references/es/01-guion-practica.qmd — Hitos"
     validations:
       required: true
 
@@ -72,7 +71,7 @@ body:
       description: "Verifiable criteria required to approve and merge the Pull Request."
       value: |
         - [ ] Matches the assigned WBS scope and output file(s) strictly.
-        - [ ] Follows all rules in `docs/web-only/references/rules-and-tasks.qmd`.
+        - [ ] Follows repository guardrails in `AGENTS.md`.
         - [ ] All cross-references (`@sec-`, `@tbl-`, `@fig-`) and citations (`@key`) resolve cleanly.
         - [ ] `quarto render docs --to typst` succeeds with zero errors.
         - [ ] Visual check confirms clean formatting, no table overflow, and concise one-line captions.

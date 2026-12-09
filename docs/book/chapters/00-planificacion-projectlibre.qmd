@@ -8,7 +8,21 @@
 :::
 :::
 
+::: {.content-visible when-format="html"}
+::: {.callout-warning}
+## Revisión pendiente del cronograma
+Revisar la dependencia y secuencia de UID 18–19, el recuento de tareas y la distribución de recursos. Confirmar estos datos contra el archivo nativo y las vistas de recursos cuando estén disponibles; la Issue `#4` sigue abierta.
+:::
+:::
+
 ## Diseño de la Simulación y Dinámica de Sesiones {#sec-diseno-simulacion}
+
+::: {.content-visible when-format="html"}
+::: {.callout-warning}
+## Revisión pendiente de las sesiones
+Confirmar la procedencia del extracto de coordinación y decidir la ubicación canónica del relato del taller TFEA y de la sesión de seguimiento, evitando duplicaciones entre las preliminares, este capítulo y H3.
+:::
+:::
 
 Para modelar de forma realista la ejecución de la fase de **Ingeniería de Requisitos mediante TFEA** del sistema predictivo de **Red Eléctrica de España (REE)**, la planificación en ProjectLibre representa el trabajo del equipo técnico de **MLSoft** (integrado por los cuatro analistas del **Grupo L**) desde el arranque del encargo el **`18/11/2026`** hasta la entrega del paquete final de especificación el **`09/12/2026`**.
 
@@ -23,23 +37,24 @@ El diseño del cronograma combina bloques individuales y por parejas de análisi
    >
    > Tras dicha aceptación, se realizó la puesta en común mediante *brainstorming* sin discutir ni depurar prematuramente los elementos, obteniéndose la línea base congelada de las cuatro listas consensuadas recogidas en el Capítulo 7. Cada elemento recibe un identificador único estable (`OBJ-01`–`OBJ-16`, `OPE-01`–`OPE-11`, `RES-01`–`RES-10` y `REN-01`–`REN-03`) y se conserva fielmente tal como se acordó en clase —manteniendo intactas posibles imprecisiones, erratas de consenso o clasificaciones preliminares— como entrada directa de Capítulo 8 (`H4`) y referencia inmutable frente a Capítulo 9 (`H5`).
 
-3. **Sesión de revisión y seguimiento (`03/12/2026`, `16:00–17:00` — integrada en `UID 5`):** Marca el inicio del tramo intensivo de dirección, control de alcance y consolidación de la línea base (`H3`), las miniespecificaciones (`H4`) y el refinamiento final (`H5`).
+3. **Seguimiento del proyecto (`UID 5`):** El cronograma modela el seguimiento continuado desde el `03/12/2026`; el contexto de la tutoría con el profesor se documenta en @sec-metodologia-gestion.
 
-### Coordinación Rápida entre Sesiones
+### Coordinación Breve en el Cronograma
 
-Además de las sesiones formales con horario cerrado, el equipo mantuvo reuniones breves de alineación (`UID 17` el `26/11/2026` tras el taller TFEA y `UID 27` el `07/12/2026` antes del refinamiento final) apoyadas en coordinación asíncrona por mensajería instantánea para repartir borradores y resolver discrepancias sin detener el trabajo paralelo:
+El cronograma incluye reuniones breves de alineación (`UID 17`, `26/11/2026`, y `UID 27`, `07/12/2026`) entre las sesiones formales.
 
-> **Canal de coordinación del equipo (extracto representativo):**  
-> — *Analista 2 (`25/11`, `20:15`):* Subido el borrador combinado de objetos y operaciones tras la sesión; mañana a las `09:00` revisamos juntos los duplicados antes de repartir miniespecificaciones.  
-> — *Analista 3 (`25/11`, `20:22`):* Revisado. Dejo anotadas las discrepancias entre la cadencia de telemetría (`12 s`) y la propuesta de nube externa para dejarlas marcadas en `H4` y resolverlas en `H5`.  
-> — *Dirección (`25/11`, `20:30`):* Confirmado: mañana de `09:00` a `10:00` cerramos criterios de depuración (`UID 17`) y arrancamos la redacción preliminar.
+::: {.content-visible when-format="html"}
+::: {.callout-note}
+No se ha corroborado una fuente primaria para extractos de mensajería atribuidos al equipo. No presentarlos como evidencia hasta localizar y verificar el registro original.
+:::
+:::
 
 ## Calendario Base, Reglas de Modelado y Recursos {#sec-calendario-recursos}
 
-El fichero nativo `Grupo_L_Planificacion_Practica_3.pod` (junto con su exportación de auditoría `Grupo_L_Planificacion_Practica_3.xml`, generados en **ProjectLibre `1.9.x`**) aplica un único calendario compartido por los cuatro recursos (`Calendario Base Grupo L`), evitando calendarios individuales dispares:
+El fichero nativo `Grupo_L_Planificacion_Practica_3.pod`, generado en **ProjectLibre `1.9.x`**, aplica un único calendario compartido por los cuatro recursos (`Calendario Base Grupo L`):
 
 - **Jornada ordinaria:** De lunes a viernes de **`09:00` a `13:00` (`4,0 h/día`)**, respetando la franja lectiva vespertina (`15:00–20:00`), y sábados y domingos de **`09:00` a `13:00` y de `16:00` a `18:00` (`6,0 h/día`)**.
-- **Excepciones del calendario (@tbl-calendario-excepciones):** Se configuran únicamente tres días no laborables aislados comunes a todo el equipo y dos ampliaciones puntuales de franja vespertina (`17:30–20:00`, `2,5 h`) en los miércoles de sesión presencial. Ningún día de sesión presencial se marca como no laborable; los posibles solapes horarios se resuelven mediante dependencias Fin-a-Comienzo (`FS`) entre las tareas matinales (`09:00–13:00`) y las sesiones de tarde (`17:30–20:00`).
+- **Excepciones del calendario (@tbl-calendario-excepciones):** Se configuran únicamente tres días no laborables aislados comunes a todo el equipo y dos ampliaciones puntuales de franja vespertina (`17:30–20:00`, `2,5 h`) en los miércoles de sesión presencial. Los posibles solapes horarios se resuelven mediante dependencias Fin-a-Comienzo (`FS`) entre las tareas matinales (`09:00–13:00`) y las sesiones de tarde (`17:30–20:00`).
 
 | Fecha | Día | Configuración en `Calendario Base Grupo L` | Justificación en el Cronograma |
 | :--- | :--- | :--- | :--- |
@@ -51,13 +66,19 @@ El fichero nativo `Grupo_L_Planificacion_Practica_3.pod` (junto con su exportaci
 
 : Excepciones del calendario compartido en ProjectLibre {#tbl-calendario-excepciones tbl-colwidths="[14,13,33,40]"}
 
+::: {.content-visible when-format="html"}
+::: {.callout-note}
+Revisar si la afirmación de cero sobreasignaciones queda sustentada por la distribución temporal de recursos del archivo nativo.
+:::
+:::
+
 ### Criterios de Tipos de Tarea, Restricciones y Asignación
 
 1. **Tipos de tarea:** Se emplea **`Trabajo fijo`** (*Fixed Work*) en las actividades de estudio técnico, análisis y redacción documental (`UIDs 3, 6, 9, 12, 13, 18, 21, 22, 23`) para preservar el esfuerzo estimado de ingeniería, y **`Duración fija`** (*Fixed Duration*) en las sesiones presenciales con horario cerrado, reuniones breves de alineación, seguimiento continuo y auditorías acotadas (`UIDs 4, 5, 8, 16, 17, 24, 27, 28, 29, 31, 32`).
-2. **Restricciones mínimas:** Únicamente las dos sesiones presenciales convocadas con hora cerrada utilizan **`Debe empezar el` (`MSO`)** (`18/11/2026 17:30` y `25/11/2026 17:30`). Todas las demás tareas e hitos operan en modo **`Lo antes posible` (`ASAP`)** encadenadas por dependencias lógicas.
-3. **Unidades estándar sin sobreasignaciones:** Todas las asignaciones utilizan exclusivamente porcentajes estándar de **`25 %`**, **`50 %`** o **`100 %`** sobre la jornada del calendario base, logrando **`0` sobreasignaciones** en todo el proyecto (@tbl-recursos-projectlibre).
+2. **Restricciones de calendario:** Únicamente las dos sesiones presenciales convocadas con hora cerrada utilizan **`Debe empezar el` (`MSO`)** (`18/11/2026 17:30` y `25/11/2026 17:30`). Todas las demás tareas e hitos operan en modo **`Lo antes posible` (`ASAP`)** encadenadas por dependencias lógicas.
+3. **Asignación y comprobación de recursos:** Limitar las unidades asignadas a **`25 %`**, **`50 %`** o **`100 %`** de la disponibilidad del calendario base. Verificar en la vista de uso de recursos las cargas por intervalo y no ratificar el cronograma hasta confirmar **`0` sobreasignaciones** (@tbl-recursos-projectlibre).
 
-## Roles simulados {#sec-roles-simulados}
+## Recursos y asignaciones del equipo {#sec-recursos-projectlibre}
 
 | ID | Recurso en ProjectLibre | Calendario | Capacidad Máx. | Trabajo Acumulado | % del Esfuerzo | Distribución Principal en el Cronograma |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
@@ -79,7 +100,7 @@ La @tbl-resumen-projectlibre recoge los indicadores globales del proyecto y la @
 | **Ventana Temporal** | `18/11/2026 09:00` → `09/12/2026 09:00` |
 | **Duración Total** | `19 jornadas laborables` (`155,4 h` de trabajo humano acumulado) |
 | **Estructura del Cronograma** | `33` filas (`8` tareas resumen, `19` tareas ejecutables, `6` hitos de control) |
-| **Herramienta y Artefactos** | ProjectLibre `1.9.x` (`Grupo_L_Planificacion_Practica_3.pod` y `.xml`) |
+| **Herramienta y Artefacto** | ProjectLibre `1.9.x` (`Grupo_L_Planificacion_Practica_3.pod`) |
 | **Sobreasignaciones Activas** | **`0`** |
 
 : Resumen ejecutivo del cronograma en ProjectLibre {#tbl-resumen-projectlibre tbl-colwidths="[36,64]"}
@@ -98,6 +119,12 @@ La @tbl-resumen-projectlibre recoge los indicadores globales del proyecto y la @
 : Desglose por fases del proyecto en ProjectLibre {#tbl-fases-projectlibre tbl-colwidths="[7,33,15,15,7,9,14]"}
 
 ## Especificación Canónica de Tareas, Dependencias y Asignaciones {#sec-cronograma-projectlibre}
+
+::: {.content-visible when-format="html"}
+::: {.callout-warning}
+Revisar la coherencia temporal de las predecesoras antes de ratificar el cronograma; la ruta crítica publicada también requiere recálculo.
+:::
+:::
 
 La @tbl-cronograma-projectlibre detalla las **`33` filas** (`UID 1–33`) configuradas en ProjectLibre, incluyendo tipo de tarea, restricción, duración, fechas de inicio y fin, predecesoras, asignación de recursos y entregable asociado dentro del escenario **MLSoft–REE**.
 
@@ -148,34 +175,23 @@ La @tbl-cronograma-projectlibre detalla las **`33` filas** (`UID 1–33`) config
 #set page(flipped: false, margin: (top: 2.3cm, bottom: 2.2cm, left: 2.0cm, right: 2.0cm))
 ```
 
+::: {.content-visible when-format="html"}
 ## Análisis de la Ruta Crítica {#sec-ruta-critica}
 
-La ruta crítica del proyecto recorre la secuencia de tareas sin holgura que determina la fecha de entrega del `09/12/2026`:
-
-$$
-	ext{UID } 8 
-ightarrow 	ext{UID } 9 
-ightarrow 	ext{UID } 10	ext{ (H1)} 
-ightarrow 	ext{UID } 12 
-ightarrow 	ext{UID } 16 
-ightarrow 	ext{UID } 17 
-ightarrow 	ext{UID } 21 
-ightarrow 	ext{UID } 22/23 
-ightarrow 	ext{UID } 24 
-ightarrow 	ext{UID } 25	ext{ (H4)} 
-ightarrow 	ext{UID } 27 
-ightarrow 	ext{UID } 28 
-ightarrow 	ext{UID } 29 
-ightarrow 	ext{UID } 32 
-ightarrow 	ext{UID } 33	ext{ (Entrega)}
-$$
+::: {.callout-warning}
+Recalcular la ruta crítica desde el archivo nativo una vez confirmadas todas las dependencias. La secuencia provisional se omite hasta verificarla.
+:::
+:::
 
 ## Evidencias y Diagrama de Gantt {#sec-gantt-projectlibre}
 
-Una vez completada la carga en ProjectLibre (`Grupo_L_Planificacion_Practica_3.pod`), se incorporarán las vistas exportadas del cronograma completo y del uso de recursos.
-
+:::: {.content-visible when-format="html"}
+::: {.callout-note}
+Una vez completada la carga en ProjectLibre, incorporar las vistas verificadas del cronograma y del uso de recursos.
+:::
 ::: {.callout-note}
 ## Evidencias Exportadas de ProjectLibre
 - Diagrama de Gantt completo: exportación prevista desde ProjectLibre para mostrar la escala temporal del `18/11/2026` al `09/12/2026`, los hitos `H1–H5` y la ruta crítica.
 - Informe de uso y carga de recursos: exportación desde la vista Recursos / Uso de Recursos, verificando las `155,4 h` acumuladas y las `0` sobreasignaciones.
 :::
+::::

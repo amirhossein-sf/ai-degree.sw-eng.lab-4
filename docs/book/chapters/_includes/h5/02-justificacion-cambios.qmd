@@ -46,7 +46,7 @@
 | `— → REN-06` | `Añadido` | Antelación y latencia de alertas `CECRE→CECOEL` y respuesta ante picos de tráfico | Se añade para recoger criterios medibles de oportunidad/latencia en alertas síncronas y comportamiento bajo picos de carga. |
 | `— → REN-07` | `Añadido` | Tiempo de recuperación ante fallos | Se añade para fijar un criterio medible de recuperación operativa tras incidencias o caídas. |
 
-: Registro justificado de modificaciones sobre las listas consensuadas {#tbl-h5-justificacion tbl-colwidths="[14,16,24,46]"}
+: Registro justificado de modificaciones sobre las listas consensuadas {#tbl-h5-justificacion tbl-colwidths="[18,14,24,44]"}
 
 ### Aspectos No Abordables en la Reunión TFEA {#sec-h5-no-abordables}
 

@@ -20,7 +20,7 @@ exclusivos de HTML.
 La especificación canónica de ProjectLibre está en
 `book/chapters/00-planificacion-projectlibre.qmd`. Los archivos binarios y
 derivados permanecen bajo `../projectlibre/`:
-`native/` conserva los archivos `.pod` y `.xml`, y `exports/` contiene
+`native/` conserva el archivo nativo `.pod`, y `exports/` contiene
 exportaciones derivadas.
 
 ## Comandos

@@ -8,9 +8,15 @@
 :::
 :::
 
+::: {.content-visible when-format="html"}
+::: {.callout-warning}
+Revisión pendiente: contrastar esta versión, descrita como literal e íntegra, con el registro fuente. Comprobar especialmente tildes y puntuación interrogativa en los turnos 2–4 y 12–13, y decidir si se transcriben literalmente o se normalizan con criterio editorial.
+:::
+:::
+
 A continuación se recoge, de forma literal y en orden cronológico, la conversación completa mantenida por el equipo de análisis de **MLSoft** con el representante de **Red Eléctrica de España (REE)** simulado por un agente de IA. La versión curada de las preguntas clave se encuentra en @sec-h1-entrevista.
 
-## Turno 1 {.unnumbered}
+## Turno 1 {.unnumbered .unlisted}
 
 **Analista (MLSoft):** Hola, buenos días. Soy el director de proyecto de MLSoft y vengo a mantener nuestra primera reunión para conocer vuestras necesidades sobre el nuevo sistema de predicción para el CECOEL y el CECRE
 
@@ -24,7 +30,7 @@ Nosotros ya disponemos de toda la infraestructura física y de telecomunicacione
 
 ¿Por dónde te gustaría empezar a detallar los requisitos?
 
-## Turno 2 {.unnumbered}
+## Turno 2 {.unnumbered .unlisted}
 
 **Analista (MLSoft):** ¿Cuales son los objetivos principales que queréis que cumpla el producto?
 
@@ -38,7 +44,7 @@ En definitiva, buscamos una herramienta de apoyo a la decisión que nos dé marg
 
 ¿Sobre cuál de estos dos módulos te gustaría profundizar primero?
 
-## Turno 3 {.unnumbered}
+## Turno 3 {.unnumbered .unlisted}
 
 **Analista (MLSoft):** ¿Cuanto conocimiento tenéis sobre informática y el uso de modelos de IA?
 
@@ -50,7 +56,7 @@ Precisamente por eso hemos contratado a MLSoft: esperamos vuestro asesoramiento 
 
 ¿Qué información técnica necesitáis de nuestra infraestructura o de nuestros datos para empezar a plantear vuestra propuesta de modelos?
 
-## Turno 4 {.unnumbered}
+## Turno 4 {.unnumbered .unlisted}
 
 **Analista (MLSoft):** Bajo qué criterios deberían mandarse las notificaciones de CECRE a CECOEL?. Sabemos que debe activarse si disminuyen los niveles de generación de energía renovables, pero podríais profundizar más en esto?
 
@@ -68,7 +74,7 @@ Para cada alerta, el sistema no solo debe notificar el evento, sino indicar la *
 
 ¿Necesitáis aclarar algún otro aspecto sobre la integración entre ambos centros o pasamos a detallar los requisitos de los módulos de software?
 
-## Turno 5 {.unnumbered}
+## Turno 5 {.unnumbered .unlisted}
 
 **Analista (MLSoft):** Alguna vez habeis implementado algún otro software parecido en la empresa?
 
@@ -82,7 +88,7 @@ Sin embargo, aquellos desarrollos eran sistemas más rígidos, basados en modelo
 
 1.  [REE demanda - Red Eléctrica](https://demanda.ree.es/)
 
-## Turno 6 {.unnumbered}
+## Turno 6 {.unnumbered .unlisted}
 
 **Analista (MLSoft):** Muy interesante, gracias. Como os imagináis trabajando con un software como el que nos estáis pidiendo?
 
@@ -96,7 +102,7 @@ Sin embargo, aquellos desarrollos eran sistemas más rígidos, basados en modelo
 
 ¿Qué detalles técnicos o funcionales de alguno de estos entornos necesitáis que concretemos más?
 
-## Turno 7 {.unnumbered}
+## Turno 7 {.unnumbered .unlisted}
 
 **Analista (MLSoft):** Que caracterísiticas "user-friendly" quereis que tenga el modo público de la aplicación web?
 
@@ -116,7 +122,7 @@ Por supuesto, este portal público debe estar completamente aislado a nivel de s
 
 ¿Necesitáis concretar algún aspecto sobre la seguridad, el volumen de usuarios o los detalles del Modo Privado?
 
-## Turno 8 {.unnumbered}
+## Turno 8 {.unnumbered .unlisted}
 
 **Analista (MLSoft):** Que tipos de datos deberían recoger los sensores?
 
@@ -138,7 +144,7 @@ Ahora bien, como os comentaba antes, nosotros garantizamos la captura y el almac
 
 ¿Necesitáis conocer el formato o la arquitectura de nuestras bases de datos para diseñar esa ingesta?
 
-## Turno 9 {.unnumbered}
+## Turno 9 {.unnumbered .unlisted}
 
 **Analista (MLSoft):** Sí. De hecho, nos gustaría conocer en detalle la estructura de vuestra base de datos para el proceso de perfilado y el desarrollo de las consultas SQL.
 
@@ -154,7 +160,7 @@ Vuestro sistema deberá conectarse mediante conectores SQL estándar de solo lec
 
 ¿Tenéis alguna duda más sobre el acceso a los datos o queréis pasar a revisar otros requisitos del proyecto?
 
-## Turno 10 {.unnumbered}
+## Turno 10 {.unnumbered .unlisted}
 
 **Analista (MLSoft):** Sobre el histórico de datos, cuales son los datos más antiguos que conservais?
 
@@ -170,7 +176,7 @@ Nosotros ponemos a vuestra disposición todo el histórico completo, pero como e
 
 ¿Tenéis alguna otra consulta sobre los datos o queréis pasar a abordar otros requisitos del proyecto?
 
-## Turno 11 {.unnumbered}
+## Turno 11 {.unnumbered .unlisted}
 
 **Analista (MLSoft):** Quienes deberían estar autorizados para acceder al modo privado de la app y qué conocimientos tienen sobre el funcionamiento de software de IA?
 
@@ -186,7 +192,7 @@ Nosotros ponemos a vuestra disposición todo el histórico completo, pero como e
 
 1.  [Centros de Control Eléctrico - Red Eléctrica](https://www.ree.es/es/operacion/garantia-suministro-electrico/centros-control-cecoel)
 
-## Turno 12 {.unnumbered}
+## Turno 12 {.unnumbered .unlisted}
 
 **Analista (MLSoft):** Que tipo de infraestructura de computación en la nube quereis que usemos para este proyecto?
 
@@ -202,7 +208,7 @@ En cuanto a los detalles técnicos concretos de servidores, capacidad de cómput
 
 ¿Necesitáis alguna aclaración más sobre los requisitos de despliegue o queréis abordar otros aspectos del proyecto?
 
-## Turno 13 {.unnumbered}
+## Turno 13 {.unnumbered .unlisted}
 
 **Analista (MLSoft):** Quereis que los modelos sigan alguna política de la empresa a la hora de responder y dar resultados?
 

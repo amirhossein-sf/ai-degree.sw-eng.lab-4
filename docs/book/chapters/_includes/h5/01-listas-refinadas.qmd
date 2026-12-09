@@ -59,16 +59,6 @@ Para delimitar el alcance, `OPE-02` comprende la visualización operativa genera
 
 ### Restricciones Refinadas
 
-::: {.content-visible when-format="html"}
-::: {.callout-warning}
-## Observaciones recogidas en H4 (@sec-h4-restricciones)
-- **Errata de consenso (`RES-08`):** corregir *«Disponibilidad interrumpida»* por *«Disponibilidad ininterrumpida»*.
-- **Contradicción arquitectónica (`RES-09`):** reconciliar *Google Cloud* con la arquitectura híbrida/segmentada de @sec-h1-entrevista.
-- **Reclasificación (`RES-08` y `RES-10`):** mover disponibilidad `24/7` y precisión `< 1,5 %–2 %` a *Criterios de Rendimiento*.
-- **Omitidas en H3:** valorar incorporar solución **«llave en mano»**, usabilidad sin programación en Modo Privado y limitaciones internas de MLSoft (`3` informáticos, `2` IA, infraestructura TI nueva sin testear).
-:::
-:::
-
 | ID | Elemento Refinado | Estado respecto a H3 |
 | :--- | :--- | :--- |
 | `RES-01` | Presupuesto máx. < 100.000 € | `Mantenido` |
@@ -87,14 +77,6 @@ Para delimitar el alcance, `OPE-02` comprende la visualización operativa genera
 : Lista refinada de restricciones {#tbl-h5-restricciones tbl-colwidths="[14,62,24]"}
 
 ### Criterios de Rendimiento Refinados
-
-::: {.content-visible when-format="html"}
-::: {.callout-warning}
-## Discrepancias recogidas en H4 (@sec-h4-rendimiento)
-- **`REN-01` (telemetría):** corregir `10/15 s` por `12 s` según el anexo y la entrevista.
-- **`REN-03` (reentrenamiento):** reconciliar el reentreno diario consensuado con el reentrenamiento bajo demanda por ingenieros en Modo Privado con validación previa.
-:::
-:::
 
 | ID | Elemento Refinado | Estado respecto a H3 |
 | :--- | :--- | :--- |
