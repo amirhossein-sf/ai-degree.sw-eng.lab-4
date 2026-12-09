@@ -86,7 +86,7 @@ La @tbl-contribuciones-github resume la participación técnica registrada en el
 
 ::: {.content-visible when-format="html"}
 ::: {.callout-note}
-Capturar las vistas de Issues, Pull Requests y actividad en `docs/shared/assets/screenshots/` antes de cerrar la memoria.
+Capturar las vistas de Issues, Pull Requests y actividad en `docs/shared/assets/screenshots/` e incluir un diagrama visual de las ramas antes de cerrar la memoria.
 :::
 :::
 

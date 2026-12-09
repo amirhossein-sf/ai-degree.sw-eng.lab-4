@@ -42,6 +42,7 @@ Las instrucciones y recordatorios de trabajo deben quedar dentro de bloques `con
 - **ProjectLibre (`#4`):** revisar dependencias, ruta crítica, recuento de tareas y evidencias nativas. La Issue está abierta y en curso, asignada a Saeed y Miguel; su responsable previsto es Saeed.
 - **Historial de GitHub:** revisar cifras, oleadas, PRs, atribuciones y estado de Issues antes de cerrar esta sección.
 - **TFEA y seguimiento:** confirmar qué documentación exige identificar al equipo participante y al moderador; verificar las fuentes y evitar repetir el relato de las sesiones.
+- **Diagramas del flujo de trabajo:** incluir el archivo PlantUML de la WBS (`docs/shared/assets/diagrams/wbs.puml`) y un diagrama visual de las ramas de GitHub.
 - **Aprobación y autoría:** confirmar las fechas de firma con los registros originales; no inferirlas de la fecha de entrega.
 - **Capturas de GitHub:** incorporar `github-issues.png`, `github-prs.png` y `github-actividad.png` en `docs/shared/assets/screenshots/`.
 - **Cierre de la entrega:** decidir los enlaces de perfiles del grupo y completar la revisión final del PDF y del ZIP; siguen abiertas las Issues `#20`–`#22`.
