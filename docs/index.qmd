@@ -31,14 +31,14 @@ Saeed O. S. Rusrus
 :::
 :::
 
-# Datos Generales de la Entrega {.unnumbered}
-
 :::: {.content-visible when-format="html"}
-::: {.callout-tip title="Tip: Convención para Notas de Trabajo HTML-Only"}
+::: {.callout-tip}
+## Tip: Convención para Notas de Trabajo HTML-Only
 Las instrucciones y recordatorios de trabajo deben quedar dentro de bloques `content-visible when-format="html"` para que no formen parte del PDF.
 :::
 
-::: {.callout-warning title="Pendientes de revisión del equipo"}
+::: {.callout-warning}
+## Pendientes de revisión del equipo
 - **ProjectLibre (`#4`):** revisar dependencias, ruta crítica, recuento de tareas y evidencias nativas. La Issue está abierta y en curso, asignada a Saeed y Miguel; su responsable previsto es Saeed.
 - **Historial de GitHub:** revisar cifras, oleadas, PRs, atribuciones y estado de Issues antes de cerrar esta sección.
 - **TFEA y seguimiento:** confirmar qué documentación exige identificar al equipo participante y al moderador; verificar las fuentes y evitar repetir el relato de las sesiones.
@@ -49,6 +49,8 @@ Las instrucciones y recordatorios de trabajo deben quedar dentro de bloques `con
 - **Apéndices:** revisar la fidelidad de la transcripción, los metadatos bibliográficos y el inventario final de entregables.
 :::
 ::::
+
+# Datos Generales de la Entrega {.unnumbered}
 
 ## Portada y Control del Documento {.unnumbered}
 
