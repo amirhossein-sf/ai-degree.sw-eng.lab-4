@@ -23,32 +23,15 @@ Grado en Inteligencia Artificial (2026–2027)
 :::
 
 ::: {.cover-authors}
-Amirhossein Saeidifar  
-Miguel Rodríguez Couso  
-Nicolás Pintos González  
+Amirhossein Saeidifar<br>
+Nicolás Pintos González<br>
+Miguel Rodríguez Couso<br>
 Saeed O. S. Rusrus
 :::
 :::
 :::
 
 # Datos Generales de la Entrega {.unnumbered}
-
-::: {.content-visible when-format="html"}
-::: {.callout-warning}
-## Pendientes y decisiones abiertas (Dirección)
-- **Replanificación de ProjectLibre (@sec-planificacion-projectlibre):** Resolver inconsistencias de cronología (fase previa en OneDrive, ancla confirmada de la 1.ª parte de la reunión TFEA presencial en clase el `25/11/2026` `17:30–20:00`, frente a migración a GitHub el `03/12/2026`), disponibilidad/horas (`100 %` / `304 h` con Práctica 4 en paralelo) y dependencias, y rehacer la carga nativa (faltan `.pod`, `.xml` y Gantt válido; PR `#36` retenida). *(Ya ubicado como Capítulo 4 dentro de la Parte I.)*
-- **Cuentas y contacto de miembros (`index.qmd`):** Pendiente recibir y verificar los correos electrónicos y enlaces públicos de GitHub, LinkedIn u otros perfiles de los cuatro integrantes antes de completar la tabla *Miembros del Grupo L*.
-- **Objetivo general (@sec-descripcion-practica):** Evaluar posible ampliación del apartado *Objetivo general*.
-- **Dinámica de Trabajo y Flujo Documental (@sec-dinamica-trabajo):** Evaluar posible ampliación del apartado *Dinámica de Trabajo y Flujo Documental*.
-- **Roles y encuadre Parte I / Parte II (@sec-equipo-trabajo y @sec-roles-simulados):** Afinar de forma concisa y coherente la relación entre integrantes y roles del proyecto, y confirmar los títulos finales de roles.
-- **Proceso real y evidencias (@sec-planificacion-practica):** Asignar y completar el historial previo a GitHub (OneDrive), las capturas de evidencias visuales y el resumen final de actividad en GitHub (Issue `#1` ya cerrada).
-- **Deduplicación en H1 (@sec-h1-supuestos):** Revisar el bloque movido desde @sec-descripcion-practica frente al resto de H1 para evitar repeticiones.
-- **Fecha/contexto de la entrevista (@sec-h1-entrevista):** Indicar cuándo tuvo lugar la entrevista (sesión presencial en clase), alineando fecha y detalles al cerrar la planificación/cronogramas.
-- **Equipo TFEA (@sec-h3-equipo-tfea):** Completar la sección vacía del *Equipo TFEA* en H3 aplicando los roles ficticios del escenario (cliente REE, equipo MLSoft y moderador).
-- **Lista individual pendiente (no bloqueante):** Completar H2 de Amirhossein (`#7`, @sec-h2-amirhossein).
-- **PRs abiertas y cierre (Fase 2, tras sellar `main`):** Revisar y procesar PRs `#31`–`#36` (restaurar filtro HTML-only en `#31`, verificar `RES-03` en `#32`, revisar `#33`–`#35`, rehacer `#36`), completar H5 (`#16`–`#18`), anexos finales (`#20`) y QA/empaquetado (`#21`–`#22`).
-:::
-:::
 
 ## Portada y Control del Documento {.unnumbered}
 
@@ -62,24 +45,22 @@ Saeed O. S. Rusrus
 | **TÍTULO DE LA PRÁCTICA** | Análisis de Requisitos — TFEA (Práctica 3) |
 | **SUBTÍTULO** | Sistema de Predicción de Demanda Eléctrica y Generación Renovable (REE) |
 | **GRUPO** | Grupo L |
-| **FECHA DE ENTREGA** | `2026-12-07` |
+| **FECHA DE ENTREGA** | `2026-12-09` |
 | **VERSIÓN DEL DOCUMENTO** | `v1.0` |
 | **FICHERO ENTREGABLE** | `Grupo_L_Memoria_Practica_3_V1.0.pdf` |
 
 : Datos generales {.unnumbered tbl-colwidths="[30,70]"}
 
-### Miembros del Grupo L {.unnumbered}
+## Miembros del Grupo L {.unnumbered}
 
-@sec-equipo-trabajo
+| Integrante | Rol(es) | Cuentas y Perfiles |
+| :--- | :--- | :--- |
+| **Amirhossein Saeidifar** | Director de proyecto, Analista | |
+| **Nicolás Pintos González** | Responsable de calidad, Analista | |
+| **Miguel Rodríguez Couso** | Redactor documental, Analista | |
+| **Saeed O. S. Rusrus** | Gestor documental, Analista | |
 
-| Integrante | Correo electrónico | GitHub | LinkedIn / Otros |
-| :--- | :--- | :--- | :--- |
-| **Amirhossein Saeidifar** | `[Pendiente]` | `[Pendiente]` | `[Pendiente]` |
-| **Miguel Rodríguez Couso** | `[Pendiente]` | `[Pendiente]` | `[Pendiente]` |
-| **Nicolás Pintos González** | `[Pendiente]` | `[Pendiente]` | `[Pendiente]` |
-| **Saeed O. S. Rusrus** | `[Pendiente]` | `[Pendiente]` | `[Pendiente]` |
-
-: Miembros del grupo y cuentas de contacto {.unnumbered tbl-colwidths="[28,26,22,24]"}
+: Composición del Grupo L y perfiles de contacto {.unnumbered tbl-colwidths="[28,34,38]"}
 
 ---
 
@@ -100,8 +81,11 @@ Saeed O. S. Rusrus
 
 | Versión | Fecha | Descripción del Cambio |
 | :--- | :--- | :--- |
-| `0.1` | `2026-12-03` | Estructura base de la memoria y reparto de módulos del Grupo L. |
-| `0.2` | `2026-12-06` | Borrador técnico completo de los hitos H1–H5 y planificación. |
-| `1.0` | `2026-12-09` | Actualización de metadatos, bibliografía y validación de la memoria. |
+| `v0.1` | `2026-11-18` | **Borrador inicial (OneDrive):** registro íntegro de la entrevista preliminar con el cliente simulado (`REE`). |
+| `v0.2` | `2026-11-23` | **Revisión de alcance (OneDrive):** síntesis de la entrevista y primer borrador de la Solicitud del Proyecto (`H1`). |
+| `v0.3` | `2026-11-25` | **Estructura base y consenso inicial (OneDrive):** adopción de la plantilla oficial e incorporación de listas individuales (`H2`), listas consensuadas en sesión (`H3`) y primer esbozo de miniespecificaciones. |
+| `v0.4` | `2026-12-01` | **Consolidación previa (OneDrive):** unificación de propuestas individuales TFEA y ampliación del borrador preliminar de miniespecificaciones (`H4`). |
+| `v0.5` | `2026-12-03` | **Hito puente — Migración a GitHub (*Docs-as-Code*):** transición a arquitectura modular en `Quarto + Typst` y apertura del control de cambios mediante *Issues* y *Pull Requests* (véase @sec-equipo-metodologia y @sec-historial-github). |
+| `v1.0` | `2026-12-09` | **Versión final de entrega:** integración completa de la planificación en ProjectLibre, los hitos `H1`–`H5`, los anexos y la validación final de calidad (`Grupo_L_Memoria_Practica_3_V1.0.pdf`). |
 
 : Historial de versiones {.unnumbered tbl-colwidths="[10,16,74]"}

@@ -1,0 +1,68 @@
+# Equipo de trabajo, metodología y gestión del proyecto {#sec-equipo-metodologia}
+
+## Composición del Grupo L y Roles Asumidos {#sec-equipo-trabajo}
+
+La práctica ha sido desarrollada por el **Grupo L**, formado por cuatro estudiantes del Grado en Inteligencia Artificial de la Universidad de Santiago de Compostela (curso `2026–2027`). Para estructurar tanto el análisis de requisitos mediante **TFEA** como la elaboración de la documentación técnica, todos los integrantes participan con el rol base de **Analista**, combinado con una responsabilidad funcional específica dentro del equipo (@tbl-equipo-trabajo).
+
+| Miembro                     | Roles                            | Responsabilidades principales                                                                                                                                                                       |
+|:--------------------------- |:-------------------------------- |:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Amirhossein Saeidifar**   | Director de proyecto, Analista   | Coordinación del equipo y planificación del proyecto, definición de la estructura de trabajo, gestión de versiones y control de GitHub, análisis de requisitos y revisión final de los entregables. |
+| **Miguel Rodríguez Couso**  | Redactor documental, Analista    | Toma de contacto y entrevista con el cliente, análisis y redacción de los requisitos del sistema, y elaboración de la documentación técnica.                                                        |
+| **Nicolás Pintos González** | Responsable de calidad, Analista | Entrevista con el cliente, análisis y especificación detallada de requisitos, verificación de consistencia entre documentos y control de calidad de la entrega.                                     |
+| **Saeed O. S. Rusrus**      | Gestor documental, Analista      | Análisis de requisitos, organización de la documentación y referencias del proyecto, gestión de la planificación en ProjectLibre y preparación del paquete de entrega.                              |
+
+: Composición y roles del Grupo L {#tbl-equipo-trabajo tbl-colwidths="[24,26,50]"}
+
+## Evolución del Proceso y Gestión del Proyecto {#sec-metodologia-gestion}
+
+Como criterio de mejora continua del Grupo L, cada entrega recoge de forma explícita el proceso real seguido por el equipo y las lecciones aprendidas respecto a la práctica anterior.
+
+### Línea Base Previa y Lecciones Aprendidas de la Práctica 2
+
+En la Práctica 2, la gestión inicial sobre documentos ofimáticos compartidos sin control de versiones distribuido ni puertas formales de revisión provocó solapamientos de edición, pérdida de trazabilidad entre cambios y retrabajo en la consolidación final. A partir de esa experiencia, para la Práctica 3 se introdujeron protocolos estructurados de división modular, control de cambios y verificación previa a cada integración.
+
+### Etapa Inicial en OneDrive (`18/11/2026` – `02/12/2026`)
+
+Durante las dos primeras semanas, en paralelo al cierre de la Práctica 2, el equipo trabajó sobre un espacio compartido en OneDrive para abordar las primeras actividades de captura de requisitos:
+
+- **Arranque y entrevista preliminar (`18/11/2026`):** Análisis inicial del encargo de Red Eléctrica de España (REE) y celebración de la entrevista presencial con el cliente simulado, registrando la transcripción completa (`Apéndice A`).
+- **Síntesis y Solicitud del Proyecto (`23/11/2026` – `24/11/2026`):** Depuración de las preguntas y respuestas de la entrevista y redacción del primer borrador de la Solicitud del Proyecto (`H1`).
+- **Listas individuales y sesión conjunta TFEA (`25/11/2026`):** Elaboración de las propuestas individuales (`H2`) y celebración en el aula (`17:30–20:00`) de la sesión conjunta de puesta en común para construir las listas consensuadas (`H3`, véase @sec-diseno-simulacion).
+- **Consolidación preliminar (`01/12/2026`):** Unificación de los borradores de listas individuales y redacción de una primera versión de las miniespecificaciones (`H4`) previa a la reorganización del flujo documental.
+
+### Transición a GitHub, Revisión Docente y Consolidación de Roles (`03/12/2026`)
+
+- **Migración a repositorio modular (`03/12/2026`):** Con el objetivo de eliminar conflictos de edición y asegurar la trazabilidad de cada entrega parcial, el proyecto se trasladó a un repositorio Git en GitHub dividido en módulos independientes (`Quarto` + `Typst`) alineados con una estructura interna de paquetes de trabajo (@sec-wbs-interno).
+- **Consolidación de responsabilidades:** Se fijó el reparto definitivo de roles de la @tbl-equipo-trabajo, centralizando en la Dirección del Proyecto el control de alcance, la revisión de integraciones y la verificación final de calidad antes de cerrar cada hito.
+- **Sesión de seguimiento con el profesor (`03/12/2026`, `16:00–17:00`):** El Director de proyecto (Amirhossein Saeidifar) mantuvo una reunión de tutoría con el docente para revisar la evolución organizativa del grupo desde la práctica anterior. A partir de esta revisión, la Dirección aplicó tres mejoras concretas en la gestión del equipo:
+  - **Adaptación de la comunicación interpersonal:** Asumir que el formato de comunicación más efectivo varía según cada persona, ajustando el modo de contacto y seguimiento individual para facilitar la coordinación.
+  - **Reparto de trabajo acorde a perfiles individuales:** Respetar las capacidades, aptitudes y forma de trabajar de cada integrante al asignar tareas, evitando asignaciones uniformes que ignoren las diferencias entre personas.
+  - **Reorganización de canales en WhatsApp sin añadir sobrecarga:** Aunque WhatsApp no es la herramienta idónea para la coordinación técnica, trasladar al equipo a plataformas más complejas (como Microsoft Teams) habría añadido fricción sin aportar valor inmediato. Para aprovechar su accesibilidad y evitar que los mensajes relevantes se perdieran en el flujo diario, se dividió el espacio de la asignatura en dos grupos separados: uno general de trabajo y otro exclusivo para avisos.
+
+## Enfoque *Docs-as-Code* y Flujo de Trabajo Colaborativo {#sec-docs-as-code}
+
+A partir de la migración del `03/12/2026`, la elaboración de la memoria adopta la metodología ***Docs-as-Code***, aplicando a la documentación técnica las mismas prácticas de ingeniería que al desarrollo de software [@gentle2017docs; @chacon2014progit]:
+
+- **Autoría modular en texto plano y compilación reproducible:** Cada sección se redacta en ficheros `.qmd` desacoplados que se ensamblan de forma determinista mediante `Quarto` y el motor tipográfico `Typst` para generar tanto la memoria oficial en `PDF` como una vista de trabajo en `HTML`.
+- **Criterios de aceptación embebidos en origen:** Cada módulo incluye en su cabecera bloques visibles únicamente en la vista `HTML` con su alcance, requisitos del guion y criterios de verificación (*Definition of Done*), facilitando la comprobación antes de cada entrega sin contaminar el documento final.
+- **Aislamiento por ramas y revisión por pares (*Pull Requests*):** La rama principal (`main`) permanece protegida frente a escrituras directas. Cada paquete de trabajo se desarrolla en una rama independiente asociada a su tarea (*Issue*) y requiere superar una revisión formal mediante *Pull Request* antes de integrarse, garantizando coherencia técnica, ausencia de duplicidades y compilación limpia.
+
+## Estructura de Desglose de Trabajo Interna (WBS) y Aislamiento Modular {#sec-wbs-interno}
+
+Para coordinar el trabajo en paralelo de los cuatro integrantes sin colisiones sobre un mismo fichero, el alcance completo se descompuso en `22` paquetes de trabajo internos (`#1`–`#22`), mapeados uno a uno con módulos independientes (@fig-wbs-interno y @tbl-wbs-modulos). Dado que su única finalidad es facilitar la gestión y el reparto operativo dentro del equipo, no se aplican de forma estricta las reglas formales vistas en clase, sino una adaptación flexible pensada para integrarse directamente con las tareas (*Issues*) y ramas de GitHub.
+
+![Estructura de desglose de trabajo interna (WBS) del Grupo L para la Práctica 3.](../../shared/assets/diagrams/wbs.svg){#fig-wbs-interno width=100%}
+
+| Bloque WBS                                      | Tareas (`Issues`) | Módulos y Artefactos Asociados                                                                                              |
+|:----------------------------------------------- |:----------------- |:--------------------------------------------------------------------------------------------------------------------------- |
+| **1.1 Gestión, Preliminares y Planificación**   | `#1`–`#4`         | `docs/index.qmd`, `docs/book/preliminares/*`, `docs/book/chapters/00-planificacion-projectlibre.qmd`, `projectlibre/*` |
+| **1.2 H1 — Solicitud del Proyecto**             | `#5`, `#6`        | `docs/book/chapters/01-solicitud-proyecto.qmd` y `docs/book/chapters/_includes/h1/*`                                       |
+| **1.3 H2 — Listas TFEA Individuales**           | `#7`–`#10`        | `docs/book/chapters/02-listas-individuales.qmd` y `docs/book/chapters/_includes/h2/*`                                      |
+| **1.4 H3 — Listas Consensuadas (Línea Base)**   | `#11`             | `docs/book/chapters/03-listas-consensuadas.qmd`                                                                             |
+| **1.5 H4 — Miniespecificaciones**               | `#12`–`#15`       | `docs/book/chapters/04-miniespecificaciones.qmd` y `docs/book/chapters/_includes/h4/*`                                      |
+| **1.6 H5 — Listas Refinadas y Justificaciones** | `#16`–`#18`       | `docs/book/chapters/05-listas-refinadas.qmd` y `docs/book/chapters/_includes/h5/*`                                          |
+| **1.7 Anexos, Calidad y Entrega Final**         | `#19`–`#22`       | `docs/book/appendices/*`, `docs/shared/bibliography/references.bib`, `pack_deliverables.sh`                                 |
+
+: Resumen de paquetes de trabajo internos (WBS) y aislamiento modular {#tbl-wbs-modulos tbl-colwidths="[30,14,56]"}
+
+El registro detallado de las tareas ejecutadas en GitHub, las oleadas de integración mediante *Pull Requests* y las evidencias visuales del flujo de trabajo se documentan en el @sec-historial-github.

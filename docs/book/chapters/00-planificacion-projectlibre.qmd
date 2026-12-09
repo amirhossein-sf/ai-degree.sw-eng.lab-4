@@ -4,7 +4,7 @@
 ::: {.callout-important}
 ## Alcance, DoD y Criterios QA — Planificación del Proyecto
 - **Entregable obligatorio:** Planificación del proyecto de **4 integrantes** en **ProjectLibre** (`Grupo_L_Planificacion_Practica_3.pod`) cubriendo todos los hitos **H1–H5** hasta la entrega final.
-- **Separación de alcance:** Este capítulo recoge el diseño de la simulación del proyecto, el desarrollo temporal de las sesiones, el calendario base, la asignación de recursos y el cronograma completo (`UID 1–33`), manteniendo las decisiones internas de gestión documental en @sec-planificacion-practica.
+- **Separación de alcance:** Este capítulo recoge el diseño de la simulación del proyecto, el desarrollo temporal de las sesiones, el calendario base, la asignación de recursos y el cronograma completo (`UID 1–33`), manteniendo las decisiones internas de gestión documental en @sec-equipo-metodologia.
 :::
 :::
 

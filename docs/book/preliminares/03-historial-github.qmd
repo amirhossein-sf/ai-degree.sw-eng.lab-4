@@ -1,0 +1,105 @@
+# Historial y gestión en GitHub {#sec-historial-github}
+
+::: {.content-visible when-format="html"}
+::: {.callout-important}
+## Guía de Cierre Final (Solo Vista HTML — Ejecutar antes de compilar el PDF)
+Al completar las últimas *Pull Requests* de esta noche (`#4`, `#20`, `#21` y `#22`), actualizar los campos marcados como `[Completar al cierre]` ejecutando:
+
+```bash
+gh issue list --state all --limit 30
+gh pr list --state all --limit 40
+git shortlog -sn --no-merges && git rev-list --count HEAD
+```
+
+Guardar las capturas finales en `docs/shared/assets/screenshots/` (`github-issues.png`, `github-prs.png` y `github-actividad.png`) y verificar que todas las filas de la @tbl-trazabilidad-github figuren como `Cerrada`.
+
+:::
+
+:::
+
+## Métricas Globales del Repositorio {#sec-metricas-github}
+
+Desde la migración del proyecto a GitHub el `03/12/2026` hasta el cierre de la entrega el `09/12/2026`, toda la evolución de la memoria y de los artefactos asociados quedó registrada de forma auditada en el repositorio del Grupo L. La @tbl-metricas-github sintetiza los indicadores globales de actividad.
+
+| **Indicador de Gestión en GitHub**      | **Valor Registrado**          | **Observaciones**                                                                    |
+| --------------------------------------- | ----------------------------- | ------------------------------------------------------------------------------------ |
+| **Tareas planificadas (*Issues*)**      | `22` (`#1`–`#22`)             | Desglosadas 1 a 1 según la WBS interna (@sec-wbs-interno).                           |
+| **Tareas cerradas al cierre**           | `[22 / 22]`                   | `18` cerradas hasta `PR #42`; `4` pendientes de cierre final (`#4`, `#20`–`#22`).    |
+| ***Pull Requests* tramitadas**          | `[23]` (`#23`–`#[45]`)        | `19` fusionadas hasta `09/12` mañana (`1` descartada por replanificación: `PR #36`). |
+| **Commits totales en `main`**           | `[70+]` (`65` hasta `PR #42`) | Incluye commits de autoría directa, fusiones de PR y controles automáticos.          |
+| **Integraciones directas sin revisión** | `0`                           | Protección activa sobre `main` con reversión automática de *pushes* no autorizados.  |
+
+: Resumen cuantitativo de actividad y control en GitHub {#tbl-metricas-github tbl-colwidths="[34,20,46]"}
+
+## Cronología de Integración por Oleadas {#sec-oleadas-github}
+
+El desarrollo en el repositorio se articuló en cinco oleadas sucesivas de integración sobre la rama `main`, permitiendo validar cada hito antes de avanzar al siguiente bloque (@tbl-oleadas-github).
+
+| **Oleada**   | **Fecha**               | **Hitos / Bloques Integrados**                                            | **Pull Requests Asociadas**           | **Resultado Principal**                                                                           |
+| ------------ | ----------------------- | ------------------------------------------------------------------------- | ------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| **Oleada 0** | `03/12/2026`            | Arranque del repositorio y gobernanza (`#1`)                              | — *(configuración inicial)*           | Estructura modular Quarto/Typst, plantilla de *Issues* y protección de `main`.                    |
+| **Oleada 1** | `05/12/2026`            | Preliminares, `H1`, `H2` (`3/4`) y `H3` (`#2`, `#5`–`#6`, `#8`–`#11`)     | `PR #23`, `PR #24`, `PR #26`–`PR #30` | Línea base congelada de listas consensuadas (`H3`), Solicitud (`H1`) y listas individuales.       |
+| **Oleada 2** | `07/12/2026` *(mañana)* | Miniespecificaciones `H4` y Apéndice A (`#12`–`#15`, `#19`)               | `PR #31`–`PR #35`                     | Especificación completa en lenguaje natural de la línea base y transcripción íntegra.             |
+| **Oleada 3** | `07/12/2026` *(noche)*  | Listas refinadas `H5` y cierre de `H2` (`#7`, `#16`–`#18`)                | `PR #37`–`PR #40`                     | Listas definitivas, justificación de cambios, miniespecificaciones delta y cierre `4/4` de `H2`.  |
+| **Oleada 4** | `08–09/12/2026`         | Depuración de metadatos, estructura modular y cronograma (`#3`)           | `PR #41`, `PR #42`                    | Reorganización en perfiles `book`/`web-only` y fijación del cronograma ProjectLibre (`UID 1–33`). |
+| **Oleada 5** | `09/12/2026` *(cierre)* | Carga nativa `.pod`, anexos finales, QA y paquete ZIP (`#4`, `#20`–`#22`) | `[PR #43–PR #45]`                     | Incorporación de `.pod`, bibliografía/inventario final, auditoría integral y entrega `v1.0`.      |
+
+: Evolución cronológica de las oleadas de integración en `main` {#tbl-oleadas-github tbl-colwidths="[11,15,28,20,26]"}
+
+## Matriz de Trazabilidad (`WBS` → `Issues` → `Pull Requests`) {#sec-trazabilidad-github}
+
+La @tbl-trazabilidad-github documenta la trazabilidad completa entre los `22` paquetes de trabajo de la WBS interna, sus responsables, las *Pull Requests* revisadas y su estado final.
+
+| **Bloque WBS** | **Issue** | **Título del Paquete de Trabajo**                           | **Responsable(s)**           | **PR(s)**          | **Fecha Cierre** | **Estado**  |
+| -------------- | --------- | ----------------------------------------------------------- | ---------------------------- | ------------------ | ---------------- | ----------- |
+| `1.1.1`        | `#1`      | Gobernanza, WBS, esqueleto base y configuración GitHub      | Amirhossein Saeidifar        | —                  | `03/12/2026`     | Cerrada     |
+| `1.1.2`        | `#2`      | Portada, control documental y preliminares                  | Nicolás Pintos González      | `PR #23`           | `05/12/2026`     | Cerrada     |
+| `1.1.3a`       | `#3`      | Especificación canónica del cronograma ProjectLibre         | Amirhossein, Nicolás, Miguel | `PR #25`, `PR #42` | `09/12/2026`     | Cerrada     |
+| `1.1.3b`       | `#4`      | Carga nativa en ProjectLibre (`.pod`)                       | Saeed O. S. Rusrus           | `[PR #43]`         | `09/12/2026`     | `[Cerrada]` |
+| `1.2.1`        | `#5`      | `H1` — Descripción breve del proyecto y objetivos generales | Miguel Rodríguez Couso       | `PR #28`           | `05/12/2026`     | Cerrada     |
+| `1.2.2`        | `#6`      | `H1` — Síntesis curada de la entrevista con el cliente      | Nicolás Pintos González      | `PR #24`           | `05/12/2026`     | Cerrada     |
+| `1.3.1`        | `#7`      | `H2` — Lista individual TFEA (Amirhossein Saeidifar)        | Amirhossein Saeidifar        | `PR #40`           | `07/12/2026`     | Cerrada     |
+| `1.3.2`        | `#8`      | `H2` — Lista individual TFEA (Miguel Rodríguez Couso)       | Miguel Rodríguez Couso       | `PR #29`           | `05/12/2026`     | Cerrada     |
+| `1.3.3`        | `#9`      | `H2` — Lista individual TFEA (Nicolás Pintos González)      | Nicolás Pintos González      | `PR #26`           | `05/12/2026`     | Cerrada     |
+| `1.3.4`        | `#10`     | `H2` — Lista individual TFEA (Saeed O. S. Rusrus)           | Saeed O. S. Rusrus           | `PR #30`           | `05/12/2026`     | Cerrada     |
+| `1.4`          | `#11`     | `H3` — Listas consensuadas globales (línea base congelada)  | Nicolás Pintos González      | `PR #27`           | `05/12/2026`     | Cerrada     |
+| `1.5.1`        | `#12`     | `H4` — Miniespecificaciones de Objetos                      | Miguel Rodríguez Couso       | `PR #33`           | `07/12/2026`     | Cerrada     |
+| `1.5.2`        | `#13`     | `H4` — Miniespecificaciones de Operaciones                  | Miguel Rodríguez Couso       | `PR #34`           | `07/12/2026`     | Cerrada     |
+| `1.5.3`        | `#14`     | `H4` — Miniespecificaciones de Restricciones                | Nicolás Pintos González      | `PR #32`           | `07/12/2026`     | Cerrada     |
+| `1.5.4`        | `#15`     | `H4` — Miniespecificaciones de Criterios de Rendimiento     | Saeed O. S. Rusrus           | `PR #35`           | `07/12/2026`     | Cerrada     |
+| `1.6.1`        | `#16`     | `H5` — Listas TFEA refinadas definitivas                    | Miguel Rodríguez Couso       | `PR #37`           | `07/12/2026`     | Cerrada     |
+| `1.6.2`        | `#17`     | `H5` — Registro y justificación de cambios sobre `H3`       | Miguel Rodríguez Couso       | `PR #38`           | `07/12/2026`     | Cerrada     |
+| `1.6.3`        | `#18`     | `H5` — Miniespecificaciones nuevas y actualizadas           | Nicolás Pintos González      | `PR #39`           | `07/12/2026`     | Cerrada     |
+| `1.7.1`        | `#19`     | Apéndice A — Transcripción íntegra de la entrevista         | Saeed O. S. Rusrus           | `PR #31`           | `07/12/2026`     | Cerrada     |
+| `1.7.2`        | `#20`     | Apéndices finales — Bibliografía e inventario documental    | Saeed, Amirhossein           | `[PR #44]`         | `09/12/2026`     | `[Cerrada]` |
+| `1.7.3`        | `#21`     | Auditoría integral de calidad y trazabilidad (`QA`)         | Amirhossein, Nicolás, Miguel | `[PR #44]`         | `09/12/2026`     | `[Cerrada]` |
+| `1.7.4`        | `#22`     | Compilación final, empaquetado ZIP y entrega                | Saeed, Amirhossein           | `[PR #45]`         | `09/12/2026`     | `[Cerrada]` |
+
+: Matriz completa de trazabilidad en GitHub (`#1`–`#22`) {#tbl-trazabilidad-github tbl-colwidths="[8,7,32,20,12,11,10]"}
+
+## Distribución de Contribuciones y Revisión por Pares {#sec-contribuciones-github}
+
+La @tbl-contribuciones-github resume la participación técnica registrada en el historial de Git (`commits` de autoría directa, ramas de trabajo y revisión de integraciones) para cada miembro del Grupo L.
+
+| **Integrante**              | **Cuenta GitHub**   | **Commits Directos (hasta PR #42)** | **Áreas Principales de Contribución en el Repositorio**                                                                                |
+| --------------------------- | ------------------- | ----------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| **Amirhossein Saeidifar**   | `amirhossein-sf`    | `24` *(+ fusiones)*                 | Arquitectura del repositorio, gobernanza, listas `H2`, revisión de todas las PRs (`#23`–`#42`), ajustes de calidad y cierre editorial. |
+| **Nicolás Pintos González** | `n-pintos`          | `9`                                 | Preliminares, entrevista curada `H1`, listas `H2`/`H3`, miniespecificaciones `H4` (restricciones) y `H5` (delta).                      |
+| **Miguel Rodríguez Couso**  | `miguel-rodriguez0` | `7`                                 | Descripción y objetivos `H1`, lista `H2`, miniespecificaciones `H4` (objetos/operaciones) y refinamiento `H5` (`#16`–`#17`).           |
+| **Saeed O. S. Rusrus**      | `saeedrasras`       | `4`                                 | Lista `H2`, criterios de rendimiento `H4` (`#15`), transcripción íntegra (`Apéndice A`) y carga nativa en ProjectLibre (`#4`).         |
+
+: Participación registrada en el historial de GitHub por integrante {#tbl-contribuciones-github tbl-colwidths="[24,18,16,42]"}
+
+## Evidencias Visuales del Flujo en GitHub {#sec-evidencias-github}
+
+Las figuras siguientes recogen las evidencias verificables del seguimiento de tareas, la revisión por pares mediante *Pull Requests* y la actividad de integración sobre el repositorio:
+
+::: {.content-visible when-format="html"}
+![Estado de las tareas del repositorio en GitHub.](../../shared/assets/screenshots/github-issues.png){#fig-github-issues width=95%}
+
+![Pull Requests del repositorio.](../../shared/assets/screenshots/github-prs.png){#fig-github-prs width=95%}
+
+![Actividad de contribución en GitHub.](../../shared/assets/screenshots/github-actividad.png){#fig-github-actividad width=95%}
+:::
+
+[Capturas de GitHub pendientes de incorporación en la versión PDF.]
