@@ -18,16 +18,21 @@ bibliography:
   - shared/bibliography/course-references.bib
 
 book:
+  author: |
+    Amirhossein Saeidifar\
+    Nicolás Pintos González\
+    Miguel Rodríguez Couso\
+    Saeed O. S. Rusrus
   chapters:
     - index.qmd
     - part: "Información sobre la práctica a realizar"
       chapters:
         - book/preliminares/01-descripcion-practica.qmd
-        - book/preliminares/02-equipo-trabajo.qmd
-        - book/preliminares/03-planificacion-practica.qmd
-        - book/chapters/00-planificacion-projectlibre.qmd
+        - book/preliminares/02-equipo-metodologia.qmd
+        - book/preliminares/03-historial-github.qmd
     - part: "Desarrollo de la práctica"
       chapters:
+        - book/chapters/00-planificacion-projectlibre.qmd
         - book/chapters/01-solicitud-proyecto.qmd
         - book/chapters/02-listas-individuales.qmd
         - book/chapters/03-listas-consensuadas.qmd
