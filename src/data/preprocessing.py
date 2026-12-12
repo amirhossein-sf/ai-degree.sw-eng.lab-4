@@ -9,6 +9,7 @@ from __future__ import annotations
 
 from collections.abc import Callable
 from dataclasses import dataclass
+import math
 
 import pandas as pd
 
@@ -16,6 +17,17 @@ DATE_COLUMN: str = "Hora"
 TARGET_COLUMN: str = "Real"
 REQUIRED_COLUMNS: tuple[str, str] = (DATE_COLUMN, TARGET_COLUMN)
 PREPROCESSED_ATTR: str = "preprocessed"
+
+STRATEGY_DROP: str = "drop"
+STRATEGY_MEAN: str = "mean"
+STRATEGY_ROLLING_MEDIAN: str = "rolling_median"
+STRATEGY_CONSTANT: str = "constant"
+VALID_STRATEGIES: tuple[str, ...] = (
+    STRATEGY_DROP,
+    STRATEGY_MEAN,
+    STRATEGY_ROLLING_MEDIAN,
+    STRATEGY_CONSTANT,
+)
 
 
 class PreprocessingError(ValueError):
@@ -180,3 +192,255 @@ def filter_and_detect_missing(
     filtered = filter_real_demand(df)
     report = detect_missing_values(filtered, notify=notify, output_fn=output_fn)
     return filtered, report
+
+
+def handle_missing_values(
+    df: pd.DataFrame,
+    strategy: str,
+    *,
+    window_size: int | None = None,
+    constant_value: float | None = None,
+) -> pd.DataFrame:
+    """Aplica la estrategia elegida para tratar valores inexistentes.
+
+    Args:
+        df: DataFrame filtrado (o bruto, se filtra a ``Hora`` y ``Real``).
+        strategy: Estrategia a aplicar: ``"drop"``, ``"mean"``,
+            ``"rolling_median"`` o ``"constant"``.
+        window_size: Tamaño entero de la ventana temporal (>= 1), obligatorio
+            para ``"rolling_median"``.
+        constant_value: Valor numérico finito de relleno, obligatorio para
+            ``"constant"``.
+
+    Returns:
+        DataFrame preprocesado con únicamente ``Hora`` y ``Real``, ordenado
+        cronológicamente, sin nulos y marcado como preprocesado.
+
+    Raises:
+        PreprocessingError: Si la estrategia o parámetros son inválidos o el
+            tratamiento no logra dejar un dataset válido sin nulos.
+    """
+    if strategy not in VALID_STRATEGIES:
+        allowed = ", ".join(VALID_STRATEGIES)
+        raise PreprocessingError(
+            f"Estrategia no válida '{strategy}'. Opciones permitidas: {allowed}."
+        )
+
+    result = filter_real_demand(df)
+
+    if strategy == STRATEGY_DROP:
+        result = result.dropna(subset=list(REQUIRED_COLUMNS))
+        if result.empty:
+            raise PreprocessingError(
+                "No quedan filas válidas tras eliminar los registros con nulos."
+            )
+    else:
+        # Las fechas nulas no pueden imputarse con métricas de demanda.
+        result = result.dropna(subset=[DATE_COLUMN])
+        if result.empty:
+            raise PreprocessingError(
+                "No quedan filas con fecha válida en 'Hora' tras filtrar nulos."
+            )
+        result = result.sort_values(by=DATE_COLUMN).reset_index(drop=True)
+
+        if strategy == STRATEGY_MEAN:
+            if result[TARGET_COLUMN].dropna().empty:
+                raise PreprocessingError(
+                    "No se puede calcular la media: todos los valores de "
+                    f"'{TARGET_COLUMN}' son nulos."
+                )
+            mean_val = float(result[TARGET_COLUMN].mean())
+            result[TARGET_COLUMN] = result[TARGET_COLUMN].fillna(mean_val)
+
+        elif strategy == STRATEGY_ROLLING_MEDIAN:
+            if (
+                window_size is None
+                or isinstance(window_size, bool)
+                or not isinstance(window_size, int)
+                or window_size < 1
+            ):
+                raise PreprocessingError(
+                    "El tamaño de la ventana temporal debe ser un entero >= 1."
+                )
+            if result[TARGET_COLUMN].dropna().empty:
+                raise PreprocessingError(
+                    "No se puede calcular la mediana de ventana: todos los "
+                    f"valores de '{TARGET_COLUMN}' son nulos."
+                )
+            rolling_median = (
+                result[TARGET_COLUMN]
+                .rolling(window=window_size, min_periods=1, center=True)
+                .median()
+            )
+            result[TARGET_COLUMN] = result[TARGET_COLUMN].fillna(rolling_median)
+            if bool(result[TARGET_COLUMN].isna().any()):
+                raise PreprocessingError(
+                    f"La ventana temporal de tamaño {window_size} no cubre "
+                    "todos los huecos consecutivos de nulos. Aumenta el "
+                    "tamaño de ventana o elige otra estrategia."
+                )
+
+        elif strategy == STRATEGY_CONSTANT:
+            if (
+                constant_value is None
+                or isinstance(constant_value, bool)
+                or not isinstance(constant_value, (int, float))
+                or not math.isfinite(float(constant_value))
+            ):
+                raise PreprocessingError(
+                    "El valor constante de relleno debe ser un número finito."
+                )
+            result[TARGET_COLUMN] = result[TARGET_COLUMN].fillna(
+                float(constant_value)
+            )
+
+    result = result.sort_values(by=DATE_COLUMN).reset_index(drop=True)
+    result.attrs[PREPROCESSED_ATTR] = True
+    return result
+
+
+def _ask_confirmation(
+    prompt: str,
+    *,
+    input_fn: Callable[[str], str],
+    output_fn: Callable[[str], None],
+) -> bool:
+    """Solicita confirmación explícita (s/n) por consola."""
+    while True:
+        answer = input_fn(prompt).strip().lower()
+        if answer in {"s", "si", "sí"}:
+            return True
+        if answer in {"n", "no"}:
+            return False
+        output_fn("[ERROR] Respuesta no válida. Introduce 's' (sí) o 'n' (no).")
+
+
+def run_missing_values_menu(
+    df: pd.DataFrame,
+    *,
+    input_fn: Callable[[str], str] = input,
+    output_fn: Callable[[str], None] = print,
+) -> pd.DataFrame:
+    """Ejecuta el flujo de filtrado, alerta y menú por consola para nulos.
+
+    Muestra las opciones de tratamiento de nulos, solicita confirmación antes
+    de aplicar la operación, informa del éxito y captura errores permitiendo
+    modificar la opción y reintentar.
+
+    Args:
+        df: DataFrame cargado desde CSV.
+        input_fn: Función de lectura por consola (por defecto ``input``).
+        output_fn: Función de escritura por consola (por defecto ``print``).
+
+    Returns:
+        DataFrame preprocesado (solo ``Hora`` y ``Real``, ordenado y sin nulos).
+    """
+    filtered_df, report = filter_and_detect_missing(
+        df,
+        notify=True,
+        output_fn=output_fn,
+    )
+
+    if not report.has_missing:
+        clean_df = filtered_df.sort_values(by=DATE_COLUMN).reset_index(drop=True)
+        clean_df.attrs[PREPROCESSED_ATTR] = True
+        output_fn(
+            "[ÉXITO] Preprocesado completado: el dataset filtrado no contiene "
+            f"valores nulos ({len(clean_df)} filas listas para separación)."
+        )
+        return clean_df
+
+    while True:
+        output_fn(
+            "\n=== Menú de tratamiento de valores inexistentes ===\n"
+            "1. Eliminar filas con valores nulos\n"
+            "2. Rellenar con la media de 'Real'\n"
+            "3. Rellenar con la mediana de una ventana temporal\n"
+            "4. Rellenar con un valor constante"
+        )
+        choice = input_fn("Selecciona una opción (1-4): ").strip()
+
+        strategy: str
+        window_size: int | None = None
+        constant_value: float | None = None
+        summary: str
+
+        if choice == "1":
+            strategy = STRATEGY_DROP
+            summary = "eliminar todas las filas con valores nulos"
+        elif choice == "2":
+            strategy = STRATEGY_MEAN
+            summary = f"rellenar nulos de '{TARGET_COLUMN}' con la media"
+        elif choice == "3":
+            strategy = STRATEGY_ROLLING_MEDIAN
+            raw_window = input_fn(
+                "Introduce el tamaño de la ventana temporal "
+                "(número de registros, entero >= 1): "
+            ).strip()
+            try:
+                window_size = int(raw_window)
+            except ValueError:
+                output_fn(
+                    "[ERROR] Tamaño de ventana inválido: debe ser un número "
+                    "entero. Puedes modificar la opción y reintentar."
+                )
+                continue
+            summary = (
+                f"rellenar nulos de '{TARGET_COLUMN}' con la mediana móvil "
+                f"(ventana={window_size})"
+            )
+        elif choice == "4":
+            strategy = STRATEGY_CONSTANT
+            raw_constant = input_fn(
+                f"Introduce el valor numérico constante para '{TARGET_COLUMN}': "
+            ).strip().replace(",", ".")
+            try:
+                constant_value = float(raw_constant)
+            except ValueError:
+                output_fn(
+                    "[ERROR] Valor constante inválido: debe ser un número. "
+                    "Puedes modificar la opción y reintentar."
+                )
+                continue
+            summary = (
+                f"rellenar nulos de '{TARGET_COLUMN}' con el valor constante "
+                f"{constant_value}"
+            )
+        else:
+            output_fn(
+                "[ERROR] Opción no válida. Selecciona un número entre 1 y 4 "
+                "para reintentar."
+            )
+            continue
+
+        confirmed = _ask_confirmation(
+            f"Vas a {summary}. ¿Confirmar y aplicar? (s/n): ",
+            input_fn=input_fn,
+            output_fn=output_fn,
+        )
+        if not confirmed:
+            output_fn(
+                "[INFO] Operación cancelada. Puedes elegir otra opción y "
+                "reintentar."
+            )
+            continue
+
+        try:
+            processed_df = handle_missing_values(
+                filtered_df,
+                strategy=strategy,
+                window_size=window_size,
+                constant_value=constant_value,
+            )
+        except PreprocessingError as exc:
+            output_fn(
+                f"[ERROR] No se pudo aplicar el tratamiento: {exc} "
+                "Puedes modificar la opción y reintentar."
+            )
+            continue
+
+        output_fn(
+            f"[ÉXITO] Tratamiento aplicado correctamente ({summary}). "
+            f"Filas finales: {len(processed_df)} | Valores nulos restantes: 0."
+        )
+        return processed_df
