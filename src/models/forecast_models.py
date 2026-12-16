@@ -180,20 +180,28 @@ class LinearRegressor(_StepModel):
         self._regressor: Any = None
 
     def fit(self, train_data: pd.DataFrame) -> "LinearRegressor":
-        """Ajusta la regresión sobre filas supervisadas (paso + retardos causales)."""
-        super().fit(train_data)
-        if len(self._by_step) <= max(self.lags):
-            raise ModelContractError(f"Serie demasiado corta para los retardos pedidos: se necesitan más de {max(self.lags)} pasos distintos en train.")
-        rows, targets = [], []
-        for idx in sorted(self._by_step):
-            if all(idx - lag in self._by_step for lag in self.lags):
-                rows.append([idx] + [self._by_step[idx - lag] for lag in self.lags])
-                targets.append(self._by_step[idx])
-        if len(rows) < 2:
-            raise ModelContractError("No hay suficientes filas supervisadas para ajustar la regresión.")
-        from sklearn.linear_model import LinearRegression
+        """Ajusta la regresión sobre filas supervisadas (paso + retardos causales).
 
-        self._regressor = LinearRegression().fit(rows, targets)
+        Solo queda marcado como entrenado si toda la validación y el ajuste de
+        scikit-learn terminan con éxito: un fallo lo deja sin entrenar.
+        """
+        try:
+            super().fit(train_data)
+            if len(self._by_step) <= max(self.lags):
+                raise ModelContractError(f"Serie demasiado corta para los retardos pedidos: se necesitan más de {max(self.lags)} pasos distintos en train.")
+            rows, targets = [], []
+            for idx in sorted(self._by_step):
+                if all(idx - lag in self._by_step for lag in self.lags):
+                    rows.append([idx] + [self._by_step[idx - lag] for lag in self.lags])
+                    targets.append(self._by_step[idx])
+            if len(rows) < 2:
+                raise ModelContractError("No hay suficientes filas supervisadas para ajustar la regresión.")
+            from sklearn.linear_model import LinearRegression
+
+            self._regressor = LinearRegression().fit(rows, targets)
+        except Exception:
+            self._is_fitted = False
+            raise
         return self
 
     def _lag_value(self, step_idx: int, extended: dict[int, float], lag: int) -> float:

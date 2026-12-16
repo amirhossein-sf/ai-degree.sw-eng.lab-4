@@ -77,3 +77,5 @@ Solo se reclaman patrones localizables en el código:
 | Interfaz gráfica de operación (`US #4`/`US #5` del backlog, anticipada en el incremento) | `src/ui/app.py`, `src/__main__.py` | Arquitectura (fachada fina) |
 
 **Alcance del incremento.** El incremento implementado cubre el flujo completo de la `US #2` (carga → preprocesado → división → modelos → métricas → optimización → persistencia → GUI, incluida la puerta de entrada `python -m src`). Las historias `US #3`–`#7` siguen en el Product Backlog sin ejecutar como historias de sprint: constan como `NEW` en @fig-backlog (@sec-uso-scrum) y la `US #20` vive en el Sprint Práctica 5: su capacidad de carga/visualización/optimización está anticipada en el incremento por la GUI, la persistencia y el optimizer, pero eso **no** las da por entregadas como historias.
+
+La comparación de librerías y la investigación de ARIMA previstas en la `US #2` no se han omitido en silencio: se trasladaron a la Práctica 5 (tarea #32), según la retrospectiva del 15/12.

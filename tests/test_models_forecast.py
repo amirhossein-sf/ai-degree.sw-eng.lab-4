@@ -81,3 +81,20 @@ def test_invalid_params_and_contract_errors() -> None:
     for bad in bad_frames:
         with pytest.raises(ModelContractError):
             Naive().fit(bad)
+
+
+def test_linear_failed_fit_leaves_unfitted() -> None:
+    """Un fit fallido no marca el modelo como entrenado ni deja regresor nulo."""
+    too_short = LinearRegressor(lags=(1, 2, 3))
+    with pytest.raises(ModelContractError):
+        too_short.fit(frame([1, 2, 3]))
+    assert not too_short.is_fitted
+    with pytest.raises(ModelNotFittedError):
+        too_short.predict(future(1))
+
+    few_rows = LinearRegressor(lags=(1, 2, 3))
+    with pytest.raises(ModelContractError):
+        few_rows.fit(frame([1, 2, 3, 4]))
+    assert not few_rows.is_fitted
+    with pytest.raises(ModelNotFittedError):
+        few_rows.predict(future(1))
