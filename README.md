@@ -1,112 +1,160 @@
-# Desarrollo Ágil con Scrum — Práctica 4 (Grupo L)
+# Previsión de demanda eléctrica (REE / MLSoft)
 
-> **Universidad de Santiago de Compostela · Grado en Inteligencia Artificial (`2026–2027`)**  
-> **Materia:** Ingeniería del Software · **Entrega:** `2026-12-22 23:59`
+Aplicación Python con interfaz Streamlit para cargar y validar un CSV de demanda eléctrica, preprocesar valores nulos, dividir la serie de forma cronológica, entrenar modelos de previsión, evaluarlos con MAE/RMSE/MAPE, optimizar por rejilla y persistir el modelo con joblib.
 
-Aplicación Python con interfaz gráfica para predicción de series temporales (caso **REE / MLSoft**) desarrollada bajo el marco **Scrum** con **Taiga**, **Git** y **GitHub**.
+> **Curso:** Ingeniería del Software · **Práctica:** 4 · **Grupo:** L
+> **Fecha:** 2026-12-22 · **Repositorio:** `lab-4-scrum`
+> **Memoria académica:** `docs/` (PDF con `quarto render docs --to typst`)
 
 ---
 
-## Guía de Instalación y Despliegue *(Entregable Software)*
+## Qué hace la aplicación
 
-**Requisitos:** Python 3.12 o superior y `pip`.
+El flujo completo vive en `src/`; la GUI es una capa fina sobre esos módulos:
+
+- **Carga y validación** (`src/data/loader.py`): detecta el formato del CSV, exige las columnas `Hora` y `Real`, convierte tipos y ordena por fecha.
+- **Preprocesado** (`src/data/preprocessing.py`): filtra a `Hora`/`Real`, informa de nulos y los trata con `drop`, `mean`, `rolling_median` (ventana) o `constant`.
+- **División** (`src/data/splitter.py`): separación temporal entrenamiento/test, siempre ordenada y sin barajar; acepta tamaños en filas o en duración (`30d`, `24h`, `12M`...).
+- **Modelos** (`src/models/forecast_models.py`): `Naive`, `SeasonalNaive(k)`, `MovingAverage(k)` y `LinearRegressor(lags)`. El periodo estacional es `k × paso detectado`, nunca un 288 fijo.
+- **Métricas** (`src/evaluation/metrics.py`): MAE y RMSE primarias; MAPE secundario zero-safe en porcentaje (excluye las observaciones con objetivo cero y devuelve 0 si todas son cero).
+- **Optimización** (`src/evaluation/optimizer.py`): rejilla completa con selección por mínimo MAPE y RMSE como desempate.
+- **Persistencia** (`src/models/persistence.py`): guardar y cargar modelos `.joblib`, y reentrenar conservando clase y parámetros.
+- **GUI** (`src/ui/app.py`): una única página Streamlit con seis apartados.
+
+---
+
+## Requisitos e instalación
+
+Python 3.12, la versión que fija la CI del repositorio (ver `scripts/check-ci-workflow.py`). Las dependencias están declaradas en `requirements.txt`: `pandas`, `numpy`, `scikit-learn`, `streamlit` y `pytest`.
 
 ```bash
-# 1. Crear y activar el entorno virtual (en el directorio raíz del repositorio)
+# 1. Crear y activar el entorno virtual (desde la raíz del repositorio)
 python3 -m venv .venv
 source .venv/bin/activate        # En Windows: .venv\Scripts\activate
 
-# 2. Instalar las dependencias declaradas
+# 2. Instalar las dependencias
 pip install -r requirements.txt
-
-# 3. Ejecutar la aplicación (comando exacto, desde la raíz del repositorio)
-python -m src
 ```
-
-El comando `python -m src` lanza la interfaz Streamlit (`src/ui/app.py`) en el navegador local. Como alternativa equivalente: `streamlit run src/ui/app.py`. Las funcionalidades de datos, modelos y evaluación viven en `src/data`, `src/models` y `src/evaluation` y no requieren servicios externos.
 
 ---
 
-## Manual de Usuario *(Entregable Software)*
+## Arranque rápido
 
-La aplicación es una única página Streamlit con seis apartados numerados (1 a 6). Las capturas siguientes se tomaron el 2026-12-16 desde la propia GUI sobre una porción demo de 5000 filas del dataset real.
+```bash
+# GUI Streamlit (src/ui/app.py) en el navegador local
+python -m src
 
-### 1. Carga de CSV
+# Equivalente directo
+streamlit run src/ui/app.py
 
-Sube un archivo CSV de demanda con el selector de ficheros o escribe la ruta a un CSV en este equipo y pulsa «Cargar CSV». El archivo debe contener al menos las columnas `Hora` y `Real`. Si los datos son inválidos, la aplicación muestra el error en pantalla sin interrumpirse.
+# Smoke del pipeline: entrena la rejilla, guarda/carga el óptimo y lo reentrena
+python -m src.evaluation.pipeline --smoke
+
+# Pruebas
+pytest
+```
+
+`python -m src` ejecuta `src/__main__.py`, que arranca Streamlit sobre `src/ui/app.py`. No se necesitan servicios externos.
+
+---
+
+## Manual de la GUI
+
+`python -m src` abre una única página con seis apartados numerados. Las capturas son de la propia GUI, tomadas el 2026-12-16 sobre una porción demo de 5000 filas del dataset real.
+
+### 1. Cargar datos
+
+Sube un CSV con el selector de ficheros o escribe una ruta local y pulsa «Cargar CSV». El loader exige las columnas `Hora` y `Real` (formato detallado en [Usar tus propios datos](#usar-tus-propios-datos)). Si el fichero es inválido, el error se muestra en pantalla sin interrumpir la aplicación.
 
 ![Carga de CSV](docs/shared/assets/screenshots/app-us2-01-carga.png)
 
-*Captura de la propia GUI (2026-12-16, porción demo de 5000 filas): se ve el banner «CSV cargado: 5000 filas».*
+### 2. Informe de nulos y preprocesado
 
-### 2. Vista previa e informe de nulos
-
-Tras cargar, la vista previa muestra las primeras filas. El informe de nulos cuenta los valores ausentes en `Hora` y en `Real` y el número de filas afectadas.
-
-### 3. Estrategia de preprocesado
-
-Elige una estrategia (eliminar filas, rellenar con la media, rellenar con mediana móvil indicando la ventana, o rellenar con una constante indicando el valor), marca la casilla de confirmación y pulsa «Aplicar preprocesado». Sin confirmación, el botón permanece deshabilitado.
+Tras cargar se muestran la vista previa (texto y tabla) y cuatro métricas del informe de nulos: filas totales, nulos en `Hora`, nulos en `Real` y filas afectadas. Elige la estrategia (`drop`, `mean`, `rolling_median` con su ventana o `constant` con su valor), marca la casilla de confirmación y pulsa «Aplicar preprocesado»; sin confirmación el botón permanece deshabilitado.
 
 ![Estrategia de preprocesado](docs/shared/assets/screenshots/app-us2-03-preprocesado.png)
 
-*Captura de la propia GUI (2026-12-16, porción demo de 5000 filas): informe de nulos, estrategia elegida, confirmación marcada y banner de éxito visibles.*
+### 3. División cronológica train/test
 
-### 4. División cronológica
-
-Indica el número de filas de entrenamiento y de test y pulsa «Dividir». La división es temporal y cronológica (nunca aleatoria) y muestra los tamaños resultantes.
+Aparece solo tras el preprocesado. Indica las filas de entrenamiento y de test (por defecto 70/30) y pulsa «Dividir (cronológico)». La división es temporal, nunca aleatoria, y muestra los tamaños resultantes.
 
 ![División cronológica](docs/shared/assets/screenshots/app-us2-04-division.png)
 
-*Captura de la propia GUI (2026-12-16, porción demo de 5000 filas): tamaños 3500/1500 y banner «Train: 3500 filas · Test: 1500 filas (sin barajar)» visibles.*
+### 4. Modelo y horizonte
 
-### 5. Modelo, horizonte, entrenamiento y métricas
-
-Elige el modelo (Naive, SeasonalNaive con su `k` estacional, MovingAverage con su ventana `k`, o LinearRegressor con sus retardos), indica el horizonte de pronóstico y pulsa «Entrenar modelo seleccionado». La tabla de métricas muestra MAE, RMSE y MAPE en validación, junto al gráfico de la serie real frente a la predicha y el pronóstico futuro del horizonte elegido.
+Elige el modelo: `Naive`, `SeasonalNaive` (con `k` estacional), `MovingAverage` (con ventana `k`) o `LinearRegressor` (con retardos separados por comas). Indica el horizonte de pronóstico y pulsa «Entrenar modelo seleccionado». Se muestran la tabla MAE/RMSE/MAPE sobre test, el gráfico de la serie real frente a la predicha y el pronóstico futuro del horizonte elegido.
 
 ![Modelo, entrenamiento y métricas](docs/shared/assets/screenshots/app-us2-02-entrenamiento.png)
 
-*Captura de la propia GUI (2026-12-16): la tabla de métricas MAE/RMSE/MAPE del modelo entrenado es visible en esta captura.*
+### 5. Optimización por rejilla
 
-### 6. Optimización, guardado, carga y reentrenamiento
-
-Con «Optimizar (rejilla completa)» se entrena la rejilla de modelos y se muestra la tabla ordenada de métricas y el modelo optimizado (mínimo MAPE, con RMSE como desempate). Después puedes guardar el modelo en una ruta `.joblib`, cargarlo de nuevo o reentrenarlo sobre los datos preprocesados cargados.
+«Optimizar (rejilla completa)» evalúa los 11 candidatos de `default_grid()`: `Naive`; `SeasonalNaive` con `k` = 1, 12 y 288; `MovingAverage` con `k` = 1, 3, 6 y 12; y `LinearRegressor` con retardos (1), (1, 2) y (1, 2, 3). Muestra la tabla ordenada por MAPE (desempate RMSE) y las métricas del modelo óptimo.
 
 ![Modelo optimizado](docs/shared/assets/screenshots/app-us2-05-optimizacion.png)
 
-*Captura de la propia GUI (2026-12-16, porción demo de 5000 filas): tabla ordenada de la rejilla y métrica del modelo optimizado visibles.*
+### 6. Guardar, cargar y reentrenar
+
+Con la ruta `.joblib` indicada puedes guardar el modelo actual (optimizado, entrenado o cargado), cargarlo de nuevo o reentrenarlo sobre los datos preprocesados. La metadata del modelo cargado se muestra en JSON.
+
+*Sin captura: descrito en texto.*
 
 ---
 
-## Estructura del Repositorio
+## Usar tus propios datos
+
+`load_demand_csv` acepta:
+
+- Extensión `.csv` y codificación UTF-8.
+- Separador detectado automáticamente entre coma, punto y coma, tabulador y barra vertical; la primera fila es la cabecera.
+- Columnas obligatorias: `Hora` (fecha/hora convertible con pandas) y `Real` (numérica).
+- Columnas opcionales numéricas: `Prevista` y `Programada` (se cargan, pero nunca se usan como predictoras).
+- Las filas se ordenan por `Hora`. Las fechas no convertibles quedan como `NaT` y los valores no numéricos como `NaN`, que el preprocesado trata después como nulos.
+- Un fichero vacío, sin cabecera válida o con extensión distinta de `.csv` produce un error visible en la GUI.
+
+---
+
+## Datos de demostración
+
+`data/sample/dataset_demo.csv` contiene la cabecera y las primeras 200 filas de datos de `Dataset_Prevision_Demanda.csv`:
+
+```text
+Hora,Real,Prevista,Programada
+```
+
+Para probar la aplicación con él: en «1. Cargar datos» escribe `data/sample/dataset_demo.csv` en el campo de ruta y pulsa «Cargar CSV». Después aplica un preprocesado, divide (con 200 filas, los valores por defecto son 140 de entrenamiento y 60 de test) y entrena u optimiza. El smoke del pipeline no usa este fichero: genera datos sintéticos en memoria.
+
+---
+
+## Pruebas
+
+```bash
+pytest
+```
+
+`pyproject.toml` fija `testpaths = ["tests"]`. Alcance actual de la suite:
+
+- `tests/test_loader.py`: carga, conversión de tipos, previsualización y errores de CSV.
+- `tests/test_metrics.py`: MAE, RMSE y política zero-safe de MAPE.
+- `tests/test_models_forecast.py`: los cuatro modelos y el contrato de datos.
+- `tests/test_pipeline.py`: optimizador, persistencia, reentrenamiento y smoke del pipeline.
+
+No hay pruebas automatizadas de la GUI Streamlit (`src/ui/app.py`).
+
+---
+
+## Estructura del proyecto
 
 ```text
 .
-├── README.md        # Guía de instalación y manual de usuario del software
-├── src/             # Código fuente de la aplicación Python + GUI
-├── tests/           # Pruebas del software (Python)
-└── docs/
-    ├── index.qmd    # Portada Quarto
-    ├── book/        # Preliminares, capítulos y anexos del PDF
-    ├── shared/      # Activos y bibliografía compartidos
-    ├── web-only/    # Referencias y avisos excluidos del PDF
-    ├── scrum/       # Archivo HTML por sesiones y materiales generales
-    └── _extensions/ # Extensiones Quarto del proyecto
+├── README.md
+├── requirements.txt
+├── data/sample/          # CSV de demostración (cabecera + 200 filas)
+├── src/
+│   ├── data/             # loader.py, preprocessing.py, splitter.py
+│   ├── models/           # base.py, forecast_models.py, persistence.py
+│   ├── evaluation/       # metrics.py, optimizer.py, pipeline.py
+│   └── ui/               # app.py (GUI Streamlit)
+├── tests/                # Suite pytest
+├── docs/                 # Memoria Quarto y capturas compartidas
+└── scripts/              # check-placeholders.sh, check-ci-workflow.py, ...
 ```
-
-Dentro de `docs/scrum/`, las actas se agrupan en `sessions/YYYY-MM-DD/`, el calendario en `sessions/`, las plantillas en `general/` y los PDF locales ignorados por Git en `pdfs/`.
-
-## Compilación de la Memoria (`docs/`)
-
-```bash
-# Vista HTML de trabajo (incluye referencias oficiales y guías internas)
-quarto preview docs --profile web --to quarto-kit-html
-
-# Compilar memoria oficial en PDF vía Typst (_book/Grupo_L_Memoria_Practica_4_V1.0.pdf)
-quarto render docs --to typst
-```
-
-## Flujo de Colaboración
-
-- **Scrum (Taiga):** Toda la planificación y ejecución del desarrollo software (`US #1`–`#7`, Sprints, tareas y *Burndown*) se gestiona en Taiga.
-- **Memoria académica (GitHub Issues):** Los *Issues* de GitHub se reservan exclusivamente para los entregables de `docs/` y la gestión global.
-- **Pull Requests (código y documentación):** Trabajar en ramas dedicadas (`feat/...`, `fix/...`, `docs/...`), usar prefijos *Conventional Commits* y abrir **Pull Request** hacia `main` utilizando `.github/pull_request_template.md`.
