@@ -27,7 +27,7 @@ wbsDiagram {
 
 ** 1.1 Gestión y Preliminares
 *** 1.1.1 Gestión [Internal]\n(docs/_quarto*.yml · wbs.puml · GitHub Issues/PRs)
-*** 1.1.2 Portada, Descripción, Equipo y Metodología\n(docs/index.qmd · docs/book/preliminares/01–02.qmd)
+*** 1.1.2 Portada, Descripción y Equipo\n(docs/index.qmd · docs/book/preliminares/01-descripcion-practica.qmd)
 
 ** 1.2 Memoria Técnica del Desarrollo Ágil
 *** 1.2.1 Aplicación de la Metodología Scrum\n(docs/book/chapters/01-uso-scrum.qmd)

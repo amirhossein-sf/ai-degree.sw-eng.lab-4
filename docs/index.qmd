@@ -76,7 +76,7 @@ Saeed O. S. Rusrus
 
 ## Miembros del Grupo L {.unnumbered}
 
-Véase la organización y roles del proyecto en @sec-equipo-trabajo y la composición del equipo Scrum en @sec-uso-scrum.
+Véase la composición del equipo y los roles del proyecto en @sec-uso-scrum.
 
 | Integrante | GitHub |
 | :--- | :--- |
