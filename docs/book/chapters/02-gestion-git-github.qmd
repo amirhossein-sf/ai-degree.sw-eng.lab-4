@@ -16,7 +16,7 @@
 
 - **Repositorio oficial del Grupo L:** <https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4>
 
-**Nota de acceso (estado honesto a 16 Dec):** en el momento de redactar esta memoria el repositorio es **privado**: el enlace anterior no es accesible sin cuenta colaboradora y esta parte (2a) no se da por cerrada mientras eso siga así. El mecanismo de acceso en el momento de la entrega será uno de estos dos: (a) hacer público el repositorio, o (b) añadir a la persona examinadora como colaboradora. La decisión por defecto aprobada (D3) es la opción pública, con decisión límite el 18 Dec. La nota definitiva —en la entrega en Aula Virtual— indicará qué mecanismo se ha aplicado y que el acceso se verificó en sesión cerrada (logged-out) antes de enviar; hasta entonces este punto permanece pendiente y no se afirma como ya hecho.
+**Nota de acceso (estado honesto a 16 Dec):** en el momento de redactar esta memoria el repositorio es **privado**: el enlace anterior no es accesible sin cuenta colaboradora y esta parte (2a) no se da por cerrada mientras eso siga así. La decisión del propietario (D3, 16 Dec) es mantener el repositorio privado y dar acceso añadiendo a la persona examinadora como colaboradora (usuario de GitHub `@<usuario-del-profesor>`). La nota definitiva —en la entrega en Aula Virtual— indicará que la invitación se ha enviado y que se ha verificado que ha sido aceptada antes de enviar; con un repositorio privado no cabe una comprobación en sesión cerrada (logged-out), de modo que la verificación consiste en confirmar la aceptación de la invitación. Hasta entonces este punto permanece pendiente y no se afirma como ya hecho.
 
 ## Flujo de Trabajo con Ramas e Integración de Código (*Merges* / PRs)
 

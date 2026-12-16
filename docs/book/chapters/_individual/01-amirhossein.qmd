@@ -15,12 +15,20 @@ Tareas propias en Taiga, todas cerradas durante el Sprint P4 (@fig-taskboard-p4)
 
 | ID | Título | Estado | Evidencia |
 | :--- | :--- | :--- | :--- |
-| #8 | Creación de repositorio | Closed (07/12) | @fig-taskboard-p4 |
-| #16 | Definición de criterios de aceptación y DoD de la US#2 | Closed (09/12) | @fig-taskboard-p4 |
-| #18 | Desglose de la historia en el Sprint Backlog e inicio del Sprint | Closed (12/12) | @fig-taskboard-p4 |
-| #19 | Acuerdos globales del equipo, flujo de trabajo y DoD base | Closed | Handoff ratificado de la Sesión 1 (`docs/scrum/sessions/2026-12-07/2026-12-07-02-session-handoff.qmd`) |
+| #8 | Creación de repositorio | Closed (07/12) | @fig-taiga-task-8 |
+| #16 | Definición de criterios de aceptación y DoD de la US#2 | Closed (09/12) | @fig-taiga-task-16 |
+| #18 | Desglose de la historia en el Sprint Backlog e inicio del Sprint | Closed (12/12) | @fig-taiga-task-18 |
+| #19 | Acuerdos globales del equipo, flujo de trabajo y DoD base | Closed | @fig-taiga-task-19 |
 
 : Tareas realizadas en Taiga {#tbl-tareas-amirhossein}
+
+![Página de la tarea #8 en Taiga, cerrada (capturada el 16/12).](<../../shared/assets/screenshots/taiga-task-8.png>){#fig-taiga-task-8 width=100%}
+
+![Página de la tarea #16 en Taiga, cerrada (capturada el 16/12).](<../../shared/assets/screenshots/taiga-task-16.png>){#fig-taiga-task-16 width=100%}
+
+![Página de la tarea #18 en Taiga, cerrada (capturada el 16/12).](<../../shared/assets/screenshots/taiga-task-18.png>){#fig-taiga-task-18 width=100%}
+
+![Página de la tarea #19 en Taiga, cerrada (capturada el 16/12).](<../../shared/assets/screenshots/taiga-task-19.png>){#fig-taiga-task-19 width=100%}
 
 En la **#19** fui co-responsable desde el rol de Scrum Master: los acuerdos globales del equipo, el flujo de trabajo y la DoD base quedaron ratificados en el handoff de la Sesión 1.
 
@@ -53,6 +61,8 @@ En la **#19** fui co-responsable desde el rol de Scrum Master: los acuerdos glob
 
 - **Sprint P4 (02–12 de diciembre).** Planificación en la Sesión 1 del 07/12, que facilité y cuyo handoff quedó ratificado.
 - **Dailies.** Registrados únicamente los días 7, 8 y 9 de diciembre (@fig-wiki-dailies). El hueco del 10 al 15 se documenta abiertamente y no se rellena a posteriori.
-- **Cierre del sprint.** Sprint Review no registrado; retrospectiva el 15/12 (captura `docs/shared/assets/screenshots/taiga-wiki-retro.png`). P4 se cerró formalmente en Taiga el 16/12 al 100 %: 4/4 puntos, 8 tareas cerradas y 0 abiertas.
+- **Cierre del sprint.** Sprint Review no registrado; retrospectiva el 15/12 (captura `docs/shared/assets/screenshots/taiga-wiki-retro.png`). P4 se cerró formalmente en Taiga el 16/12 al 100 %: 4/4 puntos, 8 tareas cerradas y 0 abiertas (@fig-taiga-p4-closed).
 - **Decisiones e impedimentos.** DEC-01 a DEC-05 y PEN-01 a PEN-03 documentados en el handoff de la Sesión 1; DEC-05 (edición posterior del PO en Taiga y correo al PO nunca enviado) consta en el acta de salida de la sesión. PEN-01 y PEN-03 quedaron mitigados en la práctica; PEN-02 siguió abierto en su origen.
 - **Problemas documentados.** Backlog de PRs y desfase Taiga–GitHub, hueco de dailies y capacidad reducida por exámenes. El aprendizaje principal es registrar la evidencia en el momento y no reconstruirla después.
+
+![Sprint Práctica 4 en Taiga tras su cierre formal el 16/12 (100 %: 4/4 puntos, 8 tareas cerradas, 0 abiertas).](<../../shared/assets/screenshots/taiga-p4-sprint-closed.png>){#fig-taiga-p4-closed width=100%}
