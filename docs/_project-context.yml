@@ -22,8 +22,6 @@ html-banner:
     - "Pull Requests hacia main para código (src/, tests/) y documentación (docs/)."
     - "Sin plan de pruebas ni flujos CI/CD en la memoria (excluidos por enunciado)."
   links:
-    - label: "Equipo y Metodología"
-      href: "/book/preliminares/02-equipo-trabajo.html"
     - label: "Metodología Scrum"
       href: "/book/chapters/01-uso-scrum.html"
 
