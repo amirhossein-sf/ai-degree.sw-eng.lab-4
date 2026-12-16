@@ -1,0 +1,77 @@
+---
+title: "Plantilla de Retrospectiva de Sprint — Scrum"
+subtitle: "Grupo L · Completar solo cuando la retrospectiva se haya celebrado"
+lang: es
+---
+
+> **Solo vista HTML** — Plantilla operativa reutilizable. Excluir del PDF de entrega. Los campos reales se rellenan únicamente cuando el evento se ha celebrado y existe evidencia; si el evento no se ha registrado, la sesión consta como no registrada en el calendario.
+
+::: {style="border: 2px solid #2f5597; padding: 1.2rem; margin: 1rem 0;"}
+## Datos básicos
+
+| Campo | Valor |
+| :--- | :--- |
+| Sprint | |
+| Fecha y hora de la retrospectiva | |
+| Modalidad | |
+| Facilitador | |
+| Asistentes | |
+| Autor del registro y fecha de registro | |
+:::
+
+::: {style="border: 2px solid #70ad47; padding: 1.2rem; margin: 1rem 0;"}
+## Datos objetivos (copiar de Taiga)
+
+| Dato | Valor |
+| :--- | :--- |
+| Puntos totales / completados del sprint | |
+| Tareas cerradas / abiertas al cierre | |
+| Burndown (comportamiento y desviaciones) | |
+| Incidentes o bloqueos relevantes | |
+:::
+
+::: {style="border: 2px solid #7030a0; padding: 1.2rem; margin: 1rem 0;"}
+## Qué funcionó y qué no funcionó
+
+### Qué funcionó
+
+- 
+
+### Qué no funcionó
+
+- 
+:::
+
+::: {style="border: 2px solid #ed7d31; padding: 1.2rem; margin: 1rem 0;"}
+## Causas raíz
+
+| Problema | Causa raíz | Evidencia |
+| :--- | :--- | :--- |
+| | | |
+:::
+
+::: {style="border: 2px solid #5b9bd5; padding: 1.2rem; margin: 1rem 0;"}
+## Acciones de mejora (máximo 2)
+
+| ID | Acción | Responsable | Criterio de cumplimiento | ID en Taiga |
+| :--- | :--- | :--- | :--- | :--- |
+| | | | | |
+| | | | | |
+
+: Retrospectiva — acciones de mejora {#tbl-retro-acciones}
+:::
+
+::: {style="border: 2px solid #bf8f00; padding: 1.2rem; margin: 1rem 0;"}
+## Revisión de acciones anteriores
+
+| Acción anterior | Estado | Evidencia |
+| :--- | :--- | :--- |
+| | | |
+:::
+
+## Registro de evidencia
+
+- **Taiga:** 
+- **GitHub:**
+- **Capturas:** 
+- **Artefactos generados:** 
