@@ -29,55 +29,55 @@ El comando `python -m src` lanza la interfaz Streamlit (`src/ui/app.py`) en el n
 
 ## Manual de Usuario *(Entregable Software)*
 
-La aplicación es una única página Streamlit con seis apartados numerados (1 a 6). Las capturas se incorporan desde `docs/shared/assets/screenshots/`; su captura queda pendiente del slice de evidencias (se indica bajo cada funcionalidad).
+La aplicación es una única página Streamlit con seis apartados numerados (1 a 6). Las capturas siguientes se tomaron el 2026-12-16 desde la propia GUI sobre una porción demo de 5000 filas del dataset real; cada paso muestra su captura real o indica expresamente que no tiene captura propia.
 
 ### 1. Carga de CSV
 
 Sube un archivo CSV de demanda con el selector de ficheros o escribe la ruta a un CSV en este equipo y pulsa «Cargar CSV». El archivo debe contener al menos las columnas `Hora` y `Real`. Si los datos son inválidos, la aplicación muestra el error en pantalla sin interrumpirse.
 
-![Carga de CSV](docs/shared/assets/screenshots/app-carga-csv.png)
+![Carga de CSV](docs/shared/assets/screenshots/app-us2-01-carga.png)
 
-*Captura pendiente: `docs/shared/assets/screenshots/app-carga-csv.png`.*
+*Captura de la propia GUI (2026-12-16, porción demo de 5000 filas): se ve el banner «CSV cargado: 5000 filas».*
 
 ### 2. Vista previa e informe de nulos
 
 Tras cargar, la vista previa muestra las primeras filas. El informe de nulos cuenta los valores ausentes en `Hora` y en `Real` y el número de filas afectadas.
 
-![Vista previa e informe de nulos](docs/shared/assets/screenshots/app-vista-previa.png)
+![Vista previa tras la carga](docs/shared/assets/screenshots/app-us2-01-carga.png)
 
-*Captura pendiente: `docs/shared/assets/screenshots/app-vista-previa.png`.*
+*La captura del paso 1 muestra la vista previa de las primeras filas; el informe de nulos se ve en la captura del paso 3.*
 
 ### 3. Estrategia de preprocesado
 
 Elige una estrategia (eliminar filas, rellenar con la media, rellenar con mediana móvil indicando la ventana, o rellenar con una constante indicando el valor), marca la casilla de confirmación y pulsa «Aplicar preprocesado». Sin confirmación, el botón permanece deshabilitado.
 
-![Estrategia de preprocesado](docs/shared/assets/screenshots/app-estrategia-preprocesado.png)
+![Estrategia de preprocesado](docs/shared/assets/screenshots/app-us2-03-preprocesado.png)
 
-*Captura pendiente: `docs/shared/assets/screenshots/app-estrategia-preprocesado.png`.*
+*Captura de la propia GUI (2026-12-16, porción demo de 5000 filas): informe de nulos, estrategia elegida, confirmación marcada y banner de éxito visibles.*
 
 ### 4. División cronológica
 
 Indica el número de filas de entrenamiento y de test y pulsa «Dividir». La división es temporal y cronológica (nunca aleatoria) y muestra los tamaños resultantes.
 
-![División cronológica](docs/shared/assets/screenshots/app-division-cronologica.png)
+![División cronológica](docs/shared/assets/screenshots/app-us2-04-division.png)
 
-*Captura pendiente: `docs/shared/assets/screenshots/app-division-cronologica.png`.*
+*Captura de la propia GUI (2026-12-16, porción demo de 5000 filas): tamaños 3500/1500 y banner «Train: 3500 filas · Test: 1500 filas (sin barajar)» visibles.*
 
 ### 5. Modelo, horizonte, entrenamiento y métricas
 
 Elige el modelo (Naive, SeasonalNaive con su `k` estacional, MovingAverage con su ventana `k`, o LinearRegressor con sus retardos), indica el horizonte de pronóstico y pulsa «Entrenar modelo seleccionado». La tabla de métricas muestra MAE, RMSE y MAPE en validación, junto al gráfico de la serie real frente a la predicha y el pronóstico futuro del horizonte elegido.
 
-![Modelo, entrenamiento y métricas](docs/shared/assets/screenshots/app-entrenamiento-metricas.png)
+![Modelo, entrenamiento y métricas](docs/shared/assets/screenshots/app-us2-02-entrenamiento.png)
 
-*Captura pendiente: `docs/shared/assets/screenshots/app-entrenamiento-metricas.png` y `docs/shared/assets/screenshots/app-grafico-real-prediccion.png`.*
+*Captura de la propia GUI (2026-12-16): la tabla de métricas MAE/RMSE/MAPE del modelo entrenado es visible en esta captura.*
 
 ### 6. Optimización, guardado, carga y reentrenamiento
 
 Con «Optimizar (rejilla completa)» se entrena la rejilla de modelos y se muestra la tabla ordenada de métricas y el modelo optimizado (mínimo MAPE, con RMSE como desempate). Después puedes guardar el modelo en una ruta `.joblib`, cargarlo de nuevo o reentrenarlo sobre los datos preprocesados cargados.
 
-![Modelo optimizado y persistencia](docs/shared/assets/screenshots/app-modelo-optimizado.png)
+![Modelo optimizado](docs/shared/assets/screenshots/app-us2-05-optimizacion.png)
 
-*Capturas pendientes: `docs/shared/assets/screenshots/app-modelo-optimizado.png` y `docs/shared/assets/screenshots/app-guardar-cargar-reentrenar.png`.*
+*Captura de la propia GUI (2026-12-16, porción demo de 5000 filas): tabla ordenada de la rejilla y métrica del modelo optimizado visibles; los botones de guardar/cargar/reentrenar se ven al final de esta misma captura, sin captura propia de esa operación.*
 
 ---
 
