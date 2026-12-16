@@ -46,10 +46,14 @@ selftest() {
   printf 'dirty: [Describir la arquitectura]\n' > "${tmp}/b.qmd"; scan_file "${tmp}/b.qmd" >/dev/null 2>&1 && rc=1
   printf 'dirty: [YYYY-MM-DD] | [Evento] | [PO / SM / Dev Team] | [Resumen y captura]\n' > "${tmp}/c.qmd"; scan_file "${tmp}/c.qmd" >/dev/null 2>&1 && rc=1
   printf 'dirty: [Pendiente] [Por confirmar: x] [Pendiente PO: Q1]\n' > "${tmp}/d.qmd"; scan_file "${tmp}/d.qmd" >/dev/null 2>&1 && rc=1
+  printf 'dirty: [Explicar el alcance]\n' > "${tmp}/e.qmd"; scan_file "${tmp}/e.qmd" >/dev/null 2>&1 && rc=1
+  printf 'dirty: [Documentar el proceso]\n' > "${tmp}/f.qmd"; scan_file "${tmp}/f.qmd" >/dev/null 2>&1 && rc=1
+  printf 'dirty: [Listar las tareas]\n' > "${tmp}/g.qmd"; scan_file "${tmp}/g.qmd" >/dev/null 2>&1 && rc=1
+  printf 'dirty: [Resumir la retrospectiva]\n' > "${tmp}/h.qmd"; scan_file "${tmp}/h.qmd" >/dev/null 2>&1 && rc=1
   printf 'clean: [link](/book/x.html) and US #2 / Task #15 done.\n' > "${tmp}/clean.qmd"; scan_file "${tmp}/clean.qmd" >/dev/null 2>&1 || rc=1
   mkdir -p "${tmp}/tree"; cp "${tmp}/clean.qmd" "${tmp}/tree/ok.qmd"; cp "${tmp}/a.qmd" "${tmp}/tree/bad.qmd"
   collect "${tmp}/tree" >/dev/null 2>&1 && rc=1
-  for f in "${tmp}/a.qmd" "${tmp}/b.qmd" "${tmp}/c.qmd" "${tmp}/d.qmd"; do [ -f "${f}" ] || rc=1; done
+  for f in "${tmp}/a.qmd" "${tmp}/b.qmd" "${tmp}/c.qmd" "${tmp}/d.qmd" "${tmp}/e.qmd" "${tmp}/f.qmd" "${tmp}/g.qmd" "${tmp}/h.qmd"; do [ -f "${f}" ] || rc=1; done
   if [ "${rc}" -eq 0 ]; then echo "[PASS] check-placeholders selftest"; else echo "[FAIL] check-placeholders selftest" >&2; fi
   return "${rc}"
 }
