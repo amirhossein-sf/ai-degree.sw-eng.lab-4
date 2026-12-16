@@ -11,7 +11,7 @@
 
 ## Cómo aplicó el Grupo L Scrum
 
-El Grupo L aplicó Scrum con el profesor (Álvaro Vázquez Álvarez) como *Product Owner* (PO), un único *Scrum Master* (SM) que es también desarrollador, y un Equipo de Desarrollo de cuatro integrantes con especialidades (backend, diseño, UX y frontend). Taiga es la fuente única de verdad del producto (Product Backlog, Sprint Backlog, taskboard y burndown), separada de esta memoria académica, que se gestiona en GitHub Issues (@sec-gestion-git-github). Se ejecutaron dos sprints: Práctica 4 (02/12–12/12) y Práctica 5 (12/12–22/12). El fin del Sprint Práctica 4 el 12/12 no es la fecha de entrega: la entrega común es el 22/12 a las 23:59, de modo que el Sprint Práctica 5 (12/12–22/12) recoge el resto del trabajo hasta esa entrega. Como regla de no solapamiento (convención del equipo): en Taiga Wiki se registran los diarios en tres líneas operativas, el detalle queda archivado en HTML bajo `docs/scrum/` y esta memoria consolida una sola vez al cierre de cada sprint.
+El Grupo L aplicó Scrum con el profesor (Álvaro Vázquez Álvarez) como *Product Owner* (PO), un único *Scrum Master* (SM) que participó además como desarrollador backend, y un Equipo de Desarrollo de tres integrantes con especialidades (diseño, UX y frontend). Taiga es la fuente única de verdad del producto (Product Backlog, Sprint Backlog, taskboard y burndown), separada de esta memoria académica, que se gestiona en GitHub Issues (@sec-gestion-git-github). Se ejecutaron dos sprints: Práctica 4 (02/12–12/12) y Práctica 5 (12/12–22/12). El fin del Sprint Práctica 4 el 12/12 no es la fecha de entrega: la entrega común es el 22/12 a las 23:59, de modo que el Sprint Práctica 5 (12/12–22/12) recoge el resto del trabajo hasta esa entrega. Como regla de no solapamiento (convención del equipo): en Taiga Wiki se registran los diarios en tres líneas operativas, el detalle queda archivado en HTML bajo `docs/scrum/` y esta memoria consolida una sola vez al cierre de cada sprint.
 
 ## Roles del Equipo Scrum
 
@@ -34,14 +34,31 @@ Los identificadores `DEC-nn` corresponden a decisiones del equipo y `PEN-nn` a i
 - La sesión de triaje del 08/12 se organizó desde el SM para clasificar las preguntas Q1–Q8 entre resueltas por la descripción del PO, asumibles por defecto sin frenar el sprint o realmente bloqueantes, y para desbloquear la estimación (`#17`) y el desglose inicial (`#16`–`#18`).
 - El SM facilitó la Sesión 1 del 07/12, cuya acta de la Sesión 1 registra a los cuatro integrantes como asistentes y las decisiones DEC-01 a DEC-04.
 
+## Los cinco hitos como etapas sobre los mismos elementos
+
+Los hitos H1–H5 no son cinco procesos independientes ni cinco artefactos distintos: son etapas del mismo recorrido de elementos. El *Product Backlog* es la lista única de historias; en el Sprint Planning (H2) se seleccionan las historias y se desglosan en el *Sprint Backlog*; durante el sprint (H3) ese mismo Sprint Backlog se replanifica a diario; el resultado es el *Incremento*, que debe cumplir la *Definition of Done* (DoD); en la Sprint Review (H4) el PO inspecciona el Incremento y ajusta el Product Backlog; y en la Retrospectiva (H5) el equipo mejora la forma en que trabaja. Dicho de otro modo: el Product Backlog, el Sprint Backlog y el Incremento son los mismos elementos vistos en cada etapa, la DoD es un compromiso del Incremento y el Burndown es una herramienta de seguimiento del equipo, no un artefacto formal de Scrum.
+
+Mapeo compacto de cada hito:
+
+| Hito | Elemento de entrada | Salida | Artefacto |
+| :--- | :--- | :--- | :--- |
+| H1 · Estimación y comprensión | Product Backlog sin afinar | Historias entendidas, estimadas y priorizadas | Product Backlog |
+| H2 · Sprint Planning | Product Backlog priorizado | Objetivo del Sprint, historias seleccionadas y desglose en tareas | Sprint Backlog (+ Objetivo del Sprint) |
+| H3 · Daily Scrum | Sprint Backlog en curso | Sprint Backlog replanificado cada día | Sprint Backlog (tablero) y Burndown |
+| H4 · Sprint Review | Incremento terminado y conforme a la DoD | Feedback del PO y Product Backlog actualizado | Incremento (+ DoD) y Product Backlog |
+| H5 · Sprint Retrospective | Sprint cerrado y sus datos | Acciones de mejora para el siguiente sprint | Acciones de mejora (no es un artefacto formal) |
+
+En esta práctica esos mismos elementos viven en Taiga a lo largo de las etapas (backlog → sprint → taskboard → burndown) y el Incremento de código en GitHub (@sec-gestion-git-github).
+
 ## Eventos de Scrum y Calendario
 
 | Fecha | Evento (H1–H5) | Participantes | Estado | Evidencia |
 | :--- | :--- | :--- | :--- | :--- |
+| Continuo, sin fecha única | H1 · Estimación y comprensión del Product Backlog | Equipo y PO | continuo (sin fecha única) | @fig-backlog |
 | `2026-12-07` | H2 · Sesión 1 de alineación y planificación + H3 · Daily Scrum 1 | Amirhossein Saeidifar, Miguel Rodríguez Couso, Nicolás Pintos González, Saeed O. S. Rusrus (según el acta) | celebrada | Acta de la Sesión 1 y artefactos de la sesión; Wiki Daily Scrums (Daily 1) |
 | `2026-12-08` | H3 · Daily Scrum 2 (triaje de criterios del PO) | Los cuatro integrantes según la Wiki de Taiga | celebrada | Brief de sesión del 08/12; captura `taiga-wiki-dailies.png` |
 | `2026-12-09` | H3 · Daily Scrum 3 | Los cuatro integrantes según la Wiki de Taiga | celebrada | Captura `taiga-wiki-dailies.png` (Daily 3) |
-| Sin fecha registrada | H4 · Sprint Review de la Práctica 4 | Sin registro | no celebrada; no consta en la Wiki ni en el calendario | Ausencia de evidencia en la Wiki/calendario: no consta celebración alguna |
+| Sin fecha registrada | H4 · Sprint Review de la Práctica 4 | Sin registro | **no celebrada** | Motivo: no consta convocatoria, acta ni captura en la Wiki ni en el calendario de Taiga; no se inventa una sesión a posteriori |
 | `2026-12-15` | H5 · Retrospectiva del Sprint Práctica 4 | Autoría de la página: Miguel Rodríguez Couso; asistentes no registrados en la fuente | celebrada | Celebrada el 15/12 y archivada en `docs/scrum/sessions/2026-12-16/2026-12-16-01-retrospectiva-practica-4.qmd`; Wiki MAIN PAGE «Retrospectiva del Sprint 1 (02/12/2026 – 12/12/2026)», última modificación 15/12/2026 18:08; @fig-wiki-retro |
 | `2026-12-16` a `2026-12-20` | H3 · Daily Scrums de la Práctica 5 | Equipo (por celebrar) | planificada | Previsto en la planificación del Sprint Práctica 5; aún sin registro |
 | `2026-12-21` | H4 · Sprint Review de la Práctica 5 | Por confirmar | planificada | Previsto para el cierre del incremento de la Práctica 5 |
@@ -52,6 +69,10 @@ Los identificadores `DEC-nn` corresponden a decisiones del equipo y `PEN-nn` a i
 ![Wiki Daily Scrums de Taiga: diarios 1 a 3 (7, 8 y 9 de diciembre) con participantes y artefactos.](<../../shared/assets/screenshots/taiga-wiki-dailies.png>){#fig-wiki-dailies width=100%}
 
 ![Retrospectiva de la Práctica 4 publicada en la Wiki de Taiga el 15/12 (última modificación 18:08).](<../../shared/assets/screenshots/taiga-wiki-retro.png>){#fig-wiki-retro width=100%}
+
+## Objetivo del Sprint
+
+No consta en `docs/scrum/` ningún *Sprint Goal* registrado como acta: las únicas menciones son instrucciones de planificación para redactarlo en Taiga. El objetivo que se deduce de las historias comprometidas en Taiga (derivado, no un acta) es: en la Práctica 4, dejar operativo el repositorio del proyecto con el flujo de ramas y Pull Requests (`US #1`) y avanzar el subsistema de previsión de demanda (`US #2`); en la Práctica 5, cerrar ese subsistema de previsión (`US #2`) y el plan de pruebas funcionales y automatizadas (`US #20`).
 
 ## Problemas Encontrados y Resolución
 
@@ -82,3 +103,11 @@ Los identificadores `DEC-nn` corresponden a decisiones del equipo y `PEN-nn` a i
 ![Gráfico del Sprint Práctica 4 en Taiga (capturado el 16/12 tras el cierre formal del sprint).](<../../shared/assets/screenshots/taiga-p4-burndown.png>){#fig-burndown-p4 width=100%}
 
 ![Taskboard del Sprint Práctica 5: US #2 en curso con sus tareas abiertas y la barra de estado/burndown del sprint (0 %, 24 puntos).](<../../shared/assets/screenshots/taiga-p5-taskboard.png>){#fig-taskboard-p5 width=100%}
+
+::: {.callout-warning}
+## Qué no se hizo según el proceso
+- **Sprint Review (H4) de la Práctica 4 no celebrada:** no consta convocatoria ni acta (ver @tbl-calendario-scrum).
+- **Hueco de dailies del 10 al 15 de diciembre:** la Wiki solo registra los días 7, 8 y 9; no se rellenan a posteriori (ver la tabla de problemas y @fig-wiki-dailies).
+- **Sprint de Práctica 4 cerrado el 16/12, fuera de su ventana (02/12–12/12):** el cierre formal en Taiga llegó después del final previsto (ver @fig-taskboard-p4 y @fig-burndown-p4).
+- **Backlog de PRs al cierre:** seis PRs seguían abiertas sin fusionar; acuerdo de revisarlas a diario y no cerrar tarjetas antes de fusionarlas (ver la tabla de problemas y @fig-wiki-retro).
+:::
