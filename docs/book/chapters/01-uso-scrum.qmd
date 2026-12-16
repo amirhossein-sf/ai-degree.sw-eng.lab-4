@@ -41,8 +41,8 @@ Los identificadores `DEC-nn` corresponden a decisiones del equipo y `PEN-nn` a i
 | `2026-12-07` | H2 · Sesión 1 de alineación y planificación + H3 · Daily Scrum 1 | Amirhossein Saeidifar, Miguel Rodríguez Couso, Nicolás Pintos González, Saeed O. S. Rusrus (según el acta) | celebrada | Acta de la Sesión 1 y artefactos de la sesión; Wiki Daily Scrums (Daily 1) |
 | `2026-12-08` | H3 · Daily Scrum 2 (triaje de criterios del PO) | Los cuatro integrantes según la Wiki de Taiga | celebrada | Brief de sesión del 08/12; captura `taiga-wiki-dailies.png` |
 | `2026-12-09` | H3 · Daily Scrum 3 | Los cuatro integrantes según la Wiki de Taiga | celebrada | Captura `taiga-wiki-dailies.png` (Daily 3) |
-| Sin fecha registrada | H4 · Sprint Review de la Práctica 4 | Sin registro | no registrada | Ausencia de evidencia en la Wiki/calendario: no consta celebración alguna |
-| `2026-12-15` | H5 · Retrospectiva del Sprint Práctica 4 | Autoría de la página: Miguel Rodríguez Couso; asistentes no registrados en la fuente | celebrada | Wiki MAIN PAGE «Retrospectiva del Sprint 1 (02/12/2026 – 12/12/2026)», última modificación 15/12/2026 18:08; @fig-wiki-retro |
+| Sin fecha registrada | H4 · Sprint Review de la Práctica 4 | Sin registro | no celebrada; no consta en la Wiki ni en el calendario | Ausencia de evidencia en la Wiki/calendario: no consta celebración alguna |
+| `2026-12-15` | H5 · Retrospectiva del Sprint Práctica 4 | Autoría de la página: Miguel Rodríguez Couso; asistentes no registrados en la fuente | celebrada | Celebrada el 15/12 y archivada en `docs/scrum/sessions/2026-12-16/2026-12-16-01-retrospectiva-practica-4.qmd`; Wiki MAIN PAGE «Retrospectiva del Sprint 1 (02/12/2026 – 12/12/2026)», última modificación 15/12/2026 18:08; @fig-wiki-retro |
 | `2026-12-16` a `2026-12-20` | H3 · Daily Scrums de la Práctica 5 | Equipo (por celebrar) | planificada | Previsto en la planificación del Sprint Práctica 5; aún sin registro |
 | `2026-12-21` | H4 · Sprint Review de la Práctica 5 | Por confirmar | planificada | Previsto para el cierre del incremento de la Práctica 5 |
 | `2026-12-22` | H5 · Retrospectiva de la Práctica 5 | Por confirmar | planificada | Prevista para el 22/12; su registro solo se creará tras celebrarse |
@@ -73,7 +73,7 @@ Los identificadores `DEC-nn` corresponden a decisiones del equipo y `PEN-nn` a i
 | Sprint Backlog | Taiga: tareas `#8`–`#41` repartidas entre los sprints Práctica 4 y Práctica 5 | Sprint Backlog de Práctica 4 cerrado el 16/12 (4/4 puntos, 8 tareas cerradas, 0 abiertas); Práctica 5 con tareas abiertas | @fig-taskboard-p4 y @fig-taskboard-p5 |
 | Definition of Done (base) | Acta de la Sesión 1 (DEC-03) y criterios por historia en Taiga | Base acordada el 07/12; detalle específico sujeto a las respuestas/descripciones del PO (ver PEN-02) | Acta de la Sesión 1 |
 | Incremento | Repositorio: `src/`, `tests/`, `README.md` (GUI) | Integrado en `main`: `US #1` en `DONE`; detalle de merges en @sec-gestion-git-github | @fig-taskboard-p4; detalle en @sec-gestion-git-github y @sec-explicacion-software |
-| Burndown | Taiga (barra de estado y gráfico del sprint) | Práctica 4: sprint cerrado el 16/12; curva capturada de la página del sprint (@fig-burndown-p4); Práctica 5: gráfico visible en su captura | @fig-taskboard-p5 |
+| Burndown | Taiga (barra de estado y gráfico del sprint) | Práctica 4: sprint cerrado el 16/12; curva capturada de la página del sprint; Práctica 5: gráfico visible en su captura | @fig-burndown-p4 (curva P4); @fig-taskboard-p5 (tablero P5) |
 
 ![Product Backlog y sprints en Taiga: backlog con las historias en New y los sprints Práctica 5 (US #2 y US #20) y Práctica 4 (US #1).](<../../shared/assets/screenshots/taiga-backlog.png>){#fig-backlog width=100%}
 
