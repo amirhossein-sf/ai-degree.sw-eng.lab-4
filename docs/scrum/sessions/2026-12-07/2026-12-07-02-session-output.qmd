@@ -1,0 +1,20 @@
+---
+title: "Enmienda post-sesión al Handoff — Sesión 1"
+subtitle: "Grupo L · Sprint Práctica 4 · US #2"
+date: "2026-12-08"
+lang: es
+---
+
+::: {.content-visible when-format="html"}
+
+> **Estado del artefacto: RATIFICADO.** Esta enmienda registra cambios posteriores a la Sesión 1 sin sustituir el [Handoff ratificado](2026-12-07-02-session-handoff.qmd).
+
+## Enmienda post-sesión (2026-12-08 02:12)
+
+- **Novedad en Taiga (`2026-12-08 02:12`):** Tras el cierre de la sesión, el PO añadió descripciones y criterios en las historias de usuario de Taiga.
+- **Nueva decisión (`DEC-05`):** Se **pospone el envío del correo al PO** (`Q1–Q8`) y se convoca la próxima sesión (`2026-12-08`, hora por confirmar) para revisar primero las nuevas descripciones en Taiga y descartar dudas ya cubiertas.
+- **Actualización de estado (`PEN-01` / Acciones):**
+  - *Correo al PO (`Q1–Q8`):* En pausa hasta completar el triaje en la próxima sesión.
+  - *Bloqueo de código en `src/`:* Se mantiene activa la restricción de no iniciar producción hasta validar en grupo el alcance resultante de `US #2`, conforme a los [invariantes canónicos](../../../book/chapters/01-uso-scrum.qmd).
+
+:::

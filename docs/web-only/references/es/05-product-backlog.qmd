@@ -1,0 +1,140 @@
+---
+title: "Product Backlog y Estado de Taiga (ES)"
+lang: es
+---
+
+> **Solo vista HTML** — Línea base continua del *Product Backlog* (`US #1`–`#7`) y del estado verificado en Taiga. Excluido del PDF (`Typst`).
+
+## Estado Verificado en Taiga (`2026-12-08`)
+
+- **Sprint activo:** `Práctica 4` · `US #1` confirmada; `US #2` en curso.
+- **Wiki de Taiga:** `Daily Scrums` *(registro operativo continuo)*.
+
+| Historia | Título | Sprint | Puntos | Estado en Taiga |
+| :--- | :--- | :--- | :---: | :--- |
+| `US #1` | Repositorio del proyecto | `Práctica 4` | `4` | `DONE` |
+| `US #2` | Subsistema de previsión de demanda | `Práctica 4` | `14` | `IN PROGRESS` |
+
+
+| Historia | Título | Ubicación | Estado en Taiga |
+| :--- | :--- | :--- | :--- |
+| `US #3` | Cargador de modelos predictivos | Product Backlog | `NEW` |
+| `US #4` | Visualizador de modelos predictivos | Product Backlog | `NEW` |
+| `US #5` | Visualizador de demanda | Product Backlog | `NEW` |
+| `US #6` | Optimizador de modelos predictivos | Product Backlog | `NEW` |
+| `US #7` | Documentación técnica | Product Backlog | `NEW` |
+| `US #20` | Plan de Pruebas Funcionales y Pruebas Automatizadas | Product Backlog | `NEW` |
+
+---
+
+## US #1 — Repositorio del proyecto (`4 pts` · `DONE`)
+
+Como desarrollador, quiero crear un repositorio de grupo en GitHub con la estructura base del proyecto, para que todos los integrantes del equipo puedan colaborar correctamente en el desarrollo y en la documentación del proyecto.
+
+### Validar/testear repositorio
+
+Validar que el flujo de ramas y Pull Requests en el repositorio funciona correctamente.
+
+### Creación de repositorio
+
+Crear un repositorio de GitHub para que todo el equipo pueda unirse y participar en el proyecto.
+
+### Criterios de Aceptación
+
+- El repositorio está configurado con acceso para todos los miembros del grupo.
+- Cada desarrollador puede clonar el repositorio y trabajar desde él.
+- Existen `src/`, `tests/`, `docs/` y `.github/workflows/`, junto con `.gitignore` y `README.md` adecuados para Python.
+- El equipo practica ramas, commits y Pull Requests para colaborar de forma organizada.
+
+### Definición de Terminado (DoD)
+
+- El repositorio está creado y configurado para todos los desarrolladores del grupo.
+- Todos los desarrolladores han comprobado que pueden clonar el repositorio y trabajar con él.
+- La estructura mínima y el flujo de ramas/Pull Requests están operativos.
+
+---
+
+## US #2 — Subsistema de previsión de demanda (`14 pts` · `IN PROGRESS`)
+
+Como operador de CECOEL, quiero disponer de un subsistema de previsión de demanda a corto y medio plazo con múltiples modelos predictivos, para estimar el consumo eléctrico con alta precisión.
+
+### Criterios de Aceptación
+
+#### Entrada de archivos
+
+- Importar datos desde archivos CSV.
+- Identificar correctamente separadores de columnas, filas y campos de texto.
+- Leer y utilizar encabezados de las columnas.
+- Visualizar las primeras filas cargadas.
+- Mostrar mensajes claros ante formatos inválidos, archivos corruptos o tablas inexistentes.
+- Convertir correctamente campos numéricos, fechas y otros tipos relevantes.
+
+#### Preprocesado de datos
+
+- Utilizar únicamente los valores reales de demanda por paso temporal.
+- Detectar automáticamente NaN y celdas vacías e informar de su cantidad.
+- Permitir eliminar filas o rellenar valores con media, mediana de una ventana temporal o constante.
+- Ofrecer las opciones desde consola y requerir confirmación antes de aplicar los cambios.
+- Mostrar éxito o error claro y permitir corregir las opciones tras un fallo.
+
+#### Separación de datos
+
+- Separar mediante ventanas temporales ordenadas, nunca aleatoriamente.
+- Configurar desde consola las ventanas de entrenamiento y test.
+- Separar solamente después del preprocesado.
+- Cancelar con error explicativo si no hay datos suficientes.
+- Mostrar tamaños de ambos conjuntos y confirmación de éxito.
+- Entrenar únicamente con entrenamiento y evaluar únicamente con test.
+
+#### Modelos predictivos
+
+- Investigar al menos dos librerías populares de Python, como scikit-learn y statsmodels.
+- Investigar regresión, suavizado, ARIMA y métricas MAE, RMSE y MAPE.
+- Implementar al menos dos modelos y probarlos con los datos del campus virtual.
+- Obtener al menos un error de entrenamiento con una métrica estudiada.
+
+### Definición de Terminado (DoD)
+
+- Importación CSV funcional, previsualización disponible y errores claros ante archivos inválidos o corruptos.
+- Preprocesado funcional con detección de vacíos y opciones verificables de eliminación o relleno.
+- Separación temporal funcional con ventanas configurables y validación de datos suficientes.
+- Más de un modelo predictivo creado y evaluado con metodología y métricas adecuadas.
+- Al menos dos librerías documentadas con ventajas y desventajas y comprensión básica del ciclo de entrenamiento/evaluación.
+
+### Tareas verificadas en Taiga
+
+- **`#15`** Análisis de ambigüedades de la historia y preparación de preguntas para el PO — `In progress`
+- **`#16`** Definición de criterios de aceptación y DoD de la US#2 — `In progress`
+- **`#17`** Estimación de la historia y definición del objetivo del Sprint — `New`
+- **`#18`** Desglose de la historia en el Sprint Backlog e inicio del Sprint — `New`
+- **`#19`** Acuerdos globales del equipo, flujo de trabajo y DoD base — `In progress`
+
+---
+
+## US #3 — Cargador de modelos predictivos
+
+Como operador autorizado, quiero enviar y cargar directamente el modelo optimizado/validado en el entorno de explotación (inferencia) desde la aplicación, para operar de forma «llave en mano» sin depender de terceros.
+
+---
+
+## US #4 — Visualizador de modelos predictivos
+
+Como operador autorizado, quiero seleccionar un modelo predictivo en el modo privado, entrenarlo y validarlo sobre un dataset actualizado, para adaptar las predicciones a corto y medio plazo.
+
+---
+
+## US #5 — Visualizador de demanda
+
+Como operador de CECOEL, quiero contrastar en tiempo real la demanda real instantánea, la demanda programada y la demanda prevista, para detectar desvíos y apoyar el equilibrio generación-demanda.
+
+---
+
+## US #6 — Optimizador de modelos predictivos
+
+Como operador de CECOEL, quiero un optimizador que seleccione la configuración más adecuada entre los modelos predictivos en función de los datos actualizados, para poner en producción la mejor predicción en cada momento.
+
+---
+
+## US #7 — Documentación técnica
+
+Como operador de REE, quiero contar con documentación técnica para operar y mantener el sistema de forma autónoma al finalizar los 10 meses.

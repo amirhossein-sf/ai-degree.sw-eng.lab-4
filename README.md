@@ -15,7 +15,7 @@ Aplicación Python con interfaz gráfica para predicción de series temporales (
 
 ## Manual de Usuario *(Entregable Software)*
 
-`[Completar durante el Sprint con instrucciones paso a paso y capturas de pantalla (docs/assets/screenshots/) de todas las funcionalidades implementadas: carga de CSV, entrenamiento/visualización de modelos, métrica optimizada, guardado, carga y reentrenamiento.]`
+`[Completar durante el Sprint con instrucciones paso a paso y capturas de pantalla (docs/shared/assets/screenshots/) de todas las funcionalidades implementadas: carga de CSV, entrenamiento/visualización de modelos, métrica optimizada, guardado, carga y reentrenamiento.]`
 
 ---
 
@@ -26,8 +26,18 @@ Aplicación Python con interfaz gráfica para predicción de series temporales (
 ├── README.md        # Guía de instalación y manual de usuario del software
 ├── src/             # Código fuente de la aplicación Python + GUI
 ├── tests/           # Pruebas del software (Python)
-└── docs/            # Memoria académica en Quarto + Typst
+└── docs/
+    ├── index.qmd    # Portada Quarto
+    ├── book/        # Preliminares, capítulos y anexos del PDF
+    ├── shared/      # Activos y bibliografía compartidos
+    ├── web-only/    # Referencias y avisos excluidos del PDF
+    ├── scrum/       # Archivo HTML por sesiones y materiales generales
+    └── _extensions/ # Extensiones Quarto del proyecto
 ```
+
+Dentro de `docs/scrum/`, las actas se agrupan en `sessions/YYYY-MM-DD/`, el
+calendario en `sessions/`, las plantillas en `general/` y los PDF locales
+ignorados por Git en `pdfs/`.
 
 ## Compilación de la Memoria (`docs/`)
 

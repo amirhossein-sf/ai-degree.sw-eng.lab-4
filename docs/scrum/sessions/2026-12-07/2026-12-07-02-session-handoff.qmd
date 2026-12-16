@@ -1,0 +1,61 @@
+---
+title: "Handoff de Reunión — Sesión 1"
+subtitle: "Grupo L · Sprint Práctica 4 · US #2"
+author: "Amirhossein Saeidifar (Scrum Master)"
+date: "2026-12-07"
+lang: es
+format:
+  typst:
+    papersize: a4
+---
+
+> **Estado del artefacto: RATIFICADO.** Este Handoff consolida las decisiones y el handoff acordados en la Sesión 1.
+
+## Datos básicos
+
+| Campo | Detalle |
+| :--- | :--- |
+| Fecha y modalidad | `2026-12-07` · Presencial |
+| Tipo de reunión | Planificación y alineación de Sprint |
+| Asistentes | Amirhossein Saeidifar, Miguel Rodríguez Couso, Nicolás Pintos González, Saeed O. S. Rusrus |
+| Facilitador | Amirhossein Saeidifar |
+| Artefacto de entrada | [Guía de Alineación](2026-12-07-01-session-brief.qmd) |
+| Artefactos asociados | [Listado consolidado de preguntas](2026-12-07-03-preguntas-po.qmd) |
+
+## Flujo de trabajo ratificado
+
+- Las ramas de código siguen `<tipo>/us<N>-t<tarea>-<nombre-corto>`.
+- Las ramas de memoria siguen `docs/issue-<N>-<nombre-corto>`.
+- Los cambios se integran mediante rama y Pull Request hacia `main`; no se realizan pushes directos.
+- Los módulos bajo `src/` se organizan en `data/`, `models/`, `evaluation/`, `ui/`, con `tests/` y `data/sample/`.
+- El código usa PEP 8, *type hints*, entorno `.venv/`, dependencias declaradas y comprobaciones básicas.
+- El código generado con IA debe ejecutarse y verificarse localmente, revisarse por completo y limpiarse antes de integrarse.
+- No se inicia código de producción en `src/` antes de recibir y registrar las decisiones del PO sobre la `US #2`.
+
+## Decisiones ratificadas
+
+| ID | Decisión | Motivo / alcance |
+| :--- | :--- | :--- |
+| DEC-01 | Convenciones comunes de ramas, commits y Pull Requests hacia `main`. | Evitar conflictos y mantener trazabilidad entre Taiga y GitHub. |
+| DEC-02 | Estructura modular de `src/`, `tests/` y `data/sample/`. | Aislar módulos y mantener un entorno reproducible. |
+| DEC-03 | Definición de Terminado base para tareas e historias. | Preparar criterios comunes antes de la implementación y completar su detalle tras las respuestas del PO. |
+| DEC-04 | Consolidar las aportaciones individuales en un único listado priorizado de preguntas para el PO. | Evitar duplicados y facilitar respuestas verificables para desbloquear la `US #2`. |
+
+: Handoff — decisiones ratificadas {#tbl-handoff-decisiones}
+
+## Impedimentos y puntos pendientes
+
+| ID | Elemento | Estado | Impacto |
+| :--- | :--- | :--- | :--- |
+| PEN-01 | La implementación en `src/` depende de las decisiones pendientes del PO sobre alcance, CSV, modelos, métricas e interfaz. | Bloqueado | Alto |
+| PEN-02 | Los criterios de aceptación y la DoD específica de la `US #2` dependen de las respuestas confirmadas del PO. | Abierto | Alto |
+| PEN-03 | La estimación, el objetivo del Sprint y el desglose técnico `#17`–`#18` siguen pendientes de las decisiones confirmadas. | Abierto | Medio |
+
+: Handoff — impedimentos y puntos pendientes {#tbl-handoff-pendientes}
+
+## Handoff a la siguiente fase
+
+- Mantener [la lista consolidada de preguntas](2026-12-07-03-preguntas-po.qmd) como entrada para el refinamiento con el PO.
+- Actualizar Taiga únicamente con decisiones ya confirmadas.
+- Registrar los avances operativos brevemente en `Taiga Wiki → Daily Scrums`.
+- Conservar las evidencias en HTML bajo `docs/scrum/` y los PDFs independientes bajo `docs/scrum/pdfs/`.

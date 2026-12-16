@@ -3,7 +3,7 @@
 ::: {.content-visible when-format="html"}
 ::: {.callout-note}
 ## Alcance, DoD y Criterios QA — WBS 1.2.4
-- Editar únicamente este fichero (`docs/chapters/_individual/01-amirhossein.qmd`).
+- Editar únicamente este fichero (`docs/book/chapters/_individual/01-amirhossein.qmd`).
 - Incluir evidencias claras (IDs/capturas de tareas en Taiga y commits/PRs en GitHub).
 - Completar el subapartado obligatorio de **Scrum Master** (`Entregable §4e`).
 :::

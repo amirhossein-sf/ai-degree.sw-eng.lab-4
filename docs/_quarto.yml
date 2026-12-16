@@ -3,9 +3,9 @@ project:
   output-dir: ../_book
   render:
     - "index.qmd"
-    - "preliminares/*.qmd"
-    - "chapters/*.qmd"
-    - "appendices/*.qmd"
+    - "book/preliminares/*.qmd"
+    - "book/chapters/*.qmd"
+    - "book/appendices/*.qmd"
 
 lang: es
 
@@ -31,23 +31,23 @@ book:
     - index.qmd
     - part: "Información sobre la práctica y organización del equipo"
       chapters:
-        - preliminares/01-descripcion-practica.qmd
-        - preliminares/02-equipo-trabajo.qmd
+        - book/preliminares/01-descripcion-practica.qmd
+        - book/preliminares/02-equipo-trabajo.qmd
     - part: "Memoria técnica del desarrollo ágil (Scrum)"
       chapters:
-        - chapters/01-uso-scrum.qmd
-        - chapters/02-gestion-git-github.qmd
-        - chapters/03-explicacion-software.qmd
-        - chapters/04-trabajo-individual.qmd
+        - book/chapters/01-uso-scrum.qmd
+        - book/chapters/02-gestion-git-github.qmd
+        - book/chapters/03-explicacion-software.qmd
+        - book/chapters/04-trabajo-individual.qmd
   appendices:
-    - appendices/01-bibliografia.qmd
-    - appendices/02-relacion-documentos.qmd
+    - book/appendices/01-bibliografia.qmd
+    - book/appendices/02-relacion-documentos.qmd
 
-bibliography: references.bib
+bibliography: shared/bibliography/references.bib
 
 doc-meta:
   layout: book
-  logo: "assets/images/logo-usc.png"
+  logo: "shared/assets/images/logo-usc.png"
   logo-width: "5.8cm"
   header-left: "Desarrollo Ágil con Scrum — Práctica 4"
   header-right: "Grupo_L_Memoria_Practica_4_V1.0.pdf"

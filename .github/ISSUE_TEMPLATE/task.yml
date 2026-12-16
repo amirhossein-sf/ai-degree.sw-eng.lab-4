@@ -18,7 +18,7 @@ body:
       label: "Reference Inputs"
       description: "Relevant files or specifications to consult first."
       placeholder: |
-        - docs/references/es/01-guion-practica.qmd
+        - docs/web-only/references/es/01-guion-practica.qmd
         - docs/<relevant-file.qmd>
     validations:
       required: false
@@ -28,7 +28,7 @@ body:
     attributes:
       label: "Target File(s)"
       description: "Exact file(s) expected to be created or modified in the Pull Request."
-      placeholder: "docs/preliminares/01-descripcion-practica.qmd"
+      placeholder: "docs/book/preliminares/01-descripcion-practica.qmd"
     validations:
       required: true
 

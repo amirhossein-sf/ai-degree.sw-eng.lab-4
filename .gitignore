@@ -42,4 +42,5 @@ build/
 # Internal session handoff logs & local credentials (never push to shared remote)
 _handoff/
 *.local.md
-docs/references/pdfs/
+docs/web-only/references/pdfs/
+docs/scrum/pdfs/

@@ -1,0 +1,70 @@
+---
+title: "Correo para el Product Owner — Consulta US #2 y Validación US #1"
+subtitle: "Grupo L · Listo para envío tras sesión presencial del 2026-12-07 (16:30–17:30)"
+author: "Amirhossein Saeidifar (Scrum Master)"
+date: "2026-12-07"
+lang: es
+---
+
+> **Estado del artefacto: TEMPORAL / RETIRADO DEL ÍNDICE.** Se conserva como borrador reutilizable, no como acción aprobada ni como decisión del PO.
+
+> **Solo vista HTML** — Artefacto Scrum archivado en `docs/scrum/`. Excluido del PDF (`Typst`).
+
+## Metadatos de Envío
+
+- **Para:** `[Completar correo institucional de Álvaro Vázquez Álvarez]`
+- **CC:** `[Correos del Grupo L: Miguel Rodríguez Couso, Nicolás Pintos González, Saeed O. S. Rusrus]`
+- **Asunto:** `[IS - Grupo L] Práctica 4 (Scrum): Refinamiento US #2 y validación US #1`
+
+---
+
+## Cuerpo del Correo
+
+```text
+Estimado Álvaro,
+
+Hoy lunes 7 de diciembre (16:30–17:30, en sesión presencial) el Grupo L hemos cerrado nuestros acuerdos de trabajo para la Práctica 4 y realizado el análisis inicial de ambigüedades de la US #2 (tarea #15 en Taiga) antes de empezar a implementar código en src/.
+
+Para poder cerrar los criterios de aceptación, la estimación y el desglose técnico del Sprint Backlog (#16–#18), te compartimos las preguntas consolidadas del equipo (cada una incluye una propuesta práctica para que puedas confirmar o ajustar rápidamente):
+
+--- Alcance, datos y exclusiones (US #2) ---
+
+Q1. Frontera de la US #2: ¿Confirmas que en este Sprint 1 (US #2) cubrimos carga de CSV, entrenamiento/predicción con varios modelos a corto y medio plazo y cálculo de métricas de precisión, dejando guardado/carga para US #3, visualización interactiva/modo privado para US #4–#5 y optimizador para US #6?
+
+Q2. Exclusiones: ¿Confirmas que quedan fuera de este sprint el despliegue en la nube, la telemetría o API en tiempo real de REE, la predicción renovable, las alertas de generación síncrona y la distinción entre acceso público y privado?
+
+Q3. Dataset, CSV y huecos: ¿Nos facilitarás un archivo CSV de demanda eléctrica o utilizamos un dataset público de REE / sintético? ¿Qué columnas, formato de fecha/hora, separador y resolución temporal debemos asumir (cada 10 min, horario o diario), y cómo debemos tratar huecos o fechas faltantes?
+
+--- Horizontes, modelos, precisión y salida operativa ---
+
+Q4. Horizontes de predicción: En el contexto de CECOEL, ¿qué horizontes concretos definen corto plazo (propuesta: 24 h / 1 día) y medio plazo (propuesta: 7 días o varias semanas), y debe poder seleccionarlos el usuario?
+
+Q5. Modelos predictivos: ¿Cuál es el mínimo de modelos esperado para dar por válida la US #2 (propuesta: 2–3 modelos distintos) y hay alguna familia obligatoria (regresión, suavizado exponencial, árboles/Random Forest, redes o modelos clásicos de series temporales)?
+
+Q6. Salida multi-modelo y precisión:
+   a) Con varios modelos entrenados, ¿debemos mostrar la predicción de cada uno por separado, comparar sus errores o devolver una predicción elegida/combinada automáticamente?
+   b) ¿Te encajan MAPE, MAE y RMSE sobre partición cronológica entrenamiento/validación? Sobre «alta precisión», ¿el 1,5 %–2 % de la Visión es un umbral estricto de aceptación para la US #2 o una referencia orientativa según el dataset?
+
+Q7. Salida para el operador de CECOEL y explicabilidad: ¿Qué información concreta necesita ver el operador (serie prevista, intervalos/error esperado, comparación con datos reales/programados)? ¿Basta con mostrar resultados y métricas o también se espera una breve explicación/justificación de cómo se obtuvieron?
+
+--- Interfaz gráfica y evolución futura ---
+
+Q8. GUI en el Sprint 1 y tecnología: Para la Sprint Review de este sprint, ¿necesitas ver ya una pantalla GUI mínima para la US #2 o sirve ejecución por CLI/script hasta las US #4–#5? Cuando corresponda la GUI, ¿aceptas una app web local en Python (p. ej., Streamlit) o prefieres una interfaz de escritorio (p. ej., Tkinter o PySide6)?
+
+Q9. «Modelo optimizado» y reentrenamiento (diseño futuro / US #6): Para plantear bien la arquitectura desde el principio, cuando lleguemos al reentrenamiento con datos nuevos y a obtener un «modelo optimizado», ¿a qué te refieres exactamente (seleccionar el mejor según métrica de error, ajustar hiperparámetros o combinar modelos)?
+
+--- Cierre de US #1 y Sprint Review ---
+
+Q10. Visto bueno a la US #1: ¿La configuración actual de nuestro repositorio cumple con la US #1 para mantenerla cerrada en Taiga?
+   Repositorio: https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4
+
+Q11. Criterios de aceptación y Sprint Review: Con tus respuestas a Q1–Q9, ¿podemos cerrar los criterios de aceptación y la DoD de la US #2 en Taiga antes de programar? ¿Cómo prefieres hacer la Sprint Review (demo presencial en clase o revisión por repositorio/vídeo)?
+
+Agradecemos cualquier respuesta breve por correo (o, si prefieres, lo comentamos en la sesión del miércoles 9) para poder desbloquear cuanto antes la planificación técnica del Sprint.
+
+Un saludo cordial,
+
+Amirhossein Saeidifar (Scrum Master)
+en nombre del Grupo L (Amirhossein Saeidifar, Miguel Rodríguez Couso, Nicolás Pintos González y Saeed O. S. Rusrus)
+Ingeniería del Software · Grado en Inteligencia Artificial (USC)
+```

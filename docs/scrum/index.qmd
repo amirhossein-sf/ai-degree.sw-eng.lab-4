@@ -1,0 +1,24 @@
+# Artefactos Scrum (Solo HTML) {#sec-artefactos-scrum}
+
+::: {.content-visible when-format="html"}
+::: {.callout-important}
+## Índice separado de artefactos Scrum
+Esta sección agrupa únicamente artefactos operativos de Scrum. No forma parte del índice principal de capítulos de la memoria ni se incluye en el PDF Typst.
+:::
+:::
+
+## Estado de los artefactos
+
+| Artefacto | Estado | Uso | PDF |
+| :--- | :--- | :--- | :--- |
+| [Guía de alineación de la Sesión 1](sessions/2026-12-07/2026-12-07-01-session-brief.html) | **Ratificado** | Propuestas aprobadas y punto de partida de la sesión. | [Descargar](pdfs/session-brief-2026-12-07.pdf) |
+| [Handoff de Reunión](sessions/2026-12-07/2026-12-07-02-session-handoff.html) | **Ratificado** | Decisiones, impedimentos y handoff acordados. | [Descargar](pdfs/2026-12-07-02-session-handoff.pdf) |
+| [Enmienda post-sesión al Handoff](sessions/2026-12-07/2026-12-07-02-session-output.html) | **Ratificado** | Actualización del estado del correo al PO y del triaje de `US #2`. | [Descargar](pdfs/2026-12-07-02-session-output.pdf) |
+| [Listado Consolidado de Preguntas para el PO](sessions/2026-12-07/2026-12-07-03-preguntas-po.html) | **Ratificado** | Lista única y depurada para el refinamiento con el PO. | [Descargar](pdfs/2026-12-07-03-preguntas-po.pdf) |
+| [Correo para el PO](sessions/2026-12-07/2026-12-07-04-correo-po.html) | Temporal / conservado | Borrador reutilizable; no ratificado ni enviado por este artefacto. |
+| [Plan de sesión posterior](sessions/2026-12-08/2026-12-08-01-plan-sesion.html) | Temporal / conservado | Contenido conservado solo para una futura convocatoria. |
+| [Brief de sesión — revisión de criterios del PO](sessions/2026-12-08/2026-12-08-01-session-brief.html) | **Ratificado** | Triaje de las nuevas descripciones de Taiga y preparación del siguiente paso de `US #2`. | [Descargar](pdfs/2026-12-08-01-session-brief.pdf) |
+| [Plantilla de handoff de reunión](general/plantilla-handoff-reunion.html) | Plantilla vigente | Completar al cerrar cada reunión. |
+| [Calendario de Daily Scrums](sessions/00-calendario-daily-scrums.html) | Índice operativo | Mantener sincronizado con Taiga sin duplicar detalles. |
+
+: Estado y uso de los artefactos Scrum {#tbl-estado-artefactos-scrum}
