@@ -10,16 +10,34 @@
 
 ### Tareas Realizadas (Taiga)
 
-`[Listar tareas realizadas con ID de Historia de Usuario / Tarea en Taiga y capturas de soporte.]`
+- El `2026-12-07` llevé a cabo una selección y adición de preguntas tras una propuesta de cuestiones por parte del Scrum Master orientadas a concretar la **US #2** (*Subsistema de previsión de demanda*), antes de iniciar el desarrollo.
+- En la madrugada del `2026-12-08` (02:12), el Product Owner añadió descripciones y criterios en las historias de usuario de Taiga, por lo que el equipo pausó el envío de preguntas y mantuvo el bloqueo en `src/` hasta la sesión de revisión en el marco de la **Task #15** de Taiga.
+- El `2026-12-08` revisé las nuevas especificaciones del Product Owner en Taiga y, apoyándome en el esquema de preguntas preparado por Nicolás, analicé qué puntos quedaban cubiertos y valoré si procedía reformular o no las dudas pendientes de cara a la reunión con el equipo.
+- El `2026-12-09`, en la clase práctica, hice una revisión de lo que llevábamos hasta ahora con el PO, nos actualizó las descripciones de las historias de usuario #1 y #2, examiné los cambios que había introducido en la actualización y creé la tarea #25.
+- El `2026-12-10` revisé algunos conceptos de la teoría de Scrum y los criterios de la práctica para asegurarnos de que todo iba bien. Creé las tareas de la #26 a la #33 y organicé un poco los bloques que nos quedaban por tocar para este sprint.
+- El `2026-12-11` empecé con la parte de entrada de datos de la **US #2**, asignándome y pasando a `IN PROGRESS` las tareas **#25** y **#26** (carga de CSV, validación de formato y conversión de tipos). Por ahora quedan pendientes de pasar a `CLOSED` hasta que un compañero revise y hagamos *merge* de la PR a `main`.
+- El `2026-12-15` hice la *Sprint Retrospective* apoyándome en la ayuda de mis compañeros para cerrar el Sprint 1, analizando los problemas que habíamos tenido (PRs acumuladas sin revisar y cierto desfase entre Taiga y GitHub) y proponiendo cómo organizarnos mejor en el Sprint 2. Ese mismo día avancé con la **Task #36** revisando y fusionando código pendiente para desbloquear `main`, y me encargué de la **Task #21** preparando el archivo `requirements.txt` del proyecto.
 
 ### Aspectos del Desarrollo Abordados
 
-`[Explicar los módulos o aspectos de Diseño en los que se centró tu aportación.]`
+- Análisis de requisitos, criterios de aceptación y posibles ambigüedades de la **US #2** en relación con el resto de historias del backlog.
+- Programación de la carga y validación de datos en `src/data/loader.py`: comprobación de que el archivo existe, tiene extensión `.csv` y no está vacío o corrupto; detección automática del separador; conversión de la columna `Hora` a fecha/hora (`datetime`) y de las columnas numéricas (`Real`, `Prevista`, `Programada`) a `float32` para no gastar memoria de más; y una función rápida para previsualizar las primeras filas.
+- Preparación de un entorno virtual en local (`.venv`) para instalar `pandas` y comprobar en mi ordenador que el código funcionaba bien antes de subirlo: verifiqué tanto casos de error (archivo vacío o extensión incorrecta) como la carga del dataset real (`Dataset_Prevision_Demanda.csv`), comprobando que leía correctamente las 114.048 filas con los tipos esperados.
+- Comprobación de compatibilidad extremo a extremo entre mi módulo de carga (`src/data/loader.py`), el preprocesado y partición temporal (`preprocessing.py` y `temporal_split.py`) y el contrato base de modelos (`src/models/base.py`), verificando que los nombres de columnas (`Hora`, `Real`), los tipos y el manejo de nulos encajaban bien antes de aprobar la integración.
+- Creación del archivo `requirements.txt` en la raíz del repositorio con las dependencias externas mínimas que usa el código actual (`pandas` y `pytest`), verificando la instalación limpia y el arranque de `pytest` en local.
 
 ### Aprendizajes Obtenidos
 
-`[Resumir lo aprendido durante el Sprint.]`
+- Revisar las actualizaciones del Product Owner en Taiga antes de enviar preguntas evita consultar puntos ya especificados y ayuda a centrar el triaje en las dudas abiertas.
+- Mantener la separación entre seguimiento Scrum en Taiga, documentación en `docs/` y reglas del repositorio ayuda a avanzar con orden sin mezclar tareas.
+- Usar un entorno virtual local (`.venv`) y probar el módulo directamente con el CSV real antes de abrir la PR ahorra problemas tontos de rutas, importaciones o tipos de datos antes de integrarlo con el trabajo del resto del grupo.
+- Verificar el encaje de tipos y contratos entre módulos antes de aprobar una Pull Request evita errores al juntar el trabajo de varias personas en `main`, y mantener un `requirements.txt` limpio solo con lo necesario facilita reproducir el entorno sin dependencias de sobra.
+- Adquirir la rutina de actualizar siempre `main` en local antes de crear una rama nueva (junto con el aviso automático de `git.autofetch` en VS Code) ayuda a evitar trabajar sobre código desactualizado.
 
 ### Gestión del Repositorio Git Individual
 
-`[Explicar cómo gestionaste ramas locales, commits, sincronización con main y resolución de conflictos.]`
+- El `2026-12-08` inicié el trabajo de documentación en la rama `docs/issue-12-trabajo-individual-miguel` modificando únicamente `docs/chapters/_individual/02-miguel.qmd`, sin hacer *push* directo a `main`.
+- Integración mediante *Pull Request* (**PR #18**) siguiendo la plantilla del repositorio, vinculando este avance parcial a la *issue* `#12` (sin cerrarla todavía, ya que el documento seguirá ampliándose).
+- El `2026-12-11` saqué la rama `feat/us2-t26-carga-validacion-csv` desde `main`, subí el módulo `src/data/loader.py` junto con sus comprobaciones básicas en `tests/test_loader.py` y abrí la **PR #19** referenciando `US #2 / Task #25, #26`, a la espera de revisión y *merge*.
+- El `2026-12-15` revisé en GitHub la **PR #21**, dejando un comentario con `@-mención` a `@n-pintos`, la aprobé e hice *merge* a `main`; además, cerré sin fusionar la **PR #5** al haber quedado obsoleta.
+- Ese mismo día creé la rama `chore/us2-t21-requirements` desde `main`, añadí `requirements.txt` y abrí su Pull Request vinculada a `US #2 / Task #21`, quedando pendiente de revisión y *merge* junto con la **PR #19**.
