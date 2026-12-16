@@ -52,7 +52,7 @@ En esta práctica esos mismos elementos viven en Taiga a lo largo de las etapas 
 
 ## El proceso aplicado: eventos H1–H5
 
-Los eventos de Scrum ordenan el trabajo sobre esos mismos elementos. La tabla recoge solo fechas documentadas en la Wiki, en Taiga o en las actas; las del Sprint Práctica 5 se marcan como previsiones.
+Cada hito se explica con la misma estructura: qué es en Scrum, qué artefacto entra, qué ocurre, qué artefacto sale y cómo lo aplicó el equipo. El calendario recoge los eventos con fecha documentada y las capturas de Taiga son ejemplos del estado real de los artefactos en cada hito.
 
 | Fecha | Evento (H1–H5) | Estado | Evidencia |
 | :--- | :--- | :--- | :--- |
@@ -62,54 +62,61 @@ Los eventos de Scrum ordenan el trabajo sobre esos mismos elementos. La tabla re
 | `2026-12-09` | H3 · Daily Scrum 3 | celebrado | @fig-wiki-dailies |
 | `2026-12-15` | H5 · Sprint Retrospective del Sprint Práctica 4 | celebrado | @fig-wiki-retro |
 | `2026-12-16` | Cierre formal del Sprint Práctica 4 en Taiga | celebrado | @fig-taskboard-p4; @fig-burndown-p4 |
-| `2026-12-21` | H4 · Sprint Review del Sprint Práctica 5 | previsto | Sin registro todavía; se documentará al celebrarse |
-| `2026-12-22` | H5 · Sprint Retrospective del Sprint Práctica 5 | previsto | Sin registro todavía; se documentará al celebrarse |
 
 : Calendario de eventos Scrum {#tbl-calendario-scrum tbl-colwidths="[16,24,14,46]"}
 
-Algunas ceremonias no quedaron registradas en la Wiki; se describen aquí según el proceso aplicado.
-
-![Wiki Daily Scrums de Taiga: diarios 1 a 3 (7, 8 y 9 de diciembre) con participantes y artefactos.](<../../shared/assets/screenshots/taiga-wiki-dailies.png>){#fig-wiki-dailies width=100%}
-
-![Retrospectiva de la Práctica 4 publicada en la Wiki de Taiga el 15/12 (última modificación 18:08).](<../../shared/assets/screenshots/taiga-wiki-retro.png>){#fig-wiki-retro width=100%}
-
 ### H1 · Estimación y comprensión del Product Backlog
 
-H1 es continuo: el PO refina el Product Backlog y el equipo lee, estima y prioriza las historias antes de comprometerlas. En esta práctica el backlog vive entero en Taiga, con `US #1`–`#7` y la `US #20` del Sprint Práctica 5 (@fig-backlog). La estimación de la `US #2` quedó en 14 puntos (`#17`) y su desglose inicial en `#16`–`#18`; las preguntas Q1–Q8 al PO se consolidaron en un listado único (DEC-04).
+En Scrum, H1 es el refinamiento continuo del **Product Backlog**: el Product Owner ordena las historias según valor de negocio, riesgo técnico y dependencias, y el equipo las lee, resuelve sus ambigüedades y las estima para que lleguen al Sprint Planning listas para comprometerse. La entrada es el Product Backlog; lo que ocurre es la conversación entre equipo y PO sobre alcance, criterios y tamaño; la salida es ese mismo backlog afinado, estimado y priorizado.
+
+En el proyecto, el Product Backlog vive entero en Taiga, con `US #1`–`#7` y la `US #20` (@fig-backlog). La Sesión 1 del 07/12 abrió el análisis de ambigüedades de la `US #2` y consolidó en un único listado priorizado las preguntas `Q1`–`Q8` para el PO (DEC-04). El PO respondió en Taiga actualizando descripciones y criterios de las historias el 08/12 a las 02:12, y ese mismo 08/12 el equipo trió las preguntas contra las descripciones nuevas. La `US #2` quedó estimada en 14 puntos (`#17`), la tarea `#16` (definición de criterios de aceptación y DoD) se cerró el 09/12 y el desglose inicial (`#16`–`#18`) terminó el 12/12 con la tarea `#18`.
+
+![Product Backlog y sprints en Taiga: backlog con las historias en New y los sprints Práctica 5 (US #2 y US #20) y Práctica 4 (US #1).](<../../shared/assets/screenshots/taiga-backlog.png>){#fig-backlog width=100%}
 
 ### H2 · Sprint Planning
 
-El Sprint Planning selecciona el trabajo del sprint y fija su objetivo. La Sesión 1 del 07/12, facilitada por el SM, dejó acordada la DoD base (DEC-03), la selección de historias para el Sprint Práctica 4 y el reparto inicial de tareas (`#16`–`#18`). No consta en `docs/scrum/` un *Sprint Goal* registrado como acta; el objetivo que se deduce de las historias comprometidas en Taiga (derivado, no un acta) es: en la Práctica 4, dejar operativo el repositorio del proyecto con el flujo de ramas y Pull Requests (`US #1`) y avanzar el subsistema de previsión de demanda (`US #2`); en la Práctica 5, cerrar ese subsistema de previsión (`US #2`) y el plan de pruebas funcionales y automatizadas (`US #20`).
+En Scrum, el Sprint Planning abre el sprint: el equipo y el PO acuerdan para qué sirve el sprint (**Sprint Goal**), seleccionan del Product Backlog las historias que lo cumplen y las descomponen en tareas concretas. La entrada es el Product Backlog priorizado; lo que ocurre es la negociación de alcance y capacidad y el desglose del trabajo; la salida son el Sprint Goal y el **Sprint Backlog**, la lista de tareas comprometidas que se replanifica a diario.
+
+En el proyecto, la Sesión 1 del 07/12 (`16:30–17:30`, presencial, facilitada por el SM) ratificó las decisiones `DEC-01` a `DEC-04`: convenciones de ramas, commits y Pull Requests hacia `main`; estructura modular de `src/`, `tests/` y `data/sample/`; la **Definition of Done base**; y el listado consolidado de preguntas para el PO. Con esa base se seleccionaron `US #1` y `US #2` para el Sprint Práctica 4 (18 puntos: 4 de `US #1` y 14 de `US #2`) y se repartieron las tareas iniciales `#15`–`#19`; la tarea `#8` (creación del repositorio) se cerró el 07/12. El Sprint Goal de la Práctica 4 fue dejar operativo el repositorio del proyecto con su flujo de ramas y Pull Requests (`US #1`) y avanzar el subsistema de previsión de demanda (`US #2`). Para el Sprint Práctica 5 (12/12–22/12) se seleccionaron `US #2` y `US #20`, con el objetivo de cerrar el subsistema de previsión y el plan de pruebas funcionales y automatizadas.
 
 ### H3 · Daily Scrum
 
-Durante el incremento, el Daily Scrum replanifica a diario el Sprint Backlog. La Wiki de Taiga registra los diarios del 7, 8 y 9 de diciembre con participantes y artefactos (@fig-wiki-dailies); el del 08/12 se dedicó al triaje de las preguntas Q1–Q8 contra las descripciones que el PO había actualizado en Taiga. El burndown y la barra de estado del sprint acompañan ese seguimiento diario. En el Sprint Práctica 5, activo, los diarios aún no tienen registro.
+En Scrum, el Daily Scrum es el evento diario de 15 minutos en el que el equipo inspecciona el progreso hacia el Sprint Goal y adapta su plan. La entrada es el **Sprint Backlog** en curso, con su taskboard y su burndown; lo que ocurre es que cada desarrollador expone qué hizo, qué va a hacer y qué bloqueos tiene, y el Scrum Master actúa sobre los impedimentos; la salida es el Sprint Backlog replanificado cada día.
+
+En el proyecto, la Wiki de Taiga recoge los Daily Scrums del 7, 8 y 9 de diciembre con participantes y artefactos (@fig-wiki-dailies); el del 08/12 se dedicó al triaje de `Q1`–`Q8` contra las descripciones que el PO había actualizado. El burndown del Sprint Práctica 4 (@fig-burndown-p4) acompaña ese seguimiento: la línea quedó plana del 2 al 5 de diciembre mientras el equipo arrancaba y aclaraba dudas con el PO, bajó entre el 6 y el 9, se estancó hasta el 11 y el 12 se cerraron varias tareas, quedando a unas 6 tareas de cero. El Sprint Práctica 5 (12/12–22/12) está activo con `US #2` y `US #20`: su taskboard (@fig-taskboard-p5) muestra el trabajo abierto y la barra de estado en 0 % sobre 24 puntos, el punto de partida de su burndown.
+
+![Wiki Daily Scrums de Taiga: diarios 1 a 3 (7, 8 y 9 de diciembre) con participantes y artefactos.](<../../shared/assets/screenshots/taiga-wiki-dailies.png>){#fig-wiki-dailies width=100%}
+
+![Gráfico del Sprint Práctica 4 en Taiga (capturado el 16/12 tras el cierre formal del sprint).](<../../shared/assets/screenshots/taiga-p4-burndown.png>){#fig-burndown-p4 width=100%}
+
+![Taskboard del Sprint Práctica 5: US #2 en curso con sus tareas abiertas y la barra de estado/burndown del sprint (0 %, 24 puntos).](<../../shared/assets/screenshots/taiga-p5-taskboard.png>){#fig-taskboard-p5 width=100%}
 
 ### H4 · Sprint Review
 
-La Sprint Review es el evento en que el PO inspecciona el Incremento frente a la DoD y ajusta el Product Backlog. El Incremento de la Práctica 4 quedó integrado en `main`, con `US #1` en `DONE`, el taskboard al 100 % (@fig-taskboard-p4) y el sprint cerrado formalmente en Taiga el 16/12 (@fig-burndown-p4); las ramas y merges se detallan en @sec-gestion-git-github. La Sprint Review del Sprint Práctica 5 está prevista para su cierre y aún no se ha celebrado.
+En Scrum, la Sprint Review inspecciona el resultado del sprint: el equipo presenta al PO y a los interesados el Incremento terminado, el PO lo compara con la Definition of Done y el Product Backlog se ajusta con lo aprendido. La entrada es el **Incremento** terminado y conforme a la DoD; lo que ocurre es la demostración y la conversación sobre valor y siguientes pasos; la salida es el Incremento inspeccionado y un **Product Backlog** revisado.
+
+En el proyecto, el Incremento de la Práctica 4 es el software de previsión de demanda descrito en @sec-explicacion-software, integrado en `main` mediante Pull Requests (la ruta final fue la PR #25; @sec-gestion-git-github). El taskboard del sprint quedó al 100 %, con `US #1` en `DONE` (@fig-taskboard-p4), y el sprint se cerró formalmente en Taiga el 16/12 (@fig-burndown-p4). El Product Backlog con el que se cierra la Práctica 4 mantiene `US #3`–`#7` en `NEW` para futuras prácticas, sitúa la `US #20` en el Sprint Práctica 5 y traslada a esa práctica la comparación de librerías y la investigación de ARIMA de la `US #2` (tarea `#32`), según la retrospectiva del 15/12. El Sprint Práctica 5 recoge el resto del trabajo hasta la entrega común del 22/12.
+
+![Taskboard del Sprint Práctica 4: US #1 en DONE con sus tareas cerradas y la barra al 100 %.](<../../shared/assets/screenshots/taiga-p4-taskboard.png>){#fig-taskboard-p4 width=100%}
 
 ### H5 · Sprint Retrospective
 
-La retrospectiva cierra el sprint inspeccionando el proceso y acordando mejoras. La de la Práctica 4 se publicó en la Wiki el 15/12 (@fig-wiki-retro), con autoría de página de Miguel Rodríguez Couso y acuerdos sobre el flujo de Pull Requests y la planificación según la disponibilidad real. La de la Práctica 5 está prevista para el 22/12 y su registro solo se creará tras celebrarse.
+En Scrum, la Sprint Retrospective cierra el sprint analizando cómo trabajó el equipo: proceso, herramientas, comunicación y relaciones. La entrada son los datos y la experiencia del sprint (burndown, tablero, historial de Pull Requests); lo que ocurre es la identificación de lo que funcionó y lo que no; la salida son acciones de mejora concretas para el siguiente sprint, que no son un artefacto formal de Scrum pero alimentan su Sprint Backlog.
+
+En el proyecto, la retrospectiva del Sprint Práctica 4 se publicó en la Wiki de Taiga el 15/12 a las 18:08, con última edición de Miguel Rodríguez Couso (@fig-wiki-retro). Analizó los resultados del sprint con el burndown, el tablero y el estado de GitHub (6 PRs abiertas al terminar: `#5`, `#18`, `#19`, `#20`, `#21` y `#22`), recogió lo que fue bien (parar a resolver las dudas con el PO antes de programar, repartir la `US #2` en piezas independientes y respetar el flujo de ramas sin pushes directos a `main`), lo que falló (PRs acumuladas sin revisar, desajuste Taiga/GitHub al mover tarjetas a `CLOSED` antes de fusionar su PR, comprobación manual y lenta del código y mala estimación de la disponibilidad real por exámenes) y fijó las acciones del Sprint 2: revisar PRs a diario, no cerrar ninguna tarjeta hasta que su PR esté revisada y fusionada, y organizarse según la disponibilidad real con hitos intermedios.
+
+![Retrospectiva de la Práctica 4 publicada en la Wiki de Taiga el 15/12 (última modificación 18:08).](<../../shared/assets/screenshots/taiga-wiki-retro.png>){#fig-wiki-retro width=100%}
 
 ## Artefactos de Scrum Generados
 
 | Artefacto | Ubicación | Estado | Evidencia |
 | :--- | :--- | :--- | :--- |
 | Product Backlog | Taiga: `US #1`–`#7`, más `US #20` en la Práctica 5 | En curso (Práctica 5 activa) | @fig-backlog |
+| Sprint Goal | Taiga: Sprint Práctica 4 (`US #1` + `US #2`) y Sprint Práctica 5 (`US #2` + `US #20`) | Fijado en el Sprint Planning del 07/12 y revisado al abrir la Práctica 5 | @fig-backlog |
 | Sprint Backlog | Taiga: tareas `#8`–`#41` repartidas entre los sprints Práctica 4 y Práctica 5 | Sprint Backlog de Práctica 4 cerrado el 16/12 (4/4 puntos, 8 tareas cerradas, 0 abiertas); Práctica 5 con tareas abiertas | @fig-taskboard-p4 y @fig-taskboard-p5 |
 | Definition of Done (base) | Acta de la Sesión 1 (DEC-03) y criterios por historia en Taiga | Base acordada el 07/12; detalle específico sujeto a las respuestas/descripciones del PO (ver PEN-02) | Acta de la Sesión 1 |
 | Incremento | Repositorio: `src/`, `tests/`, `README.md` (GUI) | Integrado en `main`: `US #1` en `DONE`; merges en @sec-gestion-git-github | @fig-taskboard-p4; detalle en @sec-gestion-git-github y @sec-explicacion-software |
 | Burndown | Taiga (barra de estado y gráfico del sprint) | Práctica 4: sprint cerrado el 16/12; curva capturada de la página del sprint; Práctica 5: gráfico visible en su captura | @fig-burndown-p4 (curva P4); @fig-taskboard-p5 (tablero P5) |
-
-![Product Backlog y sprints en Taiga: backlog con las historias en New y los sprints Práctica 5 (US #2 y US #20) y Práctica 4 (US #1).](<../../shared/assets/screenshots/taiga-backlog.png>){#fig-backlog width=100%}
-
-![Taskboard del Sprint Práctica 4: US #1 en DONE con sus tareas cerradas y la barra al 100 %.](<../../shared/assets/screenshots/taiga-p4-taskboard.png>){#fig-taskboard-p4 width=100%}
-
-![Gráfico del Sprint Práctica 4 en Taiga (capturado el 16/12 tras el cierre formal del sprint).](<../../shared/assets/screenshots/taiga-p4-burndown.png>){#fig-burndown-p4 width=100%}
-
-![Taskboard del Sprint Práctica 5: US #2 en curso con sus tareas abiertas y la barra de estado/burndown del sprint (0 %, 24 puntos).](<../../shared/assets/screenshots/taiga-p5-taskboard.png>){#fig-taskboard-p5 width=100%}
 
 ## Problemas Encontrados y Resolución
 
