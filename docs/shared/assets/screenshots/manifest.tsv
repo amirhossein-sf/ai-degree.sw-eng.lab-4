@@ -6,3 +6,6 @@ taiga-backlog.png
 taiga-p5-taskboard.png
 taiga-wiki-retro.png
 taiga-wiki-dailies.png
+# App captures 2026-12-16 via Streamlit GUI on a 5000-row demo slice (Dataset_Prevision_Demanda.csv)
+app-us2-01-carga.png
+app-us2-02-entrenamiento.png
