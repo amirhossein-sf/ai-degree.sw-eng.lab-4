@@ -81,7 +81,7 @@ Los cinco hitos del enunciado se aplicaron así en esta práctica: **H1** (Produ
 | Product Backlog | Taiga: `US #1`–`#7`, más `US #20` en la Práctica 5 | En curso (Práctica 5 activa) | @fig-backlog |
 | Sprint Backlog | Taiga: tareas #8–#41 repartidas entre los sprints Práctica 4 y Práctica 5 | Práctica 4 completada en puntos a la captura (4/4, 8 tareas cerradas); Práctica 5 con tareas abiertas | @fig-taskboard-p4 y @fig-taskboard-p5 |
 | Definition of Done (base) | Handoff de la Sesión 1 (DEC-03) y criterios por historia en Taiga | Base acordada el 07/12; detalle específico sujeto a las respuestas/descripciones del PO (ver PEN-02) | Handoff ratificado de la Sesión 1 |
-| Incremento | Repositorio: `src/`, `tests/`, `README.md` (GUI) | Integrado en `main`: `US #1` en `DONE` y merges de código #19–#23 del 15/12 | @fig-taskboard-p4; detalle en @sec-gestion-git-github y @sec-explicacion-software |
+| Incremento | Repositorio: `src/`, `tests/`, `README.md` (GUI) | Integrado en `main`: `US #1` en `DONE` y merges de código #19 (22:08Z), #20 (17:51Z), #21 (18:00Z) y #23 (22:15Z) del 15/12; #22 (informe individual) el 16/12 | @fig-taskboard-p4; detalle en @sec-gestion-git-github y @sec-explicacion-software |
 | Burndown | Taiga (barra de estado y gráfico del sprint) | Práctica 4: la curva no está disponible como evidencia capturada y no se reconstruye; Práctica 5: visible en la captura del taskboard | @fig-taskboard-p5 |
 
 ![Product Backlog y sprints en Taiga: backlog con las historias en New y los sprints Práctica 5 (US #2 y US #20) y Práctica 4 (US #1).](<../../shared/assets/screenshots/taiga-backlog.png>){#fig-backlog width=100%}
