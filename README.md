@@ -29,7 +29,7 @@ El comando `python -m src` lanza la interfaz Streamlit (`src/ui/app.py`) en el n
 
 ## Manual de Usuario *(Entregable Software)*
 
-La aplicación es una única página Streamlit con seis apartados numerados (1 a 6). Las capturas siguientes se tomaron el 2026-12-16 desde la propia GUI sobre una porción demo de 5000 filas del dataset real; cada paso muestra su captura real o indica expresamente que no tiene captura propia.
+La aplicación es una única página Streamlit con seis apartados numerados (1 a 6). Las capturas siguientes se tomaron el 2026-12-16 desde la propia GUI sobre una porción demo de 5000 filas del dataset real.
 
 ### 1. Carga de CSV
 
@@ -42,8 +42,6 @@ Sube un archivo CSV de demanda con el selector de ficheros o escribe la ruta a u
 ### 2. Vista previa e informe de nulos
 
 Tras cargar, la vista previa muestra las primeras filas. El informe de nulos cuenta los valores ausentes en `Hora` y en `Real` y el número de filas afectadas.
-
-*La captura del paso 1 muestra la vista previa de las primeras filas; el informe de nulos se ve en la captura del paso 3.*
 
 ### 3. Estrategia de preprocesado
 
@@ -75,7 +73,7 @@ Con «Optimizar (rejilla completa)» se entrena la rejilla de modelos y se muest
 
 ![Modelo optimizado](docs/shared/assets/screenshots/app-us2-05-optimizacion.png)
 
-*Captura de la propia GUI (2026-12-16, porción demo de 5000 filas): tabla ordenada de la rejilla y métrica del modelo optimizado visibles; los botones de guardar/cargar/reentrenar se ven al final de esta misma captura, sin captura propia de esa operación.*
+*Captura de la propia GUI (2026-12-16, porción demo de 5000 filas): tabla ordenada de la rejilla y métrica del modelo optimizado visibles.*
 
 ---
 

@@ -11,7 +11,7 @@
 
 ## Cómo aplicó el Grupo L Scrum
 
-El Grupo L aplicó Scrum con el profesor (Álvaro Vázquez Álvarez) como *Product Owner* (PO), un único *Scrum Master* (SM) que es también desarrollador, y un Equipo de Desarrollo de cuatro integrantes con especialidades (backend, diseño, UX y frontend). Taiga es la fuente única de verdad del producto (Product Backlog, Sprint Backlog, taskboard y burndown), separada de esta memoria académica, que se gestiona en GitHub Issues (@sec-gestion-git-github). Se ejecutaron dos sprints: Práctica 4 (02–12 Dec) y Práctica 5 (12–22 Dec). El fin del Sprint Práctica 4 el 12 Dec no es la fecha de entrega: la entrega común es el 22 Dec a las 23:59, de modo que el Sprint Práctica 5 (12–22 Dec) recoge el resto del trabajo hasta esa entrega. Como regla de no solapamiento (convención del repositorio, `AGENTS.md`): en Taiga Wiki se registran los diarios en tres líneas operativas, el detalle queda archivado en HTML bajo `docs/scrum/` y esta memoria consolida una sola vez al cierre de cada sprint.
+El Grupo L aplicó Scrum con el profesor (Álvaro Vázquez Álvarez) como *Product Owner* (PO), un único *Scrum Master* (SM) que es también desarrollador, y un Equipo de Desarrollo de cuatro integrantes con especialidades (backend, diseño, UX y frontend). Taiga es la fuente única de verdad del producto (Product Backlog, Sprint Backlog, taskboard y burndown), separada de esta memoria académica, que se gestiona en GitHub Issues (@sec-gestion-git-github). Se ejecutaron dos sprints: Práctica 4 (02–12 Dec) y Práctica 5 (12–22 Dec). El fin del Sprint Práctica 4 el 12 Dec no es la fecha de entrega: la entrega común es el 22 Dec a las 23:59, de modo que el Sprint Práctica 5 (12–22 Dec) recoge el resto del trabajo hasta esa entrega. Como regla de no solapamiento (convención del equipo): en Taiga Wiki se registran los diarios en tres líneas operativas, el detalle queda archivado en HTML bajo `docs/scrum/` y esta memoria consolida una sola vez al cierre de cada sprint.
 
 ## Roles del Equipo Scrum
 
@@ -25,18 +25,20 @@ El Grupo L aplicó Scrum con el profesor (Álvaro Vázquez Álvarez) como *Produ
 
 : Roles del equipo Scrum del Grupo L {#tbl-roles-scrum tbl-colwidths="[40,60]"}
 
-Comportamientos de rol evidenciados, sin dinámicas inventadas:
+Comportamientos de rol documentados:
 
-- El SM compiló el listado consolidado de preguntas para el PO sobre la `US #2` tras la Sesión 1 (07/12), decisión DEC-04 del handoff ratificado, para evitar duplicados y facilitar respuestas verificables.
+Los identificadores `DEC-nn` corresponden a decisiones del equipo y `PEN-nn` a impedimentos registrados; las actas están archivadas en `docs/scrum/`.
+
+- El SM compiló el listado consolidado de preguntas para el PO sobre la `US #2` tras la Sesión 1 (07/12), decisión DEC-04 del acta de la Sesión 1, para evitar duplicados y facilitar respuestas verificables.
 - El PO actualizó las descripciones y los criterios de las historias de usuario en Taiga el 08/12 a las 02:12 (enmienda post-sesión ratificada), sin esperar al borrador de correo preparado por el equipo.
 - La sesión de triaje del 08/12 se organizó desde el SM para clasificar las preguntas Q1–Q8 entre resueltas por la descripción del PO, asumibles por defecto sin frenar el sprint o realmente bloqueantes, y para desbloquear la estimación (#17) y el desglose inicial (#16–#18).
-- El SM facilitó la Sesión 1 del 07/12, cuyo handoff ratificado registra a los cuatro integrantes como asistentes y las decisiones DEC-01 a DEC-04.
+- El SM facilitó la Sesión 1 del 07/12, cuya acta de la Sesión 1 registra a los cuatro integrantes como asistentes y las decisiones DEC-01 a DEC-04.
 
 ## Eventos de Scrum y Calendario
 
 | Fecha | Evento (H1–H5) | Participantes | Estado | Evidencia |
 | :--- | :--- | :--- | :--- | :--- |
-| `2026-12-07` | H2 · Sesión 1 de alineación y planificación + H3 · Daily Scrum 1 | Amirhossein Saeidifar, Miguel Rodríguez Couso, Nicolás Pintos González, Saeed O. S. Rusrus (handoff) | celebrada | Handoff ratificado y artefactos de la sesión; Wiki Daily Scrums (Daily 1) |
+| `2026-12-07` | H2 · Sesión 1 de alineación y planificación + H3 · Daily Scrum 1 | Amirhossein Saeidifar, Miguel Rodríguez Couso, Nicolás Pintos González, Saeed O. S. Rusrus (según el acta) | celebrada | Acta de la Sesión 1 y artefactos de la sesión; Wiki Daily Scrums (Daily 1) |
 | `2026-12-08` | H3 · Daily Scrum 2 (triaje de criterios del PO) | Los cuatro integrantes según la Wiki de Taiga | celebrada | Brief de sesión del 08/12; captura `taiga-wiki-dailies.png` |
 | `2026-12-09` | H3 · Daily Scrum 3 | Los cuatro integrantes según la Wiki de Taiga | celebrada | Captura `taiga-wiki-dailies.png` (Daily 3) |
 | Sin fecha registrada | H4 · Sprint Review de la Práctica 4 | Sin registro | no registrada | Ausencia de evidencia en la Wiki/calendario: no consta celebración alguna |
@@ -69,7 +71,7 @@ Comportamientos de rol evidenciados, sin dinámicas inventadas:
 | :--- | :--- | :--- | :--- |
 | Product Backlog | Taiga: `US #1`–`#7`, más `US #20` en la Práctica 5 | En curso (Práctica 5 activa) | @fig-backlog |
 | Sprint Backlog | Taiga: tareas #8–#41 repartidas entre los sprints Práctica 4 y Práctica 5 | Sprint Backlog de Práctica 4 cerrado el 16/12 (4/4 puntos, 8 tareas cerradas, 0 abiertas); Práctica 5 con tareas abiertas | @fig-taskboard-p4 y @fig-taskboard-p5 |
-| Definition of Done (base) | Handoff de la Sesión 1 (DEC-03) y criterios por historia en Taiga | Base acordada el 07/12; detalle específico sujeto a las respuestas/descripciones del PO (ver PEN-02) | Handoff ratificado de la Sesión 1 |
+| Definition of Done (base) | Acta de la Sesión 1 (DEC-03) y criterios por historia en Taiga | Base acordada el 07/12; detalle específico sujeto a las respuestas/descripciones del PO (ver PEN-02) | Acta de la Sesión 1 |
 | Incremento | Repositorio: `src/`, `tests/`, `README.md` (GUI) | Integrado en `main`: `US #1` en `DONE`; detalle de merges en @sec-gestion-git-github | @fig-taskboard-p4; detalle en @sec-gestion-git-github y @sec-explicacion-software |
 | Burndown | Taiga (barra de estado y gráfico del sprint) | Práctica 4: sprint cerrado el 16/12; curva capturada de la página del sprint (@fig-burndown-p4); Práctica 5: gráfico visible en su captura | @fig-taskboard-p5 |
 
