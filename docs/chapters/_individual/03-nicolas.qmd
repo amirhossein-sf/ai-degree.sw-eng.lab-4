@@ -10,16 +10,31 @@
 
 ### Tareas Realizadas (Taiga)
 
-`[Listar tareas realizadas con ID de Historia de Usuario / Tarea en Taiga y capturas de soporte.]`
+- El `2026-12-02` participé en el arranque de la **US #1** (*Repositorio del proyecto*) y creé en Taiga las tareas **#8**, **#9**, **#10** y **#11** para desglosar la puesta en marcha inicial.
+- El `2026-12-06` creé la tarea **#12** y cerré la tarea **#9** en Taiga.
+- El `2026-12-07` cerré la tarea **#12** y realicé una selección de preguntas orientadas a experiencia de usuario (UX) para concretar la **US #2** (horizontes de predicción a corto y medio plazo, requisitos de interfaz en el Sprint 1 y formato de salida esperado de los modelos).
+- El `2026-12-08`, tras la actualización de criterios y descripciones de historias por parte del Product Owner en Taiga, elaboré el documento de triaje de preguntas para el PO sobre la **US #2**, clasificando cada cuestión como *Resuelta*, *Asumible*, *No asumible* o *Bloqueante* para facilitar la revisión conjunta del equipo.
+- El `2026-12-09` preparé el *Brief de Sesión 3* (*Enfoque Técnico, Base Común y Reparto de Investigación — US #2*) como documento base para el Daily Scrum #3 y añadí en Taiga las tareas **#21** (*Definir `requirements.txt` y skills+rules*) y **#23** (*Interfaz base común para modelos predictivos*) dentro de la **US #2**.
+- El `2026-12-11` añadí la tarea **#35** en Taiga y desarrollé la **Task #23** (interfaz base común para los modelos de la **US #2**), abriendo la **PR #20** para su revisión e integración en `main`.
+- El `2026-12-12` implementé el Bloque 2 de la **US #2**, cubriendo las tareas **#27** (filtrado de demanda real y detección automática de valores inexistentes), **#28** (menú por consola para tratamiento de nulos) y **#29** (separación temporal ordenada entrenamiento/test configurable por consola), abriendo la **PR #21** para su revisión e integración en `main`.
+- El `2026-12-15` creé en Taiga la tarea **#36** de revisión e integración de Pull Requests, revisé y aprobé las **PR #19** y **PR #23** realizando su *merge* a `main`, y en consecuencia cerré en Taiga las tareas **#21**, **#23**, **#25**, **#26**, **#27**, **#28**, **#29** y **#36** (tras quedar también aprobadas e integradas en `main` las **PR #20** y **PR #21**).
 
 ### Aspectos del Desarrollo Abordados
 
-`[Explicar los módulos o aspectos de UX en los que se centró tu aportación.]`
+- Triaje estructurado de dudas frente a los criterios de aceptación de la **US #2**, preparación de *briefs* técnicos de sesión y diseño del flujo interactivo por consola (alertas claras con el recuento exacto de valores inexistentes, confirmación explícita antes de aplicar cambios, mensajes de éxito y recuperación guiada con reintento ante errores de entrada o parámetros inválidos).
+- Implementación de la clase base abstracta `BaseForecastModel` con firmas estandarizadas para entrenamiento (`fit`) y predicción (`predict`), identificación y determinismo mediante semilla fija (`random_state`), consulta de metadatos y parámetros (`get_params`, `get_metadata`) y utilidades de validación de entradas y salidas compatibles con `src/data/` y `src/evaluation/`.
+- Preprocesado y separación temporal (`src/data/preprocessing.py` y `src/data/splitter.py`, Tasks #27–#29): filtrado a las columnas `Hora` y `Real`, detección automática de valores inexistentes (`NaN` o celdas vacías) mediante `MissingDataReport`, menú interactivo por consola (`run_missing_values_menu`) con estrategias de eliminación o imputación (media, mediana móvil o constante) bajo confirmación explícita, y separación temporal estrictamente ordenada entrenamiento/test (`temporal_train_test_split` y `run_temporal_split_console`) configurable por número de filas o duración (`min`, `h`, `d`, `w`, `M`, `Y`) con validación previa de preprocesado para evitar fuga temporal de datos.
 
 ### Aprendizajes Obtenidos
 
-`[Resumir lo aprendido durante el Sprint.]`
+- Clasificar las dudas pendientes en *Resueltas*, *Asumibles*, *No asumibles* y *Bloqueantes* después de revisar las actualizaciones del Product Owner evita trabajo innecesario y enfoca las sesiones de coordinación del equipo en los bloqueos reales.
+- Definir primero una interfaz base abstracta y un contrato claro de columnas y tipos (`Hora`, `Real`, `Prediccion`) permite que los miembros del equipo puedan desarrollar el producto en paralelo y elimina fricciones durante dicho desarrollo.
+- Cuidar desde el inicio los mensajes de alerta, las confirmaciones previas y la validación de entradas aporta una base sólida de experiencia de usuario reutilizable cuando se integre la interfaz gráfica.
 
 ### Gestión del Repositorio Git Individual
 
-`[Explicar cómo gestionaste ramas locales, commits, sincronización con main y resolución de conflictos.]`
+- Trabajo continuo sobre ramas dedicadas creadas desde `main` actualizado (`git pull origin main`), evitando cualquier *push* directo a `main` y empleando mensajes con formato *Conventional Commits* referenciando cada historia y tarea de Taiga.
+- El `2026-12-11` creé la rama `feat/us2-t23-interfaz-base-modelos` (`cb5f9d2` y `06faedc`) para `src/models/base.py`, manteniendo estrictamente el alcance de la Task #23 y abriendo la **PR #20** hacia `main`.
+- El `2026-12-12` creé la rama `feat/us2-t27-28-29-preprocesado-split` con tres commits separados (`f7ac816` para la Task #27, `0a573fc` para la Task #28 y `14183a5` para la Task #29), verificando ausencia de conflictos de *merge* frente a las ramas paralelas del equipo (`feat/us2-t26-carga-validacion-csv` y `feat/us2-t23-interfaz-base-modelos`), y abrí la **PR #21** hacia `main`.
+- El `2026-12-12` creé la rama documental `docs/issue-13-trabajo-individual-nicolas` modificando únicamente `docs/chapters/_individual/03-nicolas.qmd` para registrar el avance acumulado hasta la fecha y vincularlo a la *issue* `#13` (dejándola abierta para continuar documentando el resto del Sprint).
+- El `2026-12-15` realicé la revisión formal (*Approve* con `@`-mención a `@miguel-rodriguez0` conforme al DoD) y el *merge* a `main` de las **PR #19** (`feat/us2-t26-carga-validacion-csv`, Tasks #25 y #26) y **PR #23** (`chore/us2-t21-requirements`, Task #21), cerrando en Taiga las tareas **#21**, **#23**, **#25**, **#26**, **#27**, **#28**, **#29** y **#36** junto con la integración en `main` de mis **PR #20** y **PR #21**.
