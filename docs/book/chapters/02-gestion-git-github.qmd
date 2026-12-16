@@ -22,15 +22,7 @@
 
 El flujo aplicado es «one repo, two tracks, one integration rule» (un solo repositorio, dos vías, una sola regla de integración): la vía de producto se sigue en Taiga —ramas de código `feat`/`fix`/`chore`/`test` por US/tarea (por ejemplo `feat/us2-t23-…`, `feat/us2-t26-…`, `chore/us2-t21-…`)— y la vía documental en GitHub Issues —ramas `docs/issue-<N>-<slug>`—, con la separación entre producto y documentación descrita en este capítulo. La única vía de integración es una *Pull Request* hacia `main`, nunca un push directo (salvo las desviaciones históricas que se reconocen abajo): cada PR usa la plantilla `.github/pull_request_template.md`, que exige referenciar el Issue documental (`Closes #<issue>`) o la referencia Taiga (`US #<N> / Task #<M>`), resumir ficheros y cambios, y marcar la lista de verificación de alcance, código, documentación y repo limpio. Antes de fusionar se deja un comentario de revisión breve y factual con mención `@` mediante una de las tres plantillas acordadas: *request changes* (solicitar cambios), *approve* (aprobar) o *Director tweak* (ajuste menor aplicado por la Dirección explicándolo en el comentario).
 
-```mermaid
-flowchart LR
-    A["Taiga: US/Task o Issue de GitHub"] --> B["Rama feat/fix/chore/test o docs/issue-N"]
-    B --> C["Commits Conventional Commits"]
-    C --> D["Pull Request a main"]
-    D --> E["Revisión con comentario y mención"]
-    E --> F["Merge a main"]
-    F --> G["Tarjeta Taiga cerrada o Issue cerrado"]
-```
+![Flujo de integración de código: de la tarjeta de Taiga o Issue a la rama, los commits, la Pull Request, la revisión con mención, el merge en `main` y el cierre de la tarjeta.](<../../shared/assets/diagrams/flujo-integracion.svg>){#fig-flujo-integracion width=100%}
 
 ### Fusiones entre miembros (atribuciones exactas)
 

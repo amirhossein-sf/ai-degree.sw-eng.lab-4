@@ -16,17 +16,9 @@
 
 La arquitectura es por capas con dependencias en una sola dirección: la interfaz (`src/ui/`) es fina y delega en `src/evaluation/` (optimización, pipeline y métricas), que usa los modelos de `src/models/` (contrato común, modelos concretos y persistencia), los cuales operan sobre los `DataFrame` que produce `src/data/` (loader, preprocesado y splitter). El punto de entrada es `src/__main__.py`: `python -m src` arranca Streamlit sobre `src/ui/app.py`. Las dependencias de importación confirman esa dirección: la UI importa las tres capas, `evaluation` importa `models`, y `models` no importa `data` ni `evaluation` (recibe `DataFrame` ya preparados); `data` no importa capas superiores.
 
-```mermaid
-flowchart TD
-    Entry["src/__main__.py (python -m src)"] --> UI["src/ui/app.py (Streamlit)"]
-    UI --> Eval["src/evaluation (optimizer · pipeline · metrics)"]
-    UI --> Pers["src/models/persistence.py"]
-    UI --> Data["src/data (loader · preprocessing · splitter)"]
-    Eval --> Models["src/models (base + forecast_models)"]
-    Pers --> Models
-```
+![Arquitectura por capas del software: la interfaz delega en evaluación, modelos y datos, y las dependencias van en una sola dirección.](<../../shared/assets/diagrams/arquitectura.svg>){#fig-arquitectura width=100%}
 
-La misma arquitectura está versionada como fuente PlantUML en `docs/shared/assets/diagrams/arquitectura.puml` (con su SVG renderizado, `arquitectura.svg`), espejo de este diagrama.
+La arquitectura está versionada como fuente PlantUML en `docs/shared/assets/diagrams/arquitectura.puml` (con su SVG renderizado, `arquitectura.svg`); esa fuente es la primaria y la figura anterior se genera a partir de ella.
 
 | Módulo | Responsabilidad | Símbolos públicos | Depende de | Evidencia |
 | :--- | :--- | :--- | :--- | :--- |
@@ -63,30 +55,7 @@ La misma arquitectura está versionada como fuente PlantUML en `docs/shared/asse
 
 ### Flujo de datos
 
-```mermaid
-sequenceDiagram
-    participant U as "Usuario"
-    participant UI as "src/ui/app.py"
-    participant L as "loader"
-    participant P as "preprocessing"
-    participant S as "splitter"
-    participant M as "modelo"
-    participant E as "evaluation"
-    participant Per as "persistence"
-    U->>UI: "sube CSV o indica ruta"
-    UI->>L: "load_demand_csv"
-    L-->>UI: "DataFrame validado"
-    UI->>P: "detect_missing_values"
-    UI->>P: "handle_missing_values (confirmado)"
-    UI->>S: "temporal_train_test_split"
-    S-->>UI: "train / test cronológicos"
-    UI->>M: "fit(train); predict(validación y horizonte)"
-    M-->>UI: "serie Prediccion"
-    UI->>E: "métricas y optimize(train, validation)"
-    E-->>UI: "ranking y mejor modelo"
-    UI->>Per: "save / load / retrain"
-    Per-->>UI: "modelo persistido o reentrenado"
-```
+![Flujo de datos entre la GUI y las capas: carga, preprocesado, división, modelo, evaluación y persistencia, en el orden en que la interfaz las invoca.](<../../shared/assets/diagrams/flujo-datos.svg>){#fig-flujo-datos width=100%}
 
 ### Gestión de errores
 
