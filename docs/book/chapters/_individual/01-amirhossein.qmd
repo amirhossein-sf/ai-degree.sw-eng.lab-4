@@ -7,7 +7,7 @@ Tareas propias en Taiga, todas cerradas durante el Sprint P4 (@fig-taskboard-p4)
 | ID | Título | Estado | Evidencia |
 | :--- | :--- | :--- | :--- |
 | #8 | Creación de repositorio | Closed (07/12) | @fig-taiga-task-8 |
-| #16 | Definición de criterios de aceptación y DoD de la US#2 | Closed (09/12) | @fig-taiga-task-16 |
+| #16 | Definición de criterios de aceptación y DoD de la US #2 | Closed (09/12) | @fig-taiga-task-16 |
 | #18 | Desglose de la historia en el Sprint Backlog e inicio del Sprint | Closed (12/12) | @fig-taiga-task-18 |
 | #19 | Acuerdos globales del equipo, flujo de trabajo y DoD base | Closed | @fig-taiga-task-19 |
 
@@ -34,7 +34,7 @@ En la **#19** fui co-responsable desde el rol de Scrum Master: acuerdos globales
 ### Aprendizajes Obtenidos
 
 - Fijar la DoD y las convenciones de ramas y PRs antes de escribir código reduce la fricción en la integración, como muestran DEC-01 y DEC-03.
-- Cerrar con el Product Owner los criterios de aceptación antes de iniciar el código: los impedimentos PEN-01 y PEN-02 condicionaron el arranque y los criterios de la US#2.
+- Cerrar con el Product Owner los criterios de aceptación antes de iniciar el código: los impedimentos PEN-01 y PEN-02 condicionaron el arranque y los criterios de la US #2.
 - Un hueco de dailies (10 al 15 de diciembre) se documenta tal cual, sin rellenarlo a posteriori.
 - Mantener alineados Taiga y GitHub evita ruido de seguimiento; el backlog de PRs sin revisar generó desfase entre ambas herramientas.
 - La capacidad del equipo se vio afectada por el solapamiento del sprint con exámenes.

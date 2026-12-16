@@ -93,9 +93,7 @@ Con «Optimizar (rejilla completa)» se entrena la rejilla de modelos y se muest
     └── _extensions/ # Extensiones Quarto del proyecto
 ```
 
-Dentro de `docs/scrum/`, las actas se agrupan en `sessions/YYYY-MM-DD/`, el
-calendario en `sessions/`, las plantillas en `general/` y los PDF locales
-ignorados por Git en `pdfs/`.
+Dentro de `docs/scrum/`, las actas se agrupan en `sessions/YYYY-MM-DD/`, el calendario en `sessions/`, las plantillas en `general/` y los PDF locales ignorados por Git en `pdfs/`.
 
 ## Compilación de la Memoria (`docs/`)
 

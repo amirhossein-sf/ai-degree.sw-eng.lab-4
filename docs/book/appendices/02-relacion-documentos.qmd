@@ -7,3 +7,5 @@
 | Tablero Scrum | <http://82.223.116.99/project/proyecto-base-gria-enso-grupo-l> | Product Backlog, Sprint Backlog, Taskboard y Burndown. |
 
 : Relación de artefactos entregados {#tbl-relacion-documentos tbl-colwidths="[24,32,44]"}
+
+Versiones de herramientas verificadas: Quarto 1.11.9; dependencias declaradas en `requirements.txt`: pandas ≥ 2.2.0, numpy ≥ 1.26.0, scikit-learn ≥ 1.5.0, streamlit ≥ 1.68.0 y pytest ≥ 8.0.0.
