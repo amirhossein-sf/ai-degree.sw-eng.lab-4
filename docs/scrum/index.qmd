@@ -18,7 +18,9 @@ Esta sección agrupa únicamente artefactos operativos de Scrum. No forma parte 
 | [Correo para el PO](sessions/2026-12-07/2026-12-07-04-correo-po.html) | Temporal / conservado | Borrador reutilizable; no ratificado ni enviado por este artefacto. |
 | [Plan de sesión posterior](sessions/2026-12-08/2026-12-08-01-plan-sesion.html) | Temporal / conservado | Contenido conservado solo para una futura convocatoria. |
 | [Brief de sesión — revisión de criterios del PO](sessions/2026-12-08/2026-12-08-01-session-brief.html) | **Ratificado** | Triaje de las nuevas descripciones de Taiga y preparación del siguiente paso de `US #2`. | [Descargar](pdfs/2026-12-08-01-session-brief.pdf) |
+| [Retrospectiva de la Práctica 4 — cita del registro Wiki](sessions/2026-12-16/2026-12-16-01-retrospectiva-practica-4.html) | Registrado (a posteriori) | Cita de la retrospectiva celebrada el 15/12 (Wiki MAIN PAGE, Miguel Rodríguez Couso) con su captura. |
 | [Plantilla de handoff de reunión](general/plantilla-handoff-reunion.html) | Plantilla vigente | Completar al cerrar cada reunión. |
+| [Plantilla de retrospectiva de sprint](general/plantilla-retrospectiva-sprint.html) | Plantilla vigente | Completar solo cuando la retrospectiva se haya celebrado; campos vacíos hasta entonces. |
 | [Calendario de Daily Scrums](sessions/00-calendario-daily-scrums.html) | Índice operativo | Mantener sincronizado con Taiga sin duplicar detalles. |
 
 : Estado y uso de los artefactos Scrum {#tbl-estado-artefactos-scrum}
