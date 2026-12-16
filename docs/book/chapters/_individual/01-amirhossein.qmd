@@ -9,30 +9,50 @@
 :::
 :::
 
-::: {.content-visible when-format="html"}
-::: {.callout-warning}
-## Recordatorio de redacción
-- Rellenar esta plantilla individual con el progreso real y la evidencia correspondiente.
-- Revisar cada día si queda algún apartado pendiente y actualizarlo; los apartados pendientes se completarán mañana (9 de diciembre de 2026).
-:::
-:::
-
 ### Tareas Realizadas (Taiga)
 
-`[Listar tareas realizadas con ID de Historia de Usuario / Tarea en Taiga y capturas de soporte.]`
+Tareas propias en Taiga, todas cerradas durante el Sprint P4 (@fig-taskboard-p4).
+
+| ID | Título | Estado | Evidencia |
+| :--- | :--- | :--- | :--- |
+| #8 | Creación de repositorio | Closed (07/12) | @fig-taskboard-p4 |
+| #16 | Definición de criterios de aceptación y DoD de la US#2 | Closed (09/12) | @fig-taskboard-p4 |
+| #18 | Desglose de la historia en el Sprint Backlog e inicio del Sprint | Closed (12/12) | @fig-taskboard-p4 |
+| #19 | Acuerdos globales del equipo, flujo de trabajo y DoD base | Closed | Handoff ratificado de la Sesión 1 (`docs/scrum/sessions/2026-12-07/2026-12-07-02-session-handoff.qmd`) |
+
+: Tareas realizadas en Taiga {#tbl-tareas-amirhossein}
+
+En la **#19** fui co-responsable desde el rol de Scrum Master: los acuerdos globales del equipo, el flujo de trabajo y la DoD base quedaron ratificados en el handoff de la Sesión 1.
 
 ### Aspectos del Desarrollo Abordados
 
-`[Explicar los módulos o aspectos de Backend y arquitectura en los que se centró tu aportación.]`
+- Esqueleto del repositorio y disposición modular en `src/`, `tests/` y `docs/`, conforme a la decisión DEC-02 del handoff de la Sesión 1.
+- Definición de la DoD base (DEC-03) y de las convenciones comunes de ramas, commits y Pull Requests (DEC-01).
+- Canalización de documentación: libro Quarto en `docs/book/` (capítulos, preliminares y apéndices), archivo HTML-only de artefactos Scrum en `docs/scrum/` y configuración separada de la vista web en `docs/_quarto-web.yml`.
+- Integración y QA de las Pull Requests #17, #18, #22 y #24 sobre la rama de integración `feat/lab4-memoria`, con la entrega final en el push `80662e67` del 16/12.
+- No reclamo autoría de módulos de backend: mi aportación se centró en la gobernanza, la integración, el QA y la documentación.
 
 ### Aprendizajes Obtenidos
 
-`[Resumir lo aprendido durante el Sprint.]`
+- Fijar la DoD y las convenciones de ramas y PRs antes de escribir código reduce la fricción en la integración, como muestran DEC-01 y DEC-03.
+- El avance depende de las decisiones del Product Owner: los impedimentos PEN-01 y PEN-02 condicionaron el inicio del código y los criterios de aceptación de la US#2.
+- Registrar los dailies a diario importa: el hueco del 10 al 15 de diciembre se documenta tal cual, sin rellenarlo a posteriori.
+- Mantener alineados Taiga y GitHub evita ruido de seguimiento; el backlog de PRs sin revisar generó desfase entre ambas herramientas.
+- La capacidad del equipo se vio afectada por el solapamiento del sprint con exámenes.
 
 ### Gestión del Repositorio Git Individual
 
-`[Explicar cómo gestionaste ramas locales, commits, sincronización con main y resolución de conflictos.]`
+- Trabajo sobre ramas dedicadas y Pull Requests siguiendo DEC-01 (ramas `<tipo>/us<N>-t<tarea>-<nombre-corto>`, sin push directo), con la rama de integración `feat/lab4-memoria` como destino de la entrega.
+- **PR #17**, fusionada el 08/12: autoría y fusión.
+- **PR #18**, fusionada el 16/12 a las 05:42Z.
+- **PR #22**, fusionada el 16/12 a las 02:54Z.
+- **PR #24** (reestructuración), fusionada el 16/12 a las 05:46Z: autoría y fusión.
+- Push final `80662e67` el 16/12. La disciplina de ramas y PRs de DEC-01 se mantuvo para evitar conflictos y conservar la trazabilidad entre Taiga y GitHub.
 
 ### Desempeño del Rol de Scrum Master
 
-`[Describir el desempeño del rol de Scrum Master, los impedimentos encontrados, cómo se resolvieron y los aprendizajes obtenidos.]`
+- **Sprint P4 (02–12 de diciembre).** Planificación en la Sesión 1 del 07/12, que facilité y cuyo handoff quedó ratificado.
+- **Dailies.** Registrados únicamente los días 7, 8 y 9 de diciembre (@fig-wiki-dailies). El hueco del 10 al 15 se documenta abiertamente y no se rellena a posteriori.
+- **Cierre del sprint.** Sprint Review no registrado; retrospectiva el 15/12 (captura `docs/shared/assets/screenshots/taiga-wiki-retro.png`). P4 se cerró formalmente en Taiga el 16/12 al 100 %: 4/4 puntos, 8 tareas cerradas y 0 abiertas.
+- **Decisiones e impedimentos.** DEC-01 a DEC-05 y PEN-01 a PEN-03 documentados en el handoff de la Sesión 1; DEC-05 (edición posterior del PO en Taiga y correo al PO nunca enviado) consta en el acta de salida de la sesión. PEN-01 y PEN-03 quedaron mitigados en la práctica; PEN-02 siguió abierto en su origen.
+- **Problemas documentados.** Backlog de PRs y desfase Taiga–GitHub, hueco de dailies y capacidad reducida por exámenes. El aprendizaje principal es registrar la evidencia en el momento y no reconstruirla después.
