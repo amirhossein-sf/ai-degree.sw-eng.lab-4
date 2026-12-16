@@ -1,16 +1,6 @@
 # Aplicación de la Metodología Scrum {#sec-uso-scrum}
 
 ::: {.content-visible when-format="html"}
-::: {.callout-important}
-## Alcance, DoD y Criterios QA — WBS 1.2.1 (Entregable §1)
-- **Capítulo troncal y continuo:** Es uno de los capítulos clave de la memoria y recibirá aportaciones de varios integrantes a lo largo de toda la práctica.
-- **`01_GuiónPractica_Scrum_2026_2027.pdf`:** Debe incluir obligatoriamente:
-  1. Descripción de los **roles Scrum** de cada miembro (PO = profesor, 1 SM, Equipo de Desarrollo).
-  2. Explicación de cómo se aplicaron los **eventos de Scrum** (`H1`–`H5`: Product Backlog, Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective), incluyendo un **calendario de eventos**.
-  3. **Ejemplos de problemas encontrados** y cómo se resolvieron.
-  4. **Listado de los artefactos de Scrum** generados (Product Backlog, Sprint Backlog, Incremento, DoD, Burndown) con evidencias/capturas de Taiga.
-:::
-
 ::: {.callout-note}
 ## Línea base verificada en Taiga (`2026-12-16`)
 - **`US #1` — Repositorio del proyecto:** `DONE` en el taskboard de Práctica 4; el sprint de Práctica 4 quedó cerrado formalmente en Taiga el `2026-12-16` (100 %: 4/4 puntos, 8 tareas cerradas, 0 abiertas).

@@ -46,15 +46,6 @@ Saeed O. S. Rusrus
 
 # Datos Generales de la Entrega {.unnumbered}
 
-::: {.content-visible when-format="html"}
-::: {.callout-important}
-## Alcance, DoD y Criterios QA — WBS 1.1.2
-- **`01_GuiónPractica_Scrum_2026_2027.pdf`:** Entrega obligatoria en Aula Virtual antes del **22 de diciembre de 2026 a las 23:59**.
-- **Exclusiones explícitas del enunciado:** No incluir *plan de pruebas y resultados obtenidos* ni *flujos de trabajo CI/CD de GitHub Actions* en la memoria.
-:::
-
-:::
-
 ## Portada y Control del Documento {.unnumbered}
 
 | Campo | Detalle |

@@ -1,17 +1,5 @@
 # Explicación del Software Desarrollado {#sec-explicacion-software}
 
-::: {.content-visible when-format="html"}
-::: {.callout-important}
-## Alcance, DoD y Criterios QA — WBS 1.4.2 (Entregable §3)
-- **`01_GuiónPractica_Scrum_2026_2027.pdf`:** Debe incluir obligatoriamente:
-  1. **Arquitectura del software**, con diagramas si es necesario.
-  2. **Guías o normas de estilo de código** usadas.
-  3. **Patrones de diseño** u otros aspectos de diseño relevantes.
-- **`02_AnexoVisionProducto.pdf`:** Explicar cómo el diseño soporta las funcionalidades implementadas (ingesta CSV, entrenamiento/validación/visualización de modelos de series temporales, métrica de modelo optimizado, guardado/carga/reentrenamiento e interfaz gráfica).
-- **Exclusión explícita:** No incluir plan de pruebas ni resultados obtenidos en la memoria.
-:::
-:::
-
 ## Arquitectura del Software
 
 La arquitectura es por capas con dependencias en una sola dirección: la interfaz (`src/ui/`) es fina y delega en `src/evaluation/` (optimización, pipeline y métricas), que usa los modelos de `src/models/` (contrato común, modelos concretos y persistencia), los cuales operan sobre los `DataFrame` que produce `src/data/` (loader, preprocesado y splitter). El punto de entrada es `src/__main__.py`: `python -m src` arranca Streamlit sobre `src/ui/app.py`. Las dependencias de importación confirman esa dirección: la UI importa las tres capas, `evaluation` importa `models`, y `models` no importa `data` ni `evaluation` (recibe `DataFrame` ya preparados); `data` no importa capas superiores.

@@ -1,17 +1,5 @@
 # Control de Versiones y Flujo de Desarrollo (Git y GitHub) {#sec-gestion-git-github}
 
-::: {.content-visible when-format="html"}
-::: {.callout-important}
-## Alcance, DoD y Criterios QA — WBS 1.2.2 (Entregable §2)
-- **Alcance exclusivo de código:** Este capítulo cubre únicamente la gestión del repositorio y del código fuente del software (la organización documental de la memoria no se duplica aquí).
-- **`01_GuiónPractica_Scrum_2026_2027.pdf`:** Debe incluir obligatoriamente:
-  1. **Enlace al repositorio de GitHub** del grupo.
-  2. **Flujo de trabajo con ramas** y cómo se gestionaron los *merges* / *Pull Requests* para integrar el código de cada miembro.
-  3. **Política de nombrado de commits**.
-- **Exclusión explícita:** No incluir flujos de trabajo (workflows/actions) de CI/CD en la memoria.
-:::
-:::
-
 ## Enlace al Repositorio de GitHub y Acceso
 
 - **Repositorio oficial del Grupo L:** <https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4>

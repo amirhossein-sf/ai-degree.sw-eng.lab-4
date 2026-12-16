@@ -9,18 +9,6 @@
 
 : Resumen de contribuciones individuales del Grupo L {#tbl-resumen-individual}
 
-::: {.content-visible when-format="html"}
-::: {.callout-important}
-## Alcance, DoD y Criterios QA — WBS 1.2.4 (Entregable §4)
-- **`01_GuiónPractica_Scrum_2026_2027.pdf`:** Cada miembro redacta su propio fichero en `docs/book/chapters/_individual/` cubriendo:
-  1. Listado de **tareas realizadas** (con capturas de Taiga).
-  2. **Aspectos del desarrollo** en los que se centró (interfaz, ficheros, modelos, etc.).
-  3. **Lo aprendido** al realizar dichas tareas.
-  4. **Gestión de su repositorio Git individual** (ramas, commits, sincronización).
-  5. **Solo para el/la Scrum Master:** desempeño del rol, problemas encontrados, resolución y aprendizajes.
-:::
-:::
-
 {{< include _individual/01-amirhossein.qmd >}}
 
 {{< include _individual/02-miguel.qmd >}}
