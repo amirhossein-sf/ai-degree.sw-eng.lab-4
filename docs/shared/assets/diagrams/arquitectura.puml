@@ -1,0 +1,40 @@
+@startuml arquitectura
+skinparam componentStyle rectangle
+skinparam shadowing false
+title Arquitectura de capas — Práctica 4 (Grupo L)
+
+component "src/__main__.py\npython -m src" as Entry
+component "src/ui/app.py\nStreamlit (UI fina)" as UI
+
+package "src/evaluation" {
+  component "pipeline.py\ntrain_all · best_model · retrain" as Pipeline
+  component "optimizer.py\nbuild_model · optimize (rejilla)" as Optimizer
+  component "metrics.py\nMAE · RMSE · MAPE" as Metrics
+}
+package "src/models" {
+  component "forecast_models.py\nNaive · SeasonalNaive · MovingAverage · LinearRegressor" as Forecast
+  component "base.py\nBaseForecastModel (ABC)" as Base
+  component "persistence.py\nsave · load · retrain (joblib)" as Persistence
+}
+package "src/data" {
+  component "loader.py\nload_demand_csv" as Loader
+  component "preprocessing.py\ndetect/handle_missing_values" as Preprocessing
+  component "splitter.py\ntemporal_train_test_split" as Splitter
+}
+
+Entry --> UI : lanza
+UI --> Pipeline : entrena / optimiza / reentrena
+UI --> Optimizer : build_model
+UI --> Metrics : métricas
+UI --> Persistence : guarda / carga
+UI --> Loader : carga CSV
+UI --> Preprocessing : nulos
+UI --> Splitter : división cronológica
+Pipeline --> Optimizer
+Pipeline --> Persistence
+Optimizer --> Forecast : candidatos
+Optimizer --> Metrics : selección MAPE/RMSE
+Forecast --> Base : implementa
+Persistence --> Base : persiste modelos
+Splitter --> Preprocessing : exige preprocesado
+@enduml
