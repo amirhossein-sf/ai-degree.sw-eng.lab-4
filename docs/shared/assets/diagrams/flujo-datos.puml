@@ -1,0 +1,27 @@
+@startuml flujo-datos
+skinparam shadowing false
+title Flujo de datos — GUI y capas del software (Grupo L)
+
+actor "Usuario" as U
+participant "src/ui/app.py" as UI
+participant "loader" as L
+participant "preprocessing" as P
+participant "splitter" as S
+participant "modelo" as M
+participant "evaluation" as E
+participant "persistence" as Per
+
+U -> UI : sube CSV o indica ruta
+UI -> L : load_demand_csv
+L --> UI : DataFrame validado
+UI -> P : detect_missing_values
+UI -> P : handle_missing_values (confirmado)
+UI -> S : temporal_train_test_split
+S --> UI : train / test cronológicos
+UI -> M : fit(train); predict(validación y horizonte)
+M --> UI : serie Prediccion
+UI -> E : métricas y optimize(train, validation)
+E --> UI : ranking y mejor modelo
+UI -> Per : save / load / retrain
+Per --> UI : modelo persistido o reentrenado
+@enduml
