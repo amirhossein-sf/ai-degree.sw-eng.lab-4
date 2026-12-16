@@ -15,14 +15,15 @@
 
 ## Composición y Roles del Grupo L
 
-Los roles específicos del marco Scrum (*Product Owner*, *Scrum Master* y especialidades técnicas del Equipo de Desarrollo) se detallan exclusivamente en @sec-uso-scrum. La @tbl-equipo-trabajo resume los roles de coordinación, documentación y calidad asumidos por los cuatro integrantes del Grupo L para la gestión global de la entrega académica.
+Los roles específicos del marco Scrum (*Product Owner*, *Scrum Master* y especialidades técnicas del Equipo de Desarrollo) se detallan en @sec-uso-scrum. La @tbl-equipo-trabajo resume los roles reales asumidos para la gestión global de la entrega académica, incluida la fila del Product Owner ejercido por el profesor.
 
 | Integrante | Rol en el Proyecto | Responsabilidades Principales |
 | :--- | :--- | :--- |
-| **Amirhossein Saeidifar** | `[Por confirmar: Director del Proyecto / QA]` | `[Dirección general, control de calidad documental y gestión global de entregas]` |
-| **Miguel Rodríguez Couso** | `[Por confirmar: Redactor Técnico / Especialista]` | `[Redacción técnica y revisión de coherencia de contenidos]` |
-| **Nicolás Pintos González** | `[Por confirmar: Redactor Técnico / Documentación]` | `[Estructuración documental, trazabilidad y revisión formal]` |
-| **Saeed O. S. Rusrus** | `[Por confirmar: Gestor Documental]` | `[Soporte documental, bibliografía y organización de anexos]` |
+| **Álvaro Vázquez Álvarez** | Product Owner (PO) — profesor (no desarrollador) | Priorizar el Product Backlog; puede añadir, eliminar o modificar funcionalidades. |
+| **Amirhossein Saeidifar** | Scrum Master (SM) · Backend | Facilitar los eventos Scrum; backend; dirección general, control de calidad documental y gestión global de entregas. |
+| **Miguel Rodríguez Couso** | Equipo de Desarrollo · Diseño | Diseño técnico y de modelos; redacción técnica y revisión de coherencia de contenidos. |
+| **Nicolás Pintos González** | Equipo de Desarrollo · UX | Experiencia de usuario e interfaz; estructuración documental, trazabilidad y revisión formal. |
+| **Saeed O. S. Rusrus** | Equipo de Desarrollo · Frontend | Frontend e interfaz gráfica; soporte documental, bibliografía y organización de anexos. |
 
 : Composición y roles de gestión del Grupo L {#tbl-equipo-trabajo tbl-colwidths="[24,28,48]"}
 
