@@ -9,6 +9,12 @@ from src.models.base import (
     ModelContractError,
     ModelNotFittedError,
 )
+from src.models.forecast_models import (
+    LinearRegressor,
+    MovingAverage,
+    Naive,
+    SeasonalNaive,
+)
 
 __all__ = [
     "DATE_COLUMN",
@@ -18,4 +24,8 @@ __all__ = [
     "BaseForecastModel",
     "ModelContractError",
     "ModelNotFittedError",
+    "LinearRegressor",
+    "MovingAverage",
+    "Naive",
+    "SeasonalNaive",
 ]
