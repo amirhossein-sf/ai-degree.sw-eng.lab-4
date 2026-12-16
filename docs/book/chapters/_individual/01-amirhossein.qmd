@@ -11,7 +11,7 @@
 
 ### Tareas Realizadas (Taiga)
 
-Tareas propias del Sprint P4 en Taiga, todas cerradas al cierre del sprint (@fig-taskboard-p4).
+Tareas propias en Taiga, todas cerradas durante el Sprint P4 (@fig-taskboard-p4).
 
 | ID | Título | Estado | Evidencia |
 | :--- | :--- | :--- | :--- |
@@ -54,5 +54,5 @@ En la **#19** fui co-responsable desde el rol de Scrum Master: los acuerdos glob
 - **Sprint P4 (02–12 de diciembre).** Planificación en la Sesión 1 del 07/12, que facilité y cuyo handoff quedó ratificado.
 - **Dailies.** Registrados únicamente los días 7, 8 y 9 de diciembre (@fig-wiki-dailies). El hueco del 10 al 15 se documenta abiertamente y no se rellena a posteriori.
 - **Cierre del sprint.** Sprint Review no registrado; retrospectiva el 15/12 (captura `docs/shared/assets/screenshots/taiga-wiki-retro.png`). P4 se cerró formalmente en Taiga el 16/12 al 100 %: 4/4 puntos, 8 tareas cerradas y 0 abiertas.
-- **Decisiones e impedimentos.** DEC-01 a DEC-05 y PEN-01 a PEN-03 documentados en el handoff de la Sesión 1; DEC-05 (edición posterior del PO en Taiga y correo al PO nunca enviado) consta en el acta de salida de la sesión. PEN-01 quedó mitigado en la práctica; PEN-02 y PEN-03 siguieron abiertos.
+- **Decisiones e impedimentos.** DEC-01 a DEC-05 y PEN-01 a PEN-03 documentados en el handoff de la Sesión 1; DEC-05 (edición posterior del PO en Taiga y correo al PO nunca enviado) consta en el acta de salida de la sesión. PEN-01 y PEN-03 quedaron mitigados en la práctica; PEN-02 siguió abierto en su origen.
 - **Problemas documentados.** Backlog de PRs y desfase Taiga–GitHub, hueco de dailies y capacidad reducida por exámenes. El aprendizaje principal es registrar la evidencia en el momento y no reconstruirla después.
