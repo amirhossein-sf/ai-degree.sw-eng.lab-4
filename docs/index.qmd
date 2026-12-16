@@ -19,7 +19,7 @@
 ```
 
 ::: {.qk-cover-html}
-![](assets/images/logo-usc.png){.cover-logo fig-alt="Logo USC"}
+![](shared/assets/images/logo-usc.png){.cover-logo fig-alt="Logo USC"}
 
 ::: {.cover-title}
 Desarrollo Ágil con Scrum — Práctica 4

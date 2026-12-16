@@ -14,7 +14,7 @@
 
 ## Arquitectura del Software
 
-`[Describir la arquitectura decidida por el equipo en el Sprint y añadir diagramas de componentes/flujo en docs/assets/diagrams/.]`
+`[Describir la arquitectura decidida por el equipo en el Sprint y añadir diagramas de componentes/flujo en docs/shared/assets/diagrams/.]`
 
 ## Guías y Normas de Estilo de Código
 

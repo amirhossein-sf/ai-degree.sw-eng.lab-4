@@ -1,9 +1,9 @@
-## Miguel Rodríguez Couso {#sec-ind-miguel}
+## Nicolás Pintos González {#sec-ind-nicolas}
 
 ::: {.content-visible when-format="html"}
 ::: {.callout-note}
 ## Alcance, DoD y Criterios QA — WBS 1.2.4
-- Editar únicamente este fichero (`docs/chapters/_individual/02-miguel.qmd`).
+- Editar únicamente este fichero (`docs/book/chapters/_individual/03-nicolas.qmd`).
 - Incluir evidencias claras (IDs/capturas de tareas en Taiga y commits/PRs en GitHub).
 :::
 :::
@@ -14,7 +14,7 @@
 
 ### Aspectos del Desarrollo Abordados
 
-`[Explicar los módulos o aspectos de Diseño en los que se centró tu aportación.]`
+`[Explicar los módulos o aspectos de UX en los que se centró tu aportación.]`
 
 ### Aprendizajes Obtenidos
 

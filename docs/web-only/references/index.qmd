@@ -11,9 +11,9 @@ Esta página agrupa las referencias de la práctica sin duplicar capítulos bili
 
 | Documento | Versión española | Versión inglesa |
 | :--- | :--- | :--- |
-| Guion de Práctica | [Abrir ES](es/01-guion-practica.html) | [Open EN](01-practice-guide.html) |
-| Anexo de Visión del producto | [Abrir ES](es/02-anexo-vision.html) | [Open EN](02-product-vision.html) |
-| Manual de Taiga | [Abrir ES](es/03-manual-taiga.html) | [Open EN](03-taiga-manual.html) |
+| Guion de Práctica | [Abrir ES](es/01-guion-practica.html) | [Open EN](en/01-practice-guide.html) |
+| Anexo de Visión del producto | [Abrir ES](es/02-anexo-vision.html) | [Open EN](en/02-product-vision.html) |
+| Manual de Taiga | [Abrir ES](es/03-manual-taiga.html) | [Open EN](en/03-taiga-manual.html) |
 
 : Referencias bilingües de la práctica {#tbl-referencias-bilingues}
 

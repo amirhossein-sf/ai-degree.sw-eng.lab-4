@@ -5,38 +5,70 @@
 project:
   render:
     - "index.qmd"
-    - "preliminares/*.qmd"
-    - "chapters/*.qmd"
-    - "appendices/*.qmd"
+    - "book/preliminares/*.qmd"
+    - "book/chapters/*.qmd"
+    - "book/appendices/*.qmd"
     - "scrum/index.qmd"
-    - "scrum/2026-12-07-02-session-output.qmd"
-    - "scrum/2026-12-08-01-session-brief.qmd"
-    - "avisos/index.qmd"
-    - "references/index.qmd"
-    - "references/es/05-product-backlog.qmd"
+    - "scrum/sessions/00-calendario-daily-scrums.qmd"
+    - "scrum/sessions/2026-12-07/2026-12-07-01-session-brief.qmd"
+    - "scrum/sessions/2026-12-07/2026-12-07-02-session-handoff.qmd"
+    - "scrum/sessions/2026-12-07/2026-12-07-02-session-output.qmd"
+    - "scrum/sessions/2026-12-07/2026-12-07-03-preguntas-po.qmd"
+    - "scrum/sessions/2026-12-07/2026-12-07-04-correo-po.qmd"
+    - "scrum/sessions/2026-12-08/2026-12-08-01-plan-sesion.qmd"
+    - "scrum/sessions/2026-12-08/2026-12-08-01-session-brief.qmd"
+    - "scrum/general/plantilla-handoff-reunion.qmd"
+    - "web-only/avisos/index.qmd"
+    - "web-only/references/index.qmd"
+    - "web-only/references/rules-and-tasks.qmd"
+    - "web-only/references/toolbox.qmd"
+    - "web-only/references/en/01-practice-guide.qmd"
+    - "web-only/references/en/02-product-vision.qmd"
+    - "web-only/references/en/03-taiga-manual.qmd"
+    - "web-only/references/es/01-guion-practica.qmd"
+    - "web-only/references/es/02-anexo-vision.qmd"
+    - "web-only/references/es/03-manual-taiga.qmd"
+    - "web-only/references/es/04-roles.qmd"
+    - "web-only/references/es/05-product-backlog.qmd"
 
 book:
   chapters:
     - index.qmd
     - part: "Información sobre la práctica y organización del equipo"
       chapters:
-        - preliminares/01-descripcion-practica.qmd
-        - preliminares/02-equipo-trabajo.qmd
+        - book/preliminares/01-descripcion-practica.qmd
+        - book/preliminares/02-equipo-trabajo.qmd
     - part: "Memoria técnica del desarrollo ágil (Scrum)"
       chapters:
-        - chapters/01-uso-scrum.qmd
-        - chapters/02-gestion-git-github.qmd
-        - chapters/03-explicacion-software.qmd
-        - chapters/04-trabajo-individual.qmd
+        - book/chapters/01-uso-scrum.qmd
+        - book/chapters/02-gestion-git-github.qmd
+        - book/chapters/03-explicacion-software.qmd
+        - book/chapters/04-trabajo-individual.qmd
     - part: "Archivo Scrum (Solo HTML)"
       chapters:
-        - references/es/05-product-backlog.qmd
+        - web-only/references/es/05-product-backlog.qmd
         - scrum/index.qmd
-        - scrum/2026-12-07-02-session-output.qmd
-        - scrum/2026-12-08-01-session-brief.qmd
+        - scrum/sessions/00-calendario-daily-scrums.qmd
+        - scrum/sessions/2026-12-07/2026-12-07-01-session-brief.qmd
+        - scrum/sessions/2026-12-07/2026-12-07-02-session-handoff.qmd
+        - scrum/sessions/2026-12-07/2026-12-07-02-session-output.qmd
+        - scrum/sessions/2026-12-07/2026-12-07-03-preguntas-po.qmd
+        - scrum/sessions/2026-12-07/2026-12-07-04-correo-po.qmd
+        - scrum/sessions/2026-12-08/2026-12-08-01-plan-sesion.qmd
+        - scrum/sessions/2026-12-08/2026-12-08-01-session-brief.qmd
+        - scrum/general/plantilla-handoff-reunion.qmd
     - part: "Referencias de la Práctica (Solo HTML)"
       chapters:
-        - references/index.qmd
+        - web-only/references/index.qmd
+        - web-only/references/rules-and-tasks.qmd
+        - web-only/references/toolbox.qmd
+        - web-only/references/en/01-practice-guide.qmd
+        - web-only/references/en/02-product-vision.qmd
+        - web-only/references/en/03-taiga-manual.qmd
+        - web-only/references/es/01-guion-practica.qmd
+        - web-only/references/es/02-anexo-vision.qmd
+        - web-only/references/es/03-manual-taiga.qmd
+        - web-only/references/es/04-roles.qmd
     - part: "Avisos (Solo HTML)"
       chapters:
-        - avisos/index.qmd
+        - web-only/avisos/index.qmd

@@ -30,7 +30,7 @@ lang: es
 - Revisar disponibilidad real del equipo entre `2026-12-08` y `2026-12-12` (teniendo en cuenta el solape con `lab-3`).
 
 ### 2. Escenario A — Si el PO ya ha respondido (`35–45 min`)
-1. **Cerrar `#15` en Taiga** y archivar las respuestas del PO en `docs/scrum/2026-12-08-02-resolucion-po.qmd`.
+1. **Cerrar `#15` en Taiga** y archivar las respuestas del PO en `docs/scrum/sessions/2026-12-08/2026-12-08-02-resolucion-po.qmd`.
 2. **Ejecutar `#16` (*Criterios de aceptación y DoD de `US #2`*):** Combinar la DoD base aprobada ayer con las respuestas del PO y dejar cerrados los criterios de aceptación de `US #2` en Taiga.
 3. **Ejecutar `#17` (*Estimación y Objetivo del Sprint*):** Revisar si `14 pts` y la fecha límite del Sprint (`2026-12-12`) son realistas con el alcance confirmado (o qué recortar/mover al *Backlog*) y redactar el *Sprint Goal* en Taiga.
 4. **Iniciar `#18` (Paso 1 de diseño y desglose):**
@@ -51,5 +51,5 @@ lang: es
    - **Preparación de la clase del miércoles `2026-12-09`:** Acordar los 3 puntos críticos a resolver en persona en los primeros 5 minutos con el PO si no ha respondido antes por correo (`Q1/Q3/Q5/Q8` + viabilidad de fecha del Sprint `2026-12-12`).
 
 ### 4. Cierre y registro ligero (`5 min`)
-- Actualizar **Taiga Wiki → `Daily Scrums`** (máximo 3 viñetas) y añadir 1 fila en [el calendario de sesiones](00-calendario-daily-scrums.qmd).
+- Actualizar **Taiga Wiki → `Daily Scrums`** (máximo 3 viñetas) y añadir 1 fila en [el calendario de sesiones](../00-calendario-daily-scrums.qmd).
 - Guardar captura del tablero de Taiga si cambiaron estados de tareas.

@@ -26,7 +26,7 @@ La idea de la sesión de hoy es salir con dos cosas encarriladas entre todos:
 - **Ramas de código:** `<tipo>/us<N>-t<tarea>-<nombre-corto>` (por ejemplo, `feat/us<N>-t<tarea>-csv-loader`, `fix/us<N>-t<tarea>-date-parse`, `docs/us<N>-readme`).
 - **Ramas de la memoria (`docs/`):** `docs/issue-<N>-<nombre-corto>`, tocando **únicamente** los ficheros asignados a esa *issue*.
 - **Ficheros Python (`src/`, `tests/`):** en minúsculas con `snake_case.py` (sin espacios ni tildes). Las pruebas replican los módulos como `tests/test_<modulo>.py`.
-- **Capturas y diagramas (`docs/assets/screenshots/`, `docs/assets/diagrams/`):** minúsculas con guiones y prefijo claro — `taiga-<hito>-<desc>.png`, `app-us<N>-<pantalla>.png`, `arch-<nombre>.svg`.
+- **Capturas y diagramas (`docs/shared/assets/screenshots/`, `docs/shared/assets/diagrams/`):** minúsculas con guiones y prefijo claro — `taiga-<hito>-<desc>.png`, `app-us<N>-<pantalla>.png`, `arch-<nombre>.svg`.
 - **Referencias cruzadas:** Citar `US #<N> / Task #<M>` en commits/PRs de código y `Closes #<issue>` en PRs de `docs/`. Dejar intactos los anclajes de Quarto (`#sec-*`, `#tbl-*`, `#fig-*`) y los bloques QA solo HTML (`::: {.content-visible when-format="html"}`).
 
 ### Conventional Commits y flujo de Pull Requests
@@ -67,7 +67,7 @@ Usar IA para ayudarnos a programar está totalmente bien; copiar y pegar a ciega
 ### Definición de Terminado (DoD) base
 
 - **Para una tarea de código:** Cumple el contrato acordado · sigue PEP 8 · el código generado con IA se ha ejecutado y verificado localmente por su autor · pasan las comprobaciones básicas · la PR usa la plantilla con `US #<N> / Task #<M>`, está revisada e integrada en `main` · tarjeta de Taiga movida a `CLOSED`.
-- **Para una historia / incremento (`US #<N>`):** Todas las tareas de la historia cerradas · un clon limpio de `main` se instala y ejecuta sin errores · todos los criterios de aceptación confirmados por el PO verificados de principio a fin · capturas de evidencia guardadas en `docs/assets/screenshots/`.
+- **Para una historia / incremento (`US #<N>`):** Todas las tareas de la historia cerradas · un clon limpio de `main` se instala y ejecuta sin errores · todos los criterios de aceptación confirmados por el PO verificados de principio a fin · capturas de evidencia guardadas en `docs/shared/assets/screenshots/`.
 
 ---
 

@@ -37,21 +37,21 @@ En la Práctica 3 el Grupo L ya adoptó **GitHub Issues** y **Pull Requests** pa
 
 La @fig-wbs-interno y la @tbl-wbs-modulos recogen el desglose interno de la memoria académica (`docs/`) con aislamiento de ficheros para evitar conflictos en paralelo. Dado que esta WBS interna queda fuera del alcance evaluable de la entrega y se emplea únicamente para organización interna del equipo, no aplica todas las restricciones y buenas prácticas formales vistas en clase; su descomposición se ha diseñado de forma lo más ágil posible para facilitar la definición y gestión de las tareas (*Issues*) en GitHub.
 
-![Estructura de desglose de trabajo interna (WBS) de la memoria del Grupo L para la Práctica 4.](../assets/diagrams/wbs.svg){#fig-wbs-interno width=100%}
+![Estructura de desglose de trabajo interna (WBS) de la memoria del Grupo L para la Práctica 4.](../../shared/assets/diagrams/wbs.svg){#fig-wbs-interno width=100%}
 
 | Bloque WBS | Entregable / Paquete de Trabajo | Tipo | Artefacto / Fichero(s) Aislado(s) |
 | :--- | :--- | :--- | :--- |
 | **1.1** | **Gestión y Preliminares** | — | — |
-| `1.1.1` | Gestión | Internal | `docs/_quarto*.yml`, `docs/assets/diagrams/wbs.puml`, gestión de Issues/PRs |
-| `1.1.2` | Portada, Descripción de la Práctica, Equipo y Metodología | Deliverable | `docs/index.qmd`, `docs/preliminares/01-descripcion-practica.qmd`, `docs/preliminares/02-equipo-trabajo.qmd` |
+| `1.1.1` | Gestión | Internal | `docs/_quarto*.yml`, `docs/shared/assets/diagrams/wbs.puml`, gestión de Issues/PRs |
+| `1.1.2` | Portada, Descripción de la Práctica, Equipo y Metodología | Deliverable | `docs/index.qmd`, `docs/book/preliminares/01-descripcion-practica.qmd`, `docs/book/preliminares/02-equipo-trabajo.qmd` |
 | **1.2** | **Memoria Técnica del Desarrollo Ágil** | — | — |
-| `1.2.1` | Aplicación de la Metodología Scrum | Deliverable | `docs/chapters/01-uso-scrum.qmd` |
-| `1.2.2` | Control de Versiones y Flujo de Desarrollo (Git y GitHub) | Deliverable | `docs/chapters/02-gestion-git-github.qmd` |
-| `1.2.3` | Explicación del Software Desarrollado | Deliverable | `docs/chapters/03-explicacion-software.qmd` |
-| `1.2.4` | Aportaciones Individuales del Equipo | Deliverable | `docs/chapters/04-trabajo-individual.qmd`, `docs/chapters/_individual/01-amirhossein.qmd` … `04-saeed.qmd` |
-| `1.2.5` | Recursos Gráficos y Capturas de Evidencia | Deliverable | `docs/assets/screenshots/`, `docs/assets/diagrams/` |
+| `1.2.1` | Aplicación de la Metodología Scrum | Deliverable | `docs/book/chapters/01-uso-scrum.qmd` |
+| `1.2.2` | Control de Versiones y Flujo de Desarrollo (Git y GitHub) | Deliverable | `docs/book/chapters/02-gestion-git-github.qmd` |
+| `1.2.3` | Explicación del Software Desarrollado | Deliverable | `docs/book/chapters/03-explicacion-software.qmd` |
+| `1.2.4` | Aportaciones Individuales del Equipo | Deliverable | `docs/book/chapters/04-trabajo-individual.qmd`, `docs/book/chapters/_individual/01-amirhossein.qmd` … `04-saeed.qmd` |
+| `1.2.5` | Recursos Gráficos y Capturas de Evidencia | Deliverable | `docs/shared/assets/screenshots/`, `docs/shared/assets/diagrams/` |
 | **1.3** | **Cierre, QA y Entrega Final** | — | — |
-| `1.3.1` | Anexos (Bibliografía y Relación de Documentos) | Deliverable | `docs/appendices/01-bibliografia.qmd`, `docs/appendices/02-relacion-documentos.qmd`, `docs/references.bib` |
+| `1.3.1` | Anexos (Bibliografía y Relación de Documentos) | Deliverable | `docs/book/appendices/01-bibliografia.qmd`, `docs/book/appendices/02-relacion-documentos.qmd`, `docs/shared/bibliography/references.bib` |
 | `1.3.2` | Auditoría QA Integral | Internal | Verificación de evidencias, referencias cruzadas y revisión visual del PDF |
 | `1.3.3` | Compilación PDF y Entrega en Aula Virtual (`22/12 23:59`) | Deliverable | `_book/Grupo_L_Memoria_Practica_4_V1.0.pdf` |
 

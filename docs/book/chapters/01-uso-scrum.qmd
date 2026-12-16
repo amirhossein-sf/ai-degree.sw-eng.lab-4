@@ -29,7 +29,7 @@
 - Convención de cambios: `feat`, `fix`, `refactor`, `test`, `docs` y `chore`, mediante rama + Pull Request; no se integra directamente en `main`.
 - El código Python usa PEP 8, *type hints*, nombres `snake_case.py`, entorno `.venv/`, dependencias declaradas y pruebas paralelas en `tests/`.
 - La interfaz, el formato exacto del CSV, las familias concretas de modelos y las decisiones que dependen del PO quedan pendientes hasta recibir su resolución; no se inicia producción en `src/` antes de esa resolución.
-- Todo artefacto de Scrum se archiva en vista HTML bajo `docs/scrum/`; los PDFs independientes se mantienen únicamente en `docs/scrum/pdfs/`.
+- Todo artefacto de Scrum se archiva en vista HTML bajo `docs/scrum/sessions/` o `docs/scrum/general/`; los PDFs independientes se mantienen únicamente en `docs/scrum/pdfs/`.
 - Las evidencias operativas se registran en Taiga Wiki → `Daily Scrums` y se capturan sin duplicar su detalle en la memoria académica.
 :::
 :::

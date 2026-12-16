@@ -13,7 +13,7 @@ El PO actualizó las descripciones en Taiga (`2026-12-08 02:12`). El correo con 
 
 - **Fecha y hora:** `2026-12-08` (hora exacta por confirmar)
 - **Modalidad:** Por confirmar
-- **Entrada:** [Preguntas consolidadas para el PO](2026-12-07-03-preguntas-po.qmd) y descripciones actualizadas de `US #2` en Taiga.
+- **Entrada:** [Preguntas consolidadas para el PO](../2026-12-07/2026-12-07-03-preguntas-po.qmd) y descripciones actualizadas de `US #2` en Taiga.
 
 ## Agenda rápida (time-box: 30–45 min)
 
