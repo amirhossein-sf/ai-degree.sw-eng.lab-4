@@ -25,7 +25,7 @@ El flujo completo vive en `src/`; la GUI es una capa fina sobre esos módulos:
 
 ## Requisitos e instalación
 
-Python 3.12, la versión que fija la CI del repositorio (ver `scripts/check-ci-workflow.py`). Las dependencias están declaradas en `requirements.txt`: `pandas`, `numpy`, `scikit-learn`, `streamlit` y `pytest`.
+Python 3.12, la versión que fija la CI del repositorio (ver `scripts/check-ci-workflow.py`). Las dependencias están declaradas en `requirements.txt`: `pandas`, `numpy`, `scikit-learn`, `joblib`, `streamlit` y `pytest`.
 
 ```bash
 # 1. Crear y activar el entorno virtual (desde la raíz del repositorio)
@@ -137,6 +137,8 @@ pytest
 - `tests/test_metrics.py`: MAE, RMSE y política zero-safe de MAPE.
 - `tests/test_models_forecast.py`: los cuatro modelos y el contrato de datos.
 - `tests/test_pipeline.py`: optimizador, persistencia, reentrenamiento y smoke del pipeline.
+- `tests/test_preprocessing.py`: estrategias de tratamiento de nulos y sus errores.
+- `tests/test_splitter.py`: división temporal por filas y por duración, y `parse_window_spec`.
 
 No hay pruebas automatizadas de la GUI Streamlit (`src/ui/app.py`).
 
