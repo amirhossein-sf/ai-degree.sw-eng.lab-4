@@ -1,25 +1,51 @@
 # Control de Versiones y Flujo de Desarrollo (Git y GitHub) {#sec-gestion-git-github}
 
-::: {.content-visible when-format="html"}
-::: {.callout-important}
-## Alcance, DoD y Criterios QA — WBS 1.2.2 (Entregable §2)
-- **Alcance exclusivo de código:** Este capítulo cubre únicamente la gestión del repositorio y del código fuente del software (la organización documental de la memoria se trata en @sec-alcance-documental; no duplicar aquí).
-- **`01_GuiónPractica_Scrum_2026_2027.pdf`:** Debe incluir obligatoriamente:
-  1. **Enlace al repositorio de GitHub** del grupo.
-  2. **Flujo de trabajo con ramas** y cómo se gestionaron los *merges* / *Pull Requests* para integrar el código de cada miembro.
-  3. **Política de nombrado de commits**.
-- **Exclusión explícita:** No incluir flujos de trabajo (workflows/actions) de CI/CD en la memoria.
-:::
-:::
-
-## Enlace al Repositorio de GitHub
+## Enlace al Repositorio de GitHub y Acceso
 
 - **Repositorio oficial del Grupo L:** <https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4>
 
+**Nota de acceso (16/12):** en el momento de redactar esta memoria el repositorio es **privado**: el enlace anterior no es accesible sin cuenta colaboradora y esta parte (2a) no se da por cerrada mientras eso siga así. La decisión del propietario (D3, 16/12) es mantener el repositorio privado y dar acceso añadiendo a la persona examinadora como colaboradora (usuario de GitHub `@<usuario-del-profesor>`). La nota definitiva —en la entrega en Aula Virtual— indicará que la invitación se ha enviado y que se ha verificado su aceptación antes de enviar.
+
 ## Flujo de Trabajo con Ramas e Integración de Código (*Merges* / PRs)
 
-`[Documentar la estrategia de ramas, integración del código fuente en src/ y tests/ mediante Pull Requests, enlace con las Historias de Usuario de Taiga y evidencias reales del repositorio.]`
+El flujo aplicado es «one repo, two tracks, one integration rule» (un solo repositorio, dos vías, una sola regla de integración): la vía de producto se sigue en Taiga —ramas de código `feat`/`fix`/`chore`/`test` por US/tarea (por ejemplo feat/us2-t23-…, feat/us2-t26-…, chore/us2-t21-…)— y la vía documental en GitHub Issues —ramas `docs/issue-<N>-<slug>`—, con la separación entre producto y documentación descrita en este capítulo. La única vía de integración es una *Pull Request* hacia `main`, nunca un push directo (salvo las desviaciones históricas que se reconocen abajo): cada PR usa la plantilla `.github/pull_request_template.md`, que exige referenciar el Issue documental (`Closes #<issue>`) o la referencia Taiga (`US #<N> / Task #<M>`), resumir ficheros y cambios, y marcar la lista de verificación de alcance, código, documentación y repo limpio. Antes de fusionar se deja un comentario de revisión breve y factual con mención `@` mediante una de las tres plantillas acordadas: *request changes* (solicitar cambios), *approve* (aprobar) o *ajuste menor documentado* (ajuste menor aplicado por quien revisa, explicado en el comentario).
+
+![Flujo de integración de código: de la tarjeta de Taiga o Issue a la rama, los commits, la Pull Request, la revisión con mención, el merge en `main` y el cierre de la tarjeta.](<../../shared/assets/diagrams/flujo-integracion.svg>){#fig-flujo-integracion width=100%}
+
+### Fusiones entre miembros (atribuciones exactas)
+
+Las fusiones de código de la US #2 no las hizo solo una persona: quedaron fusiones cruzadas entre integrantes, con autor y fusionador distintos:
+
+| PR | Autor de la rama | Fusionada por | Fecha (UTC) |
+| :--- | :--- | :--- | :--- |
+| #20 | n-pintos | miguel-rodriguez0 | 15/12 17:51Z |
+| #21 | n-pintos | miguel-rodriguez0 | 15/12 18:00Z |
+| #19 | miguel-rodriguez0 | n-pintos | 15/12 22:08Z |
+| #23 | miguel-rodriguez0 | n-pintos | 15/12 22:15Z |
+| #22 | informe individual (docs) | amirhossein-sf | 16/12 02:54Z |
+| #18 | informe individual (docs) | amirhossein-sf | 16/12 05:42Z |
+
+: Fusiones cruzadas entre integrantes verificadas en el historial {#tbl-fusiones-cruzadas}
+
+### Gobernanza de `main` en un párrafo
+
+Dos salvaguardas protegen `main`: un hook local `pre-push` (`.githooks/pre-push`) que bloquea los pushes directos a `main` en el clon —con override exclusivo de quien administra el repositorio— y el workflow `main-guard`, cuya política vigente (sin reproducir aquí su YAML, por la exclusión expresa de CI/CD) rescata cualquier push no autorizado a una rama `rescue/<actor>-<sha>` y revierte `main`. Esas reglas de guarda no han cambiado; lo que el 16/12 consta verificado en vivo vía `gh api repos/amirhossein-sf/ai-degree.sw-eng.lab-4/actions/workflows/main-guard.yml` (campo `state`) es que la **ejecución remota** del workflow está `disabled_manually` (fichero presente en el repo).
+
+### Desviaciones históricas
+
+La convención anterior no se cumplió de forma uniforme desde el primer commit: las ramas de arranque del andamiaje escaparon a la convención (una con el nombre por defecto de GitHub con acento, `1-wbs-121a-…`, y `docs/amirhossein-template-reminder`, luego renombrada `docs/lab4-memoria` para la reestructuración), y el equipo empujó directamente a `main` varias veces en la historia temprana (evidencia en el reflog local). Las ramas de las slices se fusionaron localmente en la rama de integración `feat/lab4-memoria`, y la ruta final a `main` fue la Pull Request #25. La convención rige para el trabajo nuevo.
 
 ## Política de Nombrado de *Commits*
 
-`[Documentar la convención de commits acordada (p. ej., Conventional Commits: feat:, fix:, refactor:, test:, chore:) y ejemplos reales de commits de código del repositorio.]`
+Formato acordado: `<tipo>(<alcance>): <resumen en imperativo>`. El título de cada Pull Request sigue la misma convención. El alcance sí se usa en la práctica —hay ejemplos reales con alcance en `feat(data):`, `chore(deps):`, `docs(individual):` y `chore(models):`—, aunque los commits más tempranos incluyen también asuntos sin alcance, como muestran los ejemplos sin paréntesis de la tabla.
+
+| Tipo | Significado | Ejemplo real verificado en el historial |
+| :--- | :--- | :--- |
+| `feat` | Funcionalidad nueva | `3fb7add` (2026-12-15) `feat(data): implementar carga, validación y previsualización de CSV (US #2 / Task #25, #26)` |
+| `fix` | Corrección de un defecto | `cfb47fb` (2026-12-06) `fix: resolve quarto preview docs/ filter resolution and remove local personal paths` |
+| `refactor` | Reestructuración sin cambio funcional | `6b524c9` (2026-12-07) `refactor: streamline Part I, deduplicate roles/docs, rebuild WBS 1.1-1.3, and add backlog ref` |
+| `test` | Añadir o corregir pruebas | Sin commits de tipo `test:` en el historial verificado a 2026-12-16: las pruebas se integraron dentro de commits de funcionalidad, por ejemplo `5d8f712` (2026-12-16) `feat(lab4-software-core-a): add forecast models, metrics and tests` |
+| `docs` | Documentación y memoria | `609b08a` (2026-12-15) `docs(individual): registrar revisiones PR #19/#23 y cierre de tareas US #2 (2026-12-15)` |
+| `chore` | Mantenimiento, dependencias y tareas auxiliares | `78dec46` (2026-12-15) `chore(deps): añadir requirements.txt base (US #2 / Task #21)` |
+
+: Política de commits y ejemplos reales {#tbl-politica-commits tbl-colwidths="[12,30,58]"}

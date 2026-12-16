@@ -1,25 +1,81 @@
 # Explicación del Software Desarrollado {#sec-explicacion-software}
 
-::: {.content-visible when-format="html"}
-::: {.callout-important}
-## Alcance, DoD y Criterios QA — WBS 1.4.2 (Entregable §3)
-- **`01_GuiónPractica_Scrum_2026_2027.pdf`:** Debe incluir obligatoriamente:
-  1. **Arquitectura del software**, con diagramas si es necesario.
-  2. **Guías o normas de estilo de código** usadas.
-  3. **Patrones de diseño** u otros aspectos de diseño relevantes.
-- **`02_AnexoVisionProducto.pdf`:** Explicar cómo el diseño soporta las funcionalidades implementadas (ingesta CSV, entrenamiento/validación/visualización de modelos de series temporales, métrica de modelo optimizado, guardado/carga/reentrenamiento e interfaz gráfica).
-- **Exclusión explícita:** No incluir plan de pruebas ni resultados obtenidos en la memoria.
-:::
-:::
-
 ## Arquitectura del Software
 
-`[Describir la arquitectura decidida por el equipo en el Sprint y añadir diagramas de componentes/flujo en docs/shared/assets/diagrams/.]`
+La arquitectura es por capas con dependencias en una sola dirección: la interfaz (`src/ui/`) es fina y delega en `src/evaluation/` (optimización, pipeline y métricas), que usa los modelos de `src/models/` (contrato común, modelos concretos y persistencia), los cuales operan sobre los `DataFrame` que produce `src/data/` (loader, preprocesado y splitter). El punto de entrada es `src/__main__.py`: `python -m src` arranca Streamlit sobre `src/ui/app.py`. Las dependencias de importación confirman esa dirección: la UI importa las tres capas, `evaluation` importa `models`, y `models` no importa `data` ni `evaluation` (recibe `DataFrame` ya preparados); `data` no importa capas superiores.
+
+![Arquitectura por capas del software: la interfaz delega en evaluación, modelos y datos, y las dependencias van en una sola dirección.](<../../shared/assets/diagrams/arquitectura.svg>){#fig-arquitectura width=100%}
+
+La arquitectura está versionada como fuente PlantUML en `docs/shared/assets/diagrams/arquitectura.puml` (con su SVG renderizado, `arquitectura.svg`); esa fuente es la primaria y la figura anterior se genera a partir de ella.
+
+| Módulo | Responsabilidad | Símbolos públicos | Depende de | Evidencia |
+| :--- | :--- | :--- | :--- | :--- |
+| `src/__main__.py` | Punto de entrada del paquete | `main` | Streamlit CLI, `src/ui/app.py` | `src/__main__.py:11` |
+| `src/ui/app.py` | GUI Streamlit de una página: carga, preprocesado, división, modelo, métricas, persistencia | (script) `_load_frame` | Las tres capas `src/` | `src/ui/app.py:51` |
+| `src/data/loader.py` | Carga y validación de CSV de demanda | `load_demand_csv`, `preview_dataframe` | pandas | `src/data/loader.py:106` |
+| `src/data/preprocessing.py` | Filtrado a Hora/Real, detección y tratamiento de nulos | `detect_missing_values`, `handle_missing_values` | pandas | `src/data/preprocessing.py:123` |
+| `src/data/splitter.py` | División temporal cronológica train/test | `temporal_train_test_split`, `TemporalSplitResult` | `preprocessing` (validación) | `src/data/splitter.py:267` |
+| `src/models/base.py` | Contrato común ABC de modelos | `BaseForecastModel` | pandas | `src/models/base.py:33` |
+| `src/models/forecast_models.py` | Modelos concretos causales | `Naive`, `SeasonalNaive`, `MovingAverage`, `LinearRegressor` | `base`, pandas, numpy, scikit-learn | `src/models/forecast_models.py:84` |
+| `src/models/persistence.py` | Persistencia joblib y reentrenado | `save_model`, `load_model`, `retrain` | `base`, joblib | `src/models/persistence.py:28` |
+| `src/evaluation/metrics.py` | MAE, RMSE y MAPE zero-safe | `mean_absolute_error`, `root_mean_squared_error`, `mean_absolute_percentage_error` | numpy | `src/evaluation/metrics.py:31` |
+| `src/evaluation/optimizer.py` | Rejilla de modelos y selección por MAPE (desempate RMSE) | `build_model`, `default_grid`, `optimize` | `models`, `metrics` | `src/evaluation/optimizer.py:141` |
+| `src/evaluation/pipeline.py` | Entrenamiento ordenado, mejor modelo, reentrenado y smoke | `train_all`, `best_model`, `retrain`, `main` | `optimizer`, `persistence` | `src/evaluation/pipeline.py:23` |
+
+: Módulos del incremento y evidencia en código {#tbl-modulos-software tbl-colwidths="[18,30,28,16,8]"}
+
+### Contratos públicos clave
+
+| Símbolo | Firma | Devuelve | Lanza |
+| :--- | :--- | :--- | :--- |
+| `load_demand_csv` | `load_demand_csv(file_path: str \| Path) -> pd.DataFrame` | `DataFrame` con `Hora` datetime y columnas numéricas convertidas, ordenado | `CSVLoadError` (`src/data/loader.py:13`) |
+| `detect_missing_values` | `detect_missing_values(df, *, notify=True, output_fn=print) -> MissingDataReport` | Conteos de nulos por columna y filas afectadas | `PreprocessingError` (`src/data/preprocessing.py:33`) |
+| `handle_missing_values` | `handle_missing_values(df, strategy, *, window_size=None, constant_value=None) -> pd.DataFrame` | `DataFrame` Hora/Real sin nulos, marcado como preprocesado | `PreprocessingError` |
+| `temporal_train_test_split` | `temporal_train_test_split(df, train_size, test_size, *, require_preprocessed_flag=True) -> TemporalSplitResult` | Train/test cronológicos con tamaños y rangos | `TemporalSplitError` (`src/data/splitter.py:37`) |
+| `BaseForecastModel.fit` | `fit(self, train_data: pd.DataFrame) -> TForecastModel` (abstracto) | La propia instancia entrenada (`is_fitted`) | `ModelContractError` si train incumple el contrato (`src/models/base.py:25`) |
+| `BaseForecastModel.predict` | `predict(self, data: pd.DataFrame) -> pd.Series` (abstracto) | Serie `Prediccion` float64 alineada con la entrada, sin NaN/inf | `ModelNotFittedError` (`src/models/base.py:29`), `ModelContractError` |
+| `build_model` | `build_model(family: str, params: dict \| None = None) -> BaseForecastModel` | Instancia sin entrenar de la familia pedida | `ModelContractError` por familia desconocida |
+| `optimize` | `optimize(train, validation, grid=None) -> OptimizationResult` | Mejor candidato y ranking completo | `ModelContractError` (validación no cronológica o rejilla vacía) |
+| `train_all` | `train_all(models, train, validation) -> list[ CandidateResult]` | Resultados ordenados por MAPE (desempate RMSE) | Los del optimizer |
+| `save_model` / `load_model` / `retrain` | `save_model(model, path) -> Path` · `load_model(path) -> BaseForecastModel` · `retrain(model, new_data) -> BaseForecastModel` | Fichero joblib · modelo cargado y validado · nueva instancia reentrenada | `ModelNotFittedError`, `ModelContractError` (`src/models/persistence.py:28`) |
+
+: Contratos públicos verificados en el código {#tbl-contratos}
+
+### Gestión de errores
+
+Cada capa define su excepción y la UI las muestra con `st.error` sin enseñar tracebacks: `CSVLoadError` (loader, `src/data/loader.py:13`), `PreprocessingError` (preprocesado, `src/data/preprocessing.py:33`), `TemporalSplitError` (splitter, `src/data/splitter.py:37`), `ModelContractError` (contrato de modelos, `src/models/base.py:25`) y `ModelNotFittedError` (`src/models/base.py:29`, al predecir o persistir sin entrenar). `PreprocessingError`, `TemporalSplitError` y `ModelContractError` derivan de `ValueError`; `CSVLoadError` deriva de `Exception` y `ModelNotFittedError` de `RuntimeError`.
+
+![Flujo de datos entre la GUI y las capas: carga, preprocesado, división, modelo, evaluación y persistencia, en el orden en que la interfaz las invoca.](<../../shared/assets/diagrams/flujo-datos.svg>){#fig-flujo-datos width=100%}
 
 ## Guías y Normas de Estilo de Código
 
-`[Documentar las convenciones de estilo Python acordadas por el equipo (p. ej., PEP 8, formateador/linter, tipado, docstrings).]`
+Las convenciones aplicadas son las del código tal como está escrito, no una herramienta externa: módulos en `snake_case.py` bajo `src/data`, `src/models`, `src/evaluation` y `src/ui`; *type hints* en las funciones públicas (véanse las firmas de @tbl-contratos); docstrings en español en módulos, clases y funciones públicas, como en `loader.py` y `base.py`; y nombres de dominio fijos del contrato de datos —entrada `Hora`/`Real` y salida `Prediccion` (`PREDICTION_COLUMN` en `src/models/base.py:19`)—. La configuración de pytest vive en `pyproject.toml` (`testpaths = ["tests"]`, `pyproject.toml:2`). **No hay configuración de ruff, black, mypy ni flake8** en el repositorio (ni en `pyproject.toml` ni en ficheros propios), de modo que el estilo es convención de equipo revisada en PR, no linting aplicado automáticamente. Las convenciones de ramas y commits se describen en @sec-gestion-git-github y no se duplican aquí.
 
 ## Patrones y Decisiones de Diseño Relevantes
 
-`[Explicar los patrones de diseño y decisiones técnicas clave adoptadas durante el desarrollo del incremento.]`
+Solo se reclaman patrones localizables en el código:
+
+| Patrón | Dónde (verificable) | Qué aporta |
+| :--- | :--- | :--- |
+| Template Method | `_HistoryModel.predict` fija el esqueleto causal y delega en `_value_for` (`src/models/forecast_models.py:65`, `:61`); `_StepModel.predict` repite el esquema por pasos con `_value_for_step` (`:128`, `:124`) | Naive/MovingAverage y SeasonalNaive/LinearRegressor rellenan solo su regla de predicción; el orden cronológico y el contrato de salida quedan en la clase base. |
+| Strategy + registro por nombre | Modelos intercambiables tras `BaseForecastModel`; `build_model(family, params)` (`src/evaluation/optimizer.py:51`) con mapa inverso `_FAMILY_BY_CLASS` (`:23`) y selección en `optimize` (`:141`) | La rejilla intercambia familia/parámetros sin tocar la ejecución; el ganador se elige por MAPE con desempate RMSE. |
+| Dataclasses inmutables de resultado | `MissingDataReport` (`src/data/preprocessing.py:38`), `TemporalSplitResult` (`src/data/splitter.py:42`), `CandidateResult`/`OptimizationResult` (`src/evaluation/optimizer.py:32`, `:44`) | Los resultados viajan como valores cerrados y tipados entre capas. |
+
+: Patrones verificables en el código {#tbl-patrones}
+
+## Trazabilidad visión → código
+
+| Función (anexo/US) | Módulo | Sección |
+| :--- | :--- | :--- |
+| Carga CSV (`US #2`: ingesta y validación) | `src/data/loader.py` | Arquitectura y contratos |
+| Preprocesado y tratamiento de nulos (`US #2`) | `src/data/preprocessing.py` | Arquitectura y contratos |
+| División temporal train/test (`US #2`) | `src/data/splitter.py` | Arquitectura y contratos |
+| Modelos predictivos (`US #2`) | `src/models/base.py`, `src/models/forecast_models.py` | Arquitectura, patrones |
+| Métricas MAE/RMSE/MAPE (`US #2`) | `src/evaluation/metrics.py` | Contratos |
+| Optimización y selección del mejor modelo (`US #2` / `US #6` del backlog) | `src/evaluation/optimizer.py`, `src/evaluation/pipeline.py` | Patrones (Strategy) |
+| Guardado, carga y reentrenamiento (`US #3` del backlog, anticipado en el incremento) | `src/models/persistence.py`, `src/evaluation/pipeline.py` | Contratos |
+| Interfaz gráfica de operación (`US #4`/`US #5` del backlog, anticipada en el incremento) | `src/ui/app.py`, `src/__main__.py` | Arquitectura (fachada fina) |
+
+**Alcance del incremento.** El incremento implementado cubre el flujo completo de la `US #2` (carga → preprocesado → división → modelos → métricas → optimización → persistencia → GUI, incluida la puerta de entrada `python -m src`). Las historias `US #3`–`#7` siguen en el Product Backlog sin ejecutar como historias de sprint: constan como `NEW` en @fig-backlog (@sec-uso-scrum) y la `US #20` vive en el Sprint Práctica 5: su capacidad de carga/visualización/optimización está anticipada en el incremento por la GUI, la persistencia y el optimizer, pero eso **no** las da por entregadas como historias.
+
+La comparación de librerías y la investigación de ARIMA previstas en la `US #2` no se han omitido en silencio: se trasladaron a la Práctica 5 (tarea #32), según la retrospectiva del 15/12.

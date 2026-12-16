@@ -9,6 +9,9 @@ project:
 
 lang: es
 
+language:
+  section-title-appendices: "Anexos"
+
 execute:
   echo: true
   warning: false
@@ -24,7 +27,7 @@ book:
   subtitle: |
     Ingeniería del Software\
     **Grupo L**
-  author: "\u200B"
+  author: "Grupo L"
   date: "2026-12-22"
   output-file: "Grupo_L_Memoria_Practica_4_V1.0"
   chapters:
@@ -32,7 +35,6 @@ book:
     - part: "Información sobre la práctica y organización del equipo"
       chapters:
         - book/preliminares/01-descripcion-practica.qmd
-        - book/preliminares/02-equipo-trabajo.qmd
     - part: "Memoria técnica del desarrollo ágil (Scrum)"
       chapters:
         - book/chapters/01-uso-scrum.qmd
