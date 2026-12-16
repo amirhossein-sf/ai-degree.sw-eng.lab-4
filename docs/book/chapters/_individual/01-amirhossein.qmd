@@ -28,7 +28,7 @@ En la **#19** fui co-responsable desde el rol de Scrum Master: acuerdos globales
 - Esqueleto del repositorio y disposición modular en `src/`, `tests/` y `docs/`, conforme a la decisión DEC-02 del acta de la Sesión 1.
 - Definición de la DoD base (DEC-03) y de las convenciones comunes de ramas, commits y Pull Requests (DEC-01).
 - Canalización de documentación: libro Quarto en `docs/book/` (capítulos, preliminares y apéndices), archivo HTML-only de artefactos Scrum en `docs/scrum/` y configuración separada de la vista web en `docs/_quarto-web.yml`.
-- Integración y QA de las Pull Requests #17, #18, #22 y #24 sobre la rama de integración `feat/lab4-memoria`, con la entrega final en el push `80662e67` del 16/12.
+- Integración y QA de las Pull Requests #17, #18, #22 y #24 sobre la rama de integración `feat/lab4-memoria`, con el push `80662e67` del 16/12; los merges posteriores de slices quedan pendientes de la push final de entrega.
 - No reclamo autoría de módulos de backend: mi aportación se centró en la gobernanza, la integración, el QA y la documentación.
 
 ### Aprendizajes Obtenidos
@@ -46,7 +46,7 @@ En la **#19** fui co-responsable desde el rol de Scrum Master: acuerdos globales
 - **PR #18**, fusionada el 16/12 a las 05:42Z.
 - **PR #22**, fusionada el 16/12 a las 02:54Z.
 - **PR #24** (reestructuración), fusionada el 16/12 a las 05:46Z: autoría y fusión.
-- Push final `80662e67` el 16/12. La disciplina de ramas y PRs de DEC-01 se mantuvo para evitar conflictos y conservar la trazabilidad entre Taiga y GitHub.
+- Push `80662e67` el 16/12 sobre la rama de integración `feat/lab4-memoria`; los merges posteriores de slices quedan pendientes de la push final de entrega. La disciplina de ramas y PRs de DEC-01 se mantuvo para evitar conflictos y conservar la trazabilidad entre Taiga y GitHub.
 
 ### Desempeño del Rol de Scrum Master
 

@@ -59,7 +59,7 @@ Solo se reclaman patrones localizables en el código:
 | :--- | :--- | :--- |
 | Template Method | `_HistoryModel.predict` fija el esqueleto causal y delega en `_value_for` (`src/models/forecast_models.py:65`, `:61`); `_StepModel.predict` repite el esquema por pasos con `_value_for_step` (`:128`, `:124`) | Naive/MovingAverage y SeasonalNaive/LinearRegressor rellenan solo su regla de predicción; el orden cronológico y el contrato de salida quedan en la clase base. |
 | Strategy + registro por nombre | Modelos intercambiables tras `BaseForecastModel`; `build_model(family, params)` (`src/evaluation/optimizer.py:51`) con mapa inverso `_FAMILY_BY_CLASS` (`:23`) y selección en `optimize` (`:141`) | La rejilla intercambia familia/parámetros sin tocar la ejecución; el ganador se elige por MAPE con desempate RMSE. |
-| Dataclasses inmutables de resultado | `MissingDataReport` (`src/data/preprocessing.py:37`), `TemporalSplitResult` (`src/data/splitter.py:41`), `CandidateResult`/`OptimizationResult` (`src/evaluation/optimizer.py:31`, `:43`) | Los resultados viajan como valores cerrados y tipados entre capas. |
+| Dataclasses inmutables de resultado | `MissingDataReport` (`src/data/preprocessing.py:38`), `TemporalSplitResult` (`src/data/splitter.py:42`), `CandidateResult`/`OptimizationResult` (`src/evaluation/optimizer.py:32`, `:44`) | Los resultados viajan como valores cerrados y tipados entre capas. |
 
 : Patrones verificables en el código {#tbl-patrones}
 

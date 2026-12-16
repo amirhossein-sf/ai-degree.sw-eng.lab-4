@@ -1,3 +1,10 @@
 # `src/` — Aplicación Python + GUI
 
-Directorio reservado para el código fuente de la aplicación Python con interfaz gráfica (ingesta CSV, creación/visualización de modelos de series temporales, métrica optimizada, guardado, carga y reentrenamiento).
+Código fuente del paquete `src`, ejecutable como `python -m src` (punto de entrada `src/__main__.py`, que arranca Streamlit sobre `src/ui/app.py`), organizado por capas con dependencias en una sola dirección:
+
+- `src/data/` — `loader.py` (carga y validación del CSV de demanda), `preprocessing.py` (filtrado a Hora/Real y tratamiento de nulos) y `splitter.py` (división temporal cronológica train/test).
+- `src/models/` — `base.py` (contrato común `BaseForecastModel`), `forecast_models.py` (Naive, SeasonalNaive, MovingAverage y LinearRegressor) y `persistence.py` (guardado/carga joblib y reentrenamiento).
+- `src/evaluation/` — `metrics.py` (MAE, RMSE y MAPE zero-safe), `optimizer.py` (rejilla de modelos y selección por MAPE) y `pipeline.py` (entrenamiento, mejor modelo, reentrenado y smoke).
+- `src/ui/` — `app.py`, la GUI Streamlit de una página: carga, preprocesado, división, modelo, métricas y persistencia.
+
+`python -m src` necesita las dependencias de `requirements.txt` (pandas, numpy, scikit-learn y streamlit).

@@ -39,6 +39,9 @@ build/
 *~
 *.swp
 
+# Git worktrees
+.worktrees/
+
 # Internal session handoff logs & local credentials (never push to shared remote)
 _handoff/
 *.local.md
