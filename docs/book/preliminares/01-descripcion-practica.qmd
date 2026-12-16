@@ -1,13 +1,5 @@
 # Descripción de la Práctica {#sec-descripcion-practica}
 
-::: {.content-visible when-format="html"}
-::: {.callout-important}
-## Alcance, DoD y Criterios QA — WBS 1.1.2
-- **`01_GuiónPractica_Scrum_2026_2027.pdf`:** Encuadrar el aspecto teórico y los objetivos académicos del desarrollo ágil con Scrum (sin duplicar la visión de producto ni la ejecución Scrum detallada en @sec-uso-scrum).
-:::
-
-:::
-
 ## Contexto y Objetivos Teóricos de la Práctica
 
 Una vez aprobada la solicitud del proyecto, el cliente contrata la aplicación recogida en el anexo de visión (@cv-vision-ree-2026) y se decide desarrollarla con Scrum: un equipo de cuatro desarrolladores, uno de los cuales ejerce también de Scrum Master (SM), con el profesor como Product Owner (PO) —no como desarrollador—, encargado de priorizar las funcionalidades y de poder añadirlas, eliminarlas o modificarlas en cualquier momento (@cv-guion-scrum-2026).
