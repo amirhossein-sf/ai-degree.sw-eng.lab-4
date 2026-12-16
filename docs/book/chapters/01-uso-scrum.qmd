@@ -82,10 +82,12 @@ Los cinco hitos del enunciado se aplicaron así en esta práctica: **H1** (Produ
 | Sprint Backlog | Taiga: tareas #8–#41 repartidas entre los sprints Práctica 4 y Práctica 5 | Sprint Backlog de Práctica 4 cerrado el 16/12 (4/4 puntos, 8 tareas cerradas, 0 abiertas); Práctica 5 con tareas abiertas | @fig-taskboard-p4 y @fig-taskboard-p5 |
 | Definition of Done (base) | Handoff de la Sesión 1 (DEC-03) y criterios por historia en Taiga | Base acordada el 07/12; detalle específico sujeto a las respuestas/descripciones del PO (ver PEN-02) | Handoff ratificado de la Sesión 1 |
 | Incremento | Repositorio: `src/`, `tests/`, `README.md` (GUI) | Integrado en `main`: `US #1` en `DONE` y merges de código #19 (22:08Z), #20 (17:51Z), #21 (18:00Z) y #23 (22:15Z) del 15/12; #22 (informe individual) el 16/12 | @fig-taskboard-p4; detalle en @sec-gestion-git-github y @sec-explicacion-software |
-| Burndown | Taiga (barra de estado y gráfico del sprint) | Práctica 4: sprint cerrado el 16/12; su curva no está disponible como evidencia capturada y no se reconstruye; Práctica 5: gráfico visible en su captura | @fig-taskboard-p5 |
+| Burndown | Taiga (barra de estado y gráfico del sprint) | Práctica 4: sprint cerrado el 16/12; curva capturada de la página del sprint (@fig-burndown-p4); Práctica 5: gráfico visible en su captura | @fig-taskboard-p5 |
 
 ![Product Backlog y sprints en Taiga: backlog con las historias en New y los sprints Práctica 5 (US #2 y US #20) y Práctica 4 (US #1).](<../../shared/assets/screenshots/taiga-backlog.png>){#fig-backlog width=100%}
 
 ![Taskboard del Sprint Práctica 4: US #1 en DONE con sus tareas cerradas y la barra al 100 %.](<../../shared/assets/screenshots/taiga-p4-taskboard.png>){#fig-taskboard-p4 width=100%}
+
+![Gráfico del Sprint Práctica 4 en Taiga (capturado el 16/12 tras el cierre formal del sprint).](<../../shared/assets/screenshots/taiga-p4-burndown.png>){#fig-burndown-p4 width=100%}
 
 ![Taskboard del Sprint Práctica 5: US #2 en curso con sus tareas abiertas y la barra de estado/burndown del sprint (0 %, 24 puntos).](<../../shared/assets/screenshots/taiga-p5-taskboard.png>){#fig-taskboard-p5 width=100%}
