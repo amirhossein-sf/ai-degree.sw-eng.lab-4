@@ -27,4 +27,7 @@
 
 {{< include _individual/03-nicolas.qmd >}}
 
+<!-- Exclusión decidida por el propietario el 16 Dec mientras su fichero individual está pendiente; re-incluir en todos los formatos cuando se entregue. -->
+::: {.content-visible when-format="html"}
 {{< include _individual/04-saeed.qmd >}}
+:::
