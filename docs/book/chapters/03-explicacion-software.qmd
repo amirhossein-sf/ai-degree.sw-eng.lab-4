@@ -41,13 +41,11 @@ La arquitectura está versionada como fuente PlantUML en `docs/shared/assets/dia
 
 : Contratos públicos verificados en el código {#tbl-contratos}
 
-### Flujo de datos
-
-![Flujo de datos entre la GUI y las capas: carga, preprocesado, división, modelo, evaluación y persistencia, en el orden en que la interfaz las invoca.](<../../shared/assets/diagrams/flujo-datos.svg>){#fig-flujo-datos width=100%}
-
 ### Gestión de errores
 
 Cada capa define su excepción y la UI las muestra con `st.error` sin enseñar tracebacks: `CSVLoadError` (loader, `src/data/loader.py:13`), `PreprocessingError` (preprocesado, `src/data/preprocessing.py:33`), `TemporalSplitError` (splitter, `src/data/splitter.py:37`), `ModelContractError` (contrato de modelos, `src/models/base.py:25`) y `ModelNotFittedError` (`src/models/base.py:29`, al predecir o persistir sin entrenar). `PreprocessingError`, `TemporalSplitError` y `ModelContractError` derivan de `ValueError`; `CSVLoadError` deriva de `Exception` y `ModelNotFittedError` de `RuntimeError`.
+
+![Flujo de datos entre la GUI y las capas: carga, preprocesado, división, modelo, evaluación y persistencia, en el orden en que la interfaz las invoca.](<../../shared/assets/diagrams/flujo-datos.svg>){#fig-flujo-datos width=100%}
 
 ## Guías y Normas de Estilo de Código
 
@@ -59,12 +57,9 @@ Solo se reclaman patrones localizables en el código:
 
 | Patrón | Dónde (verificable) | Qué aporta |
 | :--- | :--- | :--- |
-| Contrato ABC (`BaseForecastModel`) | `src/models/base.py:33`, con `fit`/`predict` abstractos en `:267` y `:279` | Todo modelo se entrena y predice con la misma interfaz y validaciones comunes (`validate_train_data`, `format_predictions`). |
 | Template Method | `_HistoryModel.predict` fija el esqueleto causal y delega en `_value_for` (`src/models/forecast_models.py:65`, `:61`); `_StepModel.predict` repite el esquema por pasos con `_value_for_step` (`:128`, `:124`) | Naive/MovingAverage y SeasonalNaive/LinearRegressor rellenan solo su regla de predicción; el orden cronológico y el contrato de salida quedan en la clase base. |
 | Strategy + registro por nombre | Modelos intercambiables tras `BaseForecastModel`; `build_model(family, params)` (`src/evaluation/optimizer.py:51`) con mapa inverso `_FAMILY_BY_CLASS` (`:23`) y selección en `optimize` (`:141`) | La rejilla intercambia familia/parámetros sin tocar la ejecución; el ganador se elige por MAPE con desempate RMSE. |
 | Dataclasses inmutables de resultado | `MissingDataReport` (`src/data/preprocessing.py:37`), `TemporalSplitResult` (`src/data/splitter.py:41`), `CandidateResult`/`OptimizationResult` (`src/evaluation/optimizer.py:31`, `:43`) | Los resultados viajan como valores cerrados y tipados entre capas. |
-| Jerarquía de excepciones por capa | Cinco excepciones listadas en *Gestión de errores*, cada una junto a su módulo | Cada capa falla con su propio tipo y la UI los presenta uniformemente. |
-| Fachada fina en la UI | `src/ui/app.py:51` (`_load_frame` adapta upload/ruta al loader); el resto son llamadas directas a `data`/`evaluation`/`persistence` | La GUI no contiene lógica de negocio: orquesta las capas existentes. |
 
 : Patrones verificables en el código {#tbl-patrones}
 

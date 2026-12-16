@@ -2,9 +2,9 @@
 
 | Integrante | Rol Scrum | Tareas Taiga (IDs) | PRs | Contribución principal |
 | :--- | :--- | :--- | :--- | :--- |
-| **Amirhossein Saeidifar** | SM · Backend | #8, #16, #18 (+#19, corresponsable como SM) | Autor/fusión: #17, #22, #24; fusión de #18 | Gobernanza, esqueleto del repositorio, QA y entrega |
+| **Amirhossein Saeidifar** | SM · Backend | #8, #16, #18 (+#19, corresponsable como SM) | Autor/fusión: #17, #24; fusión de #18 y #22 | Gobernanza, esqueleto del repositorio, QA y entrega |
 | **Miguel Rodríguez Couso** | Dev · Diseño | #10, #13, #21, #25, #26 | Fusionó #20/#21; autor del código de #19 | Carga de datos, preprocesado y división temporal |
-| **Nicolás Pintos González** | Dev · UX | #9, #12, #23, #27, #28, #29 | Autor de #20/#21; fusionó #19/#23; informe individual #22 fusionado | Interfaz base de modelos, preprocesado/división e informe individual |
+| **Nicolás Pintos González** | Dev · UX | #9, #12, #23, #27, #28, #29 | Autor de #20/#21; fusionó #19/#23; autor del informe individual #22 | Interfaz base de modelos, preprocesado/división e informe individual |
 | **Saeed O. S. Rusrus** | Dev · Frontend | #11, #14 | Ninguna registrada | Puesta en marcha y validación del repositorio |
 
 : Resumen de contribuciones individuales del Grupo L {#tbl-resumen-individual}

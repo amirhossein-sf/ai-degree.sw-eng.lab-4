@@ -43,8 +43,6 @@ Sube un archivo CSV de demanda con el selector de ficheros o escribe la ruta a u
 
 Tras cargar, la vista previa muestra las primeras filas. El informe de nulos cuenta los valores ausentes en `Hora` y en `Real` y el número de filas afectadas.
 
-![Vista previa tras la carga](docs/shared/assets/screenshots/app-us2-01-carga.png)
-
 *La captura del paso 1 muestra la vista previa de las primeras filas; el informe de nulos se ve en la captura del paso 3.*
 
 ### 3. Estrategia de preprocesado

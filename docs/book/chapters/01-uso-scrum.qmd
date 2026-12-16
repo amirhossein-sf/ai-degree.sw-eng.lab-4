@@ -6,7 +6,6 @@
 - **`US #1` — Repositorio del proyecto:** `DONE` en el taskboard de Práctica 4; el sprint de Práctica 4 quedó cerrado formalmente en Taiga el `2026-12-16` (100 %: 4/4 puntos, 8 tareas cerradas, 0 abiertas).
 - **`US #2` — Subsistema de previsión de demanda:** en curso; el Sprint Práctica 5 (12–22 Dec) está activo con `US #2` y `US #20`.
 - **Wiki:** Daily Scrums registrados el 7, 8 y 9 de diciembre; retrospectiva de la Práctica 4 publicada el 15/12 (ver @tbl-calendario-scrum y las capturas citadas).
-- Esta línea base sustituye a la del 08/12: actualizarla solo con estados verificables en Taiga el día de la comprobación.
 :::
 :::
 
@@ -35,22 +34,22 @@ Comportamientos de rol evidenciados, sin dinámicas inventadas:
 
 ## Eventos de Scrum y Calendario
 
-Los cinco hitos del enunciado se aplicaron así en esta práctica: **H1** (Product Backlog) con la estimación y comprensión de las historias y el refinamiento con preguntas al PO; **H2** (Sprint Planning) con la Sesión 1 de alineación del 07/12, que aprobó estándares, cerró el handoff y ratificó la lista de preguntas; **H3** (Daily Scrum) con los registros operativos en la Wiki de Taiga del 7, 8 y 9 de diciembre y los diarios previstos del Sprint Práctica 5; **H4** (Sprint Review) sin registro para la Práctica 4 y previsto para la Práctica 5 el 21/12; y **H5** (Sprint Retrospective) celebrada para la Práctica 4 el 15/12 y prevista para la Práctica 5 el 22/12.
-
 | Fecha | Evento (H1–H5) | Participantes | Estado | Evidencia |
 | :--- | :--- | :--- | :--- | :--- |
 | `2026-12-07` | H2 · Sesión 1 de alineación y planificación + H3 · Daily Scrum 1 | Amirhossein Saeidifar, Miguel Rodríguez Couso, Nicolás Pintos González, Saeed O. S. Rusrus (handoff) | celebrada | Handoff ratificado y artefactos de la sesión; Wiki Daily Scrums (Daily 1) |
 | `2026-12-08` | H3 · Daily Scrum 2 (triaje de criterios del PO) | Los cuatro integrantes según la Wiki de Taiga | celebrada | Brief de sesión del 08/12; captura `taiga-wiki-dailies.png` |
 | `2026-12-09` | H3 · Daily Scrum 3 | Los cuatro integrantes según la Wiki de Taiga | celebrada | Captura `taiga-wiki-dailies.png` (Daily 3) |
 | Sin fecha registrada | H4 · Sprint Review de la Práctica 4 | Sin registro | no registrada | Ausencia de evidencia en la Wiki/calendario: no consta celebración alguna |
-| `2026-12-15` | H5 · Retrospectiva del Sprint Práctica 4 | Autoría de la página: Miguel Rodríguez Couso; asistentes no registrados en la fuente | celebrada | Wiki MAIN PAGE «Retrospectiva del Sprint 1 (02/12/2026 – 12/12/2026)», última modificación 15 Dec 2026 18:08; captura `taiga-wiki-retro.png` |
+| `2026-12-15` | H5 · Retrospectiva del Sprint Práctica 4 | Autoría de la página: Miguel Rodríguez Couso; asistentes no registrados en la fuente | celebrada | Wiki MAIN PAGE «Retrospectiva del Sprint 1 (02/12/2026 – 12/12/2026)», última modificación 15 Dec 2026 18:08; @fig-wiki-retro |
 | `2026-12-16` a `2026-12-20` | H3 · Daily Scrums de la Práctica 5 | Equipo (por celebrar) | planificada | Previsto en la planificación del Sprint Práctica 5; aún sin registro |
 | `2026-12-21` | H4 · Sprint Review de la Práctica 5 | Por confirmar | planificada | Previsto para el cierre del incremento de la Práctica 5 |
 | `2026-12-22` | H5 · Retrospectiva de la Práctica 5 | Por confirmar | planificada | Prevista para el 22/12; su registro solo se creará tras celebrarse |
 
 : Calendario de eventos Scrum {#tbl-calendario-scrum tbl-colwidths="[16,24,26,14,20]"}
 
-![Wiki Daily Scrums de Taiga: diarios 1 a 3 (7, 8 y 9 de diciembre) con participantes y artefactos. La captura muestra también que no hay diarios registrados entre el 10 y el 15 de diciembre.](<../../shared/assets/screenshots/taiga-wiki-dailies.png>){#fig-wiki-dailies width=100%}
+![Wiki Daily Scrums de Taiga: diarios 1 a 3 (7, 8 y 9 de diciembre) con participantes y artefactos.](<../../shared/assets/screenshots/taiga-wiki-dailies.png>){#fig-wiki-dailies width=100%}
+
+![Retrospectiva de la Práctica 4 publicada en la Wiki de Taiga el 15/12 (última modificación 18:08).](<../../shared/assets/screenshots/taiga-wiki-retro.png>){#fig-wiki-retro width=100%}
 
 ## Problemas Encontrados y Resolución
 
@@ -71,7 +70,7 @@ Los cinco hitos del enunciado se aplicaron así en esta práctica: **H1** (Produ
 | Product Backlog | Taiga: `US #1`–`#7`, más `US #20` en la Práctica 5 | En curso (Práctica 5 activa) | @fig-backlog |
 | Sprint Backlog | Taiga: tareas #8–#41 repartidas entre los sprints Práctica 4 y Práctica 5 | Sprint Backlog de Práctica 4 cerrado el 16/12 (4/4 puntos, 8 tareas cerradas, 0 abiertas); Práctica 5 con tareas abiertas | @fig-taskboard-p4 y @fig-taskboard-p5 |
 | Definition of Done (base) | Handoff de la Sesión 1 (DEC-03) y criterios por historia en Taiga | Base acordada el 07/12; detalle específico sujeto a las respuestas/descripciones del PO (ver PEN-02) | Handoff ratificado de la Sesión 1 |
-| Incremento | Repositorio: `src/`, `tests/`, `README.md` (GUI) | Integrado en `main`: `US #1` en `DONE` y merges de código #19 (22:08Z), #20 (17:51Z), #21 (18:00Z) y #23 (22:15Z) del 15/12; #22 (informe individual) el 16/12 | @fig-taskboard-p4; detalle en @sec-gestion-git-github y @sec-explicacion-software |
+| Incremento | Repositorio: `src/`, `tests/`, `README.md` (GUI) | Integrado en `main`: `US #1` en `DONE`; detalle de merges en @sec-gestion-git-github | @fig-taskboard-p4; detalle en @sec-gestion-git-github y @sec-explicacion-software |
 | Burndown | Taiga (barra de estado y gráfico del sprint) | Práctica 4: sprint cerrado el 16/12; curva capturada de la página del sprint (@fig-burndown-p4); Práctica 5: gráfico visible en su captura | @fig-taskboard-p5 |
 
 ![Product Backlog y sprints en Taiga: backlog con las historias en New y los sprints Práctica 5 (US #2 y US #20) y Práctica 4 (US #1).](<../../shared/assets/screenshots/taiga-backlog.png>){#fig-backlog width=100%}
