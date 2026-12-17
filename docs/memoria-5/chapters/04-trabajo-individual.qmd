@@ -1,0 +1,18 @@
+# Trabajo Individual del Equipo de Desarrollo {#sec-trabajo-individual}
+
+Este capítulo recoge la contribución de cada integrante en la Práctica 5 con la estructura que pide la guía: tareas de Taiga, aspectos del desarrollo abordados, aprendizajes obtenidos y, únicamente en el fichero de quien ejerza de Scrum Master, el desempeño de ese rol.
+
+Cada fichero individual se apoya en evidencia verificable del repositorio y del tablero: identificadores de tareas, commits, ramas y Pull Requests. La tabla resumen de cada sección enlaza el trabajo propio con esa evidencia, sin atribuir a una persona el trabajo de otra.
+
+{{< include _individual/01-amirhossein.qmd >}}
+
+{{< include _individual/02-miguel.qmd >}}
+
+{{< include _individual/03-nicolas.qmd >}}
+
+{{< include _individual/04-saeed.qmd >}}
+
+::: {.callout-important}
+## Requisitos oficiales de la memoria (L5-4)
+La guía pide: **L5-4a** la lista de tareas por integrante (se admiten capturas de Taiga); **L5-4b** los aspectos del desarrollo en que se centró cada uno (interfaz, ficheros, pruebas…); **L5-4c** lo que aprendió; y **L5-4d**, solo para el Scrum Master, cómo desempeñó el rol, los problemas encontrados, cómo se resolvieron y lo aprendido.
+:::

@@ -1,0 +1,5 @@
+## Amirhossein Saeidifar {#sec-ind-amirhossein}
+
+En la Práctica 4 ejerció de Scrum Master y asumió trabajo de backend, gobernanza del repositorio y control de calidad de la entrega. Este fichero documenta su trabajo en la Práctica 5: las tareas que le corresponden en Taiga, los aspectos del desarrollo en los que se centra, lo aprendido al trabajarlos y la gestión de su rama con commits y Pull Requests.
+
+La evidencia se enlaza desde el tablero de Taiga y desde el historial de Git del repositorio, sin atribuirse trabajo ajeno. Si ejerce de nuevo el rol de Scrum Master en esta práctica, se añade aquí la sección final sobre cómo lo desempeñó, los problemas encontrados y lo aprendido (L5-4d).

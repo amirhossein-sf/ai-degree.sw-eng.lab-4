@@ -1,0 +1,13 @@
+# Aplicación de la Metodología Scrum {#sec-uso-scrum}
+
+Este capítulo documenta cómo el Grupo L aplicó Scrum durante el Sprint Práctica 5 (`12/12`–`22/12`) con Taiga como fuente única de verdad del producto y con la memoria académica gestionada en GitHub.
+
+- **Roles del equipo:** quién ejerció de Product Owner, quién de Scrum Master y qué especialidad aportó cada developer en el sprint.
+- **Eventos y calendario:** Sprint Planning, Daily Scrums, Sprint Review y Retrospectiva con sus fechas documentadas, más el enlace a las actas archivadas en `docs/scrum/`.
+- **Problemas y soluciones:** ejemplos reales encontrados al ejecutar el sprint y cómo se resolvieron, con los identificadores `PEN-nn` y `DEC-nn` cuando existan.
+- **Artefactos generados:** Product Backlog, Sprint Backlog, Incremento, Definition of Done y el seguimiento del tablero y del burndown.
+
+::: {.callout-important}
+## Requisitos oficiales de la memoria (L5-1)
+La guía pide: **L5-1a** los roles de todos los integrantes; **L5-1b** cómo se aplicaron los eventos Scrum y su calendario; **L5-1c** ejemplos de problemas encontrados y sus soluciones; **L5-1d** el listado de artefactos Scrum generados.
+:::

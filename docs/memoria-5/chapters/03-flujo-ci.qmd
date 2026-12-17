@@ -1,0 +1,12 @@
+# Flujo de Integración Continua {#sec-flujo-ci}
+
+Este capítulo explica el flujo básico de integración continua implementado con GitHub Actions sobre el repositorio del Grupo L: qué dispara la canalización, qué fases la componen y qué realimentación produce al equipo.
+
+- **Explicación y diagrama:** el recorrido commit o Pull Request → compilación → ejecución de pruebas → realimentación rápida, con un diagrama del flujo.
+- **Ejemplos de compilación:** la comprobación del código Python (`compileall`) y la instalación de dependencias tal como las ejecuta el workflow.
+- **Ejemplos de pruebas automatizadas:** un extracto del `.github/workflows/ci.yml` y la salida de `pytest` que produce la fase de prueba.
+
+::: {.callout-important}
+## Requisitos oficiales de la memoria (L5-3)
+La guía pide: **L5-3a** explicación y diagrama del flujo básico de CI implementado con GitHub Actions; **L5-3b** ejemplos de compilación y de pruebas automatizadas.
+:::

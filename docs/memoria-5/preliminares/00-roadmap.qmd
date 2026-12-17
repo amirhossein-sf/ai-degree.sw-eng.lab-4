@@ -1,0 +1,17 @@
+# Hoja de Ruta de la Memoria {#sec-roadmap}
+
+Esta memoria recorre la Práctica 5 en el mismo orden en que se trabajó el incremento: primero el proceso Scrum del sprint, después el plan de pruebas, luego el flujo de integración continua y, por último, el trabajo individual de cada integrante.
+
+| Capítulo | Contenido |
+| :--- | :--- |
+| @sec-uso-scrum | Roles, eventos y artefactos del Sprint Práctica 5, con problemas encontrados y sus soluciones. |
+| @sec-plan-de-pruebas | Tipos de prueba, resultados de ejecución y fallos detectados en el software. |
+| @sec-flujo-ci | Flujo básico de CI con GitHub Actions: diagrama, compilación y pruebas automatizadas. |
+| @sec-trabajo-individual | Tareas de Taiga por integrante, áreas de desarrollo, aprendizajes y desempeño del rol de SM. |
+| @sec-anexo-bibliografia | Bibliografía del documento. |
+| @sec-anexo-relacion-documentos | Relación de documentos y artefactos entregados. |
+
+::: {.callout-note}
+## Cómo leer esta memoria
+Cada capítulo abre con lo que la guía oficial exige y lo conecta con la evidencia real del repositorio y del tablero de Taiga. Las cajas `important` marcan requisitos oficiales (`L5-*`), las `note` resumen alcance, las `tip` recogen comandos prácticos y las `warning` señalan trampas ya encontradas.
+:::

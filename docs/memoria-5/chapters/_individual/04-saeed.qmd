@@ -1,0 +1,5 @@
+## Saeed O. S. Rusrus {#sec-ind-saeed}
+
+En la Práctica 4 contribuyó a la puesta en marcha y validación del repositorio. Este fichero documenta su trabajo en la Práctica 5: las tareas que le corresponden en Taiga, los aspectos del desarrollo en los que se centra, lo aprendido y la gestión de su rama con commits y Pull Requests.
+
+La evidencia se apoya en el tablero de Taiga y en el historial de Git, con identificadores concretos de tarea, commit o Pull Request. No se incluye trabajo sin evidencia registrada.

@@ -19,7 +19,7 @@
 ```
 
 ::: {.qk-cover-html}
-![](shared/assets/images/logo-usc.png){.cover-logo fig-alt="Logo USC"}
+![](../shared/assets/images/logo-usc.png){.cover-logo fig-alt="Logo USC"}
 
 ::: {.cover-title}
 Desarrollo Ágil con Scrum — Práctica 4
@@ -83,6 +83,6 @@ Véase la composición del equipo y los roles del proyecto en @sec-uso-scrum.
 | Versión | Fecha | Descripción del Cambio |
 | :--- | :--- | :--- |
 | `0.1` | `2026-12-05` | Estructura base modular de la memoria y reparto inicial del Grupo L. |
-| `1.0` | `2026-12-16` | Estructura reestructurada en `docs/book`, software incremental integrado (modelos, pipeline y GUI) y evidencias Scrum/Taiga incorporadas; revisión final de calidad completada el 16/12 (v1.0), con la entrega del 22/12 como paso de entrega. |
+| `1.0` | `2026-12-16` | Estructura reestructurada en `docs/memoria-4`, software incremental integrado (modelos, pipeline y GUI) y evidencias Scrum/Taiga incorporadas; revisión final de calidad completada el 16/12 (v1.0), con la entrega del 22/12 como paso de entrega. |
 
 : Historial de versiones {.unnumbered tbl-colwidths="[12,18,70]"}
