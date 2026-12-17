@@ -1,0 +1,14 @@
+# Descripción del Grupo de Trabajo {#sec-descripcion-grupo}
+
+El equipo es el **Grupo L** (código `L`), formado por cuatro integrantes del Grado en Inteligencia Artificial de la Universidad de Santiago de Compostela.
+
+| Integrante | GitHub |
+| :--- | :--- |
+| **Amirhossein Saeidifar** | `amirhossein-sf` |
+| **Miguel Rodríguez Couso** | `miguel-rodriguez0` |
+| **Nicolás Pintos González** | `n-pintos` |
+| **Saeed O. S. Rusrus** | `saeedrasras` |
+
+: Integrantes del Grupo L {#tbl-miembros-grupo-l tbl-colwidths="[50,50]"}
+
+Roles asumidos en la práctica: PO = el profesor, SM = Amirhossein Saeidifar, Developers = Miguel, Nicolás y Saeed. El detalle de los roles y de sus comportamientos está en @sec-uso-scrum.

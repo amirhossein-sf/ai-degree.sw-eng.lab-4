@@ -35,6 +35,8 @@ book:
     - part: "Información sobre la práctica y organización del equipo"
       chapters:
         - preliminares/01-descripcion-practica.qmd
+        - preliminares/02-descripcion-grupo.qmd
+        - preliminares/03-planificacion.qmd
     - part: "Memoria técnica del desarrollo ágil (Scrum)"
       chapters:
         - chapters/01-uso-scrum.qmd

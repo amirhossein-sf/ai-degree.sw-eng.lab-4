@@ -1,4 +1,4 @@
-# Bibliografía {#sec-anexo-bibliografia}
+# Bibliografía y material utilizado {#sec-anexo-bibliografia}
 
 ::: {#refs}
 :::

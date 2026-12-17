@@ -86,3 +86,13 @@ Véase la composición del equipo y los roles del proyecto en @sec-uso-scrum.
 | `1.0` | `2026-12-16` | Estructura reestructurada en `docs/memoria-4`, software incremental integrado (modelos, pipeline y GUI) y evidencias Scrum/Taiga incorporadas; revisión final de calidad completada el 16/12 (v1.0), con la entrega del 22/12 como paso de entrega. |
 
 : Historial de versiones {.unnumbered tbl-colwidths="[12,18,70]"}
+
+## Firmas {.unnumbered}
+
+| Rol | Responsable | Firma | Fecha |
+| :--- | :--- | :--- | :--- |
+| **PREPARADO POR** | Grupo L | firma digital en Aula Virtual | `2026-12-22` |
+| **REVISADO POR** | Amirhossein Saeidifar (SM) | firma digital en Aula Virtual | `2026-12-22` |
+| **ACEPTADO POR** | Pendiente del PO | firma digital en Aula Virtual | `2026-12-22` |
+
+: Firmas del documento {.unnumbered tbl-colwidths="[20,30,30,20]"}
