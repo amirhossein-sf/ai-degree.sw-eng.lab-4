@@ -4,8 +4,30 @@ project:
   type: default
   output-dir: ../_book/web
   render:
-    - "scrum/**/*.qmd"
-    - "web-only/**/*.qmd"
+    - "scrum/index.qmd"
+    - "scrum/sessions/00-calendario-daily-scrums.qmd"
+    - "scrum/sessions/2026-12-07/2026-12-07-01-session-brief.qmd"
+    - "scrum/sessions/2026-12-07/2026-12-07-02-session-handoff.qmd"
+    - "scrum/sessions/2026-12-07/2026-12-07-02-session-output.qmd"
+    - "scrum/sessions/2026-12-07/2026-12-07-03-preguntas-po.qmd"
+    - "scrum/sessions/2026-12-07/2026-12-07-04-correo-po.qmd"
+    - "scrum/sessions/2026-12-08/2026-12-08-01-plan-sesion.qmd"
+    - "scrum/sessions/2026-12-08/2026-12-08-01-session-brief.qmd"
+    - "scrum/sessions/2026-12-16/2026-12-16-01-retrospectiva-practica-4.qmd"
+    - "scrum/general/plantilla-handoff-reunion.qmd"
+    - "scrum/general/plantilla-retrospectiva-sprint.qmd"
+    - "web-only/avisos/index.qmd"
+    - "web-only/references/index.qmd"
+    - "web-only/references/rules-and-tasks.qmd"
+    - "web-only/references/toolbox.qmd"
+    - "web-only/references/en/01-practice-guide.qmd"
+    - "web-only/references/en/02-product-vision.qmd"
+    - "web-only/references/en/03-taiga-manual.qmd"
+    - "web-only/references/es/01-guion-practica.qmd"
+    - "web-only/references/es/02-anexo-vision.qmd"
+    - "web-only/references/es/03-manual-taiga.qmd"
+    - "web-only/references/es/04-roles.qmd"
+    - "web-only/references/es/05-product-backlog.qmd"
 
 lang: es
 
@@ -18,3 +40,6 @@ execute:
   error: false
 
 jupyter: python3
+
+format:
+  quarto-kit-html: default
