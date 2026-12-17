@@ -1,0 +1,12 @@
+# Plan de Pruebas {#sec-plan-de-pruebas}
+
+El plan de pruebas de la Práctica 5 cubre el software del proyecto en `src/` con pruebas automatizadas en `tests/` ejecutadas con pytest, además de las comprobaciones manuales de la interfaz gráfica.
+
+- **Descripción y tipos de prueba:** qué se prueba en cada nivel (unitarias de modelos y datos, de integración del pipeline y de interfaz) y con qué datos de muestra.
+- **Resultados de ejecución:** la salida real de `pytest -v`, el resumen de cobertura y el resultado del flujo de integración continua, sin cifras inventadas.
+- **Fallos detectados:** cada fallo encontrado con su síntoma, su causa y la corrección aplicada, enlazando la tarea de Taiga o el commit que lo cierra.
+
+::: {.callout-important}
+## Requisitos oficiales de la memoria (L5-2)
+La guía pide: **L5-2a** descripción y tipos de pruebas; **L5-2b** resultados de ejecución; **L5-2c** fallos detectados.
+:::

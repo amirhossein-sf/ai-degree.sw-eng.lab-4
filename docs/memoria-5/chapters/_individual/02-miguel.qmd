@@ -1,0 +1,5 @@
+## Miguel Rodríguez Couso {#sec-ind-miguel}
+
+En la Práctica 4 trabajó como developer con especialidad de diseño: carga y validación del CSV, preprocesado y división temporal de los datos, y el `requirements.txt` del proyecto. Este fichero recoge su trabajo en la Práctica 5 con la misma estructura: tareas propias de Taiga, módulos o aspectos en los que se centró, aprendizajes y gestión de su repositorio Git individual.
+
+Cada afirmación se apoya en evidencia comprobable (ID de tarea, rama, commit o Pull Request). Las secciones no repiten el trabajo de otros integrantes: describen su parte concreta y remiten a la tabla resumen del capítulo cuando una tarea fue compartida.

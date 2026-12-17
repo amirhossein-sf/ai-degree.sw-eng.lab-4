@@ -1,0 +1,5 @@
+## Nicolás Pintos González {#sec-ind-nicolas}
+
+En la Práctica 4 trabajó como developer con especialidad de UX: la interfaz base de los modelos predictivos, el preprocesado y la separación temporal, además de la revisión e integración de varias Pull Requests. Este fichero documenta su trabajo en la Práctica 5: tareas de Taiga, aspectos del desarrollo abordados, aprendizajes obtenidos y gestión de su rama con commits y Pull Requests.
+
+La evidencia se cita con identificadores verificables del tablero y del repositorio. Cuando una tarea sea compartida, se describe con la fórmula «participé en» y se explica después la parte concreta realizada.

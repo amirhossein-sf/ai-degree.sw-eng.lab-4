@@ -1,0 +1,11 @@
+# Relación de Documentos y Artefactos Asociados {#sec-anexo-relacion-documentos}
+
+| Artefacto | Ubicación / Fichero | Descripción |
+| :--- | :--- | :--- |
+| Memoria técnica | `Grupo_L_Memoria_Practica_5_V1.0.pdf` | Memoria de la Práctica 5 (compilada con Quarto + Typst). |
+| Código fuente y documentación | <https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4> | Incremento Python + GUI y `README.md` (instalación y manual de usuario). |
+| Tablero Scrum | <http://82.223.116.99/project/proyecto-base-gria-enso-grupo-l> | Product Backlog, Sprint Backlog, Taskboard y Burndown. |
+
+: Relación de artefactos entregados {#tbl-relacion-documentos tbl-colwidths="[24,32,44]"}
+
+Versiones de herramientas verificadas: Quarto 1.11.9; dependencias declaradas en `requirements.txt`: pandas ≥ 2.2.0, numpy ≥ 1.26.0, scikit-learn ≥ 1.5.0, joblib ≥ 1.4.0, streamlit ≥ 1.68.0 y pytest ≥ 8.0.0.
