@@ -56,10 +56,13 @@ Los mensajes de los casos negativos los produce la validación de `src/data/load
 La memoria debe incluir los **resultados de ejecución** de las pruebas.
 :::
 
-::: {.callout-caution}
-## Evidencia pendiente de la primera ejecución en Actions (O6)
-Los resultados de la batería en GitHub Actions se incorporan a esta sección con el primer run verde del workflow. Todavía no hay ejecución registrada en el repositorio, así que no se adelanta ninguna cifra de pruebas superadas ni de cobertura: se pegará aquí el log real (`pytest --cov=src --cov-report=term-missing`) cuando exista.
-:::
+La primera ejecución verde del workflow en GitHub Actions es el run [`49946862786`](https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4/actions/runs/49946862786), del 17 de diciembre de 2026 (`2026-12-17T01:01:49Z`), sobre el PR #26 y el commit `6cc2eee`, con conclusión `success` y Python 3.12.16 en el runner. La batería completa terminó con:
+
+```text
+38 passed in 3.32s
+```
+
+La cobertura de `src/` en esa ejecución fue del 62% (`TOTAL 954 365 62%`). La interfaz gráfica (`src/ui/app.py`, 190 sentencias) no está cubierta por las pruebas automatizadas (`0%`, líneas 7-267).
 
 ## Fallos detectados {#sec-fallos-detectados}
 
@@ -68,4 +71,4 @@ Los resultados de la batería en GitHub Actions se incorporan a esta sección co
 La memoria debe incluir los **fallos detectados** en el software.
 :::
 
-El historial de la batería (`git log --oneline -- tests/`) no registra ningún fallo de prueba con su corrección asociada. Los commits que modifican `tests/` son la incorporación inicial de las pruebas de cada módulo y dos de mantenimiento: `088c477` (orden del estado ajustado y ampliación de las pruebas de la capa de datos) y `a8edd65` (recuentos de pruebas obsoletos, dependencia `joblib`, ancla y hash de push). No se documenta por tanto ningún fallo detectado en la entrega de la Práctica 5.
+En el primer run verde (`49946862786`) las 38 pruebas pasaron sin ningún fallo. El historial de la batería (`git log --oneline -- tests/`) no registra ningún fallo de prueba con su corrección asociada. Los commits que modifican `tests/` son la incorporación inicial de las pruebas de cada módulo y dos de mantenimiento: `088c477` (orden del estado ajustado y ampliación de las pruebas de la capa de datos) y `a8edd65` (recuentos de pruebas obsoletos, dependencia `joblib`, ancla y hash de push). No se documenta por tanto ningún fallo detectado en la entrega de la Práctica 5.
