@@ -1,12 +1,113 @@
 # Flujo de Integración Continua {#sec-flujo-ci}
 
-Este capítulo explica el flujo básico de integración continua implementado con GitHub Actions sobre el repositorio del Grupo L: qué dispara la canalización, qué fases la componen y qué realimentación produce al equipo.
+Este capítulo explica el flujo básico de integración continua (CI) implementado con GitHub Actions sobre el repositorio del Grupo L: qué dispara la canalización, qué fases la componen y qué realimentación produce al equipo.
 
-- **Explicación y diagrama:** el recorrido commit o Pull Request → compilación → ejecución de pruebas → realimentación rápida, con un diagrama del flujo.
-- **Ejemplos de compilación:** la comprobación del código Python (`compileall`) y la instalación de dependencias tal como las ejecuta el workflow.
-- **Ejemplos de pruebas automatizadas:** un extracto del `.github/workflows/ci.yml` y la salida de `pytest` que produce la fase de prueba.
+::: {.callout-note}
+## Alcance del capítulo
+Se incluye la explicación del flujo con su diagrama, un ejemplo real de compilación y el extracto del workflow que ejecuta las pruebas automatizadas.
+:::
+
+## Explicación y diagrama del flujo {#sec-flujo-diagrama}
 
 ::: {.callout-important}
-## Requisitos oficiales de la memoria (L5-3)
-La guía pide: **L5-3a** explicación y diagrama del flujo básico de CI implementado con GitHub Actions; **L5-3b** ejemplos de compilación y de pruebas automatizadas.
+## Requisito oficial (L5-3a)
+La memoria debe incluir la **explicación y el diagrama del flujo básico de CI** implementado con GitHub Actions.
+:::
+
+```{mermaid}
+flowchart LR
+  A["Commit o Pull Request"] --> B["Checkout del repositorio (checkout@v4)"]
+  B --> C["Python 3.12 y caché de pip (setup-python@v5)"]
+  C --> D["Instalar dependencias: requirements.txt + pytest + pytest-cov"]
+  D --> E["Compilación: python -m compileall src"]
+  E --> F["Pruebas: pytest --cov=src --cov-report=term-missing"]
+  F --> G{"¿Todo en verde?"}
+  G -- "sí" --> H["Estado verde: realimentación al PR"]
+  G -- "no" --> I["Estado rojo: log del fallo al equipo"]
+```
+
+El flujo se ejecuta en `ubuntu-latest` y se dispara con cada `push` a `main` y `develop` y con cada Pull Request dirigido a `main`. Cada fase cumple una función:
+
+1. **Disparo (commit o PR).** El evento de Git arranca el workflow; en las PR actúa como puerta de revisión antes de fusionar.
+2. **Checkout.** `actions/checkout@v4` descarga el código del commit que se está evaluando.
+3. **Entorno Python.** `actions/setup-python@v5` prepara Python 3.12 y activa la caché de `pip` para reutilizar los paquetes entre ejecuciones.
+4. **Instalación de dependencias.** Se instalan las dependencias del proyecto (`requirements.txt`) junto con `pytest` y `pytest-cov`.
+5. **Compilación.** `python -m compileall src` comprueba que todo el código fuente es sintácticamente válido antes de probarlo.
+6. **Pruebas y cobertura.** `pytest --cov=src --cov-report=term-missing` ejecuta la batería y muestra la cobertura de `src/`, señalando las líneas no cubiertas.
+7. **Realimentación.** GitHub publica el estado del workflow en el PR o commit; un estado rojo entrega el log del fallo al equipo.
+
+## Ejemplo de compilación {#sec-ejemplo-compilacion}
+
+::: {.callout-important}
+## Requisito oficial (L5-3b)
+La memoria debe incluir **ejemplos de compilación y de pruebas automatizadas**.
+:::
+
+Ejecución real de la fase de compilación sobre el código del incremento:
+
+```bash
+$ python3 -m compileall src
+```
+
+```text
+Listing 'src'...
+Compiling 'src/__init__.py'...
+Compiling 'src/__main__.py'...
+Listing 'src/data'...
+Compiling 'src/data/__init__.py'...
+Compiling 'src/data/loader.py'...
+Compiling 'src/data/preprocessing.py'...
+Compiling 'src/data/splitter.py'...
+Listing 'src/evaluation'...
+Compiling 'src/evaluation/__init__.py'...
+Compiling 'src/evaluation/metrics.py'...
+Compiling 'src/evaluation/optimizer.py'...
+Compiling 'src/evaluation/pipeline.py'...
+Listing 'src/models'...
+Compiling 'src/models/__init__.py'...
+Compiling 'src/models/base.py'...
+Compiling 'src/models/forecast_models.py'...
+Compiling 'src/models/persistence.py'...
+Listing 'src/ui'...
+Compiling 'src/ui/__init__.py'...
+Compiling 'src/ui/app.py'...
+```
+
+La salida confirma que los cinco paquetes de `src/` (`data`, `evaluation`, `models`, `ui` y la raíz) compilan sin errores de sintaxis. Es la misma comprobación que ejecuta el workflow en el paso `python -m compileall src`.
+
+## Ejemplo de pruebas automatizadas {#sec-ejemplo-pruebas}
+
+El workflow del repositorio (`.github/workflows/ci.yml`) define las fases anteriores:
+
+```yaml
+name: CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt pytest pytest-cov
+      - run: python -m compileall src
+      - run: pytest --cov=src --cov-report=term-missing
+```
+
+::: {.callout-tip}
+## Reproducir el flujo en local
+Con las dependencias instaladas, el mismo recorrido se ejecuta a mano desde la raíz del repositorio con `python -m compileall src` y `pytest --cov=src --cov-report=term-missing`. Así se detecta un fallo antes de subir el commit.
+:::
+
+::: {.callout-caution}
+## Evidencia pendiente de la primera ejecución en Actions (O6)
+El log real de `pytest` y el resumen de cobertura se incorporan a esta sección con el primer run verde del workflow. Todavía no hay ejecución registrada, así que no se adelanta ninguna cifra: se pegará aquí la salida real cuando exista.
 :::
