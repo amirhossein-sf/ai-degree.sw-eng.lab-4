@@ -1,0 +1,14 @@
+# Descripción del Grupo de Trabajo {#sec-descripcion-grupo}
+
+El **Grupo L** es un equipo de cuatro integrantes del Grado en Inteligencia Artificial (2026–2027) que desarrolla la Práctica 5 de Ingeniería del Software de forma conjunta.
+
+| Integrante | GitHub |
+| :--- | :--- |
+| **Amirhossein Saeidifar** | `amirhossein-sf` |
+| **Miguel Rodríguez Couso** | `miguel-rodriguez0` |
+| **Nicolás Pintos González** | `n-pintos` |
+| **Saeed O. S. Rusrus** | `saeedrasras` |
+
+: Integrantes del Grupo L y cuentas de GitHub {#tbl-miembros-grupo tbl-colwidths="[50,50]"}
+
+Roles asumidos en la Práctica 5: **Product Owner** = el profesor de la asignatura; **Scrum Master** = Amirhossein Saeidifar; **Developers** = Miguel Rodríguez Couso, Nicolás Pintos González y Saeed O. S. Rusrus. Los roles y comportamientos detallados se explican en @sec-uso-scrum, con la tabla de roles y responsabilidades del equipo.
