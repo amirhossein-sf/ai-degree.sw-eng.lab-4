@@ -1,4 +1,4 @@
-# Relación de Documentos y Artefactos Asociados {#sec-anexo-relacion-documentos}
+# Relatorio de documentos asociados {#sec-anexo-relacion-documentos}
 
 Este anexo indexa los documentos y artefactos que respaldan la memoria: la entrega, el repositorio, el tablero de Taiga, las referencias del sprint y las capturas de evidencia.
 

@@ -1,4 +1,4 @@
-# Bibliografía {#sec-anexo-bibliografia}
+# Bibliografía y material utilizado {#sec-anexo-bibliografia}
 
 La memoria se apoya en el repositorio del proyecto y en el tablero de Taiga, sin fuentes bibliográficas externas.
 
