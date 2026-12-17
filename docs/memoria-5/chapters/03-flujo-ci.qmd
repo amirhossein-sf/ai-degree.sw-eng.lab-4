@@ -102,12 +102,22 @@ jobs:
       - run: pytest --cov=src --cov-report=term-missing
 ```
 
+Ejecución real de la fase de pruebas y cobertura en el run `49946862786` (commit `6cc2eee`, Python 3.12.16):
+
+```text
+$ pytest --cov=src --cov-report=term-missing
+...
+38 passed in 3.32s
+
+Name Stmts Miss Cover Missing
+...
+src/ui/app.py 190 190 0% 7-267
+...
+TOTAL 954 365 62%
+```
+
 ::: {.callout-tip}
 ## Reproducir el flujo en local
 Con las dependencias instaladas, el mismo recorrido se ejecuta a mano desde la raíz del repositorio con `python -m compileall src` y `pytest --cov=src --cov-report=term-missing`. Así se detecta un fallo antes de subir el commit.
 :::
 
-::: {.callout-caution}
-## Evidencia pendiente de la primera ejecución en Actions (O6)
-El log real de `pytest` y el resumen de cobertura se incorporan a esta sección con el primer run verde del workflow. Todavía no hay ejecución registrada, así que no se adelanta ninguna cifra: se pegará aquí la salida real cuando exista.
-:::
