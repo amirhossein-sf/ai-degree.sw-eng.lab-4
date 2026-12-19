@@ -1,0 +1,27 @@
+::: {.content-visible when-format="html"}
+::: {.callout-note}
+## Alcance, DoD y Criterios QA — WBS 1.2.4
+- Esta plantilla es común a los cuatro ficheros individuales incluidos desde el capítulo 4; cada integrante la copia en su propio fichero y la completa solo con trabajo y evidencia propios.
+- Los apartados se mantienen en este orden exacto y con estos títulos: Tareas Realizadas (Taiga), Aspectos del Desarrollo Abordados, Aprendizajes Obtenidos, Gestión del Repositorio Git Individual y, únicamente en el fichero del Scrum Master, Desempeño del rol de Scrum Master.
+:::
+:::
+
+### Tareas Realizadas (Taiga)
+
+Enumera únicamente las tareas que realizaste tú, con una tabla de cuatro columnas: ID, Título, Estado y Evidencia. Añade una fila por tarea con su identificador de Taiga, el título tal como figura en el tablero, su estado al cierre del sprint y la evidencia que la respalda, como una captura, un commit o una pull request. Si una tarea fue compartida con otras personas, descríbela con la fórmula participé en y explica después tu parte concreta, sin atribuirte el trabajo ajeno.
+
+### Aspectos del Desarrollo Abordados
+
+Explica en prosa los módulos, ficheros o aspectos del desarrollo en los que te centraste, por ejemplo la interfaz de usuario, el preprocesado de datos, los modelos predictivos o la documentación. Nombra los ficheros concretos que tocaste y qué decisión de diseño o de comportamiento introdujo tu trabajo en cada uno de ellos.
+
+### Aprendizajes Obtenidos
+
+Resume lo aprendido al realizar tus tareas: conceptos técnicos, prácticas de trabajo en equipo Scrum o hábitos de colaboración con Git y GitHub que puedas ejemplificar con un episodio concreto de la práctica. Evita las generalidades sin evidencia y conecta cada aprendizaje con el trabajo descrito en los apartados anteriores.
+
+### Gestión del Repositorio Git Individual
+
+Explica cómo gestionaste tu repositorio: las ramas que creaste y desde qué punto de partida, los commits y su formato, cómo sincronizaste tu trabajo con la rama principal, cómo resolviste los conflictos que aparecieron y qué pull requests abriste o revisaste. Cita identificadores de commits y de pull requests cuando existan, como evidencia comprobable de tu flujo individual.
+
+### Desempeño del rol de Scrum Master
+
+Esta sección final se incluye únicamente en el fichero de la persona que ejerció de Scrum Master, y en ningún otro. En los ficheros del resto del equipo se sustituye por una sola línea que diga No aplica. Quien ejerza el rol describe cómo lo desempeñó durante los sprints, qué problemas e impedimentos encontró en el equipo, cómo se resolvieron o quedaron abiertos y qué aprendió ejerciéndolo, enlazando cada afirmación con los artefactos de sesión y los registros de Taiga que la evidencian.

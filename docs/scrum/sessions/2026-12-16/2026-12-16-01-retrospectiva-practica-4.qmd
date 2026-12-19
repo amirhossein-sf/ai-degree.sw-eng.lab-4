@@ -1,0 +1,43 @@
+---
+title: "Retrospectiva de la Práctica 4 — Cita del registro Wiki (15/12)"
+subtitle: "Grupo L · Sprint Práctica 4 · Registro documental de la retrospectiva"
+date: "2026-12-16"
+lang: es
+---
+
+::: {.content-visible when-format="html"}
+
+> **Solo vista HTML** — Registro documental (documentado a posteriori: 2026-12-16) de la retrospectiva ya celebrada y publicada en Taiga. No forma parte del PDF Typst.
+
+## Identificación de la fuente
+
+- **Página citada:** bookmark `MAIN PAGE` de la Wiki del proyecto en Taiga (`http://82.223.116.99/project/proyecto-base-gria-enso-grupo-l/wiki/home`).
+- **Título de la página:** «Retrospectiva del Sprint 1 (02/12/2026 – 12/12/2026)».
+- **Autoría y fecha:** última modificación de Miguel Rodríguez Couso, 15 Dec 2026 18:08 (1 edición), según el pie de la propia página.
+
+## Identidad del sprint y secuenciación
+
+La identidad de la página es Sprint Práctica 4 por su propio título fechado (02/12/2026 – 12/12/2026), que coincide con la ventana del sprint Práctica 4 visible en el taskboard capturado. La retrospectiva se celebró y publicó el 15/12, **antes del cierre formal del sprint** (que seguía abierto en Taiga en el momento de la captura, 2026-12-16, como muestra `taiga-p4-taskboard.png`); esa secuencia —retro antes del cierre formal— es la que consta en esta cita y no se retrotrae ninguna fecha: el registro documental se crea el 2026-12-16 (documentado a posteriori: 2026-12-16).
+
+## Evidencia
+
+![Wiki MAIN PAGE: Retrospectiva del Sprint 1, de Miguel Rodríguez Couso, con última modificación el 15 Dec 2026 a las 18:08](../../../shared/assets/screenshots/taiga-wiki-retro.png)
+
+Captura: `docs/shared/assets/screenshots/taiga-wiki-retro.png` (listada en `manifest.tsv`).
+
+## Resumen de lo que la página muestra
+
+Resumen fiel de la página leída en la sesión de captura (2026-12-16); no es una transcripción literal:
+
+- **Cierre y burndown:** la línea se quedó plana del 2 al 5 de diciembre mientras el equipo arrancaba y aclaraba dudas con el PO; bajó poco a poco entre el 6 y el 9, se estancó hasta el 11 y el 12 de diciembre se cerraron varias cosas, quedando a unas 6 tareas de llegar a cero.
+- **Tablero:** se completaron el arranque de Scrum (#15–#19), la carga y validación de CSV (#25–#26), la interfaz base de los modelos (#23) y el preprocesado (#27–#29). Pasaron al sprint siguiente `requirements.txt` (#21), las métricas (#30), los dos modelos predictivos (#31 y #33), la comparativa de librerías (#32), la CLI (#34), documentar resultados (#35) y revisar las PRs (#36).
+- **GitHub:** al terminar el sprint seguían abiertas 6 pull requests sin fusionar en `main` (#5, #18, #19, #20, #21, #22).
+- **Lo que fue bien:** parar a resolver las dudas con el PO antes de programar ahorró rehacer código; repartir la US #2 en piezas independientes permitió trabajar en paralelo; el flujo de ramas se respetó y nadie subió nada directo a `main`.
+- **Lo que falló:** se acumularon PRs sin revisar por no reservar un rato diario para revisarlas y fusionarlas; hubo desajuste Taiga/GitHub al mover tareas a `CLOSED` antes de que sus PRs estuvieran revisadas y fusionadas, saltándose parte del DoD; sin `requirements.txt` ni pruebas automáticas, comprobar el código fue lento y manual; y la mala estimación de la disponibilidad real (exámenes y otras asignaturas) hizo que el trabajo se acumulara en los últimos días del sprint.
+- **Qué cambiar en el Sprint 2:** revisar PRs a diario y respetar el DoD (ninguna tarjeta a `CLOSED` hasta que su PR esté revisada y fusionada, empezando por las PRs que quedaron abiertas); y organizarse según la disponibilidad real, repartiendo tareas desde el principio con hitos intermedios.
+
+## Estado en el calendario
+
+La retrospectiva de la Práctica 4 consta como **celebrada el 2026-12-15** con esta página Wiki como fuente. Esto no altera el estado de la Sprint Review de la Práctica 4, que permanece **no registrada** por ausencia de evidencia (son eventos distintos).
+
+:::

@@ -1,16 +1,13 @@
 # Trabajo Individual del Equipo de Desarrollo {#sec-trabajo-individual}
 
-::: {.content-visible when-format="html"}
-::: {.callout-important}
-## Alcance, DoD y Criterios QA — WBS 1.2.4 (Entregable §4)
-- **`01_GuiónPractica_Scrum_2026_2027.pdf`:** Cada miembro redacta su propio fichero en `docs/book/chapters/_individual/` cubriendo:
-  1. Listado de **tareas realizadas** (con capturas de Taiga).
-  2. **Aspectos del desarrollo** en los que se centró (interfaz, ficheros, modelos, etc.).
-  3. **Lo aprendido** al realizar dichas tareas.
-  4. **Gestión de su repositorio Git individual** (ramas, commits, sincronización).
-  5. **Solo para el/la Scrum Master:** desempeño del rol, problemas encontrados, resolución y aprendizajes.
-:::
-:::
+| Integrante | Rol Scrum | Tareas Taiga (IDs) | PRs | Contribución principal |
+| :--- | :--- | :--- | :--- | :--- |
+| **Amirhossein Saeidifar** | SM · Backend | `#8`, `#16`, `#18` (+`#19`, co-responsable como SM) | Autor/fusión: #17, #24; fusión de #18 y #22 | Gobernanza, esqueleto del repositorio, QA y entrega |
+| **Miguel Rodríguez Couso** | Dev · Diseño | #10, #13, #21, #25, #26 | Fusionó #20/#21; autor del código de #19 | Carga de datos, preprocesado y división temporal |
+| **Nicolás Pintos González** | Dev · UX | #9, #12, #23, #27, #28, #29 | Autor de #20/#21; fusionó #19/#23; autor del informe individual #22 | Interfaz base de modelos, preprocesado/división e informe individual |
+| **Saeed O. S. Rusrus** | Dev · Frontend | #11, #14 | Ninguna registrada | Puesta en marcha y validación del repositorio |
+
+: Resumen de contribuciones individuales del Grupo L {#tbl-resumen-individual}
 
 {{< include _individual/01-amirhossein.qmd >}}
 
@@ -18,4 +15,7 @@
 
 {{< include _individual/03-nicolas.qmd >}}
 
+<!-- Exclusión decidida por el propietario el 16/12 mientras su fichero individual está pendiente; re-incluir en todos los formatos cuando se entregue. -->
+::: {.content-visible when-format="html"}
 {{< include _individual/04-saeed.qmd >}}
+:::

@@ -1,0 +1,19 @@
+@startuml flujo-integracion
+skinparam shadowing false
+title Flujo de integración de código (Git/GitHub) — Grupo L
+
+rectangle "Taiga: US/Task o Issue de GitHub" as A
+rectangle "Rama feat/fix/chore/test o docs/issue-N" as B
+rectangle "Commits Conventional Commits" as C
+rectangle "Pull Request a main" as D
+rectangle "Revisión con comentario y mención" as E
+rectangle "Merge a main" as F
+rectangle "Tarjeta Taiga cerrada o Issue cerrado" as G
+
+A --> B
+B --> C
+C --> D
+D --> E
+E --> F
+F --> G
+@enduml

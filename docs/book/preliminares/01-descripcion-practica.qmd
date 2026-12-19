@@ -1,21 +1,11 @@
 # Descripción de la Práctica {#sec-descripcion-practica}
 
-::: {.content-visible when-format="html"}
-::: {.callout-important}
-## Alcance, DoD y Criterios QA — WBS 1.1.2
-- **`01_GuiónPractica_Scrum_2026_2027.pdf`:** Encuadrar el aspecto teórico y los objetivos académicos del desarrollo ágil con Scrum (sin duplicar la visión de producto ni la ejecución Scrum detallada en @sec-uso-scrum).
-:::
-
-::: {.callout-warning}
-## Recordatorio de revisión (Dirección)
-- **Alcance del Producto Inicial y Hitos (`H1`–`H5`):** Posible revisión para modificarlo o moverlo a una sección más adecuada.
-:::
-:::
-
 ## Contexto y Objetivos Teóricos de la Práctica
 
-`[Resumir el marco teórico y los objetivos académicos de la Práctica 4 (@cv-guion-scrum-2026): aplicación de roles, eventos y artefactos de Scrum, gestión iterativa de valor y alcance, entrega incremental con Definition of Done e ingeniería colaborativa.]`
+Una vez aprobada la solicitud del proyecto, el cliente contrata la aplicación recogida en el anexo de visión y se decide desarrollarla con Scrum: un equipo de cuatro desarrolladores, uno de los cuales ejerce también de Scrum Master (SM), con el profesor como Product Owner (PO) —no como desarrollador—, encargado de priorizar las funcionalidades y de poder añadirlas, eliminarlas o modificarlas en cualquier momento.
 
-## Alcance del Producto Inicial y Hitos (`H1`–`H5`)
+Para el desarrollo pueden usarse las herramientas y librerías Python que se consideren necesarias, pero es obligatorio el uso de Taiga, Git y GitHub, con VS Code como IDE altamente recomendable. La metodología de trabajo es Scrum, siguiendo las orientaciones de las sesiones expositivas de la asignatura.
 
-`[Resumir brevemente el alcance del producto inicial solicitado (@cv-vision-ree-2026) y los hitos oficiales H1–H5, enlazando los capítulos de desarrollo: @sec-uso-scrum, @sec-gestion-git-github, @sec-explicacion-software y @sec-trabajo-individual.]`
+Los objetivos académicos de la práctica son aplicar los roles y artefactos de Scrum (PO, SM y Developers; Product Backlog, Sprint Backlog e Incremento) en un contexto realista; gestionar el valor y el alcance de forma iterativa, priorizando el Product Backlog según valor de negocio, riesgo técnico y dependencias y defendiendo el Sprint Goal frente a cambios no planificados; entregar incrementos potencialmente desplegables al final de cada sprint con una Definition of Done explícita que incluya control de versiones, revisiones de código, pruebas automatizadas y mínimos de calidad; y coordinar el trabajo diario con ingeniería colaborativa —ramas, pull/merge requests, integración continua y seguimiento transparente en el tablero—.
+
+El marco se estructura en los hitos oficiales: H1, estimación y comprensión del Product Backlog; H2, Sprint Planning con su objetivo, su selección de historias y su Sprint Backlog; H3, Daily Scrum diario durante el incremento; H4, Sprint Review de presentación del incremento al cliente; y H5, Sprint Retrospective de análisis de resultados y propuestas de mejora. El detalle de cómo se han aplicado en esta práctica vive en los capítulos de desarrollo (@sec-uso-scrum, @sec-gestion-git-github, @sec-explicacion-software y @sec-trabajo-individual).

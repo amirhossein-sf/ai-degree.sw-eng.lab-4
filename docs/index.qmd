@@ -46,22 +46,6 @@ Saeed O. S. Rusrus
 
 # Datos Generales de la Entrega {.unnumbered}
 
-::: {.content-visible when-format="html"}
-::: {.callout-important}
-## Alcance, DoD y Criterios QA — WBS 1.1.2
-- **`01_GuiónPractica_Scrum_2026_2027.pdf`:** Entrega obligatoria en Aula Virtual antes del **22 de diciembre de 2026 a las 23:59**.
-- **Exclusiones explícitas del enunciado:** No incluir *plan de pruebas y resultados obtenidos* ni *flujos de trabajo CI/CD de GitHub Actions* en la memoria.
-:::
-
-::: {.callout-warning}
-## Recordatorios y decisiones abiertas (Dirección)
-- **Subtítulo (`index.qmd` y `docs/_quarto.yml`):** Revisar redacción final del subtítulo de la práctica.
-- **Control de Versiones (`index.qmd`):** Evaluar si mantener esta tabla o sustituirla por el historial de GitHub.
-- **Cuentas de contacto (`Miembros del Grupo L`):** Completar correo electrónico y LinkedIn/otros perfiles de los integrantes.
-- **Parte I (@sec-descripcion-practica y @sec-equipo-trabajo):** Revisar encuadre del apartado *Alcance del Producto Inicial y Hitos (`H1`–`H5`)* y confirmar títulos finales de roles de gestión/documentación.
-:::
-:::
-
 ## Portada y Control del Documento {.unnumbered}
 
 | Campo | Detalle |
@@ -83,22 +67,22 @@ Saeed O. S. Rusrus
 
 ## Miembros del Grupo L {.unnumbered}
 
-Véase la organización y roles del proyecto en @sec-equipo-trabajo y la composición del equipo Scrum en @sec-uso-scrum.
+Véase la composición del equipo y los roles del proyecto en @sec-uso-scrum.
 
-| Integrante | Correo electrónico | GitHub | LinkedIn / Otros |
-| :--- | :--- | :--- | :--- |
-| **Amirhossein Saeidifar** | `[Pendiente]` | `amirhossein-sf` | `[Pendiente]` |
-| **Miguel Rodríguez Couso** | `[Pendiente]` | `miguel-rodriguez0` | `[Pendiente]` |
-| **Nicolás Pintos González** | `[Pendiente]` | `n-pintos` | `[Pendiente]` |
-| **Saeed O. S. Rusrus** | `[Pendiente]` | `saeedrasras` | `[Pendiente]` |
+| Integrante | GitHub |
+| :--- | :--- |
+| **Amirhossein Saeidifar** | `amirhossein-sf` |
+| **Miguel Rodríguez Couso** | `miguel-rodriguez0` |
+| **Nicolás Pintos González** | `n-pintos` |
+| **Saeed O. S. Rusrus** | `saeedrasras` |
 
-: Miembros del grupo y cuentas de contacto {.unnumbered tbl-colwidths="[28,26,22,24]"}
+: Miembros del grupo y cuentas de GitHub {.unnumbered tbl-colwidths="[50,50]"}
 
 ## Control de Versiones {.unnumbered}
 
 | Versión | Fecha | Descripción del Cambio |
 | :--- | :--- | :--- |
 | `0.1` | `2026-12-05` | Estructura base modular de la memoria y reparto inicial del Grupo L. |
-| `1.0` | `2026-12-22` | Revisión final de calidad, evidencias completas y cierre para entrega. |
+| `1.0` | `2026-12-16` | Estructura reestructurada en `docs/book`, software incremental integrado (modelos, pipeline y GUI) y evidencias Scrum/Taiga incorporadas; revisión final de calidad completada el 16/12 (v1.0), con la entrega del 22/12 como paso de entrega. |
 
 : Historial de versiones {.unnumbered tbl-colwidths="[12,18,70]"}
