@@ -21,6 +21,7 @@ project:
     - "scrum/general/plantilla-handoff-reunion.qmd"
     - "scrum/general/plantilla-retrospectiva-sprint.qmd"
     - "scrum/general/us2-comparativa.qmd"
+    - "scrum/general/us2-evaluacion.qmd"
     - "web-only/avisos/index.qmd"
     - "web-only/references/index.qmd"
     - "web-only/references/rules-and-tasks.qmd"
@@ -62,6 +63,7 @@ book:
         - scrum/general/plantilla-handoff-reunion.qmd
         - scrum/general/plantilla-retrospectiva-sprint.qmd
         - scrum/general/us2-comparativa.qmd
+        - scrum/general/us2-evaluacion.qmd
     - part: "Referencias de la Práctica (Solo HTML)"
       chapters:
         - web-only/references/index.qmd

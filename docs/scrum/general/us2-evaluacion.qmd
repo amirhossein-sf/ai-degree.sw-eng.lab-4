@@ -1,0 +1,36 @@
+---
+title: "US #2 · Evaluación de la demanda de enero de 2026"
+lang: es
+---
+
+## Datos y ventanas
+
+El fichero del campus `Dataset_Prevision_Demanda.csv` contiene 114.048 registros cada cinco minutos, sin huecos ni valores ausentes en `Hora` y `Real`. Su SHA-256 es `f954221192d3192c3d9eaa6b2b255baa4f8133d4a40863ea8ac3a70b73aaccb5`. El CSV completo se mantiene fuera del repositorio.
+
+Entrenamos con los 105.120 registros de 2025 y pronosticamos desde el cierre del 31 de diciembre. Evaluamos la primera hora y el mes completo de enero de 2026. La hora está incluida en el mes, de modo que ambos resultados comparten observaciones. Ningún modelo recibe la demanda de enero al predecir.
+
+## Resultados
+
+La [comparativa de métodos](us2-comparativa.qmd) describe el cálculo de las métricas. MAE y RMSE se expresan en las mismas unidades que `Real`.
+
+| Horizonte | Modelo | Observaciones | MAE | RMSE | MAPE |
+|---|---|---:|---:|---:|---:|
+| 1 hora | Regresión lineal | 12 | 435,80 | 465,50 | 1,72 % |
+| 1 hora | Suavizado simple | 12 | 985,05 | 998,30 | 3,88 % |
+| 1 mes | Regresión lineal | 8.928 | 6.026,52 | 6.947,64 | 17,92 % |
+| 1 mes | Suavizado simple | 8.928 | 7.204,06 | 8.586,14 | 20,45 % |
+
+La regresión con retardos de 5, 10 y 15 minutos obtuvo el menor error en las tres métricas para ambos horizontes. Solo su primera hora quedó dentro de la referencia del 1,5–2 % de la visión de producto. Doce puntos de una sola madrugada son insuficientes para generalizar esa precisión.
+
+El suavizado simple (alpha = 0,3) obtuvo un MAE de entrenamiento a un paso de 334,18, excluido el primer dato de inicialización. En el entrenamiento actualiza el nivel tras cada observación. En enero mantiene el último nivel de diciembre durante todo el horizonte. La regresión reutiliza sus propias predicciones. Ninguno incorpora explícitamente ciclos diarios o semanales, una limitación para el horizonte mensual.
+
+## Reproducción
+
+Con las dependencias de `requirements.txt` instaladas, ejecuta desde la raíz y sustituye la ruta por la ubicación del CSV completo.
+
+```bash
+python -m src.cli /ruta/Dataset_Prevision_Demanda.csv --train 12M --test 1h
+python -m src.cli /ruta/Dataset_Prevision_Demanda.csv --train 12M --test 1M
+```
+
+Entorno de referencia con Python 3.14.10, pandas 3.1.2, NumPy 2.5.5, scikit-learn 1.10.0 y statsmodels 0.15.0. La muestra de 200 filas del repositorio permite comprobar la CLI, pero no cubre estas ventanas.
