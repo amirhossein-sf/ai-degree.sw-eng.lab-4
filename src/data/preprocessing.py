@@ -200,6 +200,7 @@ def handle_missing_values(
     *,
     window_size: int | None = None,
     constant_value: float | None = None,
+    causal: bool = False,
 ) -> pd.DataFrame:
     """Aplica la estrategia elegida para tratar valores inexistentes.
 
@@ -209,6 +210,7 @@ def handle_missing_values(
             ``"rolling_median"`` o ``"constant"``.
         window_size: Tamaño entero de la ventana temporal (>= 1), obligatorio
             para ``"rolling_median"``.
+        causal: Si se activa, media y mediana usan solo registros anteriores.
         constant_value: Valor numérico finito de relleno, obligatorio para
             ``"constant"``.
 
@@ -249,8 +251,11 @@ def handle_missing_values(
                     "No se puede calcular la media: todos los valores de "
                     f"'{TARGET_COLUMN}' son nulos."
                 )
-            mean_val = float(result[TARGET_COLUMN].mean())
-            result[TARGET_COLUMN] = result[TARGET_COLUMN].fillna(mean_val)
+            values = result[TARGET_COLUMN].astype(float)
+            mean_val = values.expanding().mean() if causal else float(values.mean())
+            result[TARGET_COLUMN] = values.fillna(mean_val)
+            if result[TARGET_COLUMN].isna().any():
+                raise PreprocessingError("Falta historial para la media. Elige eliminar o usar una constante.")
 
         elif strategy == STRATEGY_ROLLING_MEDIAN:
             if (
@@ -267,12 +272,13 @@ def handle_missing_values(
                     "No se puede calcular la mediana de ventana: todos los "
                     f"valores de '{TARGET_COLUMN}' son nulos."
                 )
+            values = result[TARGET_COLUMN].astype(float)
+            history = values.shift(1) if causal else values
             rolling_median = (
-                result[TARGET_COLUMN]
-                .rolling(window=window_size, min_periods=1, center=True)
+                history.rolling(window=window_size, min_periods=1, center=not causal)
                 .median()
             )
-            result[TARGET_COLUMN] = result[TARGET_COLUMN].fillna(rolling_median)
+            result[TARGET_COLUMN] = values.fillna(rolling_median)
             if bool(result[TARGET_COLUMN].isna().any()):
                 raise PreprocessingError(
                     f"La ventana temporal de tamaño {window_size} no cubre "
@@ -354,8 +360,8 @@ def run_missing_values_menu(
         output_fn(
             "\n=== Menú de tratamiento de valores inexistentes ===\n"
             "1. Eliminar filas con valores nulos\n"
-            "2. Rellenar con la media de 'Real'\n"
-            "3. Rellenar con la mediana de una ventana temporal\n"
+            "2. Rellenar con la media histórica de 'Real'\n"
+            "3. Rellenar con la mediana de una ventana anterior\n"
             "4. Rellenar con un valor constante"
         )
         choice = input_fn("Selecciona una opción (1-4): ").strip()
@@ -431,6 +437,7 @@ def run_missing_values_menu(
                 strategy=strategy,
                 window_size=window_size,
                 constant_value=constant_value,
+                causal=True,
             )
         except PreprocessingError as exc:
             output_fn(

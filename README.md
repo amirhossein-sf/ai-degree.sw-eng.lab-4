@@ -58,6 +58,21 @@ pytest
 
 ---
 
+## Comparar dos modelos por consola
+
+Desde la raíz, con el entorno virtual activo, ejecuta uno de estos ejemplos.
+
+```bash
+python -m src.cli data/sample/dataset_demo.csv --train 140 --test 60
+python -m src.cli /ruta/Dataset_Prevision_Demanda.csv --train 12M --test 1M
+```
+
+Omite ambas opciones para introducir las ventanas en consola. Usa dos tamaños en filas o dos duraciones. La primera ventana empieza en el primer registro válido. La segunda comienza al acabar la primera.
+
+Si faltan datos, el menú solicita una estrategia y confirmación. La media histórica y la mediana de la ventana anterior evitan usar observaciones futuras. Si falta historial al inicio, elimina las filas o indica una constante. Las fechas duplicadas requieren corregir el CSV.
+
+La consola muestra el MAE de entrenamiento del suavizado a un paso y compara la regresión y el suavizado sobre el mismo test mediante MAE, RMSE y MAPE. Solo puntúa consumos observados. Un pronóstico mensual se genera de una vez, sin actualizar el modelo con consumos del mes.
+
 ## Manual de la GUI
 
 `python -m src` abre una única página con seis apartados numerados. Las capturas son de la propia GUI, tomadas el 2026-12-16 sobre una porción demo de 5000 filas del dataset real.
