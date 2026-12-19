@@ -10,6 +10,7 @@ from src.models.base import (
     ModelNotFittedError,
 )
 from src.models.forecast_models import (
+    ExponentialSmoothing,
     LinearRegressor,
     MovingAverage,
     Naive,
@@ -24,6 +25,7 @@ __all__ = [
     "BaseForecastModel",
     "ModelContractError",
     "ModelNotFittedError",
+    "ExponentialSmoothing",
     "LinearRegressor",
     "MovingAverage",
     "Naive",

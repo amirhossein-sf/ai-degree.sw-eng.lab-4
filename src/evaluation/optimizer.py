@@ -18,13 +18,14 @@ from src.evaluation.metrics import (
     root_mean_squared_error,
 )
 from src.models.base import BaseForecastModel, ModelContractError
-from src.models.forecast_models import LinearRegressor, MovingAverage, Naive, SeasonalNaive
+from src.models.forecast_models import ExponentialSmoothing, LinearRegressor, MovingAverage, Naive, SeasonalNaive
 
 _FAMILY_BY_CLASS = {
     Naive: "naive",
     SeasonalNaive: "seasonal_naive",
     MovingAverage: "moving_average",
     LinearRegressor: "linear_regression",
+    ExponentialSmoothing: "exponential_smoothing",
 }
 
 
@@ -52,6 +53,8 @@ def build_model(family: str, params: dict[str, Any] | None = None) -> BaseForeca
     """Construye un modelo core-a por familia y parámetros de rejilla."""
     name = str(family).strip().lower()
     clean = dict(params or {})
+    if name == "exponential_smoothing":
+        return ExponentialSmoothing(**clean)
     if name == "naive":
         return Naive(**clean)
     if name in {"seasonal_naive", "seasonal"}:
@@ -69,6 +72,7 @@ def default_grid() -> list[tuple[str, dict[str, Any]]]:
     """Rejilla por defecto sobre las familias core-a."""
     return [
         ("naive", {}),
+        ("exponential_smoothing", {"alpha": 0.3}),
         ("seasonal_naive", {"k": 1}),
         ("seasonal_naive", {"k": 12}),
         ("seasonal_naive", {"k": 288}),
@@ -88,7 +92,7 @@ def spec_from_model(model: BaseForecastModel) -> tuple[str, dict[str, Any]]:
     if family is None:
         raise ModelContractError(f"Familia no reconocida para reentrenar: '{type(model).__name__}'.")
     params = model.get_metadata().get("params", {})
-    clean = {key: params[key] for key in ("k", "lags") if key in params}
+    clean = {key: params[key] for key in ("k", "lags", "alpha") if key in params}
     if "lags" in clean:
         clean["lags"] = tuple(clean["lags"])
     return family, clean
@@ -126,8 +130,8 @@ def evaluate_candidate(family: str, params: dict[str, Any], train: pd.DataFrame,
     model.fit(train)
     if model.target_column not in validation.columns:
         raise ModelContractError(f"Validación inválida: falta la columna objetivo '{model.target_column}'.")
-    predictions = model.predict(validation)
-    y_true = validation[model.target_column]
+    predictions = model.predict(validation[[model.date_column]]).to_numpy()
+    y_true = validation[model.target_column].to_numpy()
     return CandidateResult(
         family=family,
         params=dict(params),

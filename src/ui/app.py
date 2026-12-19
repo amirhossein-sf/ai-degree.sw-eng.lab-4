@@ -45,6 +45,7 @@ FAMILY_LABELS = {
     "SeasonalNaive (k × paso detectado)": "seasonal_naive",
     "MovingAverage (media móvil)": "moving_average",
     "LinearRegressor (lineal, retardos)": "linear_regression",
+    "Suavizado exponencial simple": "exponential_smoothing",
 }
 
 
@@ -96,7 +97,7 @@ def _chart(frame: pd.DataFrame, predictions, title: str) -> None:
         {"Real": frame["Real"].to_numpy(dtype=float), "Predicción": list(predictions)},
         index=pd.DatetimeIndex(frame["Hora"]),
     )
-    st.line_chart(chart)
+    st.line_chart(chart, alt="Demanda observada y predicción durante el periodo de test")
 
 
 st.header("1. Cargar datos")
@@ -119,7 +120,7 @@ if raw_df is None:
 else:
     st.subheader("Vista previa (loader.preview_dataframe)")
     st.code(preview_dataframe(raw_df, n_rows=10))
-    st.dataframe(raw_df.head(20))
+    st.dataframe(raw_df.head(20), alt="Primeras 20 filas de demanda ordenadas por hora")
 
     st.header("2. Informe de nulos y preprocesado")
     try:
@@ -182,6 +183,8 @@ if train_df is not None and test_df is not None:
     params: dict = {}
     if family == "seasonal_naive":
         params["k"] = int(st.number_input("k estacional (periodo = k × paso detectado; 288 pasos a 5 min = 1 día)", min_value=1, value=288))
+    elif family == "exponential_smoothing":
+        params["alpha"] = st.number_input("Peso del dato reciente (alpha)", min_value=0.01, max_value=1.0, value=0.3)
     elif family == "moving_average":
         params["k"] = int(st.number_input("Ventana k de la media móvil", min_value=1, value=3))
     elif family == "linear_regression":
@@ -203,14 +206,14 @@ if train_df is not None and test_df is not None:
     if "trained" in st.session_state:
         trained_info = st.session_state["trained"]
         st.subheader("Métricas del modelo seleccionado (validación)")
-        st.dataframe(pd.DataFrame([trained_info["row"]]))
+        st.dataframe(pd.DataFrame([trained_info["row"]]), alt="Errores del modelo seleccionado sobre test")
         _chart(test_df, trained_info["predictions"], "Real vs Predicción (test)")
         if trained_info["horizon"] > 0:
             try:
                 future_frame = _future_frame(test_df, trained_info["horizon"])
                 forecast = trained_info["model"].predict(future_frame)
                 st.subheader("Pronóstico futuro (horizonte)")
-                st.line_chart(pd.DataFrame({"Pronóstico": list(forecast)}, index=pd.DatetimeIndex(future_frame["Hora"])))
+                st.line_chart(pd.DataFrame({"Pronóstico": list(forecast)}, index=pd.DatetimeIndex(future_frame["Hora"])), alt="Demanda prevista para el horizonte elegido")
             except Exception as exc:
                 st.error(str(exc))
 
@@ -229,7 +232,7 @@ if train_df is not None and test_df is not None:
             {"Modelo": r.family, "Parámetros": str(r.params), "MAE": r.mae, "RMSE": r.rmse, "MAPE": r.mape}
             for r in st.session_state["optimized_results"]
         ]
-        st.dataframe(pd.DataFrame(ranked))
+        st.dataframe(pd.DataFrame(ranked), alt="Modelos ordenados de menor a mayor MAPE")
         best = st.session_state["optimized"]
         cols = st.columns(3)
         cols[0].metric("Modelo optimizado", best.family)
@@ -242,7 +245,7 @@ if train_df is not None and test_df is not None:
     optimized_model = st.session_state["optimized"].model if "optimized" in st.session_state else None
     loaded_model = st.session_state.get("loaded_model") if "loaded_model" in st.session_state else None
     current_model = loaded_model or optimized_model or trained_model
-    if st.button("Guardar modelo", disabled=current_model is None):
+    if st.button("Guardar modelo", disabled=current_model is None) and current_model is not None:
         try:
             persistence.save_model(current_model, model_path)
             st.success(f"Modelo guardado en {model_path}")
