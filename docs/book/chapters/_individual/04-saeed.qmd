@@ -10,16 +10,23 @@
 
 ### Tareas Realizadas (Taiga)
 
-`[Listar tareas realizadas con ID de Historia de Usuario / Tarea en Taiga y capturas de soporte.]`
+Rol asignado en Taiga: **Front**.
+
+| ID Taiga | Historia de Usuario | Tarea | Estado |
+|---|---|---|---|
+| #11 | US #1 — Repositorio del proyecto | Hacer `git clone` del repositorio de GitHub | Closed |
+| #14 | US #1 — Repositorio del proyecto | Validar/testear repositorio | Closed |
+
+Asistí a la reunión Scrum del 7 de diciembre.
 
 ### Aspectos del Desarrollo Abordados
 
-`[Explicar los módulos o aspectos de Frontend en los que se centró tu aportación.]`
+Mi aportación en el Sprint 1 se limitó a las tareas de la US #1 indicadas arriba. No desarrollé código ni abrí Pull Requests durante este Sprint.
 
 ### Aprendizajes Obtenidos
 
-`[Resumir lo aprendido durante el Sprint.]`
+Uso de Taiga para el seguimiento de tareas dentro de un Sprint Scrum y del flujo de trabajo del equipo en GitHub (ramas por tarea y Pull Requests con revisión).
 
 ### Gestión del Repositorio Git Individual
 
-`[Explicar cómo gestionaste ramas locales, commits, sincronización con main y resolución de conflictos.]`
+Cloné el repositorio del proyecto (tarea #11). No creé ramas ni commits propios durante el Sprint 1. Este fichero se entrega en una rama propia mediante Pull Request.
