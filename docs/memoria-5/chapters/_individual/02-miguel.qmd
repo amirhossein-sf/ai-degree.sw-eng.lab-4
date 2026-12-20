@@ -3,13 +3,25 @@
 Developer de diseño del Grupo L en la Práctica 5 (roles en @sec-roles).
 
 ### a) Tareas de Taiga
-No entregado por el miembro.
+
+- El `2026-12-15`, ya arrancado el Sprint 2, preparé y redacté la *Sprint Retrospective* en la wiki de Taiga con ayuda de mis compañeros para repasar los problemas que veníamos arrastrando (PRs sin revisar, desfase entre Taiga y GitHub y pruebas manuales) y acordar cómo organizarnos mejor. Ese mismo día me puse con la **Task #36** (*Revisar Pull Requests*), revisando y fusionando la **PR #21** (`@n-pintos`) y cerrando la **PR #5** que había quedado obsoleta para dejar `main` desbloqueado.
+- Ese mismo `2026-12-15` terminé la **Task #21** añadiendo `requirements.txt` en la **PR #23**. Una vez revisadas y fusionadas tanto la **PR #19** como la **PR #23** en `main`, quedaron cerradas (`CLOSED`) mis tareas de la **US #2** (**#25**, **#26** y **#21**).
+- El `2026-12-18` revisé y corregí mi apartado individual en la **PR #25** (`feat/lab4-memoria`) siguiendo las indicaciones de la revisión del Scrum Master (cambiando la ruta a `src/data/splitter.py` y actualizando el estado de los *merges* del `15/12`), y dejé aprobada la PR.
+- El `2026-12-20` revisé la **PR #26** (que integra las tareas de pruebas y CI de la **US #20**) comprobando en local que el entorno `.venv`, `python -m compileall src` y la batería de `pytest --cov` pasan correctamente sobre mi módulo `src/data/loader.py` y el resto de `src/`, y redacté mi apartado individual de la memoria de la Práctica 5.
 
 ### b) Aspectos del desarrollo abordados
-No entregado por el miembro.
+
+- Puesta a punto de la base necesaria antes de meter las pruebas y la CI: creación del `requirements.txt` inicial (**Task #21**), comprobación de que `src/data/loader.py`, `src/data/preprocessing.py`, `src/data/splitter.py` y `src/models/base.py` encajaban bien entre sí y revisión de PRs pendientes (**Task #36**) para desbloquear `main`.
+- Comprobación en local dentro del entorno virtual (`.venv`) tras añadir `pytest-cov` a `requirements.txt`, lanzando los mismos pasos que ejecuta `.github/workflows/ci.yml`: validación de sintaxis (`python -m compileall src`) y ejecución de toda la batería con cobertura (`pytest --cov=src --cov-report=term-missing`).
+- Verificación de que las 38 pruebas pasan sin fallos en mi ordenador (con un 62% de cobertura total sobre `src/`, igual que en GitHub Actions), incluyendo los tests de `tests/test_loader.py` sobre carga, validación de formato y errores en `src/data/loader.py`.
+- Revisión de la memoria de la Práctica 5 (`docs/memoria-5/`) y de la **PR #26** en GitHub antes de integrarla en `main`.
 
 ### c) Aprendizajes
-No entregado por el miembro.
+
+- Dejar tareas o PRs sin revisar al cerrar un sprint acaba frenando el arranque del siguiente; reservar un rato al principio para revisar PRs y respetar la *Definition of Done* evita volver a acumular trabajo pendiente.
+- Lanzar en local exactamente los mismos comandos que usa GitHub Actions (`compileall` y `pytest --cov`) ahorra fallos tontos de dependencias o de código antes de subir nada a la rama compartida.
+- Ver el informe de cobertura (`pytest-cov` con `term-missing`) ayuda a localizar rápido qué partes del proyecto están bien cubiertas y cuáles —como la interfaz en `src/ui/app.py`— hay que seguir probando a mano.
 
 ### d) Desempeño del rol de Scrum Master
+
 No aplica: solo lo documenta quien ejerce de Scrum Master.
