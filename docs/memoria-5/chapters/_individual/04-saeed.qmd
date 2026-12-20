@@ -3,13 +3,22 @@
 Developer de frontend del Grupo L en la Práctica 5 (roles en @sec-roles).
 
 ### a) Tareas de Taiga
-No entregado por el miembro.
+
+- El `2026-12-20` completé mi apartado individual de la memoria de la Práctica 4 (`04-saeed.qmd`), que estaba pendiente, y lo subí en una rama propia (`docs/lab4-saeed-individual`) mediante Pull Request con revisión de `@amirhossein-sf`.
+- Ese mismo `2026-12-20` creé y cerré la **Task #42** (*Revisar PR #27 (tareas #32–#35) y verificar en local*) de la **US #2**: revisé y aprobé la **PR #27** (`@n-pintos`), tras comprobarla en local.
 
 ### b) Aspectos del desarrollo abordados
-No entregado por el miembro.
+
+- Verificación en local de la **PR #27** (rama `feat/us2-t32-35-prevision-demanda`) en un entorno virtual limpio (`.venv`, Python 3.13.3) instalado desde `requirements.txt`.
+- Comprobación de sintaxis con `python -m compileall -q src` (sin errores) y ejecución de la batería de pruebas con `pytest -v` (49 tests superados en 16,54 s).
+- Prueba del flujo por consola con ventanas distintas a las ya probadas por el equipo: `python -m src.cli data/sample/dataset_demo.csv --train 150 --test 50`, que se ejecutó sin errores (LinearRegressor: MAPE 9,66 %; ExponentialSmoothing con `alpha=0.3`: MAPE 2,44 %).
 
 ### c) Aprendizajes
-No entregado por el miembro.
+
+- Cómo preparar un entorno virtual aislado a partir de `requirements.txt` para reproducir en mi equipo el mismo entorno que el resto del equipo.
+- Que una revisión de PR tiene más valor si se verifica en local (compilación, tests y ejecución real) y se dejan por escrito los comandos y resultados.
+- La importancia de mantener Taiga y GitHub sincronizados: registrar cada revisión como tarea para que el trabajo quede trazable.
 
 ### d) Desempeño del rol de Scrum Master
+
 No aplica: solo lo documenta quien ejerce de Scrum Master.
