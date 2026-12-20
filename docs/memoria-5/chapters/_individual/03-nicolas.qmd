@@ -3,13 +3,30 @@
 Developer de UX del Grupo L en la Práctica 5 (roles en @sec-roles).
 
 ### a) Tareas de Taiga
-No entregado por el miembro.
+
+- El `2026-12-17` revisé y aprobé la **PR #25** (`feat/lab4-memoria`) tras probar en local la interfaz gráfica en Streamlit (`src/ui/app.py`), dejando registrado un fallo no crítico de experiencia de usuario al cambiar los tamaños de la división *train/test* sin reentrenar el modelo.
+- El `2026-12-20` fusioné la **PR #25** en `main` (`6fbf748`), integrando el módulo de métricas (`src/evaluation/metrics.py`), los modelos predictivos iniciales —entre ellos `LinearRegressor`—, el optimizador, la persistencia, la interfaz gráfica y la batería base de pruebas; con el código ya en `main` y respetando la *Definition of Done*, cerré (`CLOSED`) en Taiga las tareas **#30** (*Implementar módulo de métricas de evaluación (MAE, RMSE y MAPE)*) y **#31** (*Implementar Modelo Predictivo 1 (Regresión Lineal en scikit-learn)*) de la **US #2**.
+- Ese mismo `2026-12-20` completé el desarrollo de las cuatro tareas restantes de la **US #2** en la rama `feat/us2-t32-35-prevision-demanda` y abrí la **PR #27** (ya revisada y aprobada en local por `@miguel-rodriguez0` y `@saeedrasras`, pendiente de fusión coordinada con la **PR #26** para pasar las tarjetas a `CLOSED` en Taiga):
+  - **Task #32** (*Documentar comparativa de librerías y ciclo de entrenamiento/evaluación*, commit `453f100`): comparativa entre `scikit-learn` (`LinearRegression`) y `statsmodels` (`SimpleExpSmoothing` y `ARIMA`) y protocolo de evaluación sin fuga de datos en `docs/scrum/general/us2-comparativa.qmd`.
+  - **Task #33** (*Implementar Modelo Predictivo 2 (Suavizado Exponencial o ARIMA en statsmodels)*, commit `bfd2b8f`): implementación de `ExponentialSmoothing` sobre `statsmodels`, alta de `statsmodels` en `requirements.txt`, integración en el optimizador, persistencia y GUI Streamlit, y batería de pruebas en `tests/test_smoothing.py`.
+  - **Task #34** (*Integrar flujo completo por consola (CLI) y validar end-to-end con el dataset del campus*, commit `78ce78e`): desarrollo del flujo por consola en `src/cli.py`, imputación causal en `src/data/preprocessing.py`, pruebas en `tests/test_cli.py` y documentación de uso en `README.md`.
+  - **Task #35** (*Documentar resultados de evaluación horaria y mensual con datos del campus*, commit `8858b6f`): ejecución sobre el dataset completo del campus y registro reproducible de métricas en `docs/scrum/general/us2-evaluacion.qmd`.
+- También el `2026-12-20` revisé la **PR #26** (`feat/lab5-ci-pytest`), comprobando en local la compilación, las 38 pruebas automatizadas, los scripts de verificación de CI/evidencias/placeholders y la memoria de la Práctica 5, y redacté este apartado individual en `docs/memoria-5/chapters/_individual/03-nicolas.qmd`.
 
 ### b) Aspectos del desarrollo abordados
-No entregado por el miembro.
+
+- **Validación manual de la GUI y detección de incidencias de UX:** al probar `src/ui/app.py` durante la revisión de la **PR #25**, detecté que modificar los tamaños de la división *train/test* (por ejemplo, pasar de `140/60` a `150/50`) sin reentrenar el modelo provocaba un error por desajuste de longitudes, y propuse validar la correspondencia de las particiones para mostrar un aviso guiado al usuario.
+- **Segundo modelo predictivo y pruebas de contrato (`Task #33`):** implementación de `ExponentialSmoothing` con `statsmodels.tsa.holtwinters.SimpleExpSmoothing` respetando `BaseForecastModel`, integración transversal en `src/models/forecast_models.py`, `src/models/__init__.py`, `src/evaluation/optimizer.py`, `src/models/persistence.py` y `src/ui/app.py`, y cobertura con `tests/test_smoothing.py` (contrato, persistencia, reentrenamiento y validación de `alpha`).
+- **Flujo extremo a extremo por consola y tratamiento causal (`Task #34`):** creación de `src/cli.py` para ejecutar desde CSV la carga, validación de fechas duplicadas en `Hora`, preprocesado (incorporando modo `causal=True` en `src/data/preprocessing.py` para evitar fuga de información futura al imputar), división cronológica por filas o duración (`--train`/`--test` o menú interactivo) y evaluación comparativa con MAE, RMSE y MAPE, verificado mediante `tests/test_cli.py` (11 pruebas nuevas, llevando la batería total a 49 tests en verde en la **PR #27**).
+- **Documentación comparativa y evaluación reproducible con datos reales (`Tasks #32` y `#35`):** redacción de `docs/scrum/general/us2-comparativa.qmd` y evaluación del dataset del campus (`Dataset_Prevision_Demanda.csv`, 114.048 registros cada 5 minutos; entrenamiento con los 105.120 registros de 2025 y evaluación a 1 hora —12 observaciones— y 1 mes —8.928 observaciones de enero de 2026—) en `docs/scrum/general/us2-evaluacion.qmd`, obteniendo en 1 hora un MAPE de 1,72 % con `LinearRegressor` frente a 3,88 % con `ExponentialSmoothing`, y en 1 mes 17,92 % frente a 20,45 %.
+- **Revisión técnica de la PR #26 (CI, pruebas y memoria):** verificación local en `.venv` de `python -m compileall src`, `pytest -v` (38 passed), `scripts/check-ci-workflow.py`, `scripts/check-placeholders.sh` y `scripts/check-evidence-manifest.sh`, además de identificar los conflictos con `main`, el texto pendiente de actualizar en `README.md` y los puntos de coordinación necesarios al integrar **PR #26**, **PR #27** y **PR #28**.
 
 ### c) Aprendizajes
-No entregado por el miembro.
+
+- Separar con claridad las pruebas automatizadas (contrato de modelos, imputación causal, flujo CLI) de las pruebas manuales de interfaz permite detectar tanto regresiones lógicas rápidas como problemas de estado en Streamlit difíciles de ver solo con tests unitarios.
+- Evaluar los modelos sobre el dataset real completo (a 1 hora y a 1 mes) deja patente la diferencia entre error de entrenamiento a un paso y error fuera de muestra multi-horizonte, así como la importancia de evitar cualquier fuga temporal durante la imputación y la partición.
+- No hace falta cerrar una PR para cambiar su descripción. Mejor editar la descripción sin crear una nueva para ahorrar confusiones y PRs innecesarios.
 
 ### d) Desempeño del rol de Scrum Master
+
 No aplica: solo lo documenta quien ejerce de Scrum Master.
