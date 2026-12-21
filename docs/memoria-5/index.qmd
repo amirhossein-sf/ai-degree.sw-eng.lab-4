@@ -19,10 +19,10 @@
 ```
 
 ::: {.qk-cover-html}
-![](shared/assets/images/logo-usc.png){.cover-logo fig-alt="Logo USC"}
+![](../shared/assets/images/logo-usc.png){.cover-logo fig-alt="Logo USC"}
 
 ::: {.cover-title}
-Desarrollo Ágil con Scrum — Práctica 4
+Desarrollo Ágil con Scrum - Práctica 5
 :::
 
 ::: {.cover-subtitle}
@@ -55,19 +55,17 @@ Saeed O. S. Rusrus
 | **MATERIA** | Ingeniería del Software |
 | **PROFESOR** | Álvaro Vázquez Álvarez |
 | **CURSO ACADÉMICO** | `2026–2027` |
-| **TÍTULO DE LA PRÁCTICA** | Desarrollo Ágil con Scrum (Práctica 4) |
-| **SUBTÍTULO** | Aplicación Python + GUI de Predicción de Series Temporales (REE / MLSoft) |
+| **TÍTULO DE LA PRÁCTICA** | Desarrollo Ágil con Scrum (Práctica 5) |
+| **SUBTÍTULO** | Plan de pruebas, pytest e integración continua (GitHub Actions) |
 | **GRUPO** | Grupo L |
 | **REPOSITORIO GITHUB** | <https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4> |
 | **FECHA DE ENTREGA** | `2026-12-22` |
 | **VERSIÓN DEL DOCUMENTO** | `v1.0` |
-| **FICHERO ENTREGABLE** | `Grupo_L_Memoria_Practica_4_V1.0.pdf` |
+| **FICHERO ENTREGABLE** | `Grupo_L_Memoria_Practica_5_V1.0.pdf` |
 
 : Datos generales {.unnumbered tbl-colwidths="[32,68]"}
 
 ## Miembros del Grupo L {.unnumbered}
-
-Véase la composición del equipo y los roles del proyecto en @sec-uso-scrum.
 
 | Integrante | GitHub |
 | :--- | :--- |
@@ -82,7 +80,21 @@ Véase la composición del equipo y los roles del proyecto en @sec-uso-scrum.
 
 | Versión | Fecha | Descripción del Cambio |
 | :--- | :--- | :--- |
-| `0.1` | `2026-12-05` | Estructura base modular de la memoria y reparto inicial del Grupo L. |
-| `1.0` | `2026-12-16` | Estructura reestructurada en `docs/book`, software incremental integrado (modelos, pipeline y GUI) y evidencias Scrum/Taiga incorporadas; revisión final de calidad completada el 16/12 (v1.0), con la entrega del 22/12 como paso de entrega. |
+| `0.1` | `2026-12-16` | Separación de la memoria de la Práctica 4 y creación del esqueleto modular de la memoria de la Práctica 5. |
+| `1.0` | `2026-12-16` | Primera versión de la memoria de la Práctica 5 con identidad propia (Scrum, plan de pruebas, flujo de CI y trabajo individual); entrega en Aula Virtual el `2026-12-22`. |
 
 : Historial de versiones {.unnumbered tbl-colwidths="[12,18,70]"}
+
+```{=typst}
+#pagebreak()
+```
+
+## Firmas {.unnumbered}
+
+| Rol | Responsable | Firma | Fecha |
+| :--- | :--- | :--- | :--- |
+| **PREPARADO POR** | Grupo L | firma digital en Aula Virtual | `2026-12-22` |
+| **REVISADO POR** | Amirhossein Saeidifar (SM) | firma digital en Aula Virtual | `2026-12-22` |
+| **ACEPTADO POR** | Pendiente del Product Owner | Pendiente | `2026-12-22` |
+
+: Firmas del documento {.unnumbered tbl-colwidths="[24,30,28,18]"}

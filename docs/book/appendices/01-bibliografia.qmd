@@ -1,4 +1,0 @@
-# Bibliografía {#sec-anexo-bibliografia}
-
-::: {#refs}
-:::

@@ -1,11 +1,35 @@
+# Archivo HTML de la documentación compartida (Scrum y referencias web).
+# La memoria de cada práctica vive en memoria-4/ y memoria-5/ con su propio _quarto.yml.
 project:
-  type: book
-  output-dir: ../_book
+  type: default
+  output-dir: ../_book/web
   render:
-    - "index.qmd"
-    - "book/preliminares/*.qmd"
-    - "book/chapters/*.qmd"
-    - "book/appendices/*.qmd"
+    - "scrum/index.qmd"
+    - "scrum/sessions/00-calendario-daily-scrums.qmd"
+    - "scrum/sessions/2026-12-07/2026-12-07-01-session-brief.qmd"
+    - "scrum/sessions/2026-12-07/2026-12-07-02-session-handoff.qmd"
+    - "scrum/sessions/2026-12-07/2026-12-07-02-session-output.qmd"
+    - "scrum/sessions/2026-12-07/2026-12-07-03-preguntas-po.qmd"
+    - "scrum/sessions/2026-12-07/2026-12-07-04-correo-po.qmd"
+    - "scrum/sessions/2026-12-08/2026-12-08-01-plan-sesion.qmd"
+    - "scrum/sessions/2026-12-08/2026-12-08-01-session-brief.qmd"
+    - "scrum/sessions/2026-12-16/2026-12-16-01-retrospectiva-practica-4.qmd"
+    - "scrum/general/plantilla-handoff-reunion.qmd"
+    - "scrum/general/plantilla-retrospectiva-sprint.qmd"
+    - "scrum/general/us2-comparativa.qmd"
+    - "scrum/general/us2-evaluacion.qmd"
+    - "web-only/avisos/index.qmd"
+    - "web-only/references/index.qmd"
+    - "web-only/references/rules-and-tasks.qmd"
+    - "web-only/references/toolbox.qmd"
+    - "web-only/references/en/01-practice-guide.qmd"
+    - "web-only/references/en/02-product-vision.qmd"
+    - "web-only/references/en/03-taiga-manual.qmd"
+    - "web-only/references/es/01-guion-practica.qmd"
+    - "web-only/references/es/02-anexo-vision.qmd"
+    - "web-only/references/es/03-manual-taiga.qmd"
+    - "web-only/references/es/04-roles.qmd"
+    - "web-only/references/es/05-product-backlog.qmd"
 
 lang: es
 
@@ -19,62 +43,5 @@ execute:
 
 jupyter: python3
 
-metadata-files:
-  - _project-context.yml
-
-book:
-  title: "Desarrollo Ágil con Scrum — Práctica 4"
-  subtitle: |
-    Ingeniería del Software\
-    **Grupo L**
-  author: "Grupo L"
-  date: "2026-12-22"
-  output-file: "Grupo_L_Memoria_Practica_4_V1.0"
-  chapters:
-    - index.qmd
-    - part: "Información sobre la práctica y organización del equipo"
-      chapters:
-        - book/preliminares/01-descripcion-practica.qmd
-    - part: "Memoria técnica del desarrollo ágil (Scrum)"
-      chapters:
-        - book/chapters/01-uso-scrum.qmd
-        - book/chapters/02-gestion-git-github.qmd
-        - book/chapters/03-explicacion-software.qmd
-        - book/chapters/04-trabajo-individual.qmd
-  appendices:
-    - book/appendices/01-bibliografia.qmd
-    - book/appendices/02-relacion-documentos.qmd
-
-bibliography: shared/bibliography/references.bib
-
-doc-meta:
-  layout: book
-  logo: "shared/assets/images/logo-usc.png"
-  logo-width: "5.8cm"
-  header-left: "Desarrollo Ágil con Scrum — Práctica 4"
-  header-right: "Grupo_L_Memoria_Practica_4_V1.0.pdf"
-  footer-left: "Grupo L"
-  organization: "Universidad de Santiago de Compostela"
-  affiliation: "Grado en Inteligencia Artificial (2026–2027)"
-  contributors:
-    - "Amirhossein Saeidifar"
-    - "Miguel Rodríguez Couso"
-    - "Nicolás Pintos González"
-    - "Saeed O. S. Rusrus"
-  accent-color: "#7C2AE8"
-
 format:
   quarto-kit-html: default
-  typst:
-    filters:
-      - _extensions/quarto-kit/filters/code-include.lua
-      - at: pre-finalize
-        path: _extensions/quarto-kit/filters/typst-meta.lua
-    papersize: a4
-    toc: true
-    toc-depth: 3
-    number-sections: true
-    section-numbering: 1.1.1
-    syntax-highlighting: idiomatic
-    crossref:
-      chapters: true

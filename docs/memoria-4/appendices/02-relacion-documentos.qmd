@@ -1,4 +1,4 @@
-# Relación de Documentos y Artefactos Asociados {#sec-anexo-relacion-documentos}
+# Relatorio de documentos asociados {#sec-anexo-relacion-documentos}
 
 | Artefacto | Ubicación / Fichero | Descripción |
 | :--- | :--- | :--- |

@@ -1,0 +1,98 @@
+::: {.content-visible when-format="html"}
+```{=html}
+<style>
+  #title-block-header { display: none; }
+  .qk-cover-html {
+    padding: 2.5rem 1.75rem;
+    margin-bottom: 2.25rem;
+    border-radius: 6px;
+    background: #FCFAFF;
+    box-shadow: none;
+  }
+  .qk-cover-html p { margin-bottom: 0; }
+  .qk-cover-html .cover-logo { max-width: 210px; margin: 0 auto 1.5rem auto; }
+  .qk-cover-html .cover-title { font-size: 1.85rem; margin-bottom: 0.45rem; }
+  .qk-cover-html .cover-subtitle { font-size: 1.15rem; margin-bottom: 1.75rem; line-height: 1.5; }
+  .qk-cover-html .cover-meta { font-size: 1rem; line-height: 1.65; margin-bottom: 1.5rem; }
+  .qk-cover-html .cover-contributors { font-size: 0.92rem; line-height: 1.6; padding-top: 1rem; }
+</style>
+```
+
+::: {.qk-cover-html}
+![](../shared/assets/images/logo-usc.png){.cover-logo fig-alt="Logo USC"}
+
+::: {.cover-title}
+Desarrollo Ágil con Scrum — Práctica 4
+:::
+
+::: {.cover-subtitle}
+Ingeniería del Software  
+**Grupo L**
+:::
+
+::: {.cover-meta}
+Universidad de Santiago de Compostela  
+Grado en Inteligencia Artificial (2026–2027)
+:::
+
+::: {.cover-contributors}
+Amirhossein Saeidifar  
+Miguel Rodríguez Couso  
+Nicolás Pintos González  
+Saeed O. S. Rusrus
+:::
+:::
+:::
+
+# Datos Generales de la Entrega {.unnumbered}
+
+## Portada y Control del Documento {.unnumbered}
+
+| Campo | Detalle |
+| :--- | :--- |
+| **UNIVERSIDAD** | Universidad de Santiago de Compostela |
+| **TITULACIÓN** | Grado en Inteligencia Artificial |
+| **MATERIA** | Ingeniería del Software |
+| **PROFESOR** | Álvaro Vázquez Álvarez |
+| **CURSO ACADÉMICO** | `2026–2027` |
+| **TÍTULO DE LA PRÁCTICA** | Desarrollo Ágil con Scrum (Práctica 4) |
+| **SUBTÍTULO** | Aplicación Python + GUI de Predicción de Series Temporales (REE / MLSoft) |
+| **GRUPO** | Grupo L |
+| **REPOSITORIO GITHUB** | <https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4> |
+| **FECHA DE ENTREGA** | `2026-12-22` |
+| **VERSIÓN DEL DOCUMENTO** | `v1.0` |
+| **FICHERO ENTREGABLE** | `Grupo_L_Memoria_Practica_4_V1.0.pdf` |
+
+: Datos generales {.unnumbered tbl-colwidths="[32,68]"}
+
+## Miembros del Grupo L {.unnumbered}
+
+Véase la composición del equipo y los roles del proyecto en @sec-uso-scrum.
+
+| Integrante | GitHub |
+| :--- | :--- |
+| **Amirhossein Saeidifar** | `amirhossein-sf` |
+| **Miguel Rodríguez Couso** | `miguel-rodriguez0` |
+| **Nicolás Pintos González** | `n-pintos` |
+| **Saeed O. S. Rusrus** | `saeedrasras` |
+
+: Miembros del grupo y cuentas de GitHub {.unnumbered tbl-colwidths="[50,50]"}
+
+## Control de Versiones {.unnumbered}
+
+| Versión | Fecha | Descripción del Cambio |
+| :--- | :--- | :--- |
+| `0.1` | `2026-12-05` | Estructura base modular de la memoria y reparto inicial del Grupo L. |
+| `1.0` | `2026-12-16` | Estructura reestructurada en `docs/memoria-4`, software incremental integrado (modelos, pipeline y GUI) y evidencias Scrum/Taiga incorporadas; revisión final de calidad completada el 16/12 (v1.0), con la entrega del 22/12 como paso de entrega. |
+
+: Historial de versiones {.unnumbered tbl-colwidths="[12,18,70]"}
+
+## Firmas {.unnumbered}
+
+| Rol | Responsable | Firma | Fecha |
+| :--- | :--- | :--- | :--- |
+| **PREPARADO POR** | Grupo L | firma digital en Aula Virtual | `2026-12-22` |
+| **REVISADO POR** | Amirhossein Saeidifar (SM) | firma digital en Aula Virtual | `2026-12-22` |
+| **ACEPTADO POR** | Pendiente del PO | firma digital en Aula Virtual | `2026-12-22` |
+
+: Firmas del documento {.unnumbered tbl-colwidths="[20,30,30,20]"}

@@ -1,0 +1,89 @@
+# Aplicación de la Metodología Scrum {#sec-uso-scrum}
+
+Este capítulo documenta cómo el Grupo L aplicó Scrum durante el Sprint 119 de la Práctica 5 (`12/12`–`22/12`), con Taiga como fuente única de verdad del producto y con la memoria académica gestionada en GitHub.
+
+::: {.callout-note}
+## Alcance del capítulo
+Se describen los cuatro elementos que la guía pide: los roles de todos los integrantes, los eventos Scrum con su calendario, ejemplos de problemas encontrados con su solución y el listado de artefactos generados.
+:::
+
+## Roles del equipo {#sec-roles}
+
+::: {.callout-important}
+## Requisito oficial (L5-1a)
+La memoria debe incluir los **roles de todos los integrantes** del grupo.
+:::
+
+| Integrante | Rol Scrum | Responsabilidad en el Sprint 119 |
+| :--- | :--- | :--- |
+| **Álvaro Vázquez Álvarez** (profesor) | Product Owner | Ordena el Product Backlog, aclara las dudas de las historias y acepta el incremento en la Sprint Review. |
+| **Amirhossein Saeidifar** | Scrum Master | Facilita los eventos, protege la Definition of Done y custodia el repositorio y la documentación de la entrega. |
+| **Miguel Rodríguez Couso** | Developer · diseño | Carga y validación de datos, preprocesado, división temporal y diseño del incremento. |
+| **Nicolás Pintos González** | Developer · UX | Interfaz de usuario de la aplicación y experiencia de uso del flujo de previsión. |
+| **Saeed O. S. Rusrus** | Developer · frontend | Interfaz gráfica (Streamlit), presentación de resultados y apoyo a la integración. |
+
+: Roles del Grupo L en la Práctica 5 {#tbl-roles tbl-colwidths="[26,18,56]"}
+
+El Product Owner es el profesor de la asignatura; el resto de roles los asume el propio grupo. La asignación es la misma que se acordó al abrir la Práctica 5.
+
+## Eventos Scrum y calendario {#sec-eventos}
+
+::: {.callout-important}
+## Requisito oficial (L5-1b)
+La memoria debe explicar **cómo se aplicaron los eventos Scrum** e incluir su **calendario**.
+:::
+
+| Evento Scrum | Fecha(s) | Estado | Registro y resultado |
+| :--- | :--- | :--- | :--- |
+| **Sprint Planning** | `2026-12-12` | Celebrada | Apertura del Sprint 119 y selección del Sprint Backlog en Taiga (US #2, #20 y #7; tareas #30–#41). |
+| **Daily Scrum** | Desde `2026-12-16`, diario (15 min) | En curso | Tres líneas por sesión (*hecho / siguiente / bloqueos*) en la wiki `Daily Scrums` de Taiga; la fila del `2026-12-16` está registrada. |
+| **Sprint Review** | `2026-12-21` | Programada | Presentación del incremento al Product Owner. |
+| **Retrospectiva** | `2026-12-22` | Programada | Cierre del sprint y acuerdos de mejora. |
+
+: Calendario de eventos del Sprint 119 {#tbl-calendario-scrum tbl-colwidths="[20,20,12,48]"}
+
+El sprint mantiene la cadencia de dos semanas: se abrió el `12/12` y cierra el `22/12`, el mismo día de entrega de la memoria. Las dailies se registran desde el `16/12`, fecha de la primera fila anotada en la wiki de Taiga.
+
+::: {.callout-warning}
+## Trampa ya encontrada: el Sprint Goal
+Taiga no tiene un campo propio de *Sprint Goal*. El objetivo del Sprint 119 se registra en la cabecera de la wiki `DAILY SCRUM` del proyecto (versión 20), no en la configuración del sprint.
+:::
+
+::: {.callout-tip}
+## Cómo consultar la evidencia
+En Taiga, el **Taskboard** muestra las tarjetas del sprint, la **Wiki → Daily Scrums** guarda el registro diario y el **Backlog** lista las historias (`#2`, `#20`, `#7`) con sus puntos. Las capturas del tablero están en `docs/shared/assets/screenshots/taiga-p5-taskboard.png`.
+:::
+
+## Problemas encontrados y soluciones {#sec-problemas}
+
+::: {.callout-important}
+## Requisito oficial (L5-1c)
+La memoria debe incluir **ejemplos de problemas encontrados y sus soluciones**.
+:::
+
+| Problema | Evidencia | Solución aplicada en el Sprint 119 |
+| :--- | :--- | :--- |
+| Pull Requests acumuladas sin revisar al cerrar el Sprint 1: seis abiertas (`#5`, `#18`, `#19`, `#20`, `#21`, `#22`). | Retrospectiva en la wiki de Taiga. | Revisión diaria de PR y regla de no cerrar tarjeta sin PR revisada y fusionada (tarea #36, *revisar las PRs*). |
+| Desajuste Taiga/GitHub: tarjetas pasadas a `CLOSED` antes de fusionar su PR, saltándose parte de la Definition of Done. | Retrospectiva en la wiki de Taiga. | Se respeta la DoD: ninguna tarjeta pasa a `CLOSED` hasta que su PR está revisada y fusionada. |
+| Verificación del código lenta y manual, sin pruebas automáticas ni `requirements.txt`. | Retrospectiva en la wiki de Taiga; tarea #21 (*requirements.txt*). | Batería `pytest` de 38 pruebas en 6 módulos, workflow `.github/workflows/ci.yml` y tarea #40 ampliada con `pytest-cov`, `compileall` y cobertura. |
+| Mala estimación de la disponibilidad real (exámenes y otras asignaturas): el trabajo se concentró al final. | Retrospectiva en la wiki de Taiga. | Reparto de tareas desde el inicio del sprint con hitos intermedios. |
+| Base del repositorio desactualizada para la Práctica 5: la PR `#25` seguía sin fusionar. | PR `#25`. | Merge de `feat/lab4-memoria` en `feat/lab5-ci-pytest` (`2910d44`) antes de empezar el trabajo del sprint. |
+
+: Problemas del proyecto y soluciones {#tbl-problemas-scrum tbl-colwidths="[34,20,46]"}
+
+## Artefactos Scrum generados {#sec-artefactos}
+
+::: {.callout-important}
+## Requisito oficial (L5-1d)
+La memoria debe incluir el **listado de artefactos Scrum** generados.
+:::
+
+| Artefacto | Ubicación | Contenido en el Sprint 119 |
+| :--- | :--- | :--- |
+| **Product Backlog** | Taiga | Historias priorizadas del producto; en el sprint, US #2 (14 pts), #20 (10 pts) y #7 (28 pts). |
+| **Sprint Backlog** | Taiga | Tareas #30–#41 del Sprint 119, con las tareas de diseño, UX, interfaz, pruebas y CI. |
+| **Incremento** | GitHub (`main`) | Código de `src/`, batería de `tests/` y workflow `.github/workflows/ci.yml`. |
+| **Definition of Done** | Acuerdo del equipo | Una tarjeta solo pasa a `CLOSED` cuando su PR está revisada y fusionada. |
+| **Burndown** | Taiga | Seguimiento del trabajo restante del sprint en el tablero (captura `taiga-p5-taskboard.png`, `2026-12-16`). |
+
+: Artefactos Scrum del Sprint 119 {#tbl-artefactos-scrum tbl-colwidths="[22,18,60]"}

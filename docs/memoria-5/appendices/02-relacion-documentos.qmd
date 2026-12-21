@@ -1,0 +1,49 @@
+# Relatorio de documentos asociados {#sec-anexo-relacion-documentos}
+
+Este anexo indexa los documentos y artefactos que respaldan la memoria: la entrega, el repositorio, el tablero de Taiga, las referencias del sprint y las capturas de evidencia.
+
+## Documentos de la entrega
+
+| Artefacto | Ubicación / Fichero | Descripción |
+| :--- | :--- | :--- |
+| Memoria técnica | `Grupo_L_Memoria_Practica_5_V1.0.pdf` | Memoria de la Práctica 5 (compilada con Quarto + Typst). |
+| Código fuente y documentación | <https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4> | Incremento Python + GUI y `README.md` (instalación y manual de usuario). |
+| Tablero Scrum | <http://82.223.116.99/project/proyecto-base-gria-enso-grupo-l> | Product Backlog, Sprint Backlog, Taskboard y Burndown. |
+
+: Documentos de la entrega {#tbl-relacion-documentos tbl-colwidths="[24,32,44]"}
+
+## Referencias del tablero (Taiga)
+
+| Referencia | Tipo | Uso en la memoria |
+| :--- | :--- | :--- |
+| `#2`, `#20`, `#7` | Historias de usuario del Sprint 119 | Sprint Backlog (14, 10 y 28 puntos). |
+| `#30`–`#41` | Tareas del Sprint 119 | Sprint Backlog; `#30`–`#35` asignadas a Nicolás y `#37`–`#41` a Amirhossein. |
+| `#40` | Tarea de CI | Ampliada con `pytest-cov`, `compileall` y evidencia de cobertura. |
+| `#36` | Tarea de revisión | Revisión de Pull Requests. |
+| `#21` | Tarea de repositorio | `requirements.txt`. |
+| Wiki `Daily Scrums` | Registro diario | Filas de tres líneas por sesión; fila del `2026-12-16`. |
+
+: Referencias del tablero {#tbl-relacion-taiga tbl-colwidths="[20,28,52]"}
+
+## Referencias del repositorio
+
+| Referencia | Tipo | Descripción |
+| :--- | :--- | :--- |
+| `#25` | Pull Request | Base de la Práctica 5; se integró localmente antes de empezar. |
+| `#5`, `#18`, `#19`, `#20`, `#21`, `#22` | Pull Requests | Abiertas al cierre del Sprint 1 (origen de los problemas de @sec-problemas). |
+| `2910d44` | Commit | Merge de `feat/lab4-memoria` en `feat/lab5-ci-pytest`. |
+| `0102a2c` | Commit | Workflow de CI con cobertura y marcador de integración. |
+| `b54a599`, `71a405b` | Commits | Separación de las memorias de Práctica 4 y Práctica 5 y su merge. |
+| `.github/workflows/ci.yml` | Fichero | Workflow de integración continua (@sec-flujo-ci). |
+
+: Referencias del repositorio {#tbl-relacion-repo tbl-colwidths="[22,18,60]"}
+
+## Capturas de evidencia
+
+Las capturas viven en `docs/shared/assets/screenshots/` (indexadas en `manifest.tsv`):
+
+- `taiga-p5-taskboard.png` — Taskboard del Sprint Práctica 5.
+- `taiga-wiki-dailies.png`, `taiga-wiki-retro.png` — Wiki `Daily Scrums` y retrospectiva del Sprint 1.
+- `app-us2-01-carga.png`, `app-us2-02-entrenamiento.png`, `app-us2-03-preprocesado.png`, `app-us2-04-division.png`, `app-us2-05-optimizacion.png` — flujo de la US #2 en la interfaz gráfica.
+
+Versiones de herramientas verificadas: Quarto 1.11.9; dependencias declaradas en `requirements.txt`: pandas ≥ 2.2.0, numpy ≥ 1.26.0, scikit-learn ≥ 1.5.0, joblib ≥ 1.4.0, streamlit ≥ 1.68.0 y pytest ≥ 8.0.0.
