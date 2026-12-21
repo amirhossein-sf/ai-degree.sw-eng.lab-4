@@ -20,6 +20,8 @@ def _clone_unfitted(model: BaseForecastModel) -> BaseForecastModel:
     }
     if "lags" in params:
         kwargs["lags"] = tuple(params["lags"])
+    if "alpha" in params:
+        kwargs["alpha"] = params["alpha"]
     if "k" in params:
         kwargs["k"] = params["k"]
     return type(model)(**kwargs)

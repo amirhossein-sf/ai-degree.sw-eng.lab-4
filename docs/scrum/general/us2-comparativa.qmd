@@ -1,0 +1,22 @@
+---
+title: "US #2 · Cómo comparar modelos de demanda"
+lang: es
+---
+
+## Elección de librería
+
+| Método | Qué aprende | Ventaja para la demanda | Limitación |
+|---|---|---|---|
+| [Regresión lineal de scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html) | Ajusta por mínimos cuadrados el peso del paso temporal y de los consumos anteriores. | Permite comparar combinaciones de retardos con la misma interfaz de ajuste y predicción. | Hay que construir los retardos y controlar el orden temporal. En un pronóstico recursivo los errores se propagan. |
+| [Suavizado exponencial simple de statsmodels](https://www.statsmodels.org/stable/generated/statsmodels.tsa.holtwinters.SimpleExpSmoothing.html) | Actualiza el nivel con cada observación. Un peso mayor para el dato reciente acelera la reacción a cambios. | Funciona directamente sobre la serie y permite inspeccionar los ajustes a un paso. | Proyecta el último nivel en todo el horizonte. No reproduce por sí solo el ciclo diario. |
+| [ARIMA de statsmodels](https://www.statsmodels.org/stable/generated/statsmodels.tsa.arima.model.ARIMA.html) | Combina valores previos (p), diferencias (d) y errores anteriores (q). | Puede capturar autocorrelación tras eliminar una tendencia mediante diferencias. | Exige seleccionar órdenes, comprobar la convergencia y estudiar los residuos. |
+
+Para la segunda implementación elegimos el suavizado simple. Proporciona una referencia fácil de interpretar frente a la regresión. ARIMA queda como alternativa estudiada. Para modelar un ciclo diario conviene contrastar ambos con la referencia estacional del proyecto, usando el número de muestras de un día.
+
+## Ciclo de entrenamiento y evaluación
+
+1. Ordenar por `Hora`, revisar huecos y conservar únicamente la demanda `Real`. Excluir `Prevista` y `Programada`.
+2. Reservar dos ventanas consecutivas. Ajustar los modelos con la primera. El error de ajuste a un paso ayuda a diagnosticar el entrenamiento.
+3. Pronosticar la segunda ventana desde un único origen. Cuando falte un retardo futuro, la regresión usa su propia predicción. El suavizado conserva el nivel final.
+4. Comparar las predicciones con las observaciones reservadas. El MAE promedia errores absolutos y el RMSE penaliza más los errores grandes. Ambos mantienen la unidad de demanda. El MAPE expresa el error absoluto relativo en porcentaje y puede superar el 100 %. Se omiten objetivos cero. Si todos son cero, el módulo devuelve 0 por convenio y el porcentaje carece de valor comparativo.
+5. Si se ajustan hiperparámetros, usar ventanas de validación dentro del entrenamiento y reservar un tramo final intacto para estimar el error fuera de muestra.

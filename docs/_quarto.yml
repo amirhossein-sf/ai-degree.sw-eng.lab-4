@@ -16,6 +16,8 @@ project:
     - "scrum/sessions/2026-12-16/2026-12-16-01-retrospectiva-practica-4.qmd"
     - "scrum/general/plantilla-handoff-reunion.qmd"
     - "scrum/general/plantilla-retrospectiva-sprint.qmd"
+    - "scrum/general/us2-comparativa.qmd"
+    - "scrum/general/us2-evaluacion.qmd"
     - "web-only/avisos/index.qmd"
     - "web-only/references/index.qmd"
     - "web-only/references/rules-and-tasks.qmd"

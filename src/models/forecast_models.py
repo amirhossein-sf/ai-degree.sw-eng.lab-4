@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import bisect
 from collections.abc import Sequence
-from typing import Any
+from typing import Any, cast
 
 import pandas as pd
 
@@ -35,7 +35,7 @@ def _detect_step(timestamps: pd.DatetimeIndex) -> pd.Timedelta:
     positive = diffs[diffs > pd.Timedelta(0)]
     if positive.empty:
         raise ModelContractError("No se puede derivar el paso de muestreo: se necesitan al menos dos marcas temporales distintas en train.")
-    return pd.Timedelta(positive.median())
+    return cast(pd.Timedelta, positive.median())
 
 
 def _step_index(moment: Any, start: pd.Timestamp, step: pd.Timedelta) -> int:
@@ -71,7 +71,7 @@ class _HistoryModel(BaseForecastModel):
         by_pos: dict[int, float] = {}
         order = sorted(range(len(data)), key=lambda i: pd.Timestamp(data[self.date_column].iloc[i]))
         for pos in order:
-            moment = pd.Timestamp(data[self.date_column].iloc[pos])
+            moment = cast(pd.Timestamp, data[self.date_column].iloc[pos])
             value = float(self._value_for(moment, ext_ts, ext_vals))
             by_pos[pos] = value
             at = bisect.bisect_left(ext_ts, moment)
@@ -113,7 +113,7 @@ class _StepModel(_HistoryModel):
         """Almacena histórico, paso detectado y mapa paso -> valor."""
         self._timestamps, self._values = _sorted_history(self, train_data)
         self._step = _detect_step(self._timestamps)
-        self._start = pd.Timestamp(self._timestamps[0])
+        self._start = cast(pd.Timestamp, self._timestamps[0])
         self._by_step = {
             _step_index(ts, self._start, self._step): float(v)
             for ts, v in zip(self._timestamps, self._values)
@@ -211,3 +211,36 @@ class LinearRegressor(_StepModel):
     def _value_for_step(self, step_idx: int, extended: dict[int, float]) -> float:
         features = [step_idx] + [self._lag_value(step_idx, extended, lag) for lag in self.lags]
         return float(self._regressor.predict([features])[0])
+
+
+class ExponentialSmoothing(BaseForecastModel):
+    """Suavizado simple con nivel inicial igual al primer consumo observado."""
+
+    def __init__(self, alpha: float = 0.3, **kwargs: Any) -> None:
+        if isinstance(alpha, bool) or not isinstance(alpha, (int, float)) or not 0 < alpha <= 1:
+            raise ModelContractError("El peso alpha debe estar en (0, 1].")
+        super().__init__(params={"alpha": alpha}, **kwargs)
+        self.alpha = alpha
+
+    def fit(self, train_data: pd.DataFrame) -> "ExponentialSmoothing":
+        """Ajusta el nivel y calcula el MAE a un paso sin contar la inicialización."""
+        import numpy as np
+        from statsmodels.tsa.holtwinters import SimpleExpSmoothing
+
+        self._is_fitted = False
+        times, values = _sorted_history(self, train_data)
+        if len(values) < 2 or times.has_duplicates or not np.isfinite(values).all():
+            raise ModelContractError("Se requieren al menos dos consumos finitos con fechas únicas.")
+        result = SimpleExpSmoothing(
+            values, initialization_method="known", initial_level=values[0]
+        ).fit(smoothing_level=self.alpha, optimized=False)
+        self.train_mae_ = float(np.mean(np.abs(result.resid[1:])))
+        self.level_ = float(result.level[-1])
+        self._is_fitted = True
+        return self
+
+    def predict(self, data: pd.DataFrame) -> pd.Series:
+        """Sin tendencia ni estacionalidad, todo el horizonte comparte el nivel."""
+        self.check_is_fitted()
+        self.validate_predict_data(data)
+        return self.format_predictions([self.level_] * len(data), data.index)

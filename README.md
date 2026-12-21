@@ -15,7 +15,7 @@ El flujo completo vive en `src/`; la GUI es una capa fina sobre esos módulos:
 - **Carga y validación** (`src/data/loader.py`): detecta el formato del CSV, exige las columnas `Hora` y `Real`, convierte tipos y ordena por fecha.
 - **Preprocesado** (`src/data/preprocessing.py`): filtra a `Hora`/`Real`, informa de nulos y los trata con `drop`, `mean`, `rolling_median` (ventana) o `constant`.
 - **División** (`src/data/splitter.py`): separación temporal entrenamiento/test, siempre ordenada y sin barajar; acepta tamaños en filas o en duración (`30d`, `24h`, `12M`...).
-- **Modelos** (`src/models/forecast_models.py`): `Naive`, `SeasonalNaive(k)`, `MovingAverage(k)` y `LinearRegressor(lags)`. El periodo estacional es `k × paso detectado`, nunca un 288 fijo.
+- **Modelos** (`src/models/forecast_models.py`): `Naive`, `SeasonalNaive(k)`, `MovingAverage(k)`, `ExponentialSmoothing(alpha)` y `LinearRegressor(lags)`. El periodo estacional es `k × paso detectado`, nunca un 288 fijo.
 - **Métricas** (`src/evaluation/metrics.py`): MAE y RMSE primarias; MAPE secundario zero-safe en porcentaje (excluye las observaciones con objetivo cero y devuelve 0 si todas son cero).
 - **Optimización** (`src/evaluation/optimizer.py`): rejilla completa con selección por mínimo MAPE y RMSE como desempate.
 - **Persistencia** (`src/models/persistence.py`): guardar y cargar modelos `.joblib`, y reentrenar conservando clase y parámetros.
@@ -25,7 +25,7 @@ El flujo completo vive en `src/`; la GUI es una capa fina sobre esos módulos:
 
 ## Requisitos e instalación
 
-Python 3.12, la versión que fija la CI del repositorio (ver `.github/workflows/ci.yml`). Las dependencias están declaradas en `requirements.txt`: `pandas`, `numpy`, `scikit-learn`, `joblib`, `streamlit`, `pytest` y `pytest-cov`.
+Python 3.12, la versión que fija la CI del repositorio (ver `.github/workflows/ci.yml`). Las dependencias están declaradas en `requirements.txt`: `pandas`, `numpy`, `scikit-learn`, `statsmodels`, `joblib`, `streamlit`, `pytest` y `pytest-cov`.
 
 ```bash
 # 1. Crear y activar el entorno virtual (desde la raíz del repositorio)
@@ -58,6 +58,21 @@ pytest
 
 ---
 
+## Comparar dos modelos por consola
+
+Desde la raíz, con el entorno virtual activo, ejecuta uno de estos ejemplos.
+
+```bash
+python -m src.cli data/sample/dataset_demo.csv --train 140 --test 60
+python -m src.cli /ruta/Dataset_Prevision_Demanda.csv --train 12M --test 1M
+```
+
+Omite ambas opciones para introducir las ventanas en consola. Usa dos tamaños en filas o dos duraciones. La primera ventana empieza en el primer registro válido. La segunda comienza al acabar la primera.
+
+Si faltan datos, el menú solicita una estrategia y confirmación. La media histórica y la mediana de la ventana anterior evitan usar observaciones futuras. Si falta historial al inicio, elimina las filas o indica una constante. Las fechas duplicadas requieren corregir el CSV.
+
+La consola muestra el MAE de entrenamiento del suavizado a un paso y compara la regresión y el suavizado sobre el mismo test mediante MAE, RMSE y MAPE. Solo puntúa consumos observados. Un pronóstico mensual se genera de una vez, sin actualizar el modelo con consumos del mes.
+
 ## Manual de la GUI
 
 `python -m src` abre una única página con seis apartados numerados. Las capturas son de la propia GUI, tomadas el 2026-12-16 sobre una porción demo de 5000 filas del dataset real.
@@ -82,13 +97,13 @@ Aparece solo tras el preprocesado. Indica las filas de entrenamiento y de test (
 
 ### 4. Modelo y horizonte
 
-Elige el modelo: `Naive`, `SeasonalNaive` (con `k` estacional), `MovingAverage` (con ventana `k`) o `LinearRegressor` (con retardos separados por comas). Indica el horizonte de pronóstico y pulsa «Entrenar modelo seleccionado». Se muestran la tabla MAE/RMSE/MAPE sobre test, el gráfico de la serie real frente a la predicha y el pronóstico futuro del horizonte elegido.
+Elige el modelo: `Naive`, `SeasonalNaive` (con `k` estacional), `MovingAverage` (con ventana `k`), suavizado exponencial simple (peso del último dato entre 0,01 y 1) o `LinearRegressor` (con retardos separados por comas). Indica el horizonte de pronóstico y pulsa «Entrenar modelo seleccionado». Se muestran la tabla MAE/RMSE/MAPE sobre test, el gráfico de la serie real frente a la predicha y el pronóstico futuro del horizonte elegido.
 
 ![Modelo, entrenamiento y métricas](docs/shared/assets/screenshots/app-us2-02-entrenamiento.png)
 
 ### 5. Optimización por rejilla
 
-«Optimizar (rejilla completa)» evalúa los 11 candidatos de `default_grid()`: `Naive`; `SeasonalNaive` con `k` = 1, 12 y 288; `MovingAverage` con `k` = 1, 3, 6 y 12; y `LinearRegressor` con retardos (1), (1, 2) y (1, 2, 3). Muestra la tabla ordenada por MAPE (desempate RMSE) y las métricas del modelo óptimo.
+La rejilla compara 12 candidatos. Incluye `Naive`, `SeasonalNaive` (k = 1, 12 y 288), `MovingAverage` (k = 1, 3, 6 y 12), `LinearRegressor` (uno, dos o tres retardos consecutivos) y suavizado exponencial simple (alpha = 0,3). Pulsa «Optimizar (rejilla completa)» para ver la clasificación por MAPE con desempate por RMSE.
 
 ![Modelo optimizado](docs/shared/assets/screenshots/app-us2-05-optimizacion.png)
 
