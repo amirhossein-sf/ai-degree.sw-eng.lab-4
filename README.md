@@ -149,7 +149,7 @@ No hay pruebas automatizadas de la GUI Streamlit (`src/ui/app.py`).
 
 ## Integración continua (CI)
 
-El flujo está definido en `.github/workflows/ci.yml` (GitHub Actions). En esta entrega solo existe el fichero del workflow; la primera ejecución en el remoto aún no se ha producido.
+El flujo está definido en `.github/workflows/ci.yml` (GitHub Actions) y ya cuenta con una ejecución en verde registrada en el remoto (run `49946862786`, commit `6cc2eee`, Python 3.12.16: 38 tests aprobados y 62 % de cobertura total; ver `docs/memoria-5/chapters/03-flujo-ci.qmd`).
 
 **Disparadores:** push a `main` y `develop`, y pull requests hacia `main`.
 
