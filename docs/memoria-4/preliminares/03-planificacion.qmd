@@ -1,0 +1,29 @@
+# Planificación de la Práctica {#sec-planificacion-practica}
+
+## Hitos
+
+La práctica sigue los cinco hitos oficiales H1–H5. Sus fechas documentadas están en el calendario de eventos Scrum (@tbl-calendario-scrum), del que se resume aquí solo lo planificable:
+
+| Hito | Fecha documentada |
+| :--- | :--- |
+| H1 · Estimación y comprensión del Product Backlog | Continuo, sin fecha única |
+| H2 · Sprint Planning | `2026-12-07` (Sesión 1) |
+| H3 · Daily Scrum | `2026-12-07` a `2026-12-09` (tres diarios) |
+| H4 · Sprint Review | Sin evento único fechado; el sprint se cierra en Taiga el `2026-12-16` |
+| H5 · Sprint Retrospective | `2026-12-15` |
+
+: Hitos de la práctica y fechas documentadas {#tbl-hitos-practica tbl-colwidths="[55,45]"}
+
+## Ventana del sprint y entrega
+
+El Sprint de la Práctica 4 abarca del `02/12` al `12/12`; el Sprint de la Práctica 5 recoge el trabajo restante hasta la entrega común de la memoria, fijada el `2026-12-22` a las 23:59.
+
+## Restricciones
+
+- Grupo de cuatro personas.
+- Uso obligatorio de Taiga, Git y GitHub (VS Code, altamente recomendable).
+- Entrega sujeta a la fecha límite común: `2026-12-22`.
+
+## Campos del plan que no aplican
+
+La EDT completa, el diagrama de Gantt, la asignación de recursos y la estimación de costes no aplican a esta práctica de curso: el alcance se planifica con los hitos H1–H5, el Sprint Backlog de Taiga y su burndown (@sec-uso-scrum).

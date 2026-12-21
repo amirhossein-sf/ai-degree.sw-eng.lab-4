@@ -1,0 +1,21 @@
+# Hoja de Ruta de la Memoria {#sec-roadmap}
+
+Esta memoria recorre la Práctica 5 en el mismo orden en que se trabajó el incremento: primero el proceso Scrum del sprint, después el plan de pruebas, luego el flujo de integración continua y, por último, el trabajo individual de cada integrante.
+
+| Capítulo | Contenido | IDs L5 | Puerta del owner |
+| :--- | :--- | :--- | :--- |
+| @sec-descripcion-practica | Contexto, objetivos y alcance de la práctica. | L5-A1, L5-A2 | O8 / O9 |
+| @sec-descripcion-grupo | Integrantes del Grupo L, cuentas de GitHub y roles asumidos. | Plantilla oficial | — |
+| @sec-planificacion-practica | Hitos H1–H5, ventana del sprint, entrega y restricciones. | Plantilla oficial | — |
+| @sec-uso-scrum | Roles, eventos y calendario del Sprint 119, problemas y soluciones, artefactos. | L5-1a–L5-1d | O2 (roles, resuelta el `2026-12-16`) |
+| @sec-plan-de-pruebas | Matriz de tipos de prueba, resultados de ejecución y fallos detectados. | L5-2a–L5-2c | O6 |
+| @sec-flujo-ci | Flujo de CI con GitHub Actions: diagrama, compilación y pruebas. | L5-3a–L5-3b | O6 |
+| @sec-trabajo-individual | Tareas de Taiga, áreas de desarrollo, aprendizajes y rol de SM. | L5-4a–L5-4d | O8 |
+| @sec-anexo-bibliografia, @sec-anexo-relacion-documentos | Fuentes e índice de documentos y artefactos. | L5-A1 | O8 |
+
+: Hoja de ruta: capítulo, contenido, requisitos y puerta {#tbl-roadmap tbl-colwidths="[26,42,16,16]"}
+
+::: {.callout-note}
+## Cómo leer esta memoria
+Cada capítulo abre con lo que la guía oficial exige y lo conecta con la evidencia real del repositorio y del tablero de Taiga. Las cajas `important` marcan requisitos oficiales (`L5-*`), las `note` resumen alcance, las `tip` recogen comandos prácticos, las `warning` señalan trampas ya encontradas y las `caution` protegen la integridad de la evidencia.
+:::

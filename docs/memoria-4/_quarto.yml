@@ -1,0 +1,84 @@
+project:
+  type: book
+  output-dir: ../../_book/practica-4
+  render:
+    - "index.qmd"
+    - "preliminares/*.qmd"
+    - "chapters/*.qmd"
+    - "appendices/*.qmd"
+
+lang: es
+
+language:
+  section-title-appendices: "Anexos"
+
+execute:
+  echo: true
+  warning: false
+  error: false
+
+jupyter: python3
+
+metadata-files:
+  - _project-context.yml
+
+book:
+  title: "Desarrollo Ágil con Scrum — Práctica 4"
+  subtitle: |
+    Ingeniería del Software\
+    **Grupo L**
+  author: "Grupo L"
+  date: "2026-12-22"
+  output-file: "Grupo_L_Memoria_Practica_4_V1.0"
+  chapters:
+    - index.qmd
+    - part: "Información sobre la práctica y organización del equipo"
+      chapters:
+        - preliminares/01-descripcion-practica.qmd
+        - preliminares/02-descripcion-grupo.qmd
+        - preliminares/03-planificacion.qmd
+    - part: "Memoria técnica del desarrollo ágil (Scrum)"
+      chapters:
+        - chapters/01-uso-scrum.qmd
+        - chapters/02-gestion-git-github.qmd
+        - chapters/03-explicacion-software.qmd
+        - chapters/04-trabajo-individual.qmd
+  appendices:
+    - appendices/01-bibliografia.qmd
+    - appendices/02-relacion-documentos.qmd
+
+bibliography: shared/bibliography/references.bib
+
+doc-meta:
+  layout: book
+  logo: "shared/assets/images/logo-usc.png"
+  logo-width: "5.8cm"
+  header-left: "Desarrollo Ágil con Scrum — Práctica 4"
+  header-right: "Grupo_L_Memoria_Practica_4_V1.0.pdf"
+  footer-left: "Grupo L"
+  organization: "Universidad de Santiago de Compostela"
+  affiliation: "Grado en Inteligencia Artificial (2026–2027)"
+  contributors:
+    - "Amirhossein Saeidifar"
+    - "Miguel Rodríguez Couso"
+    - "Nicolás Pintos González"
+    - "Saeed O. S. Rusrus"
+  accent-color: "#7C2AE8"
+
+format:
+  quarto-kit-html: default
+  typst:
+    filters:
+      - ../_extensions/quarto-kit/filters/code-include.lua
+      - at: pre-finalize
+        path: ../_extensions/quarto-kit/filters/typst-meta.lua
+      - at: pre-finalize
+        path: filters/typst-shared-paths.lua
+    papersize: a4
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    section-numbering: 1.1.1
+    syntax-highlighting: idiomatic
+    crossref:
+      chapters: true

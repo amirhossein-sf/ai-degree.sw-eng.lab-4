@@ -2,9 +2,9 @@
 
 Aplicación Python con interfaz Streamlit para cargar y validar un CSV de demanda eléctrica, preprocesar valores nulos, dividir la serie de forma cronológica, entrenar modelos de previsión, evaluarlos con MAE/RMSE/MAPE, optimizar por rejilla y persistir el modelo con joblib.
 
-> **Curso:** Ingeniería del Software · **Práctica:** 4 · **Grupo:** L
-> **Fecha:** 2026-12-22 · **Repositorio:** `lab-4-scrum`
-> **Memoria académica:** `docs/` (PDF con `quarto render docs --to typst`)
+> **Curso:** Ingeniería del Software · **Práctica:** 5 · **Grupo:** L
+> **Fecha:** 2026-12-22 · **Repositorio:** `amirhossein-sf/ai-degree.sw-eng.lab-4`
+> **Memoria académica:** `docs/memoria-5/` (PDF con `quarto render docs/memoria-5 --to typst`, salida `_book/practica-5/Grupo_L_Memoria_Practica_5_V1.0.pdf`)
 
 ---
 
@@ -25,7 +25,7 @@ El flujo completo vive en `src/`; la GUI es una capa fina sobre esos módulos:
 
 ## Requisitos e instalación
 
-Python 3.12, la versión que fija la CI del repositorio (ver `scripts/check-ci-workflow.py`). Las dependencias están declaradas en `requirements.txt`: `pandas`, `numpy`, `scikit-learn`, `joblib`, `streamlit` y `pytest`.
+Python 3.12, la versión que fija la CI del repositorio (ver `.github/workflows/ci.yml`). Las dependencias están declaradas en `requirements.txt`: `pandas`, `numpy`, `scikit-learn`, `joblib`, `streamlit`, `pytest` y `pytest-cov`.
 
 ```bash
 # 1. Crear y activar el entorno virtual (desde la raíz del repositorio)
@@ -127,8 +127,11 @@ Para probar la aplicación con él: en «1. Cargar datos» escribe `data/sample/
 
 ## Pruebas
 
+`requirements.txt` declara `pytest` y `pytest-cov`, así que la suite puede ejecutarse con o sin cobertura:
+
 ```bash
 pytest
+pytest --cov=src --cov-report=term-missing
 ```
 
 `pyproject.toml` fija `testpaths = ["tests"]`. Alcance actual de la suite:
@@ -141,6 +144,29 @@ pytest
 - `tests/test_splitter.py`: división temporal por filas y por duración, y `parse_window_spec`.
 
 No hay pruebas automatizadas de la GUI Streamlit (`src/ui/app.py`).
+
+---
+
+## Integración continua (CI)
+
+El flujo está definido en `.github/workflows/ci.yml` (GitHub Actions) y ya cuenta con una ejecución en verde registrada en el remoto (run `49946862786`, commit `6cc2eee`, Python 3.12.16: 38 tests aprobados y 62 % de cobertura total; ver `docs/memoria-5/chapters/03-flujo-ci.qmd`).
+
+**Disparadores:** push a `main` y `develop`, y pull requests hacia `main`.
+
+**Fases del manual y su paso en el workflow:**
+
+1. Preparar el entorno: `actions/checkout@v4` descarga el repositorio.
+2. Configurar Python: `actions/setup-python@v5` con Python 3.12 y caché de `pip`.
+3. Instalar dependencias: `pip install -r requirements.txt pytest pytest-cov`.
+4. Verificar y probar: `python -m compileall src` comprueba que el código compila y `pytest --cov=src --cov-report=term-missing` ejecuta la suite con cobertura.
+
+Para reproducirlo en local basta ejecutar la misma orden de pruebas:
+
+```bash
+pytest --cov=src --cov-report=term-missing
+```
+
+La rama `main` está protegida por `.github/workflows/main-guard.yml`, que revierte cualquier push directo no autorizado y conserva el commit en una rama `rescue/`.
 
 ---
 
@@ -157,6 +183,6 @@ No hay pruebas automatizadas de la GUI Streamlit (`src/ui/app.py`).
 │   ├── evaluation/       # metrics.py, optimizer.py, pipeline.py
 │   └── ui/               # app.py (GUI Streamlit)
 ├── tests/                # Suite pytest
-├── docs/                 # Memoria Quarto y capturas compartidas
+├── docs/                 # Memorias Quarto memoria-4/ y memoria-5/ + archivo compartido (shared/)
 └── scripts/              # check-placeholders.sh, check-ci-workflow.py, ...
 ```
