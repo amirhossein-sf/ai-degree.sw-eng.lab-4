@@ -64,6 +64,31 @@ La primera ejecución verde del workflow en GitHub Actions es el run [`499468627
 
 La cobertura de `src/` en esa ejecución fue del 62% (`TOTAL 954 365 62%`). La interfaz gráfica (`src/ui/app.py`, 190 sentencias) no está cubierta por las pruebas automatizadas (`0%`, líneas 7-267).
 
+
+Tras la integración de la PR #27 en `main` (incorporación de `ExponentialSmoothing`, ampliación de la rejilla a 12 candidatos e interfaz CLI), la verificación local completa con `pytest -v` el 21 de diciembre de 2026 pasó sin errores:
+
+```text
+49 passed in 17.84s
+```
+
+### Resultados de las pruebas manuales (Tarea #41) {#sec-resultados-manuales}
+
+El 21 de diciembre de 2026 se ejecutó manualmente el flujo completo de la aplicación sobre `data/sample/dataset_demo.csv` (200 filas, división `140` entrenamiento / `60` test) tanto en la interfaz gráfica (`python -m src`) como en la línea de comandos (`python -m src.cli`):
+
+| Caso | Interfaz | Acción / Entrada | Resultado obtenido | Estado |
+| :--- | :--- | :--- | :--- | :--- |
+| MAN-1 | GUI | Carga de ruta inexistente (`no_existe.csv`) | Aviso controlado *Formato de archivo inválido: no existe 'no_existe.csv'.* sin traza de excepción. | OK |
+| MAN-2 | GUI | Carga de `data/sample/dataset_demo.csv` | 200 filas cargadas, vista previa correcta (`Hora`, `Real`, `Prevista`, `Programada`) y 0 nulos detectados. | OK |
+| MAN-3 | GUI | Preprocesado y división temporal (`140` / `60`) | Estrategia aplicada y partición cronológica generada sin errores. | OK |
+| MAN-4 | GUI | Entrenamiento `LinearRegressor` (`lags=(1,2,3)`, horizonte `12`) | Gráficos generados y métricas `MAE=3486.9981`, `RMSE=4468.7752`, `MAPE=14.3020%`. | OK |
+| MAN-5 | GUI | Entrenamiento `ExponentialSmoothing` (`alpha=0.3`, horizonte `12`) | Gráficos generados y métricas `MAE=939.6996`, `RMSE=1042.1284`, `MAPE=3.8173%`. | OK |
+| MAN-6 | GUI | Optimización por rejilla completa | 12 candidatos evaluados (incluyendo `exponential_smoothing`); óptimo seleccionado: `moving_average {'k': 3}`. | OK |
+| MAN-7 | GUI | Persistencia (`.joblib`): guardar, cargar y reentrenar | Modelo `MovingAverage` (`k=3`) guardado, recargado y reentrenado (`is_fitted: True`). | OK |
+| MAN-8 | CLI | `python -m src.cli data/sample/dataset_demo.csv --train 140 --test 60` | Salida consistente con la GUI para `LinearRegressor` y `ExponentialSmoothing` (mismas métricas al decimal). | OK |
+| MAN-9 | CLI | `python -m src.cli data/sample/dataset_demo.csv` (modo interactivo) | Solicita ventanas por consola (`140` / `60`), valida orden cronológico y devuelve las mismas métricas. | OK |
+
+: Resultados de la ejecución manual de la US #2 (Tarea #41) {#tbl-resultados-manuales tbl-colwidths="[10,10,30,42,8]"}
+
 ## Fallos detectados {#sec-fallos-detectados}
 
 ::: {.callout-important}
@@ -71,4 +96,4 @@ La cobertura de `src/` en esa ejecución fue del 62% (`TOTAL 954 365 62%`). La i
 La memoria debe incluir los **fallos detectados** en el software.
 :::
 
-En el primer run verde (`49946862786`) las 38 pruebas pasaron sin ningún fallo. El historial de la batería (`git log --oneline -- tests/`) no registra ningún fallo de prueba con su corrección asociada. Los commits que modifican `tests/` son la incorporación inicial de las pruebas de cada módulo y dos de mantenimiento: `088c477` (orden del estado ajustado y ampliación de las pruebas de la capa de datos) y `a8edd65` (recuentos de pruebas obsoletos, dependencia `joblib`, ancla y hash de push). No se documenta por tanto ningún fallo detectado en la entrega de la Práctica 5.
+En el primer run verde (`49946862786`) las 38 pruebas pasaron sin ningún fallo. El historial de la batería (`git log --oneline -- tests/`) no registra ningún fallo de prueba con su corrección asociada. Los commits que modifican `tests/` son la incorporación inicial de las pruebas de cada módulo y dos de mantenimiento: `088c477` (orden del estado ajustado y ampliación de las pruebas de la capa de datos) y `a8edd65` (recuentos de pruebas obsoletos, dependencia `joblib`, ancla y hash de push). No se documenta por tanto ningún fallo detectado en la entrega de la Práctica 5. Asimismo, en la ejecución manual completa de la Tarea #41 sobre la GUI y la CLI (21 de diciembre de 2026) todos los casos pasaron sin incidencias ni excepciones no controladas.
