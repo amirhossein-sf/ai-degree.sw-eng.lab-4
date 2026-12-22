@@ -14,15 +14,17 @@ Se describe qué se prueba y con qué tipos de prueba, los resultados de ejecuci
 La memoria debe incluir la **descripción y los tipos de pruebas** realizados.
 :::
 
-La batería automatizada se organiza en seis ficheros, uno por módulo del software, con 38 pruebas en total. Se distinguen dos tipos: pruebas unitarias, que aíslan una función o clase con datos conocidos, y pruebas de integración, que ejercitan varias piezas juntas (por ejemplo, el pipeline de evaluación de extremo a extremo).
+La batería automatizada se organiza en ocho ficheros, uno por módulo del software, con 49 pruebas en total. Se distinguen dos tipos: pruebas unitarias, que aíslan una función o clase con datos conocidos, y pruebas de integración, que ejercitan varias piezas juntas (por ejemplo, el pipeline de evaluación de extremo a extremo o la ejecución de la CLI).
 
 | Fichero | Módulo bajo prueba | Tipo | Qué cubre | Pruebas |
 | :--- | :--- | :--- | :--- | :--- |
+| `test_cli.py` | `src/cli.py` | Integración | Flujo por línea de comandos (parámetros y modo interactivo), validación de argumentos y salida de métricas. | 5 |
 | `test_loader.py` | `src/data/loader.py` | Unitaria (datos) | Carga y validación del CSV de demanda, conversión de tipos, previsualización y errores de formato o archivo vacío. | 3 |
 | `test_metrics.py` | `src/evaluation/metrics.py` | Unitaria (métricas) | MAE, RMSE y MAPE *zero-safe* con valores conocidos, política de ceros y entradas inválidas. | 3 |
 | `test_models_forecast.py` | `src/models/forecast_models.py` | Unitaria (modelos) | Naive, SeasonalNaive, MovingAverage y LinearRegressor: predicción causal, contrato de salida (`Prediccion`, float64) y errores de contrato. | 6 |
 | `test_pipeline.py` | `src/evaluation/` | Integración | *Optimizer*, persistencia y pipeline de evaluación de extremo a extremo. | 5 |
 | `test_preprocessing.py` | `src/data/preprocessing.py` | Unitaria (datos) | Estrategias de nulos (`drop`, `rolling_median`, `constant`), ventana y valor inválidos, orden cronológico y errores de preprocesado. | 10 |
+| `test_smoothing.py` | `src/models/forecast_models.py` | Unitaria (modelos) | `ExponentialSmoothing`: suavizado exponencial simple, validación de `alpha` y casos límite. | 6 |
 | `test_splitter.py` | `src/data/splitter.py` | Unitaria (datos) | División temporal por filas y por duración, orden cronológico, `parse_window_spec` y errores de división. | 11 |
 
 : Matriz de tipos de prueba automatizada {#tbl-matriz-pruebas tbl-colwidths="[20,20,14,38,8]"}
