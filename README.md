@@ -25,7 +25,7 @@ El flujo completo vive en `src/`; la GUI es una capa fina sobre esos módulos:
 
 ## Requisitos e instalación
 
-Python 3.12, la versión que fija la CI del repositorio (ver `.github/workflows/ci.yml`). Las dependencias están declaradas en `requirements.txt`: `pandas`, `numpy`, `joblib`, `streamlit`, `pytest` y `pytest-cov`.
+Python 3.12, la versión que fija la CI del repositorio (ver `.github/workflows/ci.yml`). Las dependencias están declaradas en `requirements.txt`: `pandas`, `numpy`, `scikit-learn`, `statsmodels`, `joblib`, `streamlit`, `pytest` y `pytest-cov`.
 
 ```bash
 # 1. Crear y activar el entorno virtual (desde la raíz del repositorio)

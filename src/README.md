@@ -7,4 +7,4 @@ Código fuente del paquete `src`, ejecutable como `python -m src` (punto de entr
 - `src/evaluation/` — `metrics.py` (MAE, RMSE y MAPE zero-safe), `optimizer.py` (rejilla de modelos y selección por MAPE) y `pipeline.py` (entrenamiento, mejor modelo, reentrenado y smoke).
 - `src/ui/` — `app.py`, la GUI Streamlit de una página: carga, preprocesado, división, modelo, métricas y persistencia.
 
-`python -m src` necesita las dependencias de `requirements.txt` (`pandas`, `numpy`, `joblib` y `streamlit`).
+`python -m src` necesita las dependencias de `requirements.txt` (`pandas`, `numpy`, `scikit-learn`, `statsmodels`, `joblib` y `streamlit`).
