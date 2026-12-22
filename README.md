@@ -111,7 +111,7 @@ La rejilla compara 12 candidatos. Incluye `Naive`, `SeasonalNaive` (k = 1, 12 y 
 
 Con la ruta `.joblib` indicada puedes guardar el modelo actual (optimizado, entrenado o cargado), cargarlo de nuevo o reentrenarlo sobre los datos preprocesados. La metadata del modelo cargado se muestra en JSON.
 
-*Sin captura: descrito en texto.*
+![Guardar, cargar y reentrenar](docs/shared/assets/screenshots/app-us2-06-persistencia.png)
 
 ---
 
@@ -151,11 +151,13 @@ pytest --cov=src --cov-report=term-missing
 
 `pyproject.toml` fija `testpaths = ["tests"]`. Alcance actual de la suite:
 
+- `tests/test_cli.py`: flujo por consola (`src/cli.py`), imputación causal y validación de ventanas.
 - `tests/test_loader.py`: carga, conversión de tipos, previsualización y errores de CSV.
 - `tests/test_metrics.py`: MAE, RMSE y política zero-safe de MAPE.
-- `tests/test_models_forecast.py`: los cuatro modelos y el contrato de datos.
+- `tests/test_models_forecast.py`: los cuatro modelos iniciales (`Naive`, `SeasonalNaive`, `MovingAverage`, `LinearRegressor`) y el contrato de datos.
 - `tests/test_pipeline.py`: optimizador, persistencia, reentrenamiento y smoke del pipeline.
 - `tests/test_preprocessing.py`: estrategias de tratamiento de nulos y sus errores.
+- `tests/test_smoothing.py`: `ExponentialSmoothing`, persistencia, reentrenamiento y validación de `alpha`.
 - `tests/test_splitter.py`: división temporal por filas y por duración, y `parse_window_spec`.
 
 No hay pruebas automatizadas de la GUI Streamlit (`src/ui/app.py`).
@@ -164,7 +166,7 @@ No hay pruebas automatizadas de la GUI Streamlit (`src/ui/app.py`).
 
 ## Integración continua (CI)
 
-El flujo está definido en `.github/workflows/ci.yml` (GitHub Actions) y ya cuenta con una ejecución en verde registrada en el remoto (run `49946862786`, commit `6cc2eee`, Python 3.12.16: 38 tests aprobados y 62 % de cobertura total; ver `docs/memoria-5/chapters/03-flujo-ci.qmd`).
+El flujo está definido en `.github/workflows/ci.yml` (GitHub Actions). Su primera ejecución en verde registrada fue el run `49946862786` (commit `6cc2eee`, Python 3.12.16: 38 tests aprobados y 62 % de cobertura total; ver `docs/memoria-5/chapters/03-flujo-ci.qmd`), y tras la PR #27 la batería completa pasa **49 tests** en 8 ficheros (ver `docs/memoria-5/chapters/02-plan-de-pruebas.qmd`).
 
 **Disparadores:** push a `main` y `develop`, y pull requests hacia `main`.
 
@@ -193,6 +195,8 @@ La rama `main` está protegida por `.github/workflows/main-guard.yml`, que revie
 ├── requirements.txt
 ├── data/sample/          # CSV de demostración (cabecera + 200 filas)
 ├── src/
+│   ├── __main__.py       # Punto de entrada para `python -m src`
+│   ├── cli.py            # Flujo comparativo por consola (`python -m src.cli`)
 │   ├── data/             # loader.py, preprocessing.py, splitter.py
 │   ├── models/           # base.py, forecast_models.py, persistence.py
 │   ├── evaluation/       # metrics.py, optimizer.py, pipeline.py
