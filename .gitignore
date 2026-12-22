@@ -33,6 +33,7 @@ htmlcov/
 dist/
 build/
 .env
+*.joblib
 
 # OS & editor junk
 .DS_Store
