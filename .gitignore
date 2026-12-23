@@ -1,26 +1,19 @@
-# Quarto caches and rendered outputs
+# Quarto build outputs
 .quarto/
-**/.quarto/
 _book/
-docs/_book/
 _site/
-docs/_site/
 _freeze/
-docs/_freeze/
 *_files/
 *_cache/
 site_libs/
 search.json
-*.pdf
-*.html
+**/*.quarto_ipynb*
 *.typ
 !docs/_extensions/**/*.typ
 
-# Execution & Python artifacts
-**/*.quarto_ipynb*
+# Python
 __pycache__/
 *.py[cod]
-*$py.class
 .venv/
 venv/
 env/
@@ -35,16 +28,10 @@ build/
 .env
 *.joblib
 
-# OS & editor junk
+# OS & editor
 .DS_Store
 *~
 *.swp
 
-# Git worktrees
+# Worktrees
 .worktrees/
-
-# Internal session handoff logs & local credentials (never push to shared remote)
-_handoff/
-*.local.md
-docs/web-only/references/pdfs/
-docs/scrum/pdfs/
