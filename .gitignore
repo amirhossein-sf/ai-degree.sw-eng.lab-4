@@ -35,3 +35,7 @@ build/
 
 # Worktrees
 .worktrees/
+
+# Standalone PDFs shared with teammates
+docs/scrum/pdfs/
+docs/web-only/references/pdfs/
