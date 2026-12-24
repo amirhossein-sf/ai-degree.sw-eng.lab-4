@@ -1,27 +1,22 @@
 # Plan de Pruebas {#sec-plan-de-pruebas}
 
-El plan de pruebas de la Práctica 5 cubre el software del proyecto en `src/` con pruebas automatizadas en `tests/` ejecutadas con `pytest`, además de las comprobaciones manuales de la interfaz gráfica.
-
-::: {.callout-note}
-## Alcance del capítulo
-Se describe qué se prueba y con qué tipos de prueba, los resultados de ejecución disponibles y los fallos detectados, siguiendo lo que pide la guía.
-:::
+El plan de pruebas de la Práctica 5 cubre el software del proyecto en `src/` mediante una batería automatizada en `tests/` ejecutada con `pytest`, complementada con comprobaciones manuales de extremo a extremo sobre la interfaz gráfica (Streamlit) y la interfaz de línea de comandos (CLI).
 
 ## Descripción y tipos de prueba {#sec-tipos-prueba}
 
-::: {.callout-important}
-## Requisito oficial (L5-2a)
-La memoria debe incluir la **descripción y los tipos de pruebas** realizados.
-:::
+La batería automatizada se organiza en ocho ficheros, uno por módulo funcional del software, con **49 pruebas** en total. Se combinan dos niveles de prueba:
 
-La batería automatizada se organiza en ocho ficheros, uno por módulo del software, con 49 pruebas en total. Se distinguen dos tipos: pruebas unitarias, que aíslan una función o clase con datos conocidos, y pruebas de integración, que ejercitan varias piezas juntas (por ejemplo, el pipeline de evaluación de extremo a extremo o la ejecución de la CLI).
+- **Pruebas unitarias:** aíslan una función o clase con entradas controladas para verificar su contrato, casos límite y gestión explícita de errores (datos, métricas y modelos predictivos).
+- **Pruebas de integración:** ejercitan varios componentes de forma conjunta para validar el flujo completo entre capas (optimizador, persistencia, pipeline de evaluación y flujo por línea de comandos).
+
+Además, `pyproject.toml` registra el marcador `integration` para aislar pruebas que requieran servicios externos o bases de datos y ejecutarlas por separado cuando proceda, manteniendo la ejecución estándar rápida y determinista.
 
 | Fichero | Módulo bajo prueba | Tipo | Qué cubre | Pruebas |
 | :--- | :--- | :--- | :--- | :--- |
 | `test_cli.py` | `src/cli.py` | Integración | Flujo por línea de comandos (parámetros y modo interactivo), validación de argumentos y salida de métricas. | 5 |
 | `test_loader.py` | `src/data/loader.py` | Unitaria (datos) | Carga y validación del CSV de demanda, conversión de tipos, previsualización y errores de formato o archivo vacío. | 3 |
 | `test_metrics.py` | `src/evaluation/metrics.py` | Unitaria (métricas) | MAE, RMSE y MAPE *zero-safe* con valores conocidos, política de ceros y entradas inválidas. | 3 |
-| `test_models_forecast.py` | `src/models/forecast_models.py` | Unitaria (modelos) | Naive, SeasonalNaive, MovingAverage y LinearRegressor: predicción causal, contrato de salida (`Prediccion`, float64) y errores de contrato. | 6 |
+| `test_models_forecast.py` | `src/models/forecast_models.py` | Unitaria (modelos) | `Naive`, `SeasonalNaive`, `MovingAverage` y `LinearRegressor`: predicción causal, contrato de salida (`Prediccion`, `float64`) y errores de contrato. | 6 |
 | `test_pipeline.py` | `src/evaluation/` | Integración | *Optimizer*, persistencia y pipeline de evaluación de extremo a extremo. | 5 |
 | `test_preprocessing.py` | `src/data/preprocessing.py` | Unitaria (datos) | Estrategias de nulos (`drop`, `rolling_median`, `constant`), ventana y valor inválidos, orden cronológico y errores de preprocesado. | 10 |
 | `test_smoothing.py` | `src/models/forecast_models.py` | Unitaria (modelos) | `ExponentialSmoothing`: suavizado exponencial simple, validación de `alpha` y casos límite. | 6 |
@@ -29,7 +24,7 @@ La batería automatizada se organiza en ocho ficheros, uno por módulo del softw
 
 : Matriz de tipos de prueba automatizada {#tbl-matriz-pruebas tbl-colwidths="[20,20,14,38,8]"}
 
-Además de la batería automatizada, se comprueba manualmente el flujo completo de la US #2 en la interfaz gráfica, tanto el camino correcto como los errores de entrada que la aplicación debe mostrar sin traza de excepción.
+De forma complementaria, se comprueba manualmente el flujo completo de la US #2 en la interfaz gráfica, cubriendo tanto los casos positivos como los errores de entrada que la aplicación debe mostrar de forma controlada sin traza de excepción.
 
 | Caso | Pantalla o acción | Entrada | Resultado esperado | Evidencia |
 | :--- | :--- | :--- | :--- | :--- |
@@ -44,42 +39,28 @@ Además de la batería automatizada, se comprueba manualmente el flujo completo 
 
 : Casos de prueba manuales de la US #2 {#tbl-casos-manuales tbl-colwidths="[14,16,18,38,14]"}
 
-Los mensajes de los casos negativos los produce la validación de `src/data/loader.py` (`CSVLoadError`) y la interfaz los muestra con `st.error`, sin traza de excepción. Las figuras siguientes recogen evidencia gráfica del flujo en la interfaz gráfica (`docs/shared/assets/screenshots/`).
+Los mensajes de los casos negativos proceden de la validación en `src/data/loader.py` (`CSVLoadError`) y la interfaz los presenta mediante `st.error`, sin exponer trazas de excepción. Las figuras siguientes muestran evidencia gráfica del flujo en la interfaz Streamlit (`docs/shared/assets/screenshots/`).
 
 ![Evidencia GUI-1: carga y previsualización del CSV de demanda en Streamlit.](<../../shared/assets/screenshots/app-us2-01-carga.png>){#fig-app-us2-carga width=95%}
 
 ![Evidencia GUI-2 y persistencia: entrenamiento, métricas y guardado/recarga de modelos en Streamlit.](<../../shared/assets/screenshots/app-us2-06-persistencia.png>){#fig-app-us2-persistencia width=95%}
 
-::: {.callout-warning}
-## Trampa: la marca `integration`
-`pyproject.toml` registra el marcador `integration` para las pruebas que necesitan servicios externos o una base de datos. Se ejecutan por separado y no forman parte de la ejecución por defecto del equipo.
-:::
-
 ## Resultados de ejecución {#sec-resultados-ejecucion}
 
-::: {.callout-important}
-## Requisito oficial (L5-2b)
-La memoria debe incluir los **resultados de ejecución** de las pruebas.
-:::
+La primera ejecución verde del workflow en GitHub Actions corresponde al run [`49946862786`](https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4/actions/runs/49946862786) (`2026-12-17T01:01:49Z`, PR #26, commit `6cc2eee`, Python 3.12.16), que validó la batería base con **38 pruebas en verde** (`38 passed in 3.32s`) y una cobertura inicial del **62 %** (`TOTAL 954 365 62%`).
 
-La primera ejecución verde del workflow en GitHub Actions es el run [`49946862786`](https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4/actions/runs/49946862786), del 17 de diciembre de 2026 (`2026-12-17T01:01:49Z`), sobre el PR #26 y el commit `6cc2eee`, con conclusión `success` y Python 3.12.16 en el runner. La batería completa terminó con:
+Tras integrar la PR #27 (`ExponentialSmoothing`, rejilla ampliada a 12 candidatos e interfaz CLI), la batería completa alcanzó **49 pruebas en verde** y una cobertura total del **70 %** sobre `src/` (`TOTAL 1034 308 70%`), verificada con `pytest --cov=src --cov-report=term-missing`:
 
 ```text
-38 passed in 3.32s
+49 passed in 2.46s
+TOTAL                            1034    308    70%
 ```
 
-La cobertura de `src/` en esa ejecución fue del 62% (`TOTAL 954 365 62%`). La interfaz gráfica (`src/ui/app.py`, 190 sentencias) no está cubierta por las pruebas automatizadas (`0%`, líneas 7-267).
-
-
-Tras la integración de la PR #27 en `main` (incorporación de `ExponentialSmoothing`, ampliación de la rejilla a 12 candidatos e interfaz CLI), la verificación local completa con `pytest -v` el 21 de diciembre de 2026 pasó sin errores:
-
-```text
-49 passed in 17.84s
-```
+Por módulos, la lógica de negocio alcanza coberturas elevadas (`metrics.py` 100 %, `forecast_models.py` 98 %, `persistence.py` 95 %, `cli.py` y `pipeline.py` 91 %, `optimizer.py` 90 %, `splitter.py` 88 %, `base.py` 82 %, `loader.py` 76 %, `preprocessing.py` 74 %). La interfaz gráfica (`src/ui/app.py`, 192 sentencias) y el lanzador (`src/__main__.py`, 10 sentencias) quedan al 0 % en pruebas automatizadas y se verifican mediante pruebas manuales.
 
 ### Resultados de las pruebas manuales (Tarea #41) {#sec-resultados-manuales}
 
-El 21 de diciembre de 2026 se ejecutó manualmente el flujo completo de la aplicación sobre `data/sample/dataset_demo.csv` (200 filas, división `140` entrenamiento / `60` test) tanto en la interfaz gráfica (`python -m src`) como en la línea de comandos (`python -m src.cli`):
+El 21 de diciembre de 2026 se ejecutó manualmente el flujo completo sobre `data/sample/dataset_demo.csv` (200 filas, división `140` entrenamiento / `60` test) tanto en la interfaz gráfica (`python -m src`) como en la línea de comandos (`python -m src.cli`):
 
 | Caso | Interfaz | Acción / Entrada | Resultado obtenido | Estado |
 | :--- | :--- | :--- | :--- | :--- |
@@ -97,12 +78,7 @@ El 21 de diciembre de 2026 se ejecutó manualmente el flujo completo de la aplic
 
 ## Fallos detectados {#sec-fallos-detectados}
 
-::: {.callout-important}
-## Requisito oficial (L5-2c)
-La memoria debe incluir los **fallos detectados** en el software.
-:::
+Tanto la batería automatizada (`49 passed`) como la validación manual `MAN-1`–`MAN-9` finalizaron en verde sin excepciones no controladas. No obstante, durante el desarrollo y la revisión del sprint se detectaron y documentaron dos incidencias reales:
 
-En el primer run verde (`49946862786`) las 38 pruebas pasaron sin fallos, y tras la ampliación a 49 pruebas (PR #27) y la ejecución manual completa de la Tarea #41 (`MAN-1`–`MAN-9`, 21 de diciembre de 2026) todos los casos pasaron sin excepciones no controladas. No obstante, durante el desarrollo y la revisión del sprint se detectaron y registraron dos incidencias reales:
-
-1. **Desajuste de estado en la interfaz gráfica (UX):** durante la revisión manual de la PR #25 (`src/ui/app.py`, documentado en @sec-ind-nicolas), modificar los tamaños de la división *train/test* (por ejemplo, de `140/60` a `150/50`) sin reentrenar el modelo provocaba un desajuste de longitudes; se registró como incidencia no crítica con propuesta de validación guiada al usuario.
-2. **Dependencias faltantes detectadas por CI:** durante la revisión del entorno (documentado en @sec-ind-miguel), la ejecución automática detectó la ausencia de `scikit-learn`/`statsmodels` declarados antes de actualizar `requirements.txt` (PR #27 y PR #30), quedando resuelto con la declaración explícita de las 8 dependencias y verificado en verde en GitHub Actions.
+1. **Desajuste de estado en la interfaz gráfica (UX):** durante la revisión manual de la PR #25 (`src/ui/app.py`, detallado en @sec-ind-nicolas), modificar los tamaños de la división *train/test* (por ejemplo, de `140/60` a `150/50`) sin reentrenar el modelo provocaba un desajuste de longitudes; se registró como incidencia no crítica con propuesta de validación guiada al usuario.
+2. **Dependencias faltantes detectadas por CI:** durante la verificación del entorno (detallado en @sec-ind-miguel), la ejecución automática evidenció que faltaban dependencias declaradas (`scikit-learn` / `statsmodels`) antes de completar `requirements.txt` (PR #27 y PR #30), quedando resuelto con la declaración explícita de las 8 dependencias y verificado en verde en GitHub Actions.

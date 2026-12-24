@@ -1,45 +1,45 @@
 ## Amirhossein Saeidifar {#sec-ind-amirhossein}
 
-Scrum Master del Grupo L en la Práctica 5 (roles en @sec-roles).
+Scrum Master y Developer del Grupo L en la Práctica 5 (roles en @sec-roles).
 
 ### a) Tareas de Taiga
 
-Tareas propias en Taiga, todas cerradas durante el Sprint de Práctica 5 (@fig-taiga-p5-taskboard).
+Tareas propias en Taiga cerradas durante el Sprint de Práctica 5 (@fig-taiga-p5-taskboard).
 
 | ID | Título | Estado | Evidencia |
 | :--- | :--- | :--- | :--- |
-| #30 | Implementar módulo de métricas de evaluación (MAE, RMSE y MAPE) | Closed | PR #26 (CI/Pytest), Taiga |
-| #31 | Implementar Modelo Predictivo 1 (Regresión Lineal en scikit-learn) | Closed | PR #27 (US #2 producto), Taiga |
+| #30 | Implementar módulo de métricas de evaluación (MAE, RMSE y MAPE) | Closed | `src/evaluation/metrics.py`, PR #25, Taiga |
+| #31 | Implementar Modelo Predictivo 1 (Regresión Lineal en scikit-learn) | Closed | `src/models/forecast_models.py`, PR #25, Taiga |
 | #37 | Definir plan de pruebas funcionales (casos positivos y negativos) | Closed | `docs/memoria-5/chapters/02-plan-de-pruebas.qmd`, PR #26 |
-| #38 | Implementar pruebas automatizadas con Pytest para carga CSV | Closed | `tests/test_cli.py`, PR #27, PR #29 |
-| #39 | Implementar pruebas automatizadas con Pytest para modelos y persistencia | Closed | `tests/test_smoothing.py`, PR #27 |
+| #38 | Implementar pruebas automatizadas con Pytest para carga CSV | Closed | `tests/test_loader.py`, `tests/test_cli.py`, PR #26, PR #27 |
+| #39 | Implementar pruebas automatizadas con Pytest para modelos y persistencia | Closed | `tests/test_models_forecast.py`, `tests/test_pipeline.py`, `tests/test_smoothing.py`, PR #26, PR #27 |
 | #40 | Configurar workflow de CI en GitHub Actions (push/PR a main) | Closed | `.github/workflows/ci.yml`, PR #26 |
 
 : Tareas realizadas en Taiga, Práctica 5 {#tbl-tareas-amirhossein-p5}
 
-![Tablero de la Sprint Práctica 5 en Taiga (capturado antes del cierre).](<../../shared/assets/screenshots/taiga-p5-taskboard.png>){#fig-taiga-p5-taskboard width=100%}
+![Tablero del Sprint Práctica 5 en Taiga.](<../../shared/assets/screenshots/taiga-p5-taskboard.png>){#fig-taiga-p5-taskboard width=100%}
 
-La tarea #18 ("Desglose de la historia en el Sprint Backlog e inicio del Sprint", US #2) quedó en `Needs Info` al cierre del sprint; se dejó abierta deliberadamente y no se asumió como propia.
+La tarea #18 («Desglose de la historia en el Sprint Backlog e inicio del Sprint», US #2) permaneció abierta en estado `Needs Info` al cierre del sprint.
 
 ### b) Aspectos del Desarrollo Abordados
 
-- **Scrum Master y gobernanza del sprint:** facilitación de la planificación y seguimiento del sprint de Práctica 5 (Sprint 119, 12–22 de diciembre), registro de estados en Taiga y actualización del calendario de eventos en `docs/memoria-5/chapters/01-uso-scrum.qmd`.
-- **QA Gatekeeper y revisión de Pull Requests:** revisión y aprobación de la PR #33 (sección individual de Saeed para Práctica 4, reubicada a `docs/memoria-4/`), cierre de la PR #28 como duplicada/supersedida por #33, y seguimiento de la fusión de las PRs #25–#32 como parte del cierre de la entrega.
-- **Configuración de CI:** verificación local del workflow `.github/workflows/ci.yml` (4 fases: `compileall src`, `pytest --cov=src --cov-report=term-missing`), revisión del primer run verde (38 pruebas, cobertura 62 %) y seguimiento de los runs sucesivos en verde sobre `main`.
-- **Higiene del repositorio:** revisión local del `.gitignore` (eliminación de reglas redundantes y over-broad, conservación de las carpetas de PDF compartidas ignoradas) en dos commits locales aún sin push (`660a7ba`, `8d05b4e`).
-- **Auditoría del estado de entrega:** lectura del guion oficial de Práctica 5 y comparación con el estado de `docs/memoria-5/` (sección 7 de este informe: vacíos pendientes, capturas no incrustadas, estados de eventos desactualizados).
+- **Scrum Master y gobernanza del sprint:** facilitación del Sprint 119 (12–22 de diciembre), actualización de estados en Taiga, cierre formal del sprint y consolidación de evidencias en `docs/memoria-5/chapters/01-uso-scrum.qmd`.
+- **Revisión de Pull Requests y control de calidad:** revisión y aprobación de la PR #33 (sección individual de Saeed para la Práctica 4, reubicada en `docs/memoria-4/`), cierre de la PR #28 como supersedida por #33 y seguimiento de la integración de las PRs #25–#32.
+- **Configuración de integración continua (CI):** puesta en marcha y verificación del workflow `.github/workflows/ci.yml` (`compileall src`, `pytest --cov=src --cov-report=term-missing`), validación del primer run verde (`49946862786`, 38 pruebas, 62 % de cobertura) y verificación posterior tras ampliar la batería a 49 pruebas (70 % de cobertura).
+- **Higiene del repositorio:** revisión de `.gitignore` (eliminación de reglas redundantes y demasiado amplias, manteniendo ignoradas las carpetas de PDF compartidas) en los commits `660a7ba`, `8d05b4e` y `a67f237`, además de la publicación en abierto del repositorio para evaluación.
+- **Revisión final de calidad:** comprobación del cumplimiento de todos los apartados de la memoria de la Práctica 5, coherencia de métricas, capturas integradas y compilación final de los entregables PDF.
 
 ### c) Aprendizajes Obtenidos
 
-- Separar estrictamente Taiga (producto/Scrum) de GitHub Issues (documentación académica) evita desfase de seguimiento entre herramientas.
-- El QA gatekeeper no debe fusionar sin revisión local: verificar en `.venv` (`compileall`, `pytest`, `check-ci-workflow.py`) antes de aprobar reduce la fricción en `main`.
-- Un sprint con dailies incompletas (wiki sin filas entre el 10 y el 16 de diciembre) genera incertidumbre sobre el estado real de las tareas al cierre.
-- La revisión de la sección individual de cada miembro debe hacerse antes de cerrar el sprint: una sección vacía (la propia, en este caso) bloquea el requisito L5-4 de la guía.
+- Mantener estrictamente separados Taiga (seguimiento del producto y Scrum) y GitHub Issues (documentación académica) evita duplicidades y desajustes entre herramientas.
+- Verificar en local (`compileall`, `pytest --cov=src`, `scripts/check-ci-workflow.py`) antes de aprobar y fusionar Pull Requests reduce incidencias en `main` y acelera la integración.
+- Dejar días sin registro en la wiki de *Daily Scrum* dificulta reconstruir el estado intermedio al final del sprint; la constancia diaria, aunque sea con tres líneas breves, aporta mucha más claridad que un cierre consolidado al final.
+- Revisar las secciones individuales y las capturas de Taiga antes del cierre del sprint evita bloqueos de última hora en la entrega.
 
 ### d) Desempeño del Rol de Scrum Master
 
-- **Planificación y facilidad de la Sprint 119:** objetivo del sprint registrado al inicio del DAILY SCRUM wiki de Taiga; registro de los US #2, #7 y #20 con sus puntos (14, 4 y 10).
-- **Seguimiento y dailies:** las dailies del 16 al 22 de diciembre no se registraron en el wiki (v20 sin nuevas filas desde el 16/12); se documentó el hueque con exactitud sin rellenarlo a posteriori.
-- **Cierre y bloqueadores:** tarea #18 en `Needs Info` (US #2) dejada abierta con nota en Taiga; PR #33 aprobada y fusionada, PR #28 cerrada como supersedida; los bloqueadores se comunicaron al equipo vía comentarios con `@`-mención en GitHub y Taiga.
-- **Evidence:** el tablero y la wiki de Taiga se capturaron antes del cierre del sprint (`taiga-p5-taskboard.png`, `taiga-wiki-dailies.png`) para conservar el estado tras el cierre, en que Taiga conserva el registro pero las capturas dejan de estar disponibles.
-- **Resultado del sprint:** 27 de 28 tareas cerradas, 14 de 28 puntos completados, US #7 y US #20 con flag cerrado aunque sin estado finalizado en la vista de estado; US #2 permanece "In progress".
+- **Planificación y facilitación del Sprint 119:** registro del *Sprint Goal* en la cabecera de la wiki `DAILY SCRUM` de Taiga y organización de las US #2, #7 y #20 con sus puntos (14, 4 y 10; 28 puntos totales).
+- **Seguimiento y *Daily Scrums*:** las sesiones entre el 16 y el 22 de diciembre no quedaron registradas día a día en la wiki (la v21 recoge la entrada del `2026-12-16` y la fila de cierre del `2026-12-24`); se dejó constancia del hueco como punto de mejora para futuros sprints.
+- **Gestión de bloqueos y cierre:** la tarea #18 en `Needs Info` (US #2) se dejó abierta sin forzar su cierre; se resolvió el solapamiento de las PRs #28 y #33 mediante comentarios con mención `@` en GitHub y se cerraron formalmente las US #7 y #20 (`Done`).
+- **Evidencias:** el tablero, la wiki y el cierre formal del sprint se capturaron en `taiga-p5-taskboard.png`, `taiga-p5-wiki-dailies.png` y `taiga-p5-sprint-closed.png` para garantizar la trazabilidad completa tras el cierre en Taiga.
+- **Resultado del sprint:** 27 de 28 tareas cerradas y 14 de 28 puntos completados; US #7 y US #20 en `Done`, y US #2 en `In progress` por la tarea #18 abierta.

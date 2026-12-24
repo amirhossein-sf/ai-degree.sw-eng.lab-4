@@ -1,58 +1,38 @@
 # Aplicación de la Metodología Scrum {#sec-uso-scrum}
 
-Este capítulo documenta cómo el Grupo L aplicó Scrum durante el Sprint 119 de la Práctica 5 (`12/12`–`22/12`), con Taiga como fuente única de verdad del producto y con la memoria académica gestionada en GitHub.
-
-::: {.callout-note}
-## Alcance del capítulo
-Se describen los cuatro elementos que la guía pide: los roles de todos los integrantes, los eventos Scrum con su calendario, ejemplos de problemas encontrados con su solución y el listado de artefactos generados.
-:::
+Este capítulo documenta cómo el Grupo L aplicó Scrum durante el Sprint 119 de la Práctica 5 (`12/12`–`22/12`), con Taiga como fuente única de verdad del producto y GitHub como soporte del control de versiones y la documentación técnica.
 
 ## Roles del equipo {#sec-roles}
 
-::: {.callout-important}
-## Requisito oficial (L5-1a)
-La memoria debe incluir los **roles de todos los integrantes** del grupo.
-:::
+El marco Scrum distribuye las responsabilidades entre tres figuras: el *Product Owner*, que maximiza el valor del producto y prioriza el *Product Backlog*; el *Scrum Master*, que asegura la correcta aplicación del proceso y elimina impedimentos; y los *Developers*, que construyen, prueban e integran el incremento en cada iteración. En la Práctica 5 los cuatro estudiantes actúan como *Developers* y uno de ellos asume además el rol de *Scrum Master*, mientras que el profesor ejerce de *Product Owner*.
 
 | Integrante | Rol Scrum | Responsabilidad en el Sprint 119 |
 | :--- | :--- | :--- |
-| **Álvaro Vázquez Álvarez** (profesor) | Product Owner | Ordena el Product Backlog, aclara las dudas de las historias y acepta el incremento en la Sprint Review. |
-| **Amirhossein Saeidifar** | Scrum Master | Facilita los eventos, protege la Definition of Done y custodia el repositorio y la documentación de la entrega. |
-| **Miguel Rodríguez Couso** | Developer · diseño | Carga y validación de datos, preprocesado, división temporal y diseño del incremento. |
-| **Nicolás Pintos González** | Developer · UX | Interfaz de usuario de la aplicación y experiencia de uso del flujo de previsión. |
-| **Saeed O. S. Rusrus** | Developer · frontend | Interfaz gráfica (Streamlit), presentación de resultados y apoyo a la integración. |
+| **Álvaro Vázquez Álvarez** (profesor) | Product Owner | Ordena el *Product Backlog*, aclara criterios de aceptación y evalúa el incremento entregado. |
+| **Amirhossein Saeidifar** | Scrum Master y Developer | Facilita los eventos, protege la *Definition of Done*, configura el flujo de CI, desarrolla pruebas y custodia el repositorio y la entrega. |
+| **Miguel Rodríguez Couso** | Developer · diseño | Validación de datos, pruebas manuales de extremo a extremo, verificación del entorno y diseño del incremento. |
+| **Nicolás Pintos González** | Developer · UX | Segundo modelo predictivo (`ExponentialSmoothing`), interfaz CLI, evaluación con datos reales, UX y documentación técnica. |
+| **Saeed O. S. Rusrus** | Developer · frontend | Interfaz gráfica (Streamlit), verificación de PRs en local y apoyo a la integración. |
 
-: Roles del Grupo L en la Práctica 5 {#tbl-roles tbl-colwidths="[26,18,56]"}
-
-El Product Owner es el profesor de la asignatura; el resto de roles los asume el propio grupo. La asignación es la misma que se acordó al abrir la Práctica 5.
+: Roles del Grupo L en la Práctica 5 {#tbl-roles tbl-colwidths="[26,20,54]"}
 
 ## Eventos Scrum y calendario {#sec-eventos}
 
-::: {.callout-important}
-## Requisito oficial (L5-1b)
-La memoria debe explicar **cómo se aplicaron los eventos Scrum** e incluir su **calendario**.
-:::
+El Sprint 119 se planificó con una ventana de diez días (`12/12`–`22/12`), cerrándose formalmente en Taiga el `2026-12-24` dentro del plazo de entrega ampliado hasta el `2026-12-26 23:59`. Cada evento cumple una función concreta dentro del ciclo iterativo:
+
+- **Sprint Planning:** al inicio del sprint se revisaron las historias prioritarias del *Product Backlog* (`US #2`, `US #20` y `US #7`, sumando 28 puntos), se acordó el *Sprint Goal* y se desglosó el trabajo en tareas técnicas (`#30`–`#46`) asignadas en el *Sprint Backlog*. Dado que Taiga no dispone de un campo dedicado para el *Sprint Goal*, el objetivo se registró de forma visible en la cabecera de la wiki `DAILY SCRUM` del proyecto (versión 21).
+- **Daily Scrum:** reunión breve de sincronización (15 minutos) orientada a inspeccionar el avance hacia el objetivo del sprint y detectar bloqueos tempranos, siguiendo un formato conciso de tres puntos (*hecho / siguiente / bloqueos*) registrado en la wiki `DAILY SCRUM` de Taiga.
+- **Sprint Review:** inspección del incremento completado al final de la iteración frente a los criterios de aceptación de las historias comprometidas: código integrado en `main` mediante Pull Requests (`#25`–`#33`), batería de pruebas automatizadas en verde y documentación técnica actualizada (`US #7` y `US #20` en `Done`; `US #2` en `In progress` por la tarea `#18`).
+- **Sprint Retrospective:** revisión del funcionamiento del equipo, herramientas y acuerdos de trabajo para consolidar mejoras de proceso y cerrar formalmente el sprint en Taiga.
 
 | Evento Scrum | Fecha(s) | Estado | Registro y resultado |
 | :--- | :--- | :--- | :--- |
-| **Sprint Planning** | `2026-12-12` | Celebrada | Apertura del Sprint 119 y selección del Sprint Backlog en Taiga (US #2, #20 y #7; tareas #30–#46). |
-| **Daily Scrum** | Desde `2026-12-16` | Cerrado | Registro en la wiki `DAILY SCRUM` de Taiga (v21): fila del `2026-12-16` y cierre del `2026-12-24` (documentado a posteriori). |
-| **Sprint Review** | `2026-12-21` / cierre `2026-12-24` | Cerrado | Incremento integrado en `main` (PRs #25–#33) con CI en verde; US #7 y #20 en `Done`, US #2 en `In progress` (tarea #18 en `Needs Info`). |
-| **Retrospectiva** | `2026-12-22` / cierre `2026-12-24` | Cerrado | Cierre formal del Sprint 119 en Taiga (14/28 pts completados, 27/28 tareas cerradas; @fig-taiga-p5-sprint-closed). |
+| **Sprint Planning** | `2026-12-12` | Celebrada | Apertura del Sprint 119 y selección del *Sprint Backlog* en Taiga (`US #2`, `#20` y `#7`; tareas `#30`–`#46`). |
+| **Daily Scrum** | Desde `2026-12-16` | Cerrado | Registro en la wiki `DAILY SCRUM` de Taiga (v21): entrada del `2026-12-16` y consolidación de cierre el `2026-12-24`. |
+| **Sprint Review** | `2026-12-21` / cierre `2026-12-24` | Cerrado | Incremento integrado en `main` (PRs `#25`–`#33`) con CI en verde; `US #7` y `#20` en `Done`, `US #2` en `In progress`. |
+| **Retrospectiva** | `2026-12-22` / cierre `2026-12-24` | Cerrado | Cierre formal del Sprint 119 en Taiga (`14/28` puntos completados, `27/28` tareas cerradas; @fig-taiga-p5-sprint-closed). |
 
 : Calendario de eventos del Sprint 119 {#tbl-calendario-scrum tbl-colwidths="[20,20,12,48]"}
-
-El sprint mantiene la cadencia de dos semanas (`12/12`–`22/12`), con cierre formal registrado en Taiga el `2026-12-24` (documentado a posteriori) dentro del plazo ampliado por el profesor hasta el `2026-12-26 23:59`.
-
-::: {.callout-warning}
-## Trampa ya encontrada: el Sprint Goal
-Taiga no tiene un campo propio de *Sprint Goal*. El objetivo del Sprint 119 se registra en la cabecera de la wiki `DAILY SCRUM` del proyecto (versión 21), no en la configuración del sprint.
-:::
-
-::: {.callout-tip}
-## Cómo consultar la evidencia
-En Taiga, el **Taskboard** muestra las tarjetas del sprint, la **Wiki → DAILY SCRUM** guarda el registro diario y el **Backlog** lista las historias (`#2`, `#20`, `#7`) con sus puntos.
-:::
 
 ![Registro de la wiki `DAILY SCRUM` en Taiga (versión 21) con el Sprint Goal y la fila de cierre del Sprint 119.](<../../shared/assets/screenshots/taiga-p5-wiki-dailies.png>){#fig-taiga-p5-wiki-dailies width=100%}
 
@@ -60,34 +40,24 @@ En Taiga, el **Taskboard** muestra las tarjetas del sprint, la **Wiki → DAILY 
 
 ## Problemas encontrados y soluciones {#sec-problemas}
 
-::: {.callout-important}
-## Requisito oficial (L5-1c)
-La memoria debe incluir **ejemplos de problemas encontrados y sus soluciones**.
-:::
-
 | Problema | Evidencia | Solución aplicada en el Sprint 119 |
 | :--- | :--- | :--- |
-| Pull Requests acumuladas sin revisar al cerrar el Sprint 1: seis abiertas (`#5`, `#18`, `#19`, `#20`, `#21`, `#22`). | Retrospectiva en la wiki de Taiga. | Revisión diaria de PR y regla de no cerrar tarjeta sin PR revisada y fusionada (tarea #36, *revisar las PRs*). |
-| Desajuste Taiga/GitHub: tarjetas pasadas a `CLOSED` antes de fusionar su PR, saltándose parte de la Definition of Done. | Retrospectiva en la wiki de Taiga. | Se respeta la DoD: ninguna tarjeta pasa a `CLOSED` hasta que su PR está revisada y fusionada. |
-| Verificación del código lenta y manual, sin pruebas automáticas ni `requirements.txt`. | Retrospectiva en la wiki de Taiga; tarea #21 (*requirements.txt*). | Batería `pytest` de 38 pruebas en 6 módulos, workflow `.github/workflows/ci.yml` y tarea #40 ampliada con `pytest-cov`, `compileall` y cobertura. |
-| Mala estimación de la disponibilidad real (exámenes y otras asignaturas): el trabajo se concentró al final. | Retrospectiva en la wiki de Taiga. | Reparto de tareas desde el inicio del sprint con hitos intermedios. |
-| Base del repositorio desactualizada para la Práctica 5: la PR `#25` seguía sin fusionar. | PR `#25`. | Merge de `feat/lab4-memoria` en `feat/lab5-ci-pytest` (`2910d44`) antes de empezar el trabajo del sprint. |
+| Pull Requests acumuladas sin revisar al cerrar el Sprint 1: seis abiertas (`#5`, `#18`, `#19`, `#20`, `#21`, `#22`). | Retrospectiva en la wiki de Taiga. | Revisión sistemática de PRs y regla de no cerrar tarjeta sin PR revisada y fusionada (tarea `#36`, *revisar las PRs*). |
+| Desajuste Taiga/GitHub: tarjetas pasadas a `CLOSED` antes de fusionar su PR, saltándose parte de la *Definition of Done*. | Retrospectiva en la wiki de Taiga. | Aplicación estricta de la DoD: ninguna tarjeta pasa a `CLOSED` hasta que su PR está revisada, en verde en CI y fusionada en `main`. |
+| Verificación del código lenta y manual, sin pruebas automáticas ni `requirements.txt` completo. | Retrospectiva en la wiki de Taiga; tarea `#21` (`requirements.txt`). | Batería `pytest` (inicialmente 38 pruebas en 6 módulos, ampliada a 49 pruebas en 8 módulos) y workflow `.github/workflows/ci.yml` con `compileall`, `pytest-cov` y cobertura automática. |
+| Baja regularidad en el registro diario de *Daily Scrums* y concentración de carga por exámenes. | Wiki `DAILY SCRUM` (v21) y retrospectiva. | Reparto temprano de tareas con hitos intermedios y consolidación trazable del cierre del sprint sin alterar fechas históricas. |
+| Base del repositorio desactualizada al abrir la Práctica 5: la PR `#25` seguía sin fusionar. | PR `#25`. | Integración previa de `feat/lab4-memoria` en `feat/lab5-ci-pytest` (`2910d44`) antes de desarrollar la canalización de CI. |
 
 : Problemas del proyecto y soluciones {#tbl-problemas-scrum tbl-colwidths="[34,20,46]"}
 
 ## Artefactos Scrum generados {#sec-artefactos}
 
-::: {.callout-important}
-## Requisito oficial (L5-1d)
-La memoria debe incluir el **listado de artefactos Scrum** generados.
-:::
-
 | Artefacto | Ubicación | Contenido en el Sprint 119 |
 | :--- | :--- | :--- |
-| **Product Backlog** | Taiga | Historias priorizadas del producto; en el sprint, US #2 (14 pts), #20 (10 pts) y #7 (4 pts; total 28 pts). |
-| **Sprint Backlog** | Taiga | Tareas #30–#46 del Sprint 119 (cerradas) más la tarea #18 (abierta en `Needs Info`), cubriendo diseño, UX, interfaz, pruebas, CI y documentación. |
-| **Incremento** | GitHub (`main`) | Código de `src/`, batería de `tests/` y workflow `.github/workflows/ci.yml`. |
-| **Definition of Done** | Acuerdo del equipo | Una tarjeta solo pasa a `CLOSED` cuando su PR está revisada y fusionada. |
-| **Burndown** | Taiga | Seguimiento del trabajo restante del sprint en el tablero (captura `taiga-p5-taskboard.png`, `2026-12-16`). |
+| **Product Backlog** | Taiga | Historias priorizadas del producto; comprometidas en el sprint: `US #2` (14 pts), `US #20` (10 pts) y `US #7` (4 pts; total 28 pts). |
+| **Sprint Backlog** | Taiga | Tareas `#30`–`#46` cerradas en el Sprint 119 más la tarea `#18` abierta en `Needs Info`, cubriendo diseño, UX, interfaz, pruebas, CI y documentación. |
+| **Incremento** | GitHub (`main`) | Código en `src/` (incluyendo `ExponentialSmoothing` y `src/cli.py`), batería de 49 pruebas en `tests/`, workflow `.github/workflows/ci.yml` y `README.md` actualizado. |
+| **Definition of Done** | Acuerdo del equipo | Código en rama dedicada, compilación limpia (`compileall`), batería `pytest` y CI en verde, PR revisada y fusionada en `main`, y tarjeta cerrada en Taiga. |
+| **Burndown y Taskboard** | Taiga | Seguimiento visual del trabajo restante y del estado de tarjetas del sprint (@fig-taiga-p5-taskboard y @fig-taiga-p5-sprint-closed). |
 
 : Artefactos Scrum del Sprint 119 {#tbl-artefactos-scrum tbl-colwidths="[22,18,60]"}

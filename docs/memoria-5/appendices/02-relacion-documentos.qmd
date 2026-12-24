@@ -21,7 +21,7 @@ Este anexo indexa los documentos y artefactos que respaldan la memoria: la entre
 | `#40` | Tarea de CI | Ampliada con `pytest-cov`, `compileall` y evidencia de cobertura. |
 | `#36` | Tarea de revisión | Revisión de Pull Requests. |
 | `#21` | Tarea de repositorio | `requirements.txt`. |
-| Wiki `DAILY SCRUM` | Registro diario | Versión 21: Sprint Goal, fila del `2026-12-16` y cierre del `2026-12-24` (documentado a posteriori). |
+| Wiki `DAILY SCRUM` | Registro diario | Versión 21: Sprint Goal, fila del `2026-12-16` y fila de cierre del `2026-12-24`. |
 
 : Referencias del tablero {#tbl-relacion-taiga tbl-colwidths="[20,28,52]"}
 
