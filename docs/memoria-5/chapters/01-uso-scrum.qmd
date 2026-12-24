@@ -35,24 +35,28 @@ La memoria debe explicar **cómo se aplicaron los eventos Scrum** e incluir su *
 
 | Evento Scrum | Fecha(s) | Estado | Registro y resultado |
 | :--- | :--- | :--- | :--- |
-| **Sprint Planning** | `2026-12-12` | Celebrada | Apertura del Sprint 119 y selección del Sprint Backlog en Taiga (US #2, #20 y #7; tareas #30–#41). |
-| **Daily Scrum** | Desde `2026-12-16`, diario (15 min) | En curso | Tres líneas por sesión (*hecho / siguiente / bloqueos*) en la wiki `Daily Scrums` de Taiga; la fila del `2026-12-16` está registrada. |
-| **Sprint Review** | `2026-12-21` | Programada | Presentación del incremento al Product Owner. |
-| **Retrospectiva** | `2026-12-22` | Programada | Cierre del sprint y acuerdos de mejora. |
+| **Sprint Planning** | `2026-12-12` | Celebrada | Apertura del Sprint 119 y selección del Sprint Backlog en Taiga (US #2, #20 y #7; tareas #30–#46). |
+| **Daily Scrum** | Desde `2026-12-16` | Cerrado | Registro en la wiki `DAILY SCRUM` de Taiga (v21): fila del `2026-12-16` y cierre del `2026-12-24` (documentado a posteriori). |
+| **Sprint Review** | `2026-12-21` / cierre `2026-12-24` | Cerrado | Incremento integrado en `main` (PRs #25–#33) con CI en verde; US #7 y #20 en `Done`, US #2 en `In progress` (tarea #18 en `Needs Info`). |
+| **Retrospectiva** | `2026-12-22` / cierre `2026-12-24` | Cerrado | Cierre formal del Sprint 119 en Taiga (14/28 pts completados, 27/28 tareas cerradas; @fig-taiga-p5-sprint-closed). |
 
 : Calendario de eventos del Sprint 119 {#tbl-calendario-scrum tbl-colwidths="[20,20,12,48]"}
 
-El sprint mantiene la cadencia de dos semanas: se abrió el `12/12` y cierra el `22/12`, el mismo día de entrega de la memoria. Las dailies se registran desde el `16/12`, fecha de la primera fila anotada en la wiki de Taiga.
+El sprint mantiene la cadencia de dos semanas (`12/12`–`22/12`), con cierre formal registrado en Taiga el `2026-12-24` (documentado a posteriori) dentro del plazo ampliado por el profesor hasta el `2026-12-26 23:59`.
 
 ::: {.callout-warning}
 ## Trampa ya encontrada: el Sprint Goal
-Taiga no tiene un campo propio de *Sprint Goal*. El objetivo del Sprint 119 se registra en la cabecera de la wiki `DAILY SCRUM` del proyecto (versión 20), no en la configuración del sprint.
+Taiga no tiene un campo propio de *Sprint Goal*. El objetivo del Sprint 119 se registra en la cabecera de la wiki `DAILY SCRUM` del proyecto (versión 21), no en la configuración del sprint.
 :::
 
 ::: {.callout-tip}
 ## Cómo consultar la evidencia
-En Taiga, el **Taskboard** muestra las tarjetas del sprint, la **Wiki → Daily Scrums** guarda el registro diario y el **Backlog** lista las historias (`#2`, `#20`, `#7`) con sus puntos. Las capturas del tablero están en `docs/shared/assets/screenshots/taiga-p5-taskboard.png`.
+En Taiga, el **Taskboard** muestra las tarjetas del sprint, la **Wiki → DAILY SCRUM** guarda el registro diario y el **Backlog** lista las historias (`#2`, `#20`, `#7`) con sus puntos.
 :::
+
+![Registro de la wiki `DAILY SCRUM` en Taiga (versión 21) con el Sprint Goal y la fila de cierre del Sprint 119.](<../../shared/assets/screenshots/taiga-p5-wiki-dailies.png>){#fig-taiga-p5-wiki-dailies width=100%}
+
+![Cierre formal del Sprint Práctica 5 en Taiga (14/28 puntos completados, 27/28 tareas cerradas).](<../../shared/assets/screenshots/taiga-p5-sprint-closed.png>){#fig-taiga-p5-sprint-closed width=100%}
 
 ## Problemas encontrados y soluciones {#sec-problemas}
 
@@ -80,8 +84,8 @@ La memoria debe incluir el **listado de artefactos Scrum** generados.
 
 | Artefacto | Ubicación | Contenido en el Sprint 119 |
 | :--- | :--- | :--- |
-| **Product Backlog** | Taiga | Historias priorizadas del producto; en el sprint, US #2 (14 pts), #20 (10 pts) y #7 (28 pts). |
-| **Sprint Backlog** | Taiga | Tareas #30–#41 del Sprint 119, con las tareas de diseño, UX, interfaz, pruebas y CI. |
+| **Product Backlog** | Taiga | Historias priorizadas del producto; en el sprint, US #2 (14 pts), #20 (10 pts) y #7 (4 pts; total 28 pts). |
+| **Sprint Backlog** | Taiga | Tareas #30–#46 del Sprint 119 (cerradas) más la tarea #18 (abierta en `Needs Info`), cubriendo diseño, UX, interfaz, pruebas, CI y documentación. |
 | **Incremento** | GitHub (`main`) | Código de `src/`, batería de `tests/` y workflow `.github/workflows/ci.yml`. |
 | **Definition of Done** | Acuerdo del equipo | Una tarjeta solo pasa a `CLOSED` cuando su PR está revisada y fusionada. |
 | **Burndown** | Taiga | Seguimiento del trabajo restante del sprint en el tablero (captura `taiga-p5-taskboard.png`, `2026-12-16`). |

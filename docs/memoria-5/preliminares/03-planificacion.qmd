@@ -16,13 +16,13 @@ La planificación de la Práctica 5 se apoya en el calendario del Sprint 119 y e
 
 ## Ventana del sprint y entrega
 
-- **Sprint 119:** del `12/12` al `22/12` (dos semanas), en paralelo con la elaboración de la memoria.
-- **Entrega común de la memoria:** `2026-12-22` a las 23:59 en Aula Virtual, con independencia de que el incremento termine antes.
+- **Sprint 119:** del `12/12` al `22/12` (dos semanas), con cierre formal en Taiga el `2026-12-24`, en paralelo con la elaboración de la memoria.
+- **Entrega común de la memoria:** plazo original `2026-12-22` a las 23:59, ampliado por el profesor hasta el `2026-12-26` a las 23:59 en Aula Virtual.
 
 ## Restricciones
 
 - Grupo de cuatro integrantes, con los roles de Scrum repartidos según @sec-descripcion-grupo y explicados en @sec-uso-scrum con el detalle de cada rol.
 - Gestión del trabajo en **Taiga** (Product Backlog, Sprint Backlog y taskboard) e integración obligatoria con **Git** y **GitHub** mediante Pull Requests hacia `main`.
-- Fecha límite de entrega: `2026-12-22` a las 23:59.
+- Fecha límite de entrega ampliada: `2026-12-26` a las 23:59.
 
 La EDT completa, el diagrama de Gantt, la asignación de recursos y la estimación de costes no aplican a esta práctica de curso.

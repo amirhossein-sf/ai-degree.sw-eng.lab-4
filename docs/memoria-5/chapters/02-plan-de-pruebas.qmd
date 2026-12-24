@@ -44,7 +44,11 @@ Además de la batería automatizada, se comprueba manualmente el flujo completo 
 
 : Casos de prueba manuales de la US #2 {#tbl-casos-manuales tbl-colwidths="[14,16,18,38,14]"}
 
-Los mensajes de los casos negativos los produce la validación de `src/data/loader.py` (`CSVLoadError`) y la interfaz los muestra con `st.error`, sin traza de excepción. Las capturas de los casos positivos están en `docs/shared/assets/screenshots/`.
+Los mensajes de los casos negativos los produce la validación de `src/data/loader.py` (`CSVLoadError`) y la interfaz los muestra con `st.error`, sin traza de excepción. Las figuras siguientes recogen evidencia gráfica del flujo en la interfaz gráfica (`docs/shared/assets/screenshots/`).
+
+![Evidencia GUI-1: carga y previsualización del CSV de demanda en Streamlit.](<../../shared/assets/screenshots/app-us2-01-carga.png>){#fig-app-us2-carga width=95%}
+
+![Evidencia GUI-2 y persistencia: entrenamiento, métricas y guardado/recarga de modelos en Streamlit.](<../../shared/assets/screenshots/app-us2-06-persistencia.png>){#fig-app-us2-persistencia width=95%}
 
 ::: {.callout-warning}
 ## Trampa: la marca `integration`
@@ -98,4 +102,7 @@ El 21 de diciembre de 2026 se ejecutó manualmente el flujo completo de la aplic
 La memoria debe incluir los **fallos detectados** en el software.
 :::
 
-En el primer run verde (`49946862786`) las 38 pruebas pasaron sin ningún fallo. El historial de la batería (`git log --oneline -- tests/`) no registra ningún fallo de prueba con su corrección asociada. Los commits que modifican `tests/` son la incorporación inicial de las pruebas de cada módulo y dos de mantenimiento: `088c477` (orden del estado ajustado y ampliación de las pruebas de la capa de datos) y `a8edd65` (recuentos de pruebas obsoletos, dependencia `joblib`, ancla y hash de push). No se documenta por tanto ningún fallo detectado en la entrega de la Práctica 5. Asimismo, en la ejecución manual completa de la Tarea #41 sobre la GUI y la CLI (21 de diciembre de 2026) todos los casos pasaron sin incidencias ni excepciones no controladas.
+En el primer run verde (`49946862786`) las 38 pruebas pasaron sin fallos, y tras la ampliación a 49 pruebas (PR #27) y la ejecución manual completa de la Tarea #41 (`MAN-1`–`MAN-9`, 21 de diciembre de 2026) todos los casos pasaron sin excepciones no controladas. No obstante, durante el desarrollo y la revisión del sprint se detectaron y registraron dos incidencias reales:
+
+1. **Desajuste de estado en la interfaz gráfica (UX):** durante la revisión manual de la PR #25 (`src/ui/app.py`, documentado en @sec-ind-nicolas), modificar los tamaños de la división *train/test* (por ejemplo, de `140/60` a `150/50`) sin reentrenar el modelo provocaba un desajuste de longitudes; se registró como incidencia no crítica con propuesta de validación guiada al usuario.
+2. **Dependencias faltantes detectadas por CI:** durante la revisión del entorno (documentado en @sec-ind-miguel), la ejecución automática detectó la ausencia de `scikit-learn`/`statsmodels` declarados antes de actualizar `requirements.txt` (PR #27 y PR #30), quedando resuelto con la declaración explícita de las 8 dependencias y verificado en verde en GitHub Actions.

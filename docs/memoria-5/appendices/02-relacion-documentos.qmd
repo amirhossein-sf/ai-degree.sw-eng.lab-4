@@ -16,12 +16,12 @@ Este anexo indexa los documentos y artefactos que respaldan la memoria: la entre
 
 | Referencia | Tipo | Uso en la memoria |
 | :--- | :--- | :--- |
-| `#2`, `#20`, `#7` | Historias de usuario del Sprint 119 | Sprint Backlog (14, 10 y 28 puntos). |
-| `#30`–`#41` | Tareas del Sprint 119 | Sprint Backlog; `#30`–`#35` asignadas a Nicolás y `#37`–`#41` a Amirhossein. |
+| `#2`, `#20`, `#7` | Historias de usuario del Sprint 119 | Sprint Backlog (14, 10 y 4 puntos; total 28 pts). |
+| `#30`–`#46` | Tareas del Sprint 119 | `#30`–`#31` y `#37`–`#40` Amirhossein; `#32`–`#35` y `#43`–`#44` Nicolás; `#41`, `#45`–`#46` Miguel; `#42` Saeed; `#36` revisión compartida (`#18` abierta en `Needs Info`). |
 | `#40` | Tarea de CI | Ampliada con `pytest-cov`, `compileall` y evidencia de cobertura. |
 | `#36` | Tarea de revisión | Revisión de Pull Requests. |
 | `#21` | Tarea de repositorio | `requirements.txt`. |
-| Wiki `Daily Scrums` | Registro diario | Filas de tres líneas por sesión; fila del `2026-12-16`. |
+| Wiki `DAILY SCRUM` | Registro diario | Versión 21: Sprint Goal, fila del `2026-12-16` y cierre del `2026-12-24` (documentado a posteriori). |
 
 : Referencias del tablero {#tbl-relacion-taiga tbl-colwidths="[20,28,52]"}
 
@@ -42,8 +42,8 @@ Este anexo indexa los documentos y artefactos que respaldan la memoria: la entre
 
 Las capturas viven en `docs/shared/assets/screenshots/` (indexadas en `manifest.tsv`):
 
-- `taiga-p5-taskboard.png` — Taskboard del Sprint Práctica 5.
-- `taiga-wiki-dailies.png`, `taiga-wiki-retro.png` — Wiki `Daily Scrums` y retrospectiva del Sprint 1.
-- `app-us2-01-carga.png`, `app-us2-02-entrenamiento.png`, `app-us2-03-preprocesado.png`, `app-us2-04-division.png`, `app-us2-05-optimizacion.png` — flujo de la US #2 en la interfaz gráfica.
+- `taiga-p5-taskboard.png`, `taiga-p5-sprint-closed.png` — Taskboard y cierre formal del Sprint Práctica 5.
+- `taiga-wiki-dailies.png`, `taiga-p5-wiki-dailies.png`, `taiga-wiki-retro.png` — Wiki `DAILY SCRUM` (incl. v21 al cierre) y retrospectiva del Sprint 1.
+- `app-us2-01-carga.png`, `app-us2-02-entrenamiento.png`, `app-us2-03-preprocesado.png`, `app-us2-04-division.png`, `app-us2-05-optimizacion.png`, `app-us2-06-persistencia.png` — flujo completo de la US #2 en la interfaz gráfica.
 
-Versiones de herramientas verificadas: Quarto 1.11.9; dependencias declaradas en `requirements.txt`: pandas ≥ 2.2.0, numpy ≥ 1.26.0, scikit-learn ≥ 1.5.0, joblib ≥ 1.4.0, streamlit ≥ 1.68.0 y pytest ≥ 8.0.0.
+Versiones de herramientas verificadas: Quarto 1.11.9; dependencias declaradas en `requirements.txt`: pandas ≥ 2.2.0, numpy ≥ 1.26.0, scikit-learn ≥ 1.5.0, statsmodels ≥ 0.14.6, joblib ≥ 1.4.0, streamlit ≥ 1.68.0, pytest ≥ 8.0.0 y pytest-cov ≥ 5.0.0.
