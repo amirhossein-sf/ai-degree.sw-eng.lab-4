@@ -10,7 +10,7 @@ lang: es
 
 - **Taiga (`Wiki → Daily Scrums`):** Registro operativo diario en 3 líneas (*hecho / siguiente / bloqueos*) + nombre del artefacto si existe. No copiar actas, listas de preguntas ni correos completos.
 - **Archivo HTML (`docs/scrum/sessions/`):** Artefactos detallados (solo cuando una sesión genera entregable propio) + este índice de 1 fila por sesión. Un *Daily* ordinario sin artefacto solo añade una fila aquí y 3 líneas en Taiga.
-- **Memoria PDF (`docs/book/chapters/01-uso-scrum.qmd`):** Se consolida una sola vez al cerrar el Sprint copiando las filas resumidas de esta tabla en `@tbl-calendario-scrum`.
+- **Memoria PDF (`docs/memoria-4/chapters/01-uso-scrum.qmd` y `docs/memoria-5/chapters/01-uso-scrum.qmd`):** Se consolida una sola vez al cerrar el Sprint copiando las filas resumidas de esta tabla en `@tbl-calendario-scrum`.
 
 ## Calendario de Sesiones
 

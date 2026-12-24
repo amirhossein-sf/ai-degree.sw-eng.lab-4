@@ -3,7 +3,7 @@
 Aplicación Python con interfaz Streamlit para cargar y validar un CSV de demanda eléctrica, preprocesar valores nulos, dividir la serie de forma cronológica, entrenar modelos de previsión, evaluarlos con MAE/RMSE/MAPE, optimizar por rejilla y persistir el modelo con joblib.
 
 > **Curso:** Ingeniería del Software · **Práctica:** 5 · **Grupo:** L
-> **Fecha:** 2026-12-22 · **Repositorio:** `amirhossein-sf/ai-degree.sw-eng.lab-4`
+> **Fecha:** 2026-12-26 · **Repositorio:** `amirhossein-sf/ai-degree.sw-eng.lab-4`
 > **Memoria académica:** `docs/memoria-5/` (PDF con `quarto render docs/memoria-5 --to typst`, salida `_book/practica-5/Grupo_L_Memoria_Practica_5_V1.0.pdf`)
 
 ---
