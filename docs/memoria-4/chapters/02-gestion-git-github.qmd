@@ -4,7 +4,7 @@
 
 - **Repositorio oficial del Grupo L:** <https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4>
 
-**Nota de acceso (16/12):** en el momento de redactar esta memoria el repositorio es **privado**: el enlace anterior no es accesible sin cuenta colaboradora y esta parte (2a) no se da por cerrada mientras eso siga así. La decisión del propietario (D3, 16/12) es mantener el repositorio privado y dar acceso añadiendo a la persona examinadora como colaboradora (usuario de GitHub `@<usuario-del-profesor>`). La nota definitiva —en la entrega en Aula Virtual— indicará que la invitación se ha enviado y que se ha verificado su aceptación antes de enviar.
+**Nota de acceso:** el repositorio es **público** y directamente accesible mediante el enlace anterior para su evaluación, sin necesidad de invitación previa.
 
 ## Flujo de Trabajo con Ramas e Integración de Código (*Merges* / PRs)
 
