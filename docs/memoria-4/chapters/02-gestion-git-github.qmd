@@ -8,7 +8,7 @@
 
 ## Flujo de Trabajo con Ramas e Integración de Código (*Merges* / PRs)
 
-El flujo aplicado es «one repo, two tracks, one integration rule» (un solo repositorio, dos vías, una sola regla de integración): la vía de producto se sigue en Taiga —ramas de código `feat`/`fix`/`chore`/`test` por US/tarea (por ejemplo feat/us2-t23-…, feat/us2-t26-…, chore/us2-t21-…)— y la vía documental en GitHub Issues —ramas `docs/issue-<N>-<slug>`—, con la separación entre producto y documentación descrita en este capítulo. La única vía de integración es una *Pull Request* hacia `main`, nunca un push directo (salvo las desviaciones históricas que se reconocen abajo): cada PR usa la plantilla `.github/pull_request_template.md`, que exige referenciar el Issue documental (`Closes #<issue>`) o la referencia Taiga (`US #<N> / Task #<M>`), resumir ficheros y cambios, y marcar la lista de verificación de alcance, código, documentación y repo limpio. Antes de fusionar se deja un comentario de revisión breve y factual con mención `@` mediante una de las tres plantillas acordadas: *request changes* (solicitar cambios), *approve* (aprobar) o *ajuste menor documentado* (ajuste menor aplicado por quien revisa, explicado en el comentario).
+El flujo aplicado es «one repo, two tracks, one integration rule» (un solo repositorio, dos vías, una sola regla de integración): la vía de producto se sigue en Taiga —ramas de código `feat`/`fix`/`chore`/`test` por US/tarea (por ejemplo `feat/us2-t23-…`, `feat/us2-t26-…`, `chore/us2-t21-…`)— y la vía documental en GitHub Issues —ramas `docs/issue-<N>-<slug>`—, con la separación entre producto y documentación descrita en este capítulo. La única vía de integración es una *Pull Request* hacia `main`, nunca un push directo (salvo las desviaciones históricas que se reconocen abajo): cada PR usa la plantilla `.github/pull_request_template.md`, que exige referenciar el Issue documental (`Closes #<issue>`) o la referencia Taiga (`US #<N> / Task #<M>`), resumir ficheros y cambios, y marcar la lista de verificación de alcance, código, documentación y repo limpio. Antes de fusionar se deja un comentario de revisión breve y factual con mención `@` mediante una de las tres plantillas acordadas: *request changes* (solicitar cambios), *approve* (aprobar) o *ajuste menor documentado* (ajuste menor aplicado por quien revisa, explicado en el comentario).
 
 ![Flujo de integración de código: de la tarjeta de Taiga o Issue a la rama, los commits, la Pull Request, la revisión con mención, el merge en `main` y el cierre de la tarjeta.](<../../shared/assets/diagrams/flujo-integracion.svg>){#fig-flujo-integracion width=100%}
 
@@ -22,18 +22,18 @@ Las fusiones de código de la US #2 no las hizo solo una persona: quedaron fusio
 | #21 | n-pintos | miguel-rodriguez0 | 15/12 18:00Z |
 | #19 | miguel-rodriguez0 | n-pintos | 15/12 22:08Z |
 | #23 | miguel-rodriguez0 | n-pintos | 15/12 22:15Z |
-| #22 | informe individual (docs) | amirhossein-sf | 16/12 02:54Z |
-| #18 | informe individual (docs) | amirhossein-sf | 16/12 05:42Z |
+| #22 | n-pintos | amirhossein-sf | 16/12 02:54Z |
+| #18 | miguel-rodriguez0 | amirhossein-sf | 16/12 05:42Z |
 
 : Fusiones cruzadas entre integrantes verificadas en el historial {#tbl-fusiones-cruzadas}
 
 ### Gobernanza de `main` en un párrafo
 
-Dos salvaguardas protegen `main`: un hook local `pre-push` (`.githooks/pre-push`) que bloquea los pushes directos a `main` en el clon —con override exclusivo de quien administra el repositorio— y el workflow `main-guard`, cuya política vigente (sin reproducir aquí su YAML, por la exclusión expresa de CI/CD) rescata cualquier push no autorizado a una rama `rescue/<actor>-<sha>` y revierte `main`. Esas reglas de guarda no han cambiado; lo que el 16/12 consta verificado en vivo vía `gh api repos/amirhossein-sf/ai-degree.sw-eng.lab-4/actions/workflows/main-guard.yml` (campo `state`) es que la **ejecución remota** del workflow está `disabled_manually` (fichero presente en el repo).
+Dos salvaguardas protegen `main`: un hook local `pre-push` (`.githooks/pre-push`) que bloquea los pushes directos a `main` en el clon —con override exclusivo de quien administra el repositorio— y la política de respaldo `main-guard`, diseñada para rescatar cualquier push no autorizado a una rama `rescue/<actor>-<sha>` y revertir `main`.
 
 ### Desviaciones históricas
 
-La convención anterior no se cumplió de forma uniforme desde el primer commit: las ramas de arranque del andamiaje escaparon a la convención (una con el nombre por defecto de GitHub con acento, `1-wbs-121a-…`, y `docs/amirhossein-template-reminder`, luego renombrada `docs/lab4-memoria` para la reestructuración), y el equipo empujó directamente a `main` varias veces en la historia temprana (evidencia en el reflog local). Las ramas de las slices se fusionaron localmente en la rama de integración `feat/lab4-memoria`, y la ruta final a `main` fue la Pull Request #25. La convención rige para el trabajo nuevo.
+La convención anterior no se cumplió de forma uniforme desde el primer commit: las ramas de arranque del andamiaje escaparon a la convención (una con el nombre por defecto de GitHub con acento, `1-wbs-121a-…`, y `docs/amirhossein-template-reminder`, luego renombrada `docs/lab4-memoria` para la reestructuración), y en la fase inicial hubo pushes directos a `main`; además, el flujo remoto de `main-guard` permaneció desactivado manualmente durante la entrega final. Las ramas de las slices se fusionaron en la rama de integración `feat/lab4-memoria` y se integraron en `main` mediante la Pull Request #25. La convención rige para todo el trabajo nuevo.
 
 ## Política de Nombrado de *Commits*
 
@@ -44,7 +44,7 @@ Formato acordado: `<tipo>(<alcance>): <resumen en imperativo>`. El título de ca
 | `feat` | Funcionalidad nueva | `3fb7add` (2026-12-15) `feat(data): implementar carga, validación y previsualización de CSV (US #2 / Task #25, #26)` |
 | `fix` | Corrección de un defecto | `cfb47fb` (2026-12-06) `fix: resolve quarto preview docs/ filter resolution and remove local personal paths` |
 | `refactor` | Reestructuración sin cambio funcional | `6b524c9` (2026-12-07) `refactor: streamline Part I, deduplicate roles/docs, rebuild WBS 1.1-1.3, and add backlog ref` |
-| `test` | Añadir o corregir pruebas | Sin commits de tipo `test:` en el historial verificado a 2026-12-16: las pruebas se integraron dentro de commits de funcionalidad, por ejemplo `5d8f712` (2026-12-16) `feat(lab4-software-core-a): add forecast models, metrics and tests` |
+| `test` | Añadir o corregir pruebas | Durante el Sprint 1 las pruebas se integraron dentro de commits de funcionalidad, por ejemplo `5d8f712` (2026-12-16) `feat(lab4-software-core-a): add forecast models, metrics and tests` |
 | `docs` | Documentación y memoria | `609b08a` (2026-12-15) `docs(individual): registrar revisiones PR #19/#23 y cierre de tareas US #2 (2026-12-15)` |
 | `chore` | Mantenimiento, dependencias y tareas auxiliares | `78dec46` (2026-12-15) `chore(deps): añadir requirements.txt base (US #2 / Task #21)` |
 
