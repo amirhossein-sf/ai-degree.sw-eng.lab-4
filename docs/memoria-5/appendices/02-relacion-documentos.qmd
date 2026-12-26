@@ -10,7 +10,7 @@ Este anexo indexa los documentos y artefactos que respaldan la memoria: la entre
 | Código fuente y documentación | <https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4> | Incremento Python + GUI y `README.md` (instalación y manual de usuario). |
 | Tablero Scrum | <http://82.223.116.99/project/proyecto-base-gria-enso-grupo-l> | Product Backlog, Sprint Backlog, Taskboard y Burndown. |
 
-: Documentos de la entrega {#tbl-relacion-documentos tbl-colwidths="[24,32,44]"}
+: Documentos de la entrega {#tbl-relacion-documentos tbl-colwidths="[20,44,36]"}
 
 ## Referencias del tablero (Taiga)
 

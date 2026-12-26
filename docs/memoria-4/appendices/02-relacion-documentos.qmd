@@ -6,6 +6,6 @@
 | Código fuente y documentación | <https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4> | Incremento Python + GUI y `README.md` (instalación y manual de usuario). |
 | Tablero Scrum | <http://82.223.116.99/project/proyecto-base-gria-enso-grupo-l> | Product Backlog, Sprint Backlog, Taskboard y Burndown. |
 
-: Relación de artefactos entregados {#tbl-relacion-documentos tbl-colwidths="[24,32,44]"}
+: Relación de artefactos entregados {#tbl-relacion-documentos tbl-colwidths="[20,44,36]"}
 
 Versiones de herramientas verificadas: Quarto 1.11.9; dependencias declaradas en `requirements.txt`: pandas ≥ 2.2.0, numpy ≥ 1.26.0, scikit-learn ≥ 1.5.0, statsmodels ≥ 0.14.6, joblib ≥ 1.4.0, streamlit ≥ 1.68.0, pytest ≥ 8.0.0 y pytest-cov ≥ 5.0.0.

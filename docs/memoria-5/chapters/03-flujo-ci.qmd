@@ -4,8 +4,12 @@ Este capítulo explica el flujo de integración continua (CI) implementado con G
 
 ## Explicación y diagrama del flujo {#sec-flujo-diagrama}
 
-``` {mermaid}
-flowchart LR
+```{mermaid}
+%%| echo: false
+%%| label: fig-flujo-ci
+%%| fig-cap: "Flujo de integración continua en cuatro fases implementado en GitHub Actions."
+%%| fig-width: 3.9
+flowchart TD
   A["1. Commit o Pull Request"] --> B["Checkout (checkout@v4) + Python 3.12 (setup-python@v5)"]
   B --> C["2. Compilación y build: pip install + compileall src"]
   C --> D["3. Pruebas y cobertura: pytest --cov=src --cov-report=term-missing"]
