@@ -4,7 +4,7 @@ html-banner:
   open: auto
   badges:
     - "lab-5-ci-pytest"
-    - "Entrega 2026-12-22"
+    - "Entrega 2026-12-26"
   summary: "Aplicación Python con interfaz gráfica para predicción de series temporales (REE / MLSoft) desarrollada con Scrum, Taiga y GitHub. La Práctica 5 añade el plan de pruebas, la batería pytest y el flujo de integración continua con GitHub Actions."
   fields:
     - label: "Metodología"
@@ -14,7 +14,7 @@ html-banner:
     - label: "Autoría"
       value: "Amirhossein Saeidifar, Miguel Rodríguez Couso, Nicolás Pintos González, Saeed O. S. Rusrus"
   items:
-    - "Taiga = Scrum del producto (Sprint Práctica 5 con US #2 y #20 en curso y US #7 incorporada; src/, tests/, README.md)."
+    - "Taiga = Scrum del producto (Sprint Práctica 5 cerrado: US #7 y #20 en Done, US #2 en In progress; src/, tests/, README.md)."
     - "GitHub Issues = entregables documentales (docs/) y gestión global únicamente (sin mezclar con Scrum)."
     - "Pull Requests hacia main para código (src/, tests/) y documentación (docs/)."
     - "La memoria de la Práctica 5 documenta el plan de pruebas y el flujo de CI implementado, además del proceso Scrum."

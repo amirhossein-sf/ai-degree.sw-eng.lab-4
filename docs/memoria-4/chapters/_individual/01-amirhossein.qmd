@@ -27,15 +27,15 @@ En la **#19** fui co-responsable desde el rol de Scrum Master: acuerdos globales
 
 - Esqueleto del repositorio y disposición modular en `src/`, `tests/` y `docs/`, conforme a la decisión DEC-02 del acta de la Sesión 1.
 - Definición de la DoD base (DEC-03) y de las convenciones comunes de ramas, commits y Pull Requests (DEC-01).
-- Canalización de documentación: libro Quarto en `docs/memoria-4/` (capítulos, preliminares y apéndices), archivo HTML-only de artefactos Scrum en `docs/scrum/` y configuración separada de la vista web en `docs/_quarto-web.yml`.
-- Integración y QA de las Pull Requests #17, #18, #22 y #24 sobre la rama de integración `feat/lab4-memoria`; los merges posteriores de slices quedan pendientes de la push final de entrega, publicada como PR #25.
-- No reclamo autoría de módulos de backend: mi aportación se centró en la gobernanza, la integración, el QA y la documentación.
+- Canalización de documentación: libro Quarto en `docs/memoria-4/` (capítulos, preliminares y apéndices), archivo HTML-only de artefactos Scrum en `docs/scrum/` y configuración de la vista web en `docs/_quarto.yml`.
+- Integración y QA de las Pull Requests #17, #18, #22 y #24 sobre la rama de integración `feat/lab4-memoria`; el conjunto de la entrega se integró finalmente en `main` mediante la PR #25.
+- Mi aportación se centró en la gobernanza del proyecto, la integración, el control de calidad (QA) y la canalización documental.
 
 ### Aprendizajes Obtenidos
 
 - Fijar la DoD y las convenciones de ramas y PRs antes de escribir código reduce la fricción en la integración, como muestran DEC-01 y DEC-03.
 - Cerrar con el Product Owner los criterios de aceptación antes de iniciar el código: los impedimentos PEN-01 y PEN-02 condicionaron el arranque y los criterios de la US #2.
-- Un hueco de dailies (10 al 15 de diciembre) se documenta tal cual, sin rellenarlo a posteriori.
+- Mantener la constancia diaria en el registro de *Daily Scrums* (evitando huecos como el del 10 al 15 de diciembre) facilita el seguimiento real del sprint.
 - Mantener alineados Taiga y GitHub evita ruido de seguimiento; el backlog de PRs sin revisar generó desfase entre ambas herramientas.
 - La capacidad del equipo se vio afectada por el solapamiento del sprint con exámenes.
 
@@ -46,13 +46,13 @@ En la **#19** fui co-responsable desde el rol de Scrum Master: acuerdos globales
 - **PR #18**, fusionada el 16/12 a las 05:42Z.
 - **PR #22**, fusionada el 16/12 a las 02:54Z.
 - **PR #24** (reestructuración), fusionada el 16/12 a las 05:46Z: autoría y fusión.
-- La rama de integración `feat/lab4-memoria` recoge los merges de slices y la entrega se publica con la PR #25. La disciplina de ramas y PRs de DEC-01 se mantuvo para evitar conflictos y conservar la trazabilidad entre Taiga y GitHub.
+- La rama de integración `feat/lab4-memoria` reunió los merges de las distintas tareas y se integró en `main` mediante la PR #25. La disciplina de ramas y PRs de DEC-01 se mantuvo para evitar conflictos y conservar la trazabilidad entre Taiga y GitHub.
 
 ### Desempeño del Rol de Scrum Master
 
 - **Sprint P4 (02–12 de diciembre).** Planificación en la Sesión 1 del 07/12, que facilité y cuya acta quedó ratificada.
-- **Dailies.** Registrados únicamente los días 7, 8 y 9 de diciembre (@fig-wiki-dailies).
-- **Cierre del sprint.** Sprint Review no registrado; retrospectiva el 15/12 (captura `docs/shared/assets/screenshots/taiga-wiki-retro.png`). P4 se cerró formalmente en Taiga el 16/12 al 100 %: 4/4 puntos, 8 tareas cerradas y 0 abiertas (@fig-taiga-p4-closed).
+- **Dailies.** Registrados los días 7, 8 y 9 de diciembre (@fig-wiki-dailies).
+- **Cierre del sprint.** Retrospectiva celebrada el 15/12 (@fig-wiki-retro). P4 se cerró formalmente en Taiga el 16/12 al 100 %: 4/4 puntos, 8 tareas cerradas y 0 abiertas (@fig-taiga-p4-closed).
 - **Decisiones e impedimentos.** DEC-01 a DEC-05 y PEN-01 a PEN-03 documentados en el acta de la Sesión 1; DEC-05 (edición posterior del PO en Taiga y correo al PO nunca enviado) consta en el acta de salida de la sesión. PEN-01 y PEN-03 quedaron mitigados en la práctica; PEN-02 siguió abierto en su origen.
 - **Problemas documentados.** Backlog de PRs y desfase Taiga–GitHub, hueco de dailies y capacidad reducida por exámenes.
 

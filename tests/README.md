@@ -11,7 +11,6 @@ python -m pytest
 Cobertura (49 pruebas en 8 módulos):
 
 - `test_cli.py` — flujo extremo a extremo por consola (`src/cli.py`), imputación causal y validación de ventanas. (5 pruebas)
-
 - `test_loader.py` — carga y validación del CSV de demanda, conversión de tipos, previsualización y errores de formato o archivo vacío.
 - `test_metrics.py` — MAE, RMSE y MAPE zero-safe con valores conocidos, política de ceros y entradas inválidas.
 - `test_models_forecast.py` — Naive, SeasonalNaive, MovingAverage y LinearRegressor: predicción causal, contrato de salida (`Prediccion`, float64) y errores de contrato.

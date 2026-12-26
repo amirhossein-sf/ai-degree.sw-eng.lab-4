@@ -59,7 +59,7 @@ Saeed O. S. Rusrus
 | **SUBTÍTULO** | Plan de pruebas, pytest e integración continua (GitHub Actions) |
 | **GRUPO** | Grupo L |
 | **REPOSITORIO GITHUB** | <https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4> |
-| **FECHA DE ENTREGA** | `2026-12-22` |
+| **FECHA DE ENTREGA** | `2026-12-26` *(prorrogada desde `2026-12-22`)* |
 | **VERSIÓN DEL DOCUMENTO** | `v1.0` |
 | **FICHERO ENTREGABLE** | `Grupo_L_Memoria_Practica_5_V1.0.pdf` |
 
@@ -81,7 +81,7 @@ Saeed O. S. Rusrus
 | Versión | Fecha | Descripción del Cambio |
 | :--- | :--- | :--- |
 | `0.1` | `2026-12-16` | Separación de la memoria de la Práctica 4 y creación del esqueleto modular de la memoria de la Práctica 5. |
-| `1.0` | `2026-12-16` | Primera versión de la memoria de la Práctica 5 con identidad propia (Scrum, plan de pruebas, flujo de CI y trabajo individual); entrega en Aula Virtual el `2026-12-22`. |
+| `1.0` | `2026-12-24` | Versión final de la memoria de la Práctica 5 (Scrum cerrado en Taiga, plan de pruebas con fallos y capturas, flujo de CI y trabajo individual completo); entrega en Aula Virtual antes del `2026-12-26 23:59`. |
 
 : Historial de versiones {.unnumbered tbl-colwidths="[12,18,70]"}
 
@@ -93,8 +93,8 @@ Saeed O. S. Rusrus
 
 | Rol | Responsable | Firma | Fecha |
 | :--- | :--- | :--- | :--- |
-| **PREPARADO POR** | Grupo L | firma digital en Aula Virtual | `2026-12-22` |
-| **REVISADO POR** | Amirhossein Saeidifar (SM) | firma digital en Aula Virtual | `2026-12-22` |
-| **ACEPTADO POR** | Pendiente del Product Owner | Pendiente | `2026-12-22` |
+| **PREPARADO POR** | Grupo L | firma digital en Aula Virtual | `2026-12-24` |
+| **REVISADO POR** | Amirhossein Saeidifar (SM) | firma digital en Aula Virtual | `2026-12-24` |
+| **ACEPTADO POR** | Pendiente del Product Owner | Evaluación en Aula Virtual | `2026-12-26` |
 
 : Firmas del documento {.unnumbered tbl-colwidths="[24,30,28,18]"}

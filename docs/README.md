@@ -31,6 +31,6 @@ Cada memoria es un proyecto Quarto autocontenido con su propio `_quarto.yml`: lo
 - `preliminares/`: descripción de la práctica, descripción del grupo y planificación.
 - `chapters/`: cuerpo de la memoria (Scrum, plan de pruebas, flujo de CI, trabajo individual).
 - `chapters/_individual/`: un archivo por integrante; cada miembro edita SOLO el suyo, en la memoria que corresponda, y lo hace mediante rama + Pull Request.
-- `appendices/`: bibliografía y relatorio de documentos.
+- `appendices/`: bibliografía y relación de documentos.
 - Evidencias: capturas en `shared/assets/screenshots/` y diagramas en `shared/assets/diagrams/`.
 - Regla de oro: no se inventan evidencias; las cifras (pruebas, cobertura, fechas) salen de ejecuciones reales y se citan con su referencia.

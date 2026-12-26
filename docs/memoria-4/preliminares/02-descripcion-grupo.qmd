@@ -11,4 +11,4 @@ El equipo es el **Grupo L** (código `L`), formado por cuatro integrantes del Gr
 
 : Integrantes del Grupo L {#tbl-miembros-grupo-l tbl-colwidths="[50,50]"}
 
-Roles asumidos en la práctica: PO = el profesor, SM = Amirhossein Saeidifar, Developers = Miguel, Nicolás y Saeed. El detalle de los roles y de sus comportamientos está en @sec-uso-scrum.
+Roles asumidos en la práctica: PO = el profesor, SM y Developer = Amirhossein Saeidifar, Developers = Miguel, Nicolás y Saeed. El detalle de los roles y de sus comportamientos está en @sec-uso-scrum.

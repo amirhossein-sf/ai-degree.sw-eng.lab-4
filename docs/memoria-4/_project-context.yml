@@ -4,7 +4,7 @@ html-banner:
   open: auto
   badges:
     - "lab-4-scrum"
-    - "Inicio"
+    - "Entregable"
     - "Entrega 2026-12-22"
   summary: "Aplicación Python con interfaz gráfica para predicción de series temporales (REE / MLSoft) desarrollada con Scrum, Taiga y GitHub."
   fields:
@@ -23,7 +23,7 @@ html-banner:
     - "Sin plan de pruebas ni flujos CI/CD en la memoria (excluidos por enunciado)."
   links:
     - label: "Metodología Scrum"
-      href: "/book/chapters/01-uso-scrum.html"
+      href: "chapters/01-uso-scrum.html"
 
 html-footer:
   text: "Vista HTML de trabajo · Editar archivos fuente .qmd, no salidas generadas."

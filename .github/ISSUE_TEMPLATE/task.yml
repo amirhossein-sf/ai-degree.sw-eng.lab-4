@@ -28,7 +28,7 @@ body:
     attributes:
       label: "Target File(s)"
       description: "Exact file(s) expected to be created or modified in the Pull Request."
-      placeholder: "docs/book/preliminares/01-descripcion-practica.qmd"
+      placeholder: "docs/memoria-5/preliminares/01-descripcion-practica.qmd"
     validations:
       required: true
 
@@ -40,7 +40,7 @@ body:
       value: |
         - [ ] Edits strictly within the assigned target file(s) and keeps HTML-only QA panels intact.
         - [ ] Cross-references (`@sec-`, `@tbl-`, `@fig-`) and citations resolve cleanly.
-        - [ ] `quarto render docs --to typst` succeeds with zero errors (when Quarto is installed).
+        - [ ] `quarto render docs/memoria-5 --to typst` succeeds with zero errors (when Quarto is installed).
         - [ ] No generated build artifacts (`_book/`, `.quarto/`, `*.pdf`, `*.html`) or local secrets committed.
     validations:
       required: true

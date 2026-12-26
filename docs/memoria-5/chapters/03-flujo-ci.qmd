@@ -1,49 +1,33 @@
 # Flujo de Integración Continua {#sec-flujo-ci}
 
-Este capítulo explica el flujo básico de integración continua (CI) implementado con GitHub Actions sobre el repositorio del Grupo L: qué dispara la canalización, qué fases la componen y qué realimentación produce al equipo.
-
-::: {.callout-note}
-## Alcance del capítulo
-Se incluye la explicación del flujo con su diagrama, un ejemplo real de compilación y el extracto del workflow que ejecuta las pruebas automatizadas.
-:::
+Este capítulo explica el flujo de integración continua (CI) implementado con GitHub Actions en el repositorio del Grupo L: sus cuatro fases estándar, el diagrama del flujo, un ejemplo real de compilación y la ejecución automatizada de pruebas con informe de cobertura.
 
 ## Explicación y diagrama del flujo {#sec-flujo-diagrama}
 
-::: {.callout-important}
-## Requisito oficial (L5-3a)
-La memoria debe incluir la **explicación y el diagrama del flujo básico de CI** implementado con GitHub Actions.
-:::
-
 ```{mermaid}
-flowchart LR
-  A["Commit o Pull Request"] --> B["Checkout del repositorio (checkout@v4)"]
-  B --> C["Python 3.12 y caché de pip (setup-python@v5)"]
-  C --> D["Instalar dependencias: requirements.txt + pytest + pytest-cov"]
-  D --> E["Compilación: python -m compileall src"]
-  E --> F["Pruebas: pytest --cov=src --cov-report=term-missing"]
-  F --> G{"¿Todo en verde?"}
-  G -- "sí" --> H["Estado verde: realimentación al PR"]
-  G -- "no" --> I["Estado rojo: log del fallo al equipo"]
+%%| echo: false
+%%| label: fig-flujo-ci
+%%| fig-cap: "Flujo de integración continua en cuatro fases implementado en GitHub Actions."
+%%| fig-width: 3.9
+flowchart TD
+  A["1. Commit o Pull Request"] --> B["Checkout (checkout@v4) + Python 3.12 (setup-python@v5)"]
+  B --> C["2. Compilación y build: pip install + compileall src"]
+  C --> D["3. Pruebas y cobertura: pytest --cov=src --cov-report=term-missing"]
+  D --> E{"4. Realimentación rápida"}
+  E -- "verde" --> F["Check aprobado en PR / commit"]
+  E -- "rojo" --> G["Bloqueo visual y log del fallo al equipo"]
 ```
 
-El flujo se ejecuta en `ubuntu-latest` y se dispara con cada `push` a `main` y `develop` y con cada Pull Request dirigido a `main`. Cada fase cumple una función:
+El workflow se ejecuta en el *runner* `ubuntu-latest` y estructura la integración continua en las **cuatro fases estándar**:
 
-1. **Disparo (commit o PR).** El evento de Git arranca el workflow; en las PR actúa como puerta de revisión antes de fusionar.
-2. **Checkout.** `actions/checkout@v4` descarga el código del commit que se está evaluando.
-3. **Entorno Python.** `actions/setup-python@v5` prepara Python 3.12 y activa la caché de `pip` para reutilizar los paquetes entre ejecuciones.
-4. **Instalación de dependencias.** Se instalan las dependencias del proyecto (`requirements.txt`) junto con `pytest` y `pytest-cov`.
-5. **Compilación.** `python -m compileall src` comprueba que todo el código fuente es sintácticamente válido antes de probarlo.
-6. **Pruebas y cobertura.** `pytest --cov=src --cov-report=term-missing` ejecuta la batería y muestra la cobertura de `src/`, señalando las líneas no cubiertas.
-7. **Realimentación.** GitHub publica el estado del workflow en el PR o commit; un estado rojo entrega el log del fallo al equipo.
+1. **Fase 1 · Commit o Pull Request (disparo):** cualquier `push` sobre `main` o `develop`, así como cualquier *Pull Request* dirigido a `main`, dispara automáticamente el workflow. En las PR actúa como puerta de calidad previa a la fusión.
+2. **Fase 2 · Compilación y *build*:** `actions/checkout@v4` descarga el código del commit, `actions/setup-python@v5` prepara Python 3.12 con caché de `pip`, se instalan las dependencias declaradas (`requirements.txt`, `pytest` y `pytest-cov`) y se ejecuta `python -m compileall src` para verificar que todos los módulos compilan a *bytecode* sin errores de sintaxis.
+3. **Fase 3 · Ejecución de pruebas automatizadas:** `pytest --cov=src --cov-report=term-missing` descubre y ejecuta automáticamente toda la batería de pruebas en `tests/` y calcula la cobertura línea a línea de `src/`.
+4. **Fase 4 · Realimentación rápida:** GitHub Actions publica el estado del *check* directamente en el *commit* o en la PR. Si alguna compilación o prueba falla, el estado pasa a rojo y expone el registro detallado del fallo para corregirlo antes de integrar.
 
 ## Ejemplo de compilación {#sec-ejemplo-compilacion}
 
-::: {.callout-important}
-## Requisito oficial (L5-3b)
-La memoria debe incluir **ejemplos de compilación y de pruebas automatizadas**.
-:::
-
-Ejecución real de la fase de compilación sobre el código del incremento:
+Ejecución real de la fase de compilación sobre el incremento actual:
 
 ```bash
 $ python3 -m compileall src
@@ -53,6 +37,7 @@ $ python3 -m compileall src
 Listing 'src'...
 Compiling 'src/__init__.py'...
 Compiling 'src/__main__.py'...
+Compiling 'src/cli.py'...
 Listing 'src/data'...
 Compiling 'src/data/__init__.py'...
 Compiling 'src/data/loader.py'...
@@ -73,11 +58,11 @@ Compiling 'src/ui/__init__.py'...
 Compiling 'src/ui/app.py'...
 ```
 
-La salida confirma que los cinco paquetes de `src/` (`data`, `evaluation`, `models`, `ui` y la raíz) compilan sin errores de sintaxis. Es la misma comprobación que ejecuta el workflow en el paso `python -m compileall src`.
+La salida confirma que todos los paquetes de `src/` (`data`, `evaluation`, `models`, `ui`, `cli.py` y el punto de entrada) compilan sin errores de sintaxis, exactamente como valida el paso `python -m compileall src` del workflow.
 
 ## Ejemplo de pruebas automatizadas {#sec-ejemplo-pruebas}
 
-El workflow del repositorio (`.github/workflows/ci.yml`) define las fases anteriores:
+El workflow real del repositorio (`.github/workflows/ci.yml`) implementa las cuatro fases descritas:
 
 ```yaml
 name: CI
@@ -102,22 +87,33 @@ jobs:
       - run: pytest --cov=src --cov-report=term-missing
 ```
 
-Ejecución real de la fase de pruebas y cobertura en el run `49946862786` (commit `6cc2eee`, Python 3.12.16):
+El primer hito verde en GitHub Actions fue el run `49946862786` (commit `6cc2eee`, Python 3.12.16), que validó la batería inicial (`38 passed in 3.32s`, `TOTAL 954 365 62%`). Tras incorporar `ExponentialSmoothing` y la CLI (PR #27), la ejecución actual de la fase de pruebas y cobertura produce:
 
 ```text
 $ pytest --cov=src --cov-report=term-missing
-...
-38 passed in 3.32s
+.................................................                        [100%]
 
-Name Stmts Miss Cover Missing
-...
-src/ui/app.py 190 190 0% 7-267
-...
-TOTAL 954 365 62%
+Name                            Stmts   Miss  Cover   Missing
+-------------------------------------------------------------
+src/__init__.py                     0      0   100%
+src/__main__.py                    10     10     0%   3-19
+src/cli.py                         47      4    91%   21, 27, 41, 58
+src/data/loader.py                 58     14    76%   32-35, 45-47, 65, 68, ...
+src/data/preprocessing.py         164     42    74%   56, 66-67, 76-79, ...
+src/data/splitter.py              129     15    88%   75, 79, 92-93, 98, ...
+src/evaluation/metrics.py          28      0   100%
+src/evaluation/optimizer.py        79      8    90%   68, 93, 97, 106, ...
+src/evaluation/pipeline.py         46      4    91%   39, 66, 69, 75
+src/models/base.py                 80     14    82%   71, 75, 79, 83, ...
+src/models/forecast_models.py     160      3    98%   63, 105, 126
+src/models/persistence.py          38      2    95%   33, 56
+src/ui/app.py                     192    192     0%   7-270
+-------------------------------------------------------------
+TOTAL                            1034    308    70%
+49 passed in 2.46s
 ```
 
 ::: {.callout-tip}
 ## Reproducir el flujo en local
-Con las dependencias instaladas, el mismo recorrido se ejecuta a mano desde la raíz del repositorio con `python -m compileall src` y `pytest --cov=src --cov-report=term-missing`. Así se detecta un fallo antes de subir el commit.
+Con las dependencias instaladas (`pip install -r requirements.txt`), el mismo recorrido se ejecuta desde la raíz del repositorio con `python -m compileall src` y `pytest --cov=src --cov-report=term-missing`, permitiendo detectar cualquier regresión antes de subir el *commit*.
 :::
-

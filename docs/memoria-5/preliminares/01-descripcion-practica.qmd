@@ -2,7 +2,7 @@
 
 La Práctica 5 continúa el proyecto de la Práctica 4: la misma aplicación Python con interfaz gráfica para la predicción de series temporales y el mismo marco Scrum, con el Sprint Práctica 5 abierto del `12/12` al `22/12`. El foco se desplaza al aseguramiento de la calidad del incremento: plan de pruebas, batería de pruebas automatizadas con pytest y un flujo de integración continua con GitHub Actions.
 
-El equipo mantiene los roles de Scrum, el Sprint Backlog en Taiga y la integración mediante Pull Requests hacia `main`. La entrega de la memoria es común para todos los grupos el `2026-12-22` a las 23:59, con independencia de que el incremento termine antes.
+El equipo mantiene los roles de Scrum, el Sprint Backlog en Taiga y la integración mediante Pull Requests hacia `main`. La entrega común de la memoria se fijó inicialmente el `2026-12-22` a las 23:59 y fue ampliada por el profesor mediante correo electrónico hasta el `2026-12-26` a las 23:59.
 
 Los objetivos académicos son aplicar los roles y artefactos de Scrum en un contexto realista, planificar y ejecutar pruebas sobre el software del proyecto, y automatizar compilación y pruebas en un flujo de CI que dé realimentación rápida al equipo.
 

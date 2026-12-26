@@ -28,13 +28,12 @@ book:
     Ingeniería del Software\
     **Grupo L**
   author: "Grupo L"
-  date: "2026-12-22"
+  date: "2026-12-26"
   output-file: "Grupo_L_Memoria_Practica_5_V1.0"
   chapters:
     - index.qmd
     - part: "Información sobre la práctica y organización del equipo"
       chapters:
-        - preliminares/00-roadmap.qmd
         - preliminares/01-descripcion-practica.qmd
         - preliminares/02-descripcion-grupo.qmd
         - preliminares/03-planificacion.qmd

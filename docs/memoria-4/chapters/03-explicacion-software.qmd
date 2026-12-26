@@ -19,7 +19,7 @@ La arquitectura está versionada como fuente PlantUML en `docs/shared/assets/dia
 | `src/models/forecast_models.py` | Modelos concretos causales | `Naive`, `SeasonalNaive`, `MovingAverage`, `LinearRegressor` | `base`, pandas, numpy, scikit-learn | `src/models/forecast_models.py:84` |
 | `src/models/persistence.py` | Persistencia joblib y reentrenado | `save_model`, `load_model`, `retrain` | `base`, joblib | `src/models/persistence.py:28` |
 | `src/evaluation/metrics.py` | MAE, RMSE y MAPE zero-safe | `mean_absolute_error`, `root_mean_squared_error`, `mean_absolute_percentage_error` | numpy | `src/evaluation/metrics.py:31` |
-| `src/evaluation/optimizer.py` | Rejilla de modelos y selección por MAPE (desempate RMSE) | `build_model`, `default_grid`, `optimize` | `models`, `metrics` | `src/evaluation/optimizer.py:141` |
+| `src/evaluation/optimizer.py` | Rejilla de modelos y selección por MAPE (desempate RMSE) | `build_model`, `default_grid`, `optimize` | `models`, `metrics` | `src/evaluation/optimizer.py:145` |
 | `src/evaluation/pipeline.py` | Entrenamiento ordenado, mejor modelo, reentrenado y smoke | `train_all`, `best_model`, `retrain`, `main` | `optimizer`, `persistence` | `src/evaluation/pipeline.py:23` |
 
 : Módulos del incremento y evidencia en código {#tbl-modulos-software tbl-colwidths="[18,30,28,16,8]"}
@@ -36,7 +36,7 @@ La arquitectura está versionada como fuente PlantUML en `docs/shared/assets/dia
 | `BaseForecastModel.predict` | `predict(self, data: pd.DataFrame) -> pd.Series` (abstracto) | Serie `Prediccion` float64 alineada con la entrada, sin NaN/inf | `ModelNotFittedError` (`src/models/base.py:29`), `ModelContractError` |
 | `build_model` | `build_model(family: str, params: dict \| None = None) -> BaseForecastModel` | Instancia sin entrenar de la familia pedida | `ModelContractError` por familia desconocida |
 | `optimize` | `optimize(train, validation, grid=None) -> OptimizationResult` | Mejor candidato y ranking completo | `ModelContractError` (validación no cronológica o rejilla vacía) |
-| `train_all` | `train_all(models, train, validation) -> list[ CandidateResult]` | Resultados ordenados por MAPE (desempate RMSE) | Los del optimizer |
+| `train_all` | `train_all(models, train, validation) -> list[CandidateResult]` | Resultados ordenados por MAPE (desempate RMSE) | Los del optimizer |
 | `save_model` / `load_model` / `retrain` | `save_model(model, path) -> Path` · `load_model(path) -> BaseForecastModel` · `retrain(model, new_data) -> BaseForecastModel` | Fichero joblib · modelo cargado y validado · nueva instancia reentrenada | `ModelNotFittedError`, `ModelContractError` (`src/models/persistence.py:28`) |
 
 : Contratos públicos verificados en el código {#tbl-contratos}
@@ -53,13 +53,13 @@ Las convenciones aplicadas son las del código tal como está escrito, no una he
 
 ## Patrones y Decisiones de Diseño Relevantes
 
-Solo se reclaman patrones localizables en el código:
+El diseño del incremento aplica los siguientes patrones de diseño:
 
 | Patrón | Dónde (verificable) | Qué aporta |
 | :--- | :--- | :--- |
 | Template Method | `_HistoryModel.predict` fija el esqueleto causal y delega en `_value_for` (`src/models/forecast_models.py:65`, `:61`); `_StepModel.predict` repite el esquema por pasos con `_value_for_step` (`:128`, `:124`) | Naive/MovingAverage y SeasonalNaive/LinearRegressor rellenan solo su regla de predicción; el orden cronológico y el contrato de salida quedan en la clase base. |
-| Strategy + registro por nombre | Modelos intercambiables tras `BaseForecastModel`; `build_model(family, params)` (`src/evaluation/optimizer.py:51`) con mapa inverso `_FAMILY_BY_CLASS` (`:23`) y selección en `optimize` (`:141`) | La rejilla intercambia familia/parámetros sin tocar la ejecución; el ganador se elige por MAPE con desempate RMSE. |
-| Dataclasses inmutables de resultado | `MissingDataReport` (`src/data/preprocessing.py:38`), `TemporalSplitResult` (`src/data/splitter.py:42`), `CandidateResult`/`OptimizationResult` (`src/evaluation/optimizer.py:32`, `:44`) | Los resultados viajan como valores cerrados y tipados entre capas. |
+| Strategy + registro por nombre | Modelos intercambiables tras `BaseForecastModel`; `build_model(family, params)` (`src/evaluation/optimizer.py:52`) con mapa inverso `_FAMILY_BY_CLASS` (`:24`) y selección en `optimize` (`:145`) | La rejilla intercambia familia/parámetros sin tocar la ejecución; el ganador se elige por MAPE con desempate RMSE. |
+| Dataclasses inmutables de resultado | `MissingDataReport` (`src/data/preprocessing.py:38`), `TemporalSplitResult` (`src/data/splitter.py:42`), `CandidateResult`/`OptimizationResult` (`src/evaluation/optimizer.py:33`, `:45`) | Los resultados viajan como valores cerrados y tipados entre capas. |
 
 : Patrones verificables en el código {#tbl-patrones}
 
@@ -78,4 +78,4 @@ Solo se reclaman patrones localizables en el código:
 
 **Alcance del incremento.** El incremento implementado cubre el flujo completo de la `US #2` (carga → preprocesado → división → modelos → métricas → optimización → persistencia → GUI, incluida la puerta de entrada `python -m src`). Las historias `US #3`–`#7` siguen en el Product Backlog sin ejecutar como historias de sprint: constan como `NEW` en @fig-backlog (@sec-uso-scrum) y la `US #20` vive en el Sprint Práctica 5: su capacidad de carga/visualización/optimización está anticipada en el incremento por la GUI, la persistencia y el optimizer, pero eso **no** las da por entregadas como historias.
 
-La comparación de librerías y la investigación de ARIMA previstas en la `US #2` no se han omitido en silencio: se trasladaron a la Práctica 5 (tarea #32), según la retrospectiva del 15/12.
+La comparación de librerías y la investigación de ARIMA previstas en la `US #2` se planificaron para la siguiente iteración (Práctica 5, tarea `#32`), según el acuerdo de la retrospectiva del 15/12.
